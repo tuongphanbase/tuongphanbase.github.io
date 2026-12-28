@@ -20,7 +20,7 @@ test('mỗi trang trỏ tới tuongphanbase.github.io/<repo>/', () => {
 
 test('mọi đường dẫn trong index.html đều nằm trên tuongphanbase.github.io hoặc github.com/tuongphanbase', () => {
   const html = read('index.html');
-  const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]).filter((h) => h !== 'style.css');
+  const hrefs = [...html.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
   assert.ok(hrefs.length >= all.length);
   for (const h of hrefs) assert.match(h, /^https:\/\/(tuongphanbase\.github\.io\/[a-z0-9-]+\/|github\.com\/tuongphanbase$)/, h);
   for (const s of all) assert.ok(html.includes(`href="https://tuongphanbase.github.io/${s.repo}/"`), s.repo);
@@ -31,6 +31,13 @@ test('không trùng repo, nhóm nào cũng có trang, đủ chữ', () => {
   assert.equal(new Set(repos).size, repos.length);
   for (const g of data.groups) assert.ok(g.sites.length > 0, g.title);
   for (const s of all) assert.ok(s.title && s.description, s.repo);
+});
+
+test('không nhúng tệp phông Choco Cooky, chỉ dùng phông đã cài sẵn', () => {
+  const css = read('style.css');
+  assert.match(css, /local\("Choco cooky"\)/);
+  assert.doesNotMatch(css, /url\(/);
+  assert.match(css, /"Mali"/);
 });
 
 test('chữ ở dạng NFC', () => {
