@@ -4,11 +4,15 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createRequire } from 'node:module';
+import { createHash } from 'node:crypto';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const { fold } = createRequire(import.meta.url)(join(root, 'fold.js'));
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// Thêm ?v=<mã băm> để trình duyệt lấy tệp mới mỗi khi tệp đổi.
+const ver = (f) => createHash('sha256').update(readFileSync(join(root, f))).digest('hex').slice(0, 8);
 
 export function siteUrl(owner, repo) {
   return `https://${owner}.github.io/${repo}/`;
@@ -38,7 +42,7 @@ export function render(data) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=${ver('style.css')}">
 </head>
 <body>
 <main>
@@ -49,8 +53,8 @@ ${groups}
 <p id="empty" style="display:none">Không tìm thấy trang nào.</p>
 <footer>Mã nguồn: <a href="https://github.com/${esc(owner)}">github.com/${esc(owner)}</a></footer>
 </main>
-<script src="fold.js"></script>
-<script src="app.js"></script>
+<script src="fold.js?v=${ver('fold.js')}"></script>
+<script src="app.js?v=${ver('app.js')}"></script>
 </body>
 </html>
 `;
