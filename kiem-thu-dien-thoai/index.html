@@ -13,6 +13,7 @@ const widths = (q.get('w') || '375,360').split(',').map(Number);
 const wait = Number(q.get('t') || 4000);
 const keepAt = q.get('keep'); // leave iframe at this width for screenshot
 const f = document.getElementById('f'), out = document.getElementById('out'), st = document.getElementById('st');
+if(!keepAt)f.style.visibility='hidden';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 function desc(el){let s=el.tagName.toLowerCase();if(el.id)s+='#'+el.id;if(el.classList&&el.classList.length)s+='.'+[...el.classList].slice(0,2).join('.');return s;}
 function measure(w){
