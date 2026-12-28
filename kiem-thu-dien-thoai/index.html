@@ -49,6 +49,7 @@ async function one(s){
   await new Promise((res)=>{f.onload=res;f.src=url;setTimeout(res,15000);});
   try{f.contentWindow.addEventListener('error',e=>errs.push(String(e.message).slice(0,80)));}catch(e){}
   await sleep(wait);
+  try{const st2=f.contentDocument.createElement('style');st2.textContent='html{scrollbar-width:none}::-webkit-scrollbar{display:none}';f.contentDocument.head.appendChild(st2);}catch(e){}
   const d=f.contentDocument;
   const vp=d.querySelector('meta[name=viewport]');
   const rec={s, title:d.title.slice(0,40), vp:vp?vp.content:'MISSING', m:[]};
