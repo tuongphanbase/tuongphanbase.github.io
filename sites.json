@@ -1,0 +1,66 @@
+{
+  "owner": "tuongphanbase",
+  "groups": [
+    {
+      "title": "Trò chơi và Kindle",
+      "sites": [
+        {"repo": "kindle", "title": "Kho trò chơi cho Kindle", "description": "Câu đố, trò chơi, bảng tin và sách cổ cho máy đọc Kindle, chơi được khi mất mạng."},
+        {"repo": "sudoku-solver", "title": "Giải Sudoku từng bước", "description": "Nhập đề Sudoku và xem lời giải từng bước, kèm lý do cho mỗi ô."},
+        {"repo": "win7", "title": "Windows 7 trên web", "description": "Màn hình Windows 7 chạy trong trình duyệt: Explorer, Command Prompt, Thùng rác."},
+        {"repo": "study-lab", "title": "Study Lab", "description": "Bài học có theo dõi tiến độ và trắc nghiệm."}
+      ]
+    },
+    {
+      "title": "Văn học và chữ nghĩa",
+      "sites": [
+        {"repo": "truyenkieu", "title": "Truyện Kiều", "description": "Đọc Truyện Kiều của Nguyễn Du, có chú thích, đánh dấu và đọc to."},
+        {"repo": "chinhphungam", "title": "Chinh Phụ Ngâm", "description": "Bản dịch Đoàn Thị Điểm, có đánh dấu, đọc to và chia sẻ câu thơ."},
+        {"repo": "tu-truyen-viet", "title": "Tủ truyện Việt", "description": "Bảy truyện Việt đã hết bản quyền của Nguyễn Trọng Quản, Phạm Duy Tốn, Tản Đà, Thạch Lam."},
+        {"repo": "ca-dao", "title": "Ca dao tục ngữ", "description": "Tra ca dao, tục ngữ theo chủ đề, câu mỗi ngày và trò đoán vế sau."},
+        {"repo": "han-viet", "title": "Từ điển Hán Việt nhỏ", "description": "Gõ từ Hán Việt hoặc chữ Hán để xem từng chữ, cách đọc, nghĩa và từ cùng chữ."}
+      ]
+    },
+    {
+      "title": "Lịch sử và bản đồ",
+      "sites": [
+        {"repo": "su-viet", "title": "Sử Việt", "description": "Lịch sử Việt Nam tương tác: dòng thời gian, bản đồ cương vực, nhân vật và trắc nghiệm."},
+        {"repo": "ten-duong", "title": "Tên đường kể chuyện", "description": "Bản đồ tên đường Hà Nội, TP.HCM: bấm một con đường để biết tên ấy là ai."},
+        {"repo": "ban-do-chu-nom", "title": "Bản đồ chữ Nôm", "description": "Câu đối, hoành phi Hán Nôm ở đình chùa Hà Nội, có ảnh, phiên âm và nghĩa."},
+        {"repo": "di-tich", "title": "Bản đồ di tích quốc gia", "description": "Di tích quốc gia và quốc gia đặc biệt, lọc theo tỉnh, thời kỳ, cấp xếp hạng."},
+        {"repo": "dac-san", "title": "Bản đồ đặc sản", "description": "140 món đặc sản theo tỉnh trên bản đồ, đánh dấu món đã thử."},
+        {"repo": "quan-xa", "title": "Bản đồ quán xá", "description": "Bản đồ quán ăn riêng: ghi quán, chấm điểm, lọc theo món."},
+        {"repo": "hoa-ha-noi", "title": "Mùa hoa Hà Nội", "description": "Dự báo mùa ban, sưa, gạo, loa kèn, bằng lăng theo nhiệt độ."}
+      ]
+    },
+    {
+      "title": "Âm nhạc",
+      "sites": [
+        {"repo": "tap-dan", "title": "Tập đàn bầu, đàn tranh", "description": "Bài tập theo hò xự xang xê cống, nghe nốt mẫu và chấm từng nốt qua micro."},
+        {"repo": "instrument-visualizer", "title": "Nhận diện nhạc cụ", "description": "Nghe một bài hát và tách ra các nhạc cụ, hợp âm, nhịp."}
+      ]
+    },
+    {
+      "title": "Lịch và công cụ",
+      "sites": [
+        {"repo": "am-lich", "title": "Lịch âm dương", "description": "Lịch tháng âm dương, đổi ngày, ngày lễ, ngày giỗ riêng, bản in và bản cho Kindle."},
+        {"repo": "thiep-tet", "title": "Thiệp và bao lì xì Tết", "description": "Làm thiệp Tết và bao lì xì theo bốn mẫu, tải ảnh hoặc PDF A4 để in."},
+        {"repo": "claude-release-watch", "title": "Theo dõi bản phát hành Claude", "description": "Tin mới về các bản phát hành Claude, cập nhật mỗi ngày."}
+      ]
+    },
+    {
+      "title": "Bot email và bảng giá",
+      "sites": [
+        {"repo": "emailer-dashboard", "title": "Bảng điều khiển bot", "description": "Theo dõi các bot gửi email, biểu đồ thị trường và email tổng hợp buổi sáng.", "links": [["Giá hôm nay", "prices.html"], ["Tất cả dự án", "projects.html"]]},
+        {"repo": "phone-tablet-price-emailer", "title": "Giá điện thoại, máy tính bảng", "description": "So sánh giá ở 18 cửa hàng, báo khi giảm giá."},
+        {"repo": "tech-price-mailer", "title": "Giá RAM, SSD, laptop", "description": "Giá linh kiện và laptop từ nhiều cửa hàng, có lịch sử giá."},
+        {"repo": "gold-price-emailer", "title": "Giá vàng", "description": "Giá vàng và bạc mỗi ngày."},
+        {"repo": "currency-rate-emailer", "title": "Tỷ giá", "description": "Tỷ giá ngoại tệ so với VND."},
+        {"repo": "vn-stock-price-emailer", "title": "Chứng khoán Việt Nam", "description": "Giá cổ phiếu trong danh sách theo dõi."},
+        {"repo": "interest-rate-emailer", "title": "Lãi suất", "description": "Lãi suất tiết kiệm các ngân hàng và lãi suất điều hành."},
+        {"repo": "law-news-emailer", "title": "So sánh luật trước và sau sửa", "description": "Văn bản pháp luật mới và bản so sánh điều luật trước, sau khi sửa."},
+        {"repo": "air-quality-emailer", "title": "Chất lượng không khí", "description": "Trạng thái AQI ở Hà Nội, TP.HCM."},
+        {"repo": "fuel-price-emailer", "title": "Giá xăng dầu", "description": "Trạng thái các lần Petrolimex điều chỉnh giá xăng dầu."}
+      ]
+    }
+  ]
+}

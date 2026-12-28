@@ -1,0 +1,8 @@
+{
+  "name": "tuongphanbase.github.io",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test test/site.test.mjs"
+  }
+}
