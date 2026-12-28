@@ -43,7 +43,7 @@ function measure(w){
   return r;
 }
 async function one(s){
-  const url='/'+s+'/';
+  const url='/'+s+(/\.html$|\/$/.test(s)?'':'/');
   const errs=[];
   f.width=widths[0];
   await new Promise((res)=>{f.onload=res;f.src=url;setTimeout(res,15000);});
@@ -65,6 +65,7 @@ async function one(s){
     try{res.push(await one(s));}catch(e){res.push({s,fail:String(e)});}
     out.textContent=res.map(r=>JSON.stringify(r)).join('\n');
   }
+  if(!keepAt){f.src='about:blank';f.style.display='none';}
   st.textContent='XONG '+res.length;
 })();
 </script></body></html>
