@@ -8,5 +8,5 @@ setTimeout(()=>{for(const s of (q.get('s')||'').split(',').filter(Boolean)){
   const f=document.createElement('iframe');f.setAttribute('aria-hidden','true');f.tabIndex=-1;f.width=w;f.height=h;f.src='/'+s+(/\.html|\/$|#|\?/.test(s)?'':'/');
   if(y)f.onload=()=>setTimeout(()=>{try{f.contentWindow.scrollTo(0,y)}catch(e){}},2500);
   fig.appendChild(f);document.body.appendChild(fig);
-}},2000);
+}},Number(q.get('d')||2000));
 </script></body></html>
