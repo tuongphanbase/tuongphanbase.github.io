@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Kiểm thử khổ điện thoại (tạm)</title>
+<style>body{font:13px monospace;margin:4px}#f{border:1px solid #888;display:block}#out{white-space:pre-wrap;word-break:break-all}</style>
+</head><body>
+<div id="st">đang chờ</div>
+<iframe id="f" width="375" height="812"></iframe>
+<div id="out"></div>
+<script>
+const q = new URLSearchParams(location.search);
+const list = (q.get('s') || '').split(',').filter(Boolean);
+const widths = (q.get('w') || '375,360').split(',').map(Number);
+const wait = Number(q.get('t') || 4000);
+const keepAt = q.get('keep'); // leave iframe at this width for screenshot
+const f = document.getElementById('f'), out = document.getElementById('out'), st = document.getElementById('st');
+if(!keepAt)f.style.visibility='hidden';
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+function desc(el){let s=el.tagName.toLowerCase();if(el.id)s+='#'+el.id;if(el.classList&&el.classList.length)s+='.'+[...el.classList].slice(0,2).join('.');return s;}
+function measure(w){
+  const d=f.contentDocument, win=f.contentWindow, de=d.documentElement;
+  const r={w, sw:Math.max(de.scrollWidth,d.body?d.body.scrollWidth:0), cw:de.clientWidth};
+  const over=[], tiny=new Map(), small=[];
+  for(const el of d.body?d.body.querySelectorAll('*'):[]){
+    const cs=win.getComputedStyle(el);
+    if(cs.display==='none'||cs.visibility==='hidden')continue;
+    const b=el.getBoundingClientRect();
+    if(b.width===0&&b.height===0)continue;
+    if(b.right>w+1&&b.left<w){ // overflowing to the right
+      // skip if an ancestor clips it
+      let p=el.parentElement,clipped=false;
+      while(p&&p!==d.body){const pc=win.getComputedStyle(p);if(/(auto|scroll|hidden|clip)/.test(pc.overflowX)){const pb=p.getBoundingClientRect();if(pb.right<=w+1){clipped=true;break;}}p=p.parentElement;}
+      if(!clipped&&cs.position!=='fixed')over.push(desc(el)+'('+Math.round(b.right)+')');
+    }
+    const hasText=[...el.childNodes].some(n=>n.nodeType===3&&n.textContent.trim().length>1);
+    const fs=parseFloat(cs.fontSize);
+    if(hasText&&fs<12){const k=desc(el)+' '+fs;tiny.set(k,(tiny.get(k)||0)+1);}
+    if(/^(A|BUTTON|SELECT|INPUT|TEXTAREA)$/.test(el.tagName)||el.getAttribute('role')==='button'){
+      if((b.height<24||b.width<24)&&el.type!=='hidden'&&!(el.tagName==='A'&&cs.display==='inline'))small.push(desc(el)+' '+Math.round(b.width)+'x'+Math.round(b.height));
+    }
+  }
+  r.over=[...new Set(over)].slice(0,12); r.overN=over.length;
+  r.tiny=[...tiny].slice(0,8).map(([k,v])=>k+'×'+v);
+  r.small=[...new Set(small)].slice(0,8); r.smallN=small.length;
+  return r;
+}
+async function one(s){
+  const url='/'+s+(/\.html$|\/$/.test(s)?'':'/');
+  const errs=[];
+  f.width=widths[0];
+  await new Promise((res)=>{f.onload=res;f.src=url;setTimeout(res,15000);});
+  try{f.contentWindow.addEventListener('error',e=>errs.push(String(e.message).slice(0,80)));}catch(e){}
+  await sleep(wait);
+  try{const st2=f.contentDocument.createElement('style');st2.textContent='html{scrollbar-width:none}::-webkit-scrollbar{display:none}';f.contentDocument.head.appendChild(st2);}catch(e){}
+  const d=f.contentDocument;
+  const vp=d.querySelector('meta[name=viewport]');
+  const rec={s, title:d.title.slice(0,40), vp:vp?vp.content:'MISSING', m:[]};
+  for(const w of widths){f.width=w;await sleep(700);rec.m.push(measure(w));}
+  if(keepAt)f.width=Number(keepAt);
+  rec.errs=errs;
+  return rec;
+}
+(async()=>{
+  const res=[];
+  for(const s of list){
+    st.textContent='đang thử '+s;
+    try{res.push(await one(s));}catch(e){res.push({s,fail:String(e)});}
+    out.textContent=res.map(r=>JSON.stringify(r)).join('\n');
+  }
+  if(!keepAt){f.src='about:blank';f.style.display='none';}
+  st.textContent='XONG '+res.length;
+})();
+</script></body></html>
