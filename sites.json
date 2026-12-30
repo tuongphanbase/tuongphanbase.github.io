@@ -75,6 +75,11 @@
           "description": "Lịch sử Việt Nam tương tác: dòng thời gian, bản đồ cương vực, nhân vật và trắc nghiệm."
         },
         {
+          "repo": "nhat-thuc-thang-long",
+          "title": "Nhật thực Thăng Long",
+          "description": "90 lần nhật thực chép trong Đại Việt sử ký toàn thư, tính lại xem hôm ấy ở Thăng Long có thấy không."
+        },
+        {
           "repo": "ten-duong",
           "title": "Tên đường kể chuyện",
           "description": "Bản đồ tên đường Hà Nội, TP.HCM: bấm một con đường để biết tên ấy là ai."
