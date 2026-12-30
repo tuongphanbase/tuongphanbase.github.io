@@ -196,6 +196,18 @@
             [
               "Tất cả dự án",
               "projects.html"
+            ],
+            [
+              "Giá vé máy bay",
+              "flight-price/index.html"
+            ],
+            [
+              "Tháng này đi đâu",
+              "flight-price/di-dau.html"
+            ],
+            [
+              "Lịch lễ hội",
+              "flight-price/le-hoi.html"
             ]
           ]
         },

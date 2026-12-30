@@ -14,7 +14,7 @@ test('mỗi trang trỏ tới tuongphanbase.github.io/<repo>/', () => {
   for (const s of all) {
     assert.match(s.repo, /^[a-z0-9][a-z0-9-]*$/, s.repo);
     assert.equal(siteUrl(data.owner, s.repo), `https://tuongphanbase.github.io/${s.repo}/`);
-    for (const [, href] of s.links || []) assert.match(href, /^[a-z0-9-]+\.html$/, href);
+    for (const [, href] of s.links || []) assert.match(href, /^([a-z0-9-]+\/)?[a-z0-9-]+\.html$/, href);
   }
 });
 
