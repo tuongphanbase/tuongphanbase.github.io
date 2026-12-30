@@ -55,6 +55,11 @@
           "description": "Gõ từ Hán Việt hoặc chữ Hán để xem từng chữ, cách đọc, nghĩa và từ cùng chữ."
         },
         {
+          "repo": "doc-chu-nom",
+          "title": "Đọc chữ Hán Nôm từ ảnh",
+          "description": "Chụp hoành phi, câu đối hay trang sách để máy đọc ra chữ, âm Hán Việt và nghĩa, ngay trong trình duyệt. Máy đọc, cần người soát."
+        },
+        {
           "repo": "dai-nam-thuc-luc",
           "title": "Đại Nam thực lục: tự phán 16 việc",
           "description": "Đọc tờ tấu trình vua Nguyễn, chọn cách phán, rồi xem vua đã phán gì, kèm chữ Hán."

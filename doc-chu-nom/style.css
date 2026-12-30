@@ -1,0 +1,35 @@
+:root { --nen: #fbf8f1; --chu: #222; --phu: #666; --vien: #ddd3bf; --nhan: #8a1c1c; --thap: #fff1b8; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: var(--nen); color: var(--chu); }
+header, main, footer { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+h1 { color: var(--nhan); margin: 20px 0 4px; font-size: 1.6rem; }
+.phu, .goi-y { color: var(--phu); }
+.goi-y { font-size: .9rem; }
+.canh-bao { background: #fff4e0; border-left: 4px solid #d98a00; padding: 8px 12px; border-radius: 4px; }
+.han { font-family: "Noto Serif TC", "Noto Serif CJK TC", "Source Han Serif", "Nom Na Tong", "Han-Nom Kai", serif; }
+.nap { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; }
+.nut { display: inline-block; padding: 8px 14px; border: 1px solid var(--vien); background: #fff; border-radius: 6px; cursor: pointer; font: inherit; }
+.nut.chinh { background: var(--nhan); color: #fff; border-color: var(--nhan); }
+.nut:disabled { opacity: .5; cursor: default; }
+.nut-hang { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.trang-thai { width: 100%; min-height: 1.5em; color: var(--nhan); }
+.khung { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+@media (max-width: 760px) { .khung { grid-template-columns: 1fr; } }
+canvas { max-width: 100%; height: auto; border: 1px solid var(--vien); touch-action: none; cursor: crosshair; background: #fff; }
+.dong { margin: 0 0 14px; }
+.so { font-size: .85rem; color: var(--phu); }
+.chu-hang { display: flex; flex-wrap: wrap; gap: 4px; }
+.o { display: flex; flex-direction: column; align-items: center; min-width: 52px; padding: 4px; border: 1px solid var(--vien); border-radius: 6px; background: #fff; cursor: pointer; font: inherit; }
+.o .han { font-size: 1.8rem; line-height: 1.2; }
+.o .am { font-size: .8rem; color: var(--phu); }
+.o.thap { background: var(--thap); border-color: #e0b400; }
+.ds-tu { padding-left: 18px; }
+.chi-tiet { position: fixed; right: 16px; bottom: 16px; width: min(380px, calc(100vw - 32px)); max-height: 70vh; overflow: auto; background: #fff; border: 1px solid var(--vien); border-radius: 10px; padding: 12px 16px; box-shadow: 0 6px 24px rgba(0,0,0,.15); }
+.chi-tiet .lon { font-size: 3.5rem; line-height: 1.1; color: var(--nhan); }
+.dong-lai { float: right; border: 0; background: none; font-size: 1.6rem; cursor: pointer; }
+.ung-vien { display: flex; flex-wrap: wrap; gap: 6px; }
+.ung { border: 1px solid var(--vien); background: #fff; border-radius: 6px; padding: 2px 8px; cursor: pointer; font: inherit; }
+.ung .han { font-size: 1.4rem; }
+.trong { color: var(--phu); }
+footer { color: var(--phu); font-size: .85rem; padding: 24px 16px; }
+a { color: var(--nhan); }

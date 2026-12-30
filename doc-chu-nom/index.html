@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đọc chữ Hán Nôm từ ảnh</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Đọc chữ Hán Nôm từ ảnh</h1>
+  <p class="phu">Chụp bức hoành phi, câu đối hay trang sách, trang đọc ra chữ, âm Hán Việt và nghĩa. Ảnh không rời máy của bạn: mô hình chạy ngay trong trình duyệt.</p>
+  <p class="canh-bao" id="canh-bao"><b>Máy đọc, cần người biết chữ soát lại.</b> Chữ Hán in rõ thường đọc đúng. Chữ Nôm riêng (không có trong chữ Hán) và ảnh mờ, chữ viết tay thì máy hay đọc sai. Ô màu vàng là chữ máy không chắc.</p>
+</header>
+
+<main>
+  <section class="nap" id="nap">
+    <label class="nut chinh">Chọn hoặc chụp ảnh
+      <input type="file" id="tep" accept="image/*" hidden>
+    </label>
+    <span class="goi-y">hoặc kéo ảnh vào đây, hoặc dán (Ctrl+V)</span>
+    <label class="tuy-chon"><input type="checkbox" id="rtl" checked> Hàng ngang đọc từ phải sang trái (như hoành phi xưa)</label>
+    <span class="goi-y">Chữ viết dọc luôn đọc cột từ phải sang trái.</span>
+    <div class="trang-thai" id="trang-thai" role="status" aria-live="polite"></div>
+  </section>
+
+  <section class="khung" id="khung" hidden>
+    <div class="anh-wrap">
+      <canvas id="anh" aria-label="Ảnh đã chọn, có khung quanh chữ máy tìm thấy"></canvas>
+      <p class="goi-y">Kéo trên ảnh để chọn một vùng nếu máy tìm nhầm chỗ.</p>
+      <div class="nut-hang">
+        <button class="nut" id="doc-ca">Đọc cả ảnh</button>
+        <button class="nut" id="doc-vung" disabled>Đọc vùng đã chọn</button>
+      </div>
+    </div>
+    <div class="ket-qua" id="ket-qua">
+      <div class="nut-hang">
+        <button class="nut" id="chep">Chép chữ</button>
+        <button class="nut" id="chep-am">Chép chữ kèm âm đọc</button>
+      </div>
+      <div id="cac-dong"></div>
+      <div id="tu"></div>
+    </div>
+  </section>
+
+  <aside class="chi-tiet" id="chi-tiet" hidden></aside>
+</main>
+
+<footer>
+  <p>Mô hình: PaddleOCR PP-OCRv6 (Apache 2.0, qua RapidOCR). Âm đọc và nghĩa: <a href="https://tuongphanbase.github.io/han-viet/">Từ điển Hán Việt nhỏ</a> (Unihan của Unicode). Liên kết bức chữ: <a href="https://tuongphanbase.github.io/ban-do-chu-nom/">Bản đồ chữ Nôm</a>. Lần đầu trang tải khoảng 16 MB mô hình, các lần sau dùng bản đã lưu trong trình duyệt.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

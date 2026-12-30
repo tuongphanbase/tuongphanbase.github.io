@@ -1,0 +1,23 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { linesHtml, detailHtml, wordsHtml, plainText, textWithReadings, amDoc } from '../view.js';
+const data = JSON.parse(readFileSync(new URL('../data/tra-cuu.json', import.meta.url), 'utf8'));
+const lines = [{ vertical: true, chars: [{ ch: '天', p: 0.99, alts: [{ ch: '夫', p: 0.01 }] }, { ch: '<', p: 0.3, alts: [] }] }];
+
+test('dựng ô chữ, đánh dấu chữ không chắc, thoát HTML', () => {
+  const h = linesHtml(lines, data);
+  assert.match(h, /Cột 1/); assert.match(h, /class="o thap"/); assert.match(h, /&lt;/); assert.doesNotMatch(h, /<span class="han"><<\/span>/);
+  assert.match(linesHtml([], data), /Không tìm thấy chữ/);
+});
+test('bảng chi tiết có âm, nghĩa, liên kết và ứng viên', () => {
+  const h = detailHtml(lines[0].chars[0], data);
+  assert.match(h, /thiên/); assert.match(h, /han-viet\/#c=/); assert.match(h, /Bản đồ chữ Nôm/); assert.match(h, /data-ch="夫"/);
+  assert.match(detailHtml({ ch: '𠊛', p: 0.5 }, data), /chưa có trong từ điển/);
+});
+test('chép chữ kèm âm', () => {
+  assert.equal(plainText(lines), '天<');
+  assert.equal(amDoc('天', data), 'thiên');
+  assert.equal(textWithReadings(lines, data), '天<\nthiên ?');
+  assert.match(wordsHtml('國家', data), /quốc gia/);
+});

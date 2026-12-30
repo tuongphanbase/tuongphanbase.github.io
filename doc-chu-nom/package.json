@@ -1,0 +1,15 @@
+{
+  "name": "doc-chu-nom",
+  "version": "1.0.0",
+  "description": "Đọc chữ Hán Nôm từ ảnh ngay trong trình duyệt",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "onnxruntime-web": "^1.31.1",
+    "pngjs": "^7.0.0"
+  },
+  "private": true,
+  "type": "module"
+}
