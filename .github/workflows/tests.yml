@@ -13,3 +13,5 @@ jobs:
       - run: node --test test/site.test.mjs
       - run: npm test
         working-directory: tu-co
+      - run: npm test
+        working-directory: ha-noi-xua

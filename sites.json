@@ -95,6 +95,11 @@
           "description": "Bản đồ tên đường Hà Nội, TP.HCM: bấm một con đường để biết tên ấy là ai."
         },
         {
+          "repo": "ha-noi-xua",
+          "title": "Hà Nội xưa và nay",
+          "description": "Bản đồ Hà Nội năm 1890 và 1929 đặt chồng lên bản đồ hôm nay, kéo thanh trượt để xem thành cũ, hồ và phố đổi tên."
+        },
+        {
           "repo": "ban-do-chu-nom",
           "title": "Bản đồ chữ Nôm",
           "description": "Câu đối, hoành phi Hán Nôm ở đình chùa Hà Nội, có ảnh, phiên âm và nghĩa."

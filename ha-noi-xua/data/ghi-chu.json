@@ -1,0 +1,39 @@
+{
+ "ghi_chu": [
+  {"id": "thanh", "loai": "cong-trinh", "lat": 21.0325, "lon": 105.83972,
+   "ten": "Thành Hà Nội", "xem": "1890",
+   "noi_dung": "Bản 1890 còn vẽ cả tòa thành vuông kiểu Vauban với hào và các cửa. Thành bị phá trong những năm 1894 đến 1897; bản 1929 chỉ còn Cột cờ và các phố kẻ ô thẳng.",
+   "nhan": "chung"},
+  {"id": "cau-long-bien", "loai": "cong-trinh", "lat": 21.0429, "lon": 105.8573,
+   "ten": "Cầu Long Biên", "xem": "1929",
+   "noi_dung": "Bản 1890 chưa có cầu qua sông Hồng. Bản 1929 vẽ cầu sắt (khi đó gọi là cầu Doumer) băng qua sông và bãi giữa.",
+   "nhan": "chung"},
+  {"id": "ga-ha-noi", "loai": "cong-trinh", "lat": 21.0245, "lon": 105.8412,
+   "ten": "Ga Hà Nội", "xem": "1929",
+   "noi_dung": "Bản 1929 ghi GARE ở chỗ ga Hà Nội ngày nay, với đường sắt chạy dọc theo phố Lê Duẩn. Bản 1890 ở đây còn là ruộng, ao và làng.",
+   "nhan": "ban-do"},
+  {"id": "nha-hat-lon", "loai": "cong-trinh", "lat": 21.0242, "lon": 105.8575,
+   "ten": "Nhà hát Lớn", "xem": "1929",
+   "noi_dung": "Bản 1929 đánh số 62 ở chỗ Nhà hát Lớn, giữa một quảng trường tròn nơi các phố Tràng Tiền, Lý Thái Tổ và Phan Chu Trinh chụm lại. Bản 1890 chưa có.",
+   "nhan": "ban-do"},
+  {"id": "ho-thuyen-quang", "loai": "ho", "lat": 21.0140, "lon": 105.8476,
+   "ten": "Hồ Thuyền Quang", "xem": "1890",
+   "noi_dung": "Bản 1890 ghi chữ THUYỀN QUÔN cạnh một vùng hồ rộng ở phía nam thành phố. Ngày nay chỉ còn hồ Thiền Quang nhỏ hơn nhiều; phần còn lại đã thành phố xá. Kéo thanh trượt để so ranh giới.",
+   "nhan": "chua-kiem"}
+ ],
+ "doi_ten": [
+  {"cu": "Rue Paul Bert", "nay": "Tràng Tiền", "w": 9965723, "lat": 21.02444, "lon": 105.85696, "nhan": "chung"},
+  {"cu": "Boulevard Francis Garnier", "nay": "Đinh Tiên Hoàng", "w": 159011993, "lat": 21.03068, "lon": 105.85371, "nhan": "chung"},
+  {"cu": "Boulevard Henri Rivière", "nay": "Ngô Quyền", "w": 159013381, "lat": 21.02706, "lon": 105.85584, "nhan": "chung"},
+  {"cu": "Rue Jules Ferry", "nay": "Hàng Trống", "w": 28102089, "lat": 21.02932, "lon": 105.85052, "nhan": "chung"},
+  {"cu": "Boulevard Rollandes", "nay": "Hai Bà Trưng", "w": 399561785, "lat": 21.02476, "lon": 105.85116, "nhan": "ban-do"},
+  {"cu": "Boulevard Gambetta", "nay": "Trần Hưng Đạo", "w": 37926686, "lat": 21.01959, "lon": 105.85695, "nhan": "chung"},
+  {"cu": "Avenue Puginier", "nay": "Điện Biên Phủ", "w": 124877381, "lat": 21.03332, "lon": 105.83851, "nhan": "ban-do"},
+  {"cu": "Rue Borgnis-Desbordes", "nay": "Tràng Thi", "w": 11706198, "lat": 21.0264, "lon": 105.8501, "nhan": "chung"}
+ ],
+ "nhan": {
+  "ban-do": "Đọc được trên bản 1929 ở đúng chỗ con đường nay, chưa đối chiếu nguồn khác",
+  "chung": "Theo hiểu biết chung, chưa đối chiếu nguồn",
+  "chua-kiem": "Chưa kiểm"
+ }
+}

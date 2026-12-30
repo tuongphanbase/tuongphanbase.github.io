@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hà Nội xưa và nay</title>
+  <meta name="description" content="Đặt bản đồ Hà Nội năm 1890 và 1929 chồng lên bản đồ hôm nay, kéo thanh trượt để xem thành cũ, hồ đã lấp và phố đổi tên.">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header>
+    <h1>Hà Nội xưa và nay</h1>
+    <p class="sub">Bản đồ thời Pháp đặt chồng lên bản đồ hôm nay.</p>
+  </header>
+  <div class="wrap">
+    <div id="map" role="region" aria-label="Bản đồ"></div>
+    <aside id="panel">
+      <section class="controls">
+        <div class="row" role="radiogroup" aria-label="Chọn bản đồ cũ" id="maps"></div>
+        <div class="row" role="radiogroup" aria-label="Cách xem">
+          <label><input type="radio" name="kieu" value="mo" checked> Chồng mờ</label>
+          <label><input type="radio" name="kieu" value="truot"> Màn trượt</label>
+        </div>
+        <label class="slider"><span id="slider-label">Độ đậm bản đồ cũ</span>
+          <input id="slider" type="range" min="0" max="100" step="1" value="70">
+        </label>
+        <div class="row">
+          <label><input type="checkbox" id="show-notes" checked> Ghi chú</label>
+          <label><input type="checkbox" id="show-gcps"> Điểm mốc dùng để nắn</label>
+        </div>
+        <p class="hint">Bấm một chỗ trên bản đồ để xem con đường hôm nay ở đó trên trang Tên đường.</p>
+      </section>
+      <section>
+        <h2>Đáng xem</h2>
+        <ul class="list" id="notes"></ul>
+      </section>
+      <section>
+        <h2>Phố đổi tên</h2>
+        <ul class="list" id="renames"></ul>
+      </section>
+      <section id="about">
+        <h2>Bản đồ lấy từ đâu</h2>
+        <div id="sources"></div>
+        <details>
+          <summary>Cách nắn toạ độ và sai số</summary>
+          <p>Mỗi bản đồ cũ được nắn bằng một phép biến đổi affine (dời, xoay, co giãn, kéo xiên) khớp theo bình phương tối thiểu với các điểm khống chế. Điểm mốc là công trình còn tới nay, toạ độ lấy từ Wikipedia. Với bản 1929 còn có các điểm khớp lưới phố: máy dò độ lệch giữa phố trên bản cũ và đường phố OpenStreetMap trong từng ô 650 m, bỏ ô lệch bất thường. Với bản 1890 thêm ba ngã tư so bằng mắt.</p>
+          <p id="errors"></p>
+          <p>Bản đồ in tay ngày xưa vốn méo không đều, nên ngoài khu trung tâm sai số có thể lớn hơn, nhất là ở rìa bản 1890. Danh sách điểm khống chế ở tệp <a href="data/ban-do.json">data/ban-do.json</a>.</p>
+        </details>
+      </section>
+    </aside>
+  </div>
+  <footer>
+    Nền bản đồ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">những người đóng góp OpenStreetMap</a>.
+    Bản đồ cũ: Thư viện Quốc gia Pháp, qua Wikimedia Commons, phạm vi công cộng.
+    Xem thêm <a href="https://tuongphanbase.github.io/ten-duong/">Tên đường kể chuyện</a> · <a href="https://tuongphanbase.github.io/">các trang khác</a>.
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="lib.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
