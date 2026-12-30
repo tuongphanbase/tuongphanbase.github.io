@@ -1,0 +1,152 @@
+# Danh sách từ cũ. Claude soạn, chưa có chuyên gia duyệt.
+# Mỗi dòng: chữ cũ | chữ nay | nghĩa | đoạn để tìm câu ví dụ (nhiều đoạn cách nhau bằng " ; ")
+# Chữ cũ có nhiều cách viết thì cách nhau bằng ", ". Dấu ~ ở đầu: cách viết này nay vẫn là một từ thường dùng với nghĩa khác, nên trang tô nhạt hơn khi dò đoạn văn.
+# Đoạn để tìm phải có nguyên văn trong một tệp ở nguon/van-ban/. Để trống nếu chưa tìm được câu.
+# Dòng "## mã" mở một loại; tên và lời giải thích của loại nằm trong tools/dung.mjs.
+
+## nam
+nhơn|nhân|người; lòng thương người (nhơn đức, nhơn tình)|tôi là người nhơn đức ; Gẫm cười hai chữ nhơn tình
+ngãi|nghĩa|lẽ phải, việc nên làm; tình nghĩa|Nhớ câu kiến ngãi bất vi
+sanh|sinh|sinh ra, đẻ ra|Tôi sanh ra là năm 1847 ; Sanh con sau nối gót lân
+chánh|chính|ngay thẳng, đúng đắn; chính (chánh trị = chính trị)|Vân Tiên biết lẽ chánh tà ; nhà chánh-trị
+tánh|tính|họ (danh tánh = họ tên); tính nết|Chẳng hay danh tánh là chi
+mạng|mệnh|số phận; mạng sống (tánh mạng = tính mệnh)|Chữ tài chữ mạng xưa hòa ghét nhau
+lịnh|lệnh|mệnh lệnh|thì có lịnh truyền dạy
+vưng|vâng|vâng theo, tuân theo|Lục ông vưng lịnh tới nơi dinh tiền ; Người ngay trời phật cũng vưng
+huờn, hườn|hoàn|viên (thuốc viên)|Nhờ ba huờn thuốc ; Đưa ba hườn thuốc
+phước|phúc|điều may, phúc phận (vô phước = vô phúc)|song phận tôi vô phước
+thiệt|thật|thật, sự thật|Dầu mà tôi biết nói thiệt sự nầy ra
+bịnh|bệnh|bệnh, ốm đau|tôi có bịnh tức đã hai năm nay
+nhựt|nhật|ngày (chúa nhựt = chủ nhật)|Ngày chúa nhựt mà muốn xem lễ
+nhứt|nhất|nhất; thứ nhất|nhứt là khi ngủ
+thâu|thu|thu, gom lại; suốt (thâu canh = suốt canh, suốt đêm)|Tóm thâu muôn vật ; mà thâu canh
+chơn, chưn|chân|chân|tôi vừa bước chơn vô phòng ; hầu nghỉ chưn
+mầng|mừng|mừng|Nghe nói vậy thì trong lòng tôi mầng lắm
+ngươn|nguyên|nguyên (trong tên người, như Hạnh Ngươn)|Hạnh Ngươn nhảy xuống Trì-linh
+bửu|bảo|quý báu (bát bửu = tám món đồ quý)|Cỗ đồ bát bửu
+quờn|quyền|quyền, quyền hành|cho tôi đủ quờn phép
+kiểng|cảnh|cảnh, cảnh vật|Kiểng xinh như vẽ
+hớn|hán|Hán (trong tên người, như Hớn Minh)|Hớn Minh đi trước tựu trường
+huỳnh|hoàng|màu vàng; họ Hoàng (huỳnh liên = hoàng liên, tên vị thuốc)|Huỳnh liên huỳnh bá huỳnh cầm
+đờn|đàn|đàn (đờn bà = đàn bà; cây đờn = cây đàn)|Ngày đó không có đờn bà quá giang
+nghơi|ngơi|nghỉ (nghỉ nghơi = nghỉ ngơi)|chốn nghỉ nghơi
+huê|hoa|hoa, bông|
+thạnh|thịnh|thịnh, hưng thịnh|
+
+## bac
+giời|trời|trời|Vừa mới ngày hôm qua giời hãy còn nắng ấm ; lúc tầu đến Hòn-Gai, giời đã tối
+giăng|trăng|mặt trăng|nhìn lên giăng mà xem
+giai|trai|con trai|được một đứa con giai
+giầu|giàu|giàu|Cô đã giầu có như thế
+nhời|lời|lời nói|Hai nhời nói ; Nước non nặng một nhời thề
+nhớn|lớn|lớn|Anh chóng nhớn quá
+nhẽ|lẽ|lẽ, lẽ phải; có lẽ (có nhẽ)|Nhẽ trời đất thường khi gió bụi ; có nhẽ là chị Cúc
+~giả|trả|trả (giả nhời = trả lời)|giả nhời khách rằng
+~thời|thì|thì (từ nối hai vế câu)|không có của thời cái thân không ra gì
+chửa|chưa|chưa|Khách phù-thế chửa rứt câu phù-thế
+
+## ct
+rỏ|rõ|rõ|còn rỏ ràng nơi mép tai ; rỏ là
+lổi|lỗi|lỗi|đứa tội lổi
+sẳn|sẵn|sẵn|Súng ống vừa sẳn sàng
+dể|dễ|dễ|mà bắt cho dể
+ngữa|ngửa|ngửa|té ngữa ra mà chết
+miển|miễn|miễn (miển chấp = xin đừng chấp)|nhậm lời cùng miển chấp
+lể|lễ|lễ (xem lể = dự lễ ở nhà thờ)|khi xem lể về
+rở|rỡ|rỡ (mầng rở = mừng rỡ)|mầng rở bội phần
+mủi|mũi|mũi (mặt mủi = mặt mũi)|Mặt mủi thì xanh xao
+~đổi|đỗi|đỗi (đến đổi = đến nỗi)|dữ tợn đến đổi
+nầy|này|này|dưới thế gian nầy
+~giây|dây|dây (đường giây điện = đường dây điện)|trông ra đường giây điện
+giòng|dòng|dòng|Suối khô giòng lệ ; mà ra nạ giòng
+~giầy|giày|giày|giầy vàng, đen
+tầu|tàu|tàu (tầu hỏa = tàu hỏa)|ở tầu hỏa về ; lúc tầu đến Hòn-Gai
+mầu|màu|màu|dâu lướt mầu xanh
+~đều|điều|điều, việc (nghe đều ấy = nghe điều ấy)|khi nghe đều ấy thì lo sợ
+~truyện|chuyện|chuyện (nói truyện = nói chuyện)|ai nói truyện gì với ai
+~giặt|giặc|giặc, chiến tranh|năm có giặt người Allemanha
+giực|giật|giật (giực mình = giật mình)|kẻo thầy ấy giực mình thức dậy
+khí giái|khí giới|vũ khí|soạn sửa khí giái
+binh vực|bênh vực|bênh vực, che chở|Tây qua sẽ binh vực
+~dở|giở|giở, mở ra|Tôi dở thơ ra
+
+## tu
+đặng|được; để|được (mới đặng nằm yên); để, cho (đặng lên chốn nghỉ nghơi)|bây giờ mới đặng nằm yên nơi ấy ; Lazaro Phiền đặng lên chốn
+~song|nhưng|nhưng (song le = nhưng mà)|song đã trốn ra khỏi
+~thầy|cha|cha (gọi cha ở nhiều nơi thời xưa); cũng chỉ thầy tu, thầy giáo|Ngày trước thầy tao cũng có một cái áo ; vì thầy Liên mất việc
+~bà già|mẹ|mẹ (bà già tôi = mẹ tôi)|còn bà già tôi là người Gia-định
+~ông già|cha|cha (ông già tôi = cha tôi)|Lại ông già tôi là trùm họ
+ổng|ông ấy|ông ấy|ổng nghe tiếng thiên hạ la
+mầy|mày|mày|Mầy còn cha mẹ bà con
+~qua|tôi; sang|tôi (người trên tự xưng với người dưới, miền Nam cũ); sang, tới (kéo qua = kéo sang)|Qua xem tướng bậu ; binh Langsa đã kéo qua
+bậu|em; mày|em, mày (gọi người dưới hay người thân, miền Nam cũ)|Tiểu đồng bậu hãy làm khuây
+~biểu|bảo|bảo, sai bảo|biểu người thông ngôn hỏi tôi
+~kêu|gọi|gọi|thì kêu tôi mà hỏi rằng
+~ngó|nhìn|nhìn|Thầy ấy ngó tôi một chặp
+~coi|xem|xem|Quận thành nhắm kiểng coi người
+~mắc|bị; bận|bị, vướng (mắc mệt = bị mệt); bận|song mắc mệt nên lần lần tôi ngủ quên
+~mền|chăn|chăn đắp|Vậy tôi mới lấy mền trùm lại
+chặp|lúc, lát|một lúc, một lát|Ta ngồi đây nghỉ một chặp
+lựa là|cần gì|cần gì phải, chẳng cần|Lựa là con phải hỏi thầy làm chi
+~kiếm|tìm|tìm|kiếm cái mồ có cây thánh giá
+~thơ|thư|thư từ (dở thơ ra = mở thư ra)|Tôi dở thơ ra thì thấy chữ viết trong thơ
+~chi|gì|gì (làm chi = làm gì)|Chẳng hay danh tánh là chi
+chừ|giờ|giờ (bấy chừ = bấy giờ)|Làm thơ cho kịp bấy chừ
+~dầu|dù|dù (dầu vậy = dù vậy)|Dầu vậy mặc lòng
+~hầu|để|để, ngõ hầu (để mong)|hầu sau có trốn mà bắt cho dể
+~vô|vào|vào|bước chơn vô phòng
+~dư|hơn|hơn (ba trăm dư = hơn ba trăm)|ba trăm dư hào
+~khá|nên, hãy|nên, đáng (khá khen = đáng khen)|Khá khen họ Lục phước hiền sanh con
+~rày|nay|nay, dạo này (ba bốn bữa rày = mấy hôm nay)|Ba bốn bữa rày
+~bữa|hôm|hôm, ngày|Ba bốn bữa rày
+nạ dòng, nạ giòng|đàn bà đã có con|người đàn bà đã có con, hết thời con gái|mà ra nạ giòng
+~những|cứ, chỉ|cứ, luôn (tôi những thấy = tôi cứ thấy)|tôi những thấy súng ống
+~thiên hạ|người ta|người ta, mọi người|dưới tàu thiên hạ ngủ hết
+~ghe|thuyền|thuyền (miền Nam)|tôi đem mười ba tên lính xuống ghe
+~dạy|ra lệnh|ra lệnh, truyền (vua dạy bắt = vua ra lệnh bắt)|vì chỉ vua dạy bắt những kẻ có đạo
+~rước|đón|đón|Rước tôi qua đó định bề nghi gia
+~đàng|đường|đường|bơ vơ giữa đàng
+~ốm|gầy|gầy (ốm o gầy mòn)|mình thì ốm o gầy mòn
+~dữ|ác, quá|ác, hung (sự dữ = điều ác); quá, lắm|xin Chúa giản ra cho khỏi đầu thầy sự dữ
+~ru|sao, ư|từ cuối câu hỏi: ư, sao|chẳng buồn lắm ru
+~nhằm|đúng vào|đúng vào, trùng vào (nhằm ngày rằm)|vì ngày ấy là nhằm ngày rằm
+~bèn|liền|liền, bèn|Trở vào bèn lấy bút nghiên
+
+## hv
+tham biện|chủ tỉnh người Pháp|viên quan Pháp đứng đầu một tỉnh ở Nam Kỳ thời đầu thuộc địa|Khi quan tham biện nghe báo
+thông ngôn|phiên dịch|người làm phiên dịch|Tôi ra làm thông ngôn
+trùm họ|trưởng họ đạo|người đứng đầu một họ đạo Công giáo|con ông trùm họ Cầu-kho
+quan phụ mẫu|quan huyện, quan phủ|quan cai trị một phủ, một huyện (dân coi như cha mẹ)|quan phụ mẫu cùng với nha lại
+nha lại|người giúp việc ở nha|những người coi giấy tờ, việc vặt ở nha môn|hai bên tả hữu, nha lại nghiêm trang
+thầy đề|thư ký huyện|người coi giấy tờ ở phủ, huyện|bắt đầu từ phía hữu quan thì có thầy đề
+chánh tổng|người đứng đầu tổng|người đứng đầu một tổng (gồm nhiều làng)|thì đến chánh tổng sở tại
+lính lệ|lính hầu quan|lính hầu ở phủ, huyện|có mấy chú lính lệ trong huyện
+tri phủ|quan phủ|quan đứng đầu một phủ|Cha làm tri phủ
+tổ tôm|một lối bài lá|một lối đánh bài lá, rất thịnh ở miền Bắc xưa|Hôm nay trong ông giáo cũng có tổ tôm
+ở cữ|sau khi sinh|thời gian người mẹ nằm nghỉ sau khi sinh con|mới ở cữ được một đứa con giai
+thẩm lậu|nước rỉ qua đê|nước thấm rỉ qua thân đê|hai ba đoạn đã thẩm lậu rồi
+
+## ten
+Annam, An-nam|Việt Nam|tên người Pháp gọi nước, người Việt (quan Annam = quan triều Nguyễn)|sự dữ tợn quan Annam
+Langsa, Phalangsa|Pháp|nước Pháp, người Pháp (đọc theo Français)|binh Langsa đã kéo qua ; người Phalangsa đánh cùng nhau
+Allemanha|Đức|nước Đức, người Đức (viết theo chữ Bồ Đào Nha Alemanha)|có giặt người Allemanha
+Datô|Gia-tô|Giê-su; đạo Datô = đạo Công giáo|những người có đạo Datô
+Khirixitô|Ki-tô|Ki-tô (Christ)|trong chúa Khirixitô
+~Tây|Pháp|người Pháp, nước Pháp (Tây qua = Pháp sang)|Tây qua sẽ binh vực
+tây đen|người da sẫm theo Pháp|người da sẫm (Ấn Độ, châu Phi) sang theo người Pháp; trong truyện là người từ Tây-Trúc (Ấn Độ)|chú tây đen từ ở bên Tây-Trúc
+
+## phap
+va li|va-li|rương nhỏ xách tay (valise)|đặt va li trên chiếc trường kỉ
+~ga|nhà ga|nhà ga xe lửa (gare)|nghển cổ nhìn ra phía ga
+ô-tô|ô tô|xe hơi (auto)|
+xà-phòng|xà phòng|xà bông (savon)|
+sơ-mi|sơ mi|áo sơ mi (chemise)|
+cà-phê|cà phê|cà phê (café)|
+xi-măng|xi măng|xi măng (ciment)|
+phó-mát|phô mai|phô mai (fromage)|
+mề-đay|huy chương|huy chương, mề đay (médaille)|
+măng-tô|áo khoác|áo khoác ngoài (manteau)|
+cà-vạt|cà vạt|cà vạt (cravate)|
+ba-toong|gậy chống|gậy chống (bâton)|
+me-xừ|ông|ông, ngài (monsieur)|
+ga-ra|nhà để xe|nhà để xe (garage)|

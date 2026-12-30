@@ -11,3 +11,5 @@ jobs:
         with:
           node-version: 20
       - run: node --test test/site.test.mjs
+      - run: npm test
+        working-directory: tu-co

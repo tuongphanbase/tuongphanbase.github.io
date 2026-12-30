@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Từ cũ: chữ và nghĩa trong sách báo xưa</title>
+<meta name="description" content="Tra từ và lối viết cũ trong sách báo tiếng Việt trước 1945 (nhơn, sanh, giời, nhời, đặng...), kèm nghĩa nay và câu trích nguyên văn từ tác phẩm đã hết hạn bản quyền.">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header>
+  <h1><a href="./">Từ cũ</a></h1>
+  <p class="mo">Chữ và nghĩa trong sách báo tiếng Việt xưa. Gõ chữ cũ hay chữ nay, có dấu hay không dấu đều được.</p>
+  <form id="tim" role="search" action="#">
+    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ví dụ: nhon, giời, được, chân" aria-label="Từ cần tra">
+  </form>
+  <p class="vd">Thử: <a href="#q=nh%C6%A1n">nhơn</a> <a href="#q=%C4%91%E1%BA%B7ng">đặng</a> <a href="#q=gioi">gioi</a> <a href="#q=ch%C3%A2n">chân</a> <a href="#q=th%C6%A1">thơ</a> <a href="#doan">Dò một đoạn văn</a></p>
+  <p id="trang-thai" class="u" aria-live="polite">Đang nạp dữ liệu…</p>
+</header>
+<main>
+  <div id="ket-qua"></div>
+  <section id="do" class="do">
+    <h2>Dò một đoạn văn</h2>
+    <p class="u">Dán một đoạn văn cũ vào đây. Trang tô các chữ có trong từ điển; chạm vào chữ để xem nghĩa. Chữ tô nhạt là chữ nay vẫn dùng với nghĩa khác, nên có khi không phải nghĩa cũ.</p>
+    <textarea id="doan" rows="6" aria-label="Đoạn văn cần dò"></textarea>
+    <p><button id="nut-do" type="button">Dò chữ</button> <button id="nut-mau" type="button">Lấy đoạn mẫu</button></p>
+    <div id="doan-ket-qua" class="doan"></div>
+    <div id="nghia" class="nghia" aria-live="polite"></div>
+  </section>
+</main>
+<footer>
+  <p>Danh sách từ, chữ nay và nghĩa do Claude soạn, <strong>chưa có chuyên gia duyệt</strong>. Thấy sai xin sửa trong <code>nguon/tu.txt</code> của repo.</p>
+  <p>Câu ví dụ trích nguyên văn từ mười tác phẩm đã thuộc phạm vi công cộng, bản chữ lấy từ <a href="https://vi.wikisource.org/">Wikisource tiếng Việt</a> (giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.vi">CC BY-SA 4.0</a>), bảy truyện qua <a href="https://tuongphanbase.github.io/tu-truyen-viet/">Tủ truyện Việt</a>. Dấu … là chỗ lược bớt, dấu / ngăn hai câu thơ.</p>
+  <p>Trang tĩnh, không gửi gì đi đâu. Mã nguồn: <a href="https://github.com/tuongphanbase/tuongphanbase.github.io/tree/main/tu-co">thư mục tu-co trong repo tuongphanbase.github.io</a>.</p>
+</footer>
+<script src="data/tu-co.js?v=1"></script>
+<script src="lib.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

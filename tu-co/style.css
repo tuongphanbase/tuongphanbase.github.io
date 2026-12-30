@@ -1,0 +1,34 @@
+/* Đơn giản, chữ to, ít màu, để đọc được trên Kindle và màn hình nhỏ. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0 auto; max-width: 46rem; padding: 1rem; font-family: Georgia, "Times New Roman", "Noto Serif", serif; font-size: 18px; line-height: 1.55; color: #1b1b1b; background: #fbfaf6; }
+a { color: #1d4f91; }
+h1 { margin: 0 0 .25rem; font-size: 2rem; }
+h1 a { color: inherit; text-decoration: none; }
+h2 { font-size: 1.25rem; margin: 0 0 .25rem; }
+.mo { margin: 0 0 .75rem; }
+.u { color: #555; font-size: .9em; }
+input[type=search], textarea { width: 100%; font: inherit; padding: .5rem .6rem; border: 2px solid #333; border-radius: 4px; background: #fff; color: #111; }
+textarea { min-height: 8rem; }
+button { font: inherit; padding: .4rem .9rem; border: 2px solid #333; border-radius: 4px; background: #fff; color: #111; cursor: pointer; margin: 0 .3rem .3rem 0; }
+.vd a { margin-right: .5rem; white-space: nowrap; }
+.nhom { margin-top: 1.25rem; }
+.loai-ds { padding-left: 1.2rem; }
+.loai-ds li { margin-bottom: .6rem; }
+.muc { border-top: 1px solid #bbb; padding: .8rem 0; }
+.muc h2 a { color: inherit; text-decoration: none; }
+.nay { font-weight: normal; font-size: .85em; color: #444; }
+.loai { margin: 0; font-size: .85em; }
+.nghia-chu { margin: .2rem 0 .5rem; }
+blockquote { margin: .5rem 0 .5rem .2rem; padding-left: .8rem; border-left: 3px solid #999; }
+blockquote p { margin: 0; }
+blockquote b { background: #f1e3b5; }
+cite { display: block; font-size: .85em; color: #444; font-style: normal; }
+.do { margin-top: 2rem; border-top: 3px double #888; padding-top: 1rem; }
+.doan { line-height: 1.9; }
+.tu { color: inherit; text-decoration: none; background: #f1e3b5; border-bottom: 2px solid #8a6d1d; padding: 0 1px; }
+.tu.chung { background: transparent; border-bottom: 2px dotted #8a6d1d; }
+.nghia .muc { border: 2px solid #8a6d1d; padding: .6rem .8rem; border-radius: 4px; background: #fff; }
+footer { margin-top: 2.5rem; border-top: 1px solid #bbb; font-size: .85em; color: #444; }
+code { font-size: .9em; }
+@media (max-width: 520px) { body { font-size: 17px; padding: .75rem; } h1 { font-size: 1.6rem; } }
