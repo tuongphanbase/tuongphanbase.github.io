@@ -115,6 +115,7 @@ export function build() {
     }
     const out = { cu: e.cu, nay: e.nay, nghia: e.nghia, loai: e.loai };
     if (e.chung) out.chung = 1;
+    if (e.bo) out.bo = 1;
     if (vd.length) out.vd = vd;
     return out;
   });

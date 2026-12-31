@@ -30,7 +30,7 @@ Chọn hoặc chụp ảnh bức hoành phi, câu đối, bia hay trang sách. T
 - `worker.js`: chạy mô hình trong một luồng riêng. Nạp onnxruntime-web 1.31.1 từ jsDelivr.
 - `ocr.js`: ghép mô hình với các bước trên. `lib.js`: các hàm thuần (xử lý ảnh, hậu xử lý, giải mã, tra cứu). `view.js`: dựng HTML kết quả.
 - `models/tim-chu.onnx` (5 MB), `models/nhan-chu.onnx` (10,7 MB), `models/bang-chu.txt`: mô hình PP-OCRv6 cỡ nhỏ. Trọng số lưu dạng float16 để tệp nhỏ đi một nửa, khi chạy đổi lại float32 nên kết quả như bản gốc. Tổng khoảng 16 MB, dưới xa giới hạn 100 MB một tệp của GitHub nên không cần Git LFS.
-- `data/tra-cuu.json`: dựng từ `data/du-lieu.json` của repo han-viet.
+- `data/tra-cuu.json`: dựng từ `data/du-lieu.json` của repo han-viet. Chữ không có âm Hán Việt soát tay thì lấy âm Unihan (kVietnamese), mà Unihan hay ghi âm Nôm (như 低 "đây" thay vì "đê"), nên trang in nghiêng các âm này. `data/sua-am.json` sửa tay âm Hán Việt của khoảng 260 chữ thường gặp; `tools/build-data.mjs` áp vào khi dựng lại.
 
 ## Dựng lại
 

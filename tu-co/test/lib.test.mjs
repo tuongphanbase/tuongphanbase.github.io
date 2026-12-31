@@ -59,6 +59,17 @@ test('dò đoạn văn: tô chữ cũ, cụm nhiều tiếng, chữ hoa, gạch 
   assert.equal(s.find((p) => p.t === 'Nhơn').chung, false);
 });
 
+test('dò đoạn văn: chữ đánh dấu ! tra được nhưng không tô', () => {
+  const list = L.parseList('## tu\n!~những|cứ, chỉ|cứ, luôn|\n~qua|tôi|nghĩa|');
+  assert.equal(list[0].bo, true);
+  assert.equal(list[0].chung, true);
+  assert.deepEqual(list[0].cu, ['những']);
+  assert.equal(list[1].bo, false);
+  const s = L.segment(idx, 'thấy những đám mây bay qua');
+  assert.equal(s.some((p) => p.t === 'những' && p.i !== undefined), false);
+  assert.ok(L.search(idx, 'những').some((e) => e.cu.indexOf('những') >= 0));
+});
+
 test('dò đoạn văn: chữ nay không bị tô', () => {
   const s = L.segment(idx, 'Hôm nay trời đẹp, tôi đi học.');
   assert.equal(s.filter((p) => p.i !== undefined).length, 0);

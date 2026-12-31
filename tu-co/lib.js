@@ -88,7 +88,7 @@
 
   // Đọc nguon/tu.txt.
   function parseList(text) {
-    var lines = String(text).split('\n'), out = [], loai = '', i, line, f, cu, chung;
+    var lines = String(text).split('\n'), out = [], loai = '', i, line, f, cu, chung, bo;
     for (i = 0; i < lines.length; i++) {
       line = nfc(lines[i]).replace(/^\s+|\s+$/g, '');
       if (line.indexOf('## ') === 0) { loai = line.slice(3).replace(/^\s+|\s+$/g, ''); continue; }
@@ -96,6 +96,8 @@
       f = line.split('|');
       while (f.length < 4) f.push('');
       cu = f[0].replace(/^\s+|\s+$/g, '');
+      bo = cu.charAt(0) === '!';
+      if (bo) cu = cu.slice(1);
       chung = cu.charAt(0) === '~';
       if (chung) cu = cu.slice(1);
       out.push({
@@ -105,6 +107,7 @@
         tim: splitHints(f[3]),
         loai: loai,
         chung: chung,
+        bo: bo,
         dong: i + 1
       });
     }
@@ -215,7 +218,8 @@
         if (!ok) continue;
         kk = key(parts.join(' '));
         e = idx.byKey[kk];
-        if (e !== undefined) { found = e; endTok = t; }
+        // Mục đánh dấu bo (chữ quá thường gặp, như "những") vẫn tra được nhưng không tô khi dò.
+        if (e !== undefined && !idx.data.tu[e].bo) { found = e; endTok = t; }
       }
       if (found >= 0) {
         if (plain) { out.push({ t: plain }); plain = ''; }

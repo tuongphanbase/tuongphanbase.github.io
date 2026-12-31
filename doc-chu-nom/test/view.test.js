@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { linesHtml, detailHtml, wordsHtml, plainText, textWithReadings, amDoc } from '../view.js';
+import { linesHtml, detailHtml, wordsHtml, plainText, textWithReadings, amDoc, amChuaSoat } from '../view.js';
 const data = JSON.parse(readFileSync(new URL('../data/tra-cuu.json', import.meta.url), 'utf8'));
 const lines = [{ vertical: true, chars: [{ ch: '天', p: 0.99, alts: [{ ch: '夫', p: 0.01 }] }, { ch: '<', p: 0.3, alts: [] }] }];
 
@@ -20,4 +20,13 @@ test('chép chữ kèm âm', () => {
   assert.equal(amDoc('天', data), 'thiên');
   assert.equal(textWithReadings(lines, data), '天<\nthiên ?');
   assert.match(wordsHtml('國家', data), /quốc gia/);
+});
+test('âm Hán Việt sửa tay thay âm Unihan sai, âm chưa soát in nghiêng', () => {
+  assert.equal(amDoc('低', data), 'đê');
+  assert.equal(amDoc('看', data), 'khán');
+  assert.equal(amChuaSoat('低', data), false);
+  assert.equal(amChuaSoat('天', data), false);
+  assert.equal(amChuaSoat('廡', data), true);
+  assert.match(linesHtml([{ vertical: true, chars: [{ ch: '廡', p: 0.9 }] }], data), /class="am chua"/);
+  assert.doesNotMatch(linesHtml(lines, data), /am chua/);
 });

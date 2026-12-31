@@ -9,11 +9,17 @@ export function amDoc(ch, data) {
   return (r.hv[0] || r.doc[0] || '?');
 }
 
+// Chữ chưa có âm Hán Việt soát tay: âm hiện ra lấy từ Unihan, có khi là âm Nôm.
+export function amChuaSoat(ch, data) {
+  const r = lookup(ch, data);
+  return r.known && !r.hv.length && r.doc.length > 0;
+}
+
 export function linesHtml(lines, data) {
   if (!lines.length) return '<p class="trong">Không tìm thấy chữ nào. Thử chọn vùng có chữ, hoặc chụp lại rõ hơn.</p>';
   return lines.map((l, li) => `<div class="dong ${l.vertical ? 'doc' : 'ngang'}">
   <div class="so">${l.vertical ? 'Cột' : 'Dòng'} ${li + 1}</div>
-  <div class="chu-hang">${l.chars.map((c, ci) => `<button class="o${c.p < LOW ? ' thap' : ''}" data-l="${li}" data-c="${ci}" title="Máy chắc ${Math.round(c.p * 100)}%"><span class="han">${h(c.ch)}</span><span class="am">${h(amDoc(c.ch, data))}</span></button>`).join('')}</div>
+  <div class="chu-hang">${l.chars.map((c, ci) => `<button class="o${c.p < LOW ? ' thap' : ''}" data-l="${li}" data-c="${ci}" title="Máy chắc ${Math.round(c.p * 100)}%"><span class="han">${h(c.ch)}</span><span class="am${amChuaSoat(c.ch, data) ? ' chua' : ''}">${h(amDoc(c.ch, data))}</span></button>`).join('')}</div>
 </div>`).join('');
 }
 

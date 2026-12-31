@@ -25,7 +25,8 @@ button:focus-visible{outline:3px solid #c98a16;outline-offset:2px}
 #nhip{display:none;align-items:center;gap:10px;min-height:44px;margin-top:2px}#nhip span{white-space:nowrap}#nhip input{flex:1 1 auto;accent-color:#8d3d12;height:30px}
 #goc{position:absolute;right:22px;bottom:18px;display:flex;gap:8px}#goc button{font-size:18px;padding:10px 20px}#san{display:none}.toi #san{display:block}.toi #goc button{background:#dfe6c8;color:#12170f}.dangsan #phieu,.dangsan #nguon{display:none}
 #nguon{position:absolute;right:22px;top:20px;width:250px;font-size:14px;line-height:1.35;margin:0;text-align:right}
-#nguon a{color:inherit}
+#nguon a,#nguon-hep a{color:inherit}
+#nguon-hep{display:none;margin:4px 0 0;font-size:13px;line-height:1.3;color:#5b5747}
 .toi #nguon{color:#b4bf9c}
 @media(max-width:760px){
  header{padding:14px 16px 0}h1{font-size:28px}header p{font-size:16px;margin-top:5px}
@@ -33,12 +34,13 @@ button:focus-visible{outline:3px solid #c98a16;outline-offset:2px}
  #phieu h2{font-size:18px}#song{height:40px;margin:3px 0}#loi{font-size:15.5px;line-height:1.3;min-height:60px}#nhip{font-size:15.5px;margin-top:0}
  #goc{right:10px;bottom:10px;width:calc(100% - 20px)}#goc button{flex:1;font-size:17px;padding:8px 6px}
  #nguon{display:none}
+ #nguon-hep{display:block}
 }
 </style></head><body>
 <canvas id="da" aria-label="Phiến đá có chín cánh côn trùng hóa thạch"></canvas>
 <header><h1>Rừng đêm 165 triệu năm trước</h1><p id="dan">Chín cánh côn trùng hóa đá ở Nội Mông. Chạm vào một cánh để nghe con vật ấy kêu.</p></header>
 <p id="nguon">Cao độ và hình dạng từng tiếng theo <a href="https://pubmed.ncbi.nlm.nih.gov/42640818/">Gu và cộng sự, PNAS 2026</a>. Nhịp lặp lại chưa ai biết, trang đang đoán. Hình cánh vẽ minh họa.</p>
-<section id="phieu" aria-live="polite"><h2 id="ten">Chưa chọn cánh nào</h2><canvas id="song"></canvas><p id="loi">Cả chín con đều hát cao hơn phím cuối cùng của đàn piano.</p><div id="nhip"><span>Nhịp kêu</span><input id="keonhip" aria-label="Nhịp kêu" type="range" min="-1" max="1" step="0.05" value="0"><span>chưa ai biết</span></div><button id="ha">Hạ giọng xuống 8 lần để nghe</button></section>
+<section id="phieu" aria-live="polite"><h2 id="ten">Chưa chọn cánh nào</h2><canvas id="song"></canvas><p id="loi">Cả chín con đều hát cao hơn phím cuối cùng của đàn piano.</p><div id="nhip"><span>Nhịp kêu</span><input id="keonhip" aria-label="Nhịp kêu" type="range" min="-1" max="1" step="0.05" value="0"><span>chưa ai biết</span></div><button id="ha">Hạ giọng xuống 8 lần để nghe</button><p id="nguon-hep">Theo <a href="https://pubmed.ncbi.nlm.nih.gov/42640818/">Gu và cộng sự, PNAS 2026</a>. Nhịp kêu là đoán.</p></section>
 <div id="goc"><button id="san">Săn bằng tai</button><button id="dem">Cho đêm xuống</button></div>
 <script>
 {
@@ -109,7 +111,7 @@ function xep(){
  // vị trí tương đối trên đá
  const V=hep?[[.27,.0],[.74,.05],[.25,.24],[.76,.29],[.27,.49],[.75,.53],[.24,.74],[.56,.99],[.8,.77],[.17,1.0]]
             :[[.11,.35],[.5,.12],[.71,.3],[.9,.36],[.32,.45],[.55,.56],[.76,.6],[.63,.88],[.44,.8],[.89,.7]];
- const top=hep?150:20,bot=hep?H-(H<720?275:290):H-70,L0=hep?Math.min(W*.4,(bot-top)*.32):Math.min(W*.19,H*.3);
+ const top=hep?150:20,bot=hep?H-(H<720?295:310):H-70,L0=hep?Math.min(W*.4,(bot-top)*.32):Math.min(W*.19,H*.3);
  nenDa=veDa();nenRung=veRung();
  B.forEach((s,i)=>{const R=rnd(500+i*17);s.x=V[i][0]*W;s.y=top+V[i][1]*(bot-top);s.L=L0*(.62+.38*s.l)*(s.kho?.62:1);s.a=s.kho?-.12:(R()-.5)*1.5+(i%2?Math.PI*.96:0);
   s.nau=veCanh(s,s.L,'#2b1d0e','rgba(82,52,20,.42)');s.trang=veCanh(s,s.L,'#dfe3b2','rgba(150,166,104,.3)')});

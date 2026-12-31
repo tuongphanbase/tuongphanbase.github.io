@@ -4,10 +4,13 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const src = process.argv[2];
 if (!src) { console.error('Cần đường dẫn tới han-viet/data/du-lieu.json'); process.exit(1); }
 const d = JSON.parse(readFileSync(src, 'utf8'));
+// Âm Hán Việt sửa tay cho chữ chỉ có âm Unihan (kVietnamese hay ghi âm Nôm, như 低 "đây" thay vì "đê").
+const sua = JSON.parse(readFileSync(new URL('../data/sua-am.json', import.meta.url), 'utf8'));
 const chu = {};
 for (const [c, e] of Object.entries(d.chu)) {
   const o = { u: e.u };
   if (e.hv) o.hv = e.hv;
+  else if (sua[c]) o.hv = [sua[c]];
   if (e.n) o.n = e.n;
   if (e.e) o.e = e.e;
   chu[c] = o;

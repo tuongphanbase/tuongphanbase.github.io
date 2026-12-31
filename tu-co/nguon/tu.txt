@@ -1,6 +1,7 @@
 # Danh sách từ cũ. Claude soạn, chưa có chuyên gia duyệt.
 # Mỗi dòng: chữ cũ | chữ nay | nghĩa | đoạn để tìm câu ví dụ (nhiều đoạn cách nhau bằng " ; ")
 # Chữ cũ có nhiều cách viết thì cách nhau bằng ", ". Dấu ~ ở đầu: cách viết này nay vẫn là một từ thường dùng với nghĩa khác, nên trang tô nhạt hơn khi dò đoạn văn.
+# Dấu ! ở đầu (trước cả ~): chữ quá thường gặp với nghĩa nay, như "những", nên vẫn tra được nhưng không tô khi dò đoạn văn.
 # Đoạn để tìm phải có nguyên văn trong một tệp ở nguon/van-ban/. Để trống nếu chưa tìm được câu.
 # Dòng "## mã" mở một loại; tên và lời giải thích của loại nằm trong tools/dung.mjs.
 
@@ -100,7 +101,7 @@ chừ|giờ|giờ (bấy chừ = bấy giờ)|Làm thơ cho kịp bấy chừ
 ~rày|nay|nay, dạo này (ba bốn bữa rày = mấy hôm nay)|Ba bốn bữa rày
 ~bữa|hôm|hôm, ngày|Ba bốn bữa rày
 nạ dòng, nạ giòng|đàn bà đã có con|người đàn bà đã có con, hết thời con gái|mà ra nạ giòng
-~những|cứ, chỉ|cứ, luôn (tôi những thấy = tôi cứ thấy)|tôi những thấy súng ống
+!~những|cứ, chỉ|cứ, luôn (tôi những thấy = tôi cứ thấy)|tôi những thấy súng ống
 ~thiên hạ|người ta|người ta, mọi người|dưới tàu thiên hạ ngủ hết
 ~ghe|thuyền|thuyền (miền Nam)|tôi đem mười ba tên lính xuống ghe
 ~dạy|ra lệnh|ra lệnh, truyền (vua dạy bắt = vua ra lệnh bắt)|vì chỉ vua dạy bắt những kẻ có đạo
