@@ -307,6 +307,46 @@
           "description": "Đá cầu một mình, với máy hoặc hai người, với trọng lực và không khí thật của năm nơi."
         }
       ]
+    },
+    {
+      "title": "Hiểu một chuyện lớn",
+      "sites": [
+        {
+          "repo": "lot-ray",
+          "title": "Lọt rây: vi nhựa và PFAS",
+          "description": "Đổi mắt rây để thấy số hạt vi nhựa đếm được thay đổi, rồi rót nước vào ca để so PFAS với mức của Mỹ và EU."
+        },
+        {
+          "repo": "thoi-trang-nhanh",
+          "title": "Kéo sợi chỉ: thời trang nhanh",
+          "description": "Chín con số nổi tiếng về thời trang nhanh thêu trên một chiếc áo, kéo chỉ để xem số nào có gốc."
+        },
+        {
+          "repo": "khung-hoang-2008",
+          "title": "Gói nợ 4.499 căn nhà: khủng hoảng 2008",
+          "description": "Một gói nợ mua nhà có thật ở Mỹ: kéo số nhà bị siết nợ, xem tầng nào mất tiền và ai đang cầm."
+        },
+        {
+          "repo": "khac-ten-silic",
+          "title": "Khắc tên bạn lên silic: công nghệ bán dẫn",
+          "description": "Gõ tên, chọn máy quang khắc, thu nhỏ và xem dấu nào mất trước."
+        },
+        {
+          "repo": "nuoc-thai",
+          "title": "Bốn dòng thải, một thang pH: nước thải công nghiệp",
+          "description": "Kéo thanh pH, tự xếp dây chuyền bể xử lý và so nước ra với QCVN 40:2025."
+        },
+        {
+          "repo": "purdue-pharma",
+          "title": "Khay đếm thuốc của Purdue",
+          "description": "Gạt viên thuốc để đoán tiền phạt và tiền nhà Sackler nhận, kèm cách hãng bán OxyContin theo mức chứng cứ."
+        },
+        {
+          "repo": "bay-to-roi",
+          "title": "Bảy tờ rơi",
+          "description": "Bóc một tờ rơi hiền lành, đi từng bước theo hồ sơ tòa án, chọn chỗ dừng rồi mới biết tên nhóm."
+        }
+      ]
     }
   ]
 }

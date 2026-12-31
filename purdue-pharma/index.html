@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khay đếm thuốc Purdue</title>
+<meta name="description" content="Trò đếm thuốc về Purdue Pharma, OxyContin và gia đình Sackler: gạt viên để đoán tiền phạt và tiền nhà chủ nhận, kèm danh sách cách bán thuốc lọc theo mức chứng cứ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--cam:#f0851d;--nau:#2b1206;--khay:#0a6570;--khaysang:#118390;--khaytoi:#07505a;
+--nen:light-dark(#ffffff,#24130b);--chu:light-dark(#2b1206,#fbeee3);--mo:light-dark(#6b4a39,#d3b7a5);--ke:light-dark(#dccabd,#5a3b2a);--thanh:light-dark(#0a6570,#3fb0bd);--do:#b9141a;--vang:#ffe14a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--nen);color:var(--chu);font:17px/1.55 Barlow,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.so{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,4.8vw,52px)}h2{font-size:clamp(32px,4vw,46px);max-width:24ch;margin-bottom:18px}h3{font-size:25px}
+p{margin:0 0 .9em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+.d{padding:clamp(34px,5vw,72px) max(5vw,16px)}.d>*{max-width:1240px;margin-inline:auto}
+.nho{font-size:15px;color:var(--mo)}
+.hai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,5vw,72px);align-items:start}
+sup a{text-decoration:none;font-weight:700;font-size:13px;padding:0 2px}
+button{font:700 17px/1.2 Barlow,Arial,sans-serif;min-height:46px;padding:10px 20px;border:2px solid var(--nau);border-radius:6px;background:var(--nau);color:#fff;cursor:pointer}
+button.nhe{background:none;color:var(--nau)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+#dau{background:var(--cam);color:var(--nau)}
+#ban{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);grid-template-rows:auto 1fr;gap:18px clamp(24px,4vw,56px)}
+#hoi{font-size:clamp(25px,2.5vw,30px);margin-top:20px;max-width:24ch}
+#khay{grid-column:2;grid-row:1/3;align-self:center}
+#khay svg{display:block;width:100%;height:auto;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;overflow:visible}
+#dk label{display:block;font-weight:700}
+#so{font-size:30px;display:block;margin:2px 0 4px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--nau);cursor:pointer}
+.nut{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+#dap{margin-top:14px;min-height:9.6em}#dap p{margin-bottom:.5em}
+.v,.bay{transition:transform .38s cubic-bezier(.3,.8,.4,1)}
+.keo .v{transition-duration:.18s}.keo .bay{transition:none}
+#nam{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:30px;padding-top:24px;border-top:2px solid var(--nau)}
+#nam button{all:unset;box-sizing:border-box;cursor:pointer;display:block;color:var(--nau);padding:4px;border-radius:4px}
+#nam button:focus-visible{outline:3px solid var(--nau)}
+#nam svg{display:block;width:100%;max-width:240px;height:auto;margin-bottom:8px}
+#nam b{font:700 28px/1 "Barlow Condensed","Arial Narrow",sans-serif;display:block}
+#nam span{font-size:15px;line-height:1.35;display:block;margin-top:3px}
+#nam [aria-current=true] span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+
+.nhan{background:#fff;color:#1d1a18;border-radius:8px;overflow:hidden;box-shadow:0 0 0 1.5px #1d1a18}
+.nhan+.nhan{margin-top:18px}
+.nhan h3{padding:10px 18px;background:var(--cam);color:var(--nau)}
+.nhan.den h3{background:#141210;color:#fff}
+.nhan p{padding:0 18px;margin:12px 0}
+.cot{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:9px 12px;align-items:center;margin:8px 0 14px}
+.cot b{font-variant-numeric:tabular-nums}
+.cot div{display:flex;align-items:center;gap:10px}
+.cot i{display:block;height:26px;background:var(--thanh);border-radius:0 13px 13px 0;flex:none}
+.cot em{font-style:normal;font-weight:600;white-space:nowrap}
+
+#cach{background:light-dark(#ffe9d2,#38200f)}
+#loc{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 10px;border:0;padding:0}
+#loc legend{padding:0;margin-bottom:8px;font-weight:700}
+#loc label{position:relative;display:flex;align-items:center;min-height:44px;cursor:pointer}
+#loc input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+#loc .tem{font-size:17px;padding:9px 14px}
+#loc input:not(:checked)+.tem{background:none!important;color:var(--chu);box-shadow:inset 0 0 0 2px var(--mo);text-decoration:line-through}
+#loc input:focus-visible+.tem{outline:3px solid var(--chu);outline-offset:3px}
+.tem{display:inline-block;font:700 16px/1.15 "Barlow Condensed","Arial Narrow",sans-serif;padding:6px 10px;border-radius:3px}
+.t0{background:var(--do);color:#fff}.t1{background:#0a6570;color:#fff}.t2{background:#fff;color:#1d1a18;box-shadow:inset 0 0 0 2px #1d1a18}.t3{background:var(--vang);color:#1d1a18}
+#ds{list-style:none;margin:16px 0 0;padding:0;border-top:2px solid var(--chu)}
+#ds li{display:grid;grid-template-columns:7.2em minmax(0,1fr) 10.5em;gap:6px 24px;align-items:start;padding:15px 0;border-bottom:1px solid light-dark(#dfb993,#6b4326)}
+#ds li[hidden]{display:none}
+#ds .so{font-size:24px;padding-top:1px}#ds p{margin:0;max-width:70ch}#ds .tem{justify-self:end;text-align:center}
+
+.chet{display:grid;gap:14px;margin:6px 0 20px}
+.chet i{display:block;height:34px;background:var(--thanh);border-radius:0 17px 17px 0;margin-top:3px}
+.chet .kd i{background:var(--cam)}
+.chet b{font:700 25px/1 "Barlow Condensed","Arial Narrow",sans-serif;margin-right:8px}
+
+#nay{background:var(--khay);color:#fff}
+#nay ol{list-style:none;margin:0;padding:0}
+#nay li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:4px 20px;padding:13px 0;border-top:1px solid #ffffff55}
+#nay li .so{font-size:23px}#nay li p{margin:0}
+#nay .to{font-size:clamp(48px,7vw,78px);color:var(--vang)}
+#nguon ol{columns:2;column-gap:48px;padding-left:1.4em;margin:0}#nguon li{break-inside:avoid;margin-bottom:12px;font-size:15.5px;scroll-margin-top:20px}
+#nguon li:target{outline:2px solid var(--cam);outline-offset:4px}
+@media(max-width:900px){#ban{display:block}#khay{margin:18px 0 12px}.hai{grid-template-columns:minmax(0,1fr)}#nam{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}#dap{min-height:0}#nguon ol{columns:1}}
+@media(max-width:640px){#ds li{grid-template-columns:minmax(0,1fr) auto}#ds li p{grid-column:1/3;grid-row:2}#nay li{grid-template-columns:minmax(0,1fr)}#khay{margin-inline:-8px}}
+@media(prefers-reduced-motion:reduce){.v,.bay{transition:none!important}}
+</style>
+</head>
+<body>
+<header id="dau" class="d">
+<div id="ban">
+<div>
+<h1>Khay đếm thuốc của Purdue</h1>
+<p style="margin-top:14px">Purdue Pharma bán OxyContin, một loại thuốc giảm đau gây nghiện. Từ 1996 đến 2019 hãng thu khoảng 34 tỷ đô la, phần lớn nhờ thuốc này.<sup><a href="#n1">1</a></sup> Khay này có 104 viên, <strong>mỗi viên thay cho 100 triệu đô la</strong>. Đó là số tiền gia đình chủ hãng, nhà Sackler, nhận từ công ty trong mười năm 2008 đến 2017.<sup><a href="#n3">3</a></sup></p>
+<h2 id="hoi"></h2>
+</div>
+<div id="khay"></div>
+<div id="dk">
+<label for="gat">Kéo cây gạt để đoán</label>
+<output id="so" class="so" for="gat"></output>
+<input id="gat" type="range" min="0" max="104" step="1" value="30">
+<div class="nut"><button id="xem" type="button">Xem đáp án</button><button id="het" type="button" class="nhe">Mở cả năm câu</button></div>
+<div id="dap" aria-live="polite"></div>
+</div>
+</div>
+<div id="nam"></div>
+</header>
+
+<main>
+<section class="d">
+<h2>Lời hứa in ngay trên nhãn: hiếm khi gây nghiện</h2>
+<div class="hai">
+<div>
+<p>OxyContin là oxycodone, cùng họ với morphine, đóng trong viên nhả thuốc chậm. Khi duyệt thuốc năm 1995, cơ quan quản lý dược Mỹ (FDA) tin rằng nhả chậm thì ít bị lạm dụng, và cho ghi điều đó lên nhãn. Về sau chính FDA gọi cách viết ấy là “đáng tiếc”.<sup><a href="#n4">4</a></sup></p>
+<p>Hãng đi xa hơn cái nhãn. Năm 2007, Purdue Frederick, công ty cùng nhóm với Purdue Pharma, nhận tội: từ tháng 12/1995 đến tháng 6/2001, một số quản lý và nhân viên đã cố ý lừa dối khi quảng cáo OxyContin là ít gây nghiện hơn thuốc giảm đau khác, dù nghiên cứu của chính hãng cho thấy viên thuốc dễ bị phá để lạm dụng.<sup><a href="#n2">2</a></sup></p>
+<div class="nhan"><h3>Nhãn 1995 viết gì</h3><p>Nghiện do bác sĩ kê đơn là chuyện hiếm, nếu thuốc được dùng đúng để giảm đau.</p></div>
+<div class="nhan den"><h3>Nhãn sửa tháng 7/2001, trong và quanh khung đen</h3><p>Khả năng bị lạm dụng tương tự morphine, câu này nhãn cũ đã có, nay đưa vào khung đen. Chưa có dữ liệu để biết tỷ lệ nghiện thật ở người đau lâu ngày.</p></div>
+<p class="nho" style="margin-top:12px">Ý chính dịch từ báo cáo GAO, không phải nguyên văn cả nhãn.<sup><a href="#n4">4</a></sup></p>
+</div>
+<div>
+<h3>Sáu năm, doanh số tăng 34 lần</h3>
+<p style="margin-top:8px">Doanh số OxyContin ở Mỹ mỗi năm, tính bằng triệu đô la.<sup><a href="#n4">4</a></sup></p>
+<div class="cot" id="cot"></div>
+<p>Phần lớn đơn thuốc không dành cho bệnh nhân ung thư. Đơn cho các loại đau khác tăng từ khoảng 670.000 năm 1997 lên khoảng 6,2 triệu năm 2002, chiếm 85% tổng số.<sup><a href="#n4">4</a></sup></p>
+</div>
+</div>
+</section>
+
+<section id="cach" class="d">
+<h2>Họ bán bằng cách nào, và chuyện nào đã chắc</h2>
+<p>Mỗi dòng dán một tem cho biết ai đã xác nhận. Bấm vào tem để gỡ bớt, chẳng hạn chỉ giữ những điều hãng đã nhận tội.</p>
+<fieldset id="loc"><legend id="dem"></legend></fieldset>
+<ul id="ds"></ul>
+</section>
+
+<section class="d">
+<h2>Bao nhiêu người chết, và đếm thế nào</h2>
+<div class="hai">
+<div>
+<h3>Người chết vì dùng thuốc quá liều ở Mỹ năm 2023</h3>
+<div class="chet" id="chet" style="margin-top:14px"></div>
+<p class="nho">Dòng sau nằm trong dòng đầu, và một ca có thể nằm ở nhiều dòng, vì nhiều người có cả thuốc kê đơn lẫn fentanyl trong máu.<sup><a href="#n10">10</a></sup></p>
+</div>
+<div>
+<p>Từ 1999 đến 2019, gần <strong>247.000 người</strong> ở Mỹ chết vì quá liều có thuốc opioid kê đơn.<sup><a href="#n3">3</a></sup> Đây là thuốc của mọi hãng. <strong>Không con số nào ở đây tách riêng OxyContin hay Purdue.</strong></p>
+<p>Cơ quan phòng bệnh Mỹ (CDC) chia ba đợt: thuốc kê đơn từ thập niên 1990, heroin từ 2010, rồi fentanyl lậu từ 2013.<sup><a href="#n11">11</a></sup> Năm 1999 có 3.442 ca dính thuốc kê đơn, năm 2017 lên 17.029 ca, năm 2023 còn 13.026. Tới năm 2023, fentanyl mới là thứ dính tới nhiều ca chết nhất.<sup><a href="#n10">10</a></sup></p>
+<p>Lỗi của Purdue tới đâu? Một tòa liên bang viết năm 2021 rằng khủng hoảng này “phần đáng kể là do chính hãng gây ra”, bắt nguồn phần lớn từ việc kê quá nhiều thuốc, mà OxyContin là chính.<sup><a href="#n3">3</a></sup> Ngược lại, năm 2003 cơ quan kiểm toán của Quốc hội Mỹ (GAO) nói dữ liệu lúc đó không đủ để nối lượng thuốc bán ra với nơi bị lạm dụng.<sup><a href="#n4">4</a></sup> Nhiều người bệnh kiện riêng lẻ trước 2007 đã thua, vì không chứng minh được quảng cáo sai là nguyên nhân trực tiếp.<sup><a href="#n2">2</a></sup></p>
+</div>
+</div>
+</section>
+
+<section id="nay" class="d">
+<h2>Tới cuối năm 2026: hãng đã đóng, tiền còn trả trong 15 năm</h2>
+<div class="hai">
+<ol id="moc"></ol>
+<div>
+<p class="so to">0 người</p>
+<p>trong gia đình Sackler bị buộc tội hình sự, tính tới tháng 4/2026. Họ nói mình không làm gì sai.<sup><a href="#n8">8</a></sup> Năm 2020 gia đình đồng ý trả 225 triệu đô la để khép các cáo buộc dân sự, và không có kết luận nào về trách nhiệm.<sup><a href="#n5">5</a></sup> Theo thẩm phán phá sản, thỏa thuận mới không cấm công tố viên truy cứu.<sup><a href="#n9">9</a></sup></p>
+<p class="so to" style="margin-top:26px">8.000 đến 16.000 đô la</p>
+<p>là mức luật sư ước tính cho mỗi nạn nhân đủ giấy tờ, trước khi trừ phí luật sư. Khoảng 850 triệu đô la để dành cho cá nhân, và chừng 139.000 người đã nộp đơn. Ai không chứng minh được mình từng được kê thuốc của Purdue thì không nhận gì.<sup><a href="#n9">9</a></sup></p>
+</div>
+</div>
+</section>
+
+<section id="nguon" class="d">
+<h2>Nguồn</h2>
+<ol id="ng"></ol>
+<p class="nho" style="margin-top:20px">Đọc ngày 30/12/2026. Các câu trong ngoặc kép là bản dịch. Số viên đã làm tròn. Tòa Tối cao ghi gia đình nhận khoảng 11 tỷ trong 2008 đến 2016, tòa cấp dưới ghi 10,4 tỷ trong 2008 đến 2017; khay này dùng con số nhỏ hơn. Trang này không phải lời khuyên y tế. Ai đang dùng thuốc giảm đau opioid thì đừng tự ngừng, hãy hỏi bác sĩ.</p>
+</section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),N=104;
+const s=(...a)=>a.map(n=>`<sup><a href="#n${n}">${n}</a></sup>`).join('');
+const vn=(x,k=1)=>x.toLocaleString('vi-VN',{maximumFractionDigits:k});
+// t: đáp án, tính bằng viên 100 triệu đô la
+const CAU=[
+{t:13.2,h:'Mười ba năm trước đó, 1995 đến 2007, gia đình nhận bao nhiêu viên?',n:'gia đình nhận trong 13 năm trước, 1995 đến 2007',
+ d:`<p><strong>13,2 viên, và 11,9 viên trong đó đem đóng thuế.</strong>${s(3)} Sau khi hãng nhận tội năm 2007, tiền chảy ra nhanh gấp nhiều lần: 104 viên trong mười năm. Một người trong nhà gọi đó là chương trình “vắt sữa”.${s(1)}</p>`},
+{t:6.345,h:'Năm 2007 hãng nhận tội quảng cáo gian dối. Hãng và ba lãnh đạo phải trả mấy viên?',n:'hãng và ba lãnh đạo trả trong vụ 2007',
+ d:`<p><strong>6,3 viên.</strong> Riêng tiền phạt hình sự của hãng là 500.000 đô la, một mẩu bằng 1/200 viên. Còn lại là tịch thu và dàn xếp. Không ai đi tù: thẩm phán viết rằng công tố không chứng minh được ba người này biết chuyện.${s(2)}</p>`},
+{t:45.8,h:'Trong 104 viên trên khay, bao nhiêu viên đem đóng thuế?',n:'trong 104 viên đem đóng thuế',
+ d:`<p><strong>Khoảng 46 viên, tức 44%.</strong> Hơn nửa số tiền vào các công ty ở nước ngoài của gia đình, hoặc vào quỹ tín thác mà vụ phá sản không với tới được.${s(3)}</p>`},
+{t:2.25,c:"2,25",h:'Tháng 4/2026 tòa tuyên phạt và tịch thu 55 viên. Bộ Tư pháp Mỹ được trả mấy viên?',n:'Bộ Tư pháp được trả, trên bản án 55 viên',
+ d:`<p><strong>2,25 viên.</strong>${s(8)} Phần tịch thu 2 tỷ đô la được trừ tới 1,775 tỷ, đổi lại hãng phải biến thành công ty vì lợi ích công. Phần phạt 3,5 tỷ thì tính trong vụ phá sản.${s(6)}</p>`},
+{t:65,h:'Theo thỏa thuận đang chạy, gia đình phải trả tối đa bao nhiêu viên?',n:'gia đình phải trả, tối đa, trong 15 năm',
+ d:`<p><strong>Tối đa 65 viên, chia ra 15 năm.</strong> Lịch trả là 15 viên khi thỏa thuận có hiệu lực, 5 viên năm 2027, 5 viên năm 2028, 4 viên năm 2029. Công ty góp thêm khoảng 9 viên.${s(7,12)} Hãng tin AP ghi mức tối đa là 70 viên.${s(9)}</p>`}];
+
+const chu=c=>c.c||vn(c.t);
+const X0=46,C=43.4,Y0=84,R=17;
+const ngau=(k,m)=>{const a=Math.sin(k*12.9898+m*78.233)*43758.5453;return a-Math.floor(a)};
+const tren=k=>[X0+C/2+Math.floor(k/5)*C,Y0+(k%5)*C];
+const duoi=k=>[66+(k%26)*34.6+ngau(k,1)*9,404+Math.floor(k/26)*33+ngau(k,2)*9];
+const vien=`<circle cx="3" cy="5" r="${R}" fill="#07404a" opacity=".55"/><circle r="${R}" fill="#fff"/><path d="M-${R*.94} 6A${R} ${R} 0 0 0 ${R*.94} 6A${R*1.25} ${R*1.25} 0 0 1 -${R*.94} 6" fill="#d9e4e4"/><path d="M-10 0H10" stroke="#b7c6c6" stroke-width="2.4"/>`;
+const khaySVG=()=>`<svg viewBox="0 0 1000 570" role="img" aria-label="Khay đếm thuốc có 104 viên. Cây gạt đẩy viên thuốc xuống máng bên dưới.">
+<rect x="10" y="26" width="988" height="540" rx="34" fill="#8f4303" opacity=".45"/>
+<rect x="0" y="12" width="988" height="540" rx="34" fill="#07505a"/><rect x="0" y="12" width="988" height="530" rx="34" fill="#118390"/>
+<rect x="24" y="36" width="940" height="284" rx="16" fill="#0a6570"/><rect x="24" y="44" width="940" height="276" rx="14" fill="#0d7280"/>
+<path d="M24 352h940v136a30 30 0 0 1-30 30H54a30 30 0 0 1-30-30z" fill="#07505a"/><path d="M24 364h940v124a30 30 0 0 1-30 30H54a30 30 0 0 1-30-30z" fill="#0a5f6a"/>
+<g id="vs">${Array.from({length:N},(_,k)=>`<g class="v">${vien}</g>`).join('')}</g>
+<g id="moc0" visibility="hidden"><path d="M0 40V322" stroke="#ffe14a" stroke-width="4" stroke-dasharray="9 8"/></g>
+<g id="bay" class="bay"><path d="M6 60 30 334 20 340-1 334-8 60z" fill="#07404a" opacity=".4"/><path d="M-9 46H9L13 330 0 338-13 330z" fill="#fff"/><path d="M0 46H9L13 330 0 338z" fill="#ffd9b3"/><path d="M-12-14q0-14 12-14t12 14L10 60H-10z" fill="#b9141a"/><path d="M0-28q12 0 12 14L10 60H0z" fill="#8d0d12"/></g></svg>`;
+const mini=t=>`<svg viewBox="0 0 212 52" aria-hidden="true">${Array.from({length:N},(_,k)=>{const f=t==null?0:Math.max(0,Math.min(1,t-k));return`<circle cx="${6+Math.floor(k/5)*10}" cy="${6+(k%5)*10}" r="4.2" fill="#2b1206" opacity=".2"/>`+(f>.02?`<circle cx="${6+Math.floor(k/5)*10}" cy="${6+(k%5)*10}" r="${(4.6*Math.sqrt(f)).toFixed(1)}" fill="#fff"/>`:'')}).join('')}</svg>`;
+
+let i=0,doan=30,mo=CAU.map(()=>null); // mo[i]: số viên người đọc đã đoán, -1 nếu mở luôn
+$('khay').innerHTML=khaySVG();
+const svg=$('khay').firstElementChild,vs=[...$('vs').children];
+const xBay=n=>X0-7+n/5*C;
+function dat(n){
+ vs.forEach((g,k)=>{const f=Math.max(0,Math.min(1,n-k)),[x,y]=f>0?duoi(k):tren(k);
+  g.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${f>0?Math.round(ngau(k,3)*160-80):0}deg) scale(${(f>0?Math.sqrt(f):1).toFixed(2)})`});
+ $('bay').style.transform=`translate(${xBay(n).toFixed(1)}px,0px)`;
+}
+function ve(){
+ const c=CAU[i],xong=mo[i]!=null,n=xong?c.t:doan;
+ $('hoi').textContent=c.h;dat(n);
+ $('gat').value=Math.round(n);$('gat').disabled=xong;
+ $('gat').setAttribute('aria-valuetext',vn(n)+' viên');
+ $('so').textContent=xong?`Đáp án: ${chu(c)} viên`:`${doan} viên, ${vn(doan/10)} tỷ đô la`;
+ $('dap').innerHTML=xong?(mo[i]>=0?`<p>Bạn đoán ${mo[i]} viên, vạch vàng trên khay.</p>`:'')+c.d:'';
+ const m=$('moc0');m.setAttribute('visibility',xong&&mo[i]>=0?'visible':'hidden');if(mo[i]>=0)m.setAttribute('transform',`translate(${xBay(mo[i]).toFixed(1)} 0)`);
+ const con=mo.findIndex(x=>x==null);
+ $('xem').textContent=xong?'Câu tiếp theo':'Xem đáp án';$('xem').hidden=xong&&con<0;$('het').hidden=con<0;
+ [...$('nam').children].forEach((b,k)=>{const o=mo[k]!=null;b.innerHTML=mini(o?CAU[k].t:null)+`<b>${o?chu(CAU[k])+' viên':'Chưa mở'}</b><span>${CAU[k].n}</span>`;b.setAttribute('aria-current',k===i)});
+}
+const chon=n=>{if(mo[i]!=null)return;doan=Math.max(0,Math.min(N,Math.round(n)));ve()};
+$('nam').innerHTML=CAU.map(()=>'<button type="button"></button>').join('');
+[...$('nam').children].forEach((b,k)=>b.addEventListener('click',()=>{i=k;ve()}));
+$('gat').addEventListener('input',e=>chon(+e.target.value));
+$('xem').addEventListener('click',()=>{if(mo[i]==null)mo[i]=doan;else{for(let k=1;k<=5;k++){const j=(i+k)%5;if(mo[j]==null){i=j;break}}doan=30}ve()});
+$('het').addEventListener('click',()=>{mo=mo.map(x=>x??-1);ve()});
+let cam=false;const theo=e=>{const r=svg.getBoundingClientRect();chon(((e.clientX-r.left)/r.width*1000-X0)/C*5)};
+svg.addEventListener('pointerdown',e=>{if(mo[i]!=null)return;cam=true;try{svg.setPointerCapture(e.pointerId)}catch{}svg.classList.add('keo');theo(e)});
+svg.addEventListener('pointermove',e=>cam&&theo(e));
+for(const t of['pointerup','pointercancel'])svg.addEventListener(t,()=>{cam=false;svg.classList.remove('keo')});
+
+const BAN=[[1996,44.79],[1997,125.464],[1998,286.486],[1999,555.239],[2000,981.643],[2001,1354.717],[2002,1536.816]];
+$('cot').innerHTML=BAN.map(([y,v])=>`<b>${y}</b><div><i style="width:${(v/1536.816*76).toFixed(1)}%"></i><em>${vn(v,0)}</em></div>`).join('');
+
+const TEM=['Hãng đã nhận tội','Tòa ghi trong phán quyết','Báo cáo chính phủ','Mới là cáo buộc'];
+const DS=[
+['1995–2001',0,`Nói với bác sĩ rằng OxyContin ít gây nghiện, ít bị lạm dụng, ít gây lờn thuốc và ít gây vật thuốc hơn các thuốc giảm đau khác.${s(2)}`],
+['1995–2001',0,`Bảo một số người kê đơn rằng bệnh nhân có thể ngừng thuốc đột ngột mà không bị vật. Điều đó sai.${s(2)}`],
+['1996–2001',2,`Thưởng tiền theo doanh số. Tổng tiền thưởng gắn với OxyContin tăng từ khoảng 1 triệu lên 40 triệu đô la. Năm 2001, một người bán hàng lãnh lương trung bình 55.000 đô la, còn tiền thưởng trung bình 71.500.${s(4)}`],
+['1996–2000',2,`Mời hơn 5.000 bác sĩ, dược sĩ, y tá dự hơn 40 hội nghị, thường ở khu nghỉ dưỡng. Hãng trả tiền đi lại, ăn ở.${s(4)}`],
+['1998–2001',2,`Phát phiếu lấy thuốc lần đầu miễn phí. Khoảng 34.000 phiếu đã được đổi.${s(4)}`],
+['1998',2,`Gửi 15.000 băng hình cho bác sĩ mà không nộp cho FDA xem. Trong băng nói thuốc opioid gây nghiện dưới 1% bệnh nhân, một con số FDA nói là chưa được chứng minh.${s(4)}`],
+['Sau 2007',1,`Một số người trong nhà Sackler đặt chỉ tiêu bán cao hơn mức ban điều hành đề nghị, và đi cùng người bán hàng tới gặp bác sĩ.${s(3)}`],
+['2007–2017',0,`Vẫn chào hàng hơn 100 người kê đơn mà hãng có lý do để nghi là đang tuồn thuốc ra ngoài, trong khi báo với cơ quan chống ma túy Mỹ (DEA) rằng mình có chương trình ngăn chuyện đó.${s(5)}`],
+['2009–2017',0,`Trả tiền cho hai bác sĩ dưới danh nghĩa diễn giả, để họ kê thêm thuốc của hãng.${s(5)}`],
+['2010–2018',3,`Cho người bán hàng gặp hơn 300 lần một bác sĩ mà bệnh nhân gọi là “ông kẹo” (the Candyman).${s(5)}`],
+['2013',3,`Năm người nhà Sackler duyệt chiến dịch “Evolve to Excellence”, dồn người bán hàng vào những bác sĩ vốn đã kê gấp 25 lần đồng nghiệp.${s(5)}`],
+['2016',0,`Trả tiền cho Practice Fusion, một hãng phần mềm bệnh án, để phần mềm giới thiệu thuốc opioid của Purdue.${s(5)}`],
+['Không rõ năm',3,`Lập trang web với lời kể của bệnh nhân, mà người viết là cố vấn được hãng trả tiền. Đây là lời bang Kansas trong đơn kiện năm 2019.${s(3)}`]];
+$('loc').insertAdjacentHTML('beforeend',TEM.map((t,k)=>`<label><input id="tem${k}" type="checkbox" checked><span class="tem t${k}">${t}</span></label>`).join(''));
+$('ds').innerHTML=DS.map(([y,k,t])=>`<li><span class="so">${y}</span><p>${t}</p><span class="tem t${k}">${TEM[k]}</span></li>`).join('');
+const loc=()=>{let d=0;[...$('ds').children].forEach((li,j)=>{const o=$('tem'+DS[j][1]).checked;li.hidden=!o;d+=o});$('dem').textContent=`Đang xem ${d} trên ${DS.length} điều`};
+$('loc').addEventListener('change',loc);
+
+$('chet').innerHTML=[[105007,'mọi loại ma túy và thuốc'],[79358,'có opioid, cả hợp pháp lẫn lậu'],[72776,'có opioid tổng hợp, chủ yếu là fentanyl lậu'],[13026,'có opioid kê đơn, của mọi hãng','kd']].map(([v,t,c])=>`<div class="${c||''}"><b>${vn(v)}</b>${t}<i style="width:${(v/1050.07).toFixed(1)}%"></i></div>`).join('');
+
+$('moc').innerHTML=[
+['9/2019',`Purdue nộp đơn phá sản, giữa hàng nghìn vụ kiện.${s(3)}`],
+['27/6/2024',`Tòa Tối cao Mỹ bác kế hoạch cũ với tỷ lệ 5–4. Kế hoạch đó cho gia đình Sackler thoát mọi vụ kiện dân sự liên quan tới opioid mà không cần nạn nhân đồng ý.${s(1)}`],
+['14/11/2025',`Thẩm phán phá sản nói sẽ duyệt kế hoạch mới. Lần này ai không ký vẫn được kiện gia đình.${s(9)}`],
+['28/4/2026',`Tòa liên bang ở New Jersey tuyên án công ty, dựa trên lời nhận tội từ năm 2020.${s(6)}`],
+['1/5/2026',`Purdue ngừng hoạt động. Knoa Pharma, thuộc một quỹ phi lợi nhuận, tiếp quản. Công ty mới vẫn làm thuốc, kể cả opioid, nhưng bị cấm quảng cáo opioid và vận động hành lang.${s(7)}`],
+['2027 trở đi',`Gia đình trả tiếp theo lịch. Phần lớn tiền về các bang và địa phương để chữa nghiện và phòng nghiện.${s(7,9)}`]].map(([d,t])=>`<li><span class="so">${d}</span><p>${t}</p></li>`).join('');
+
+$('ng').innerHTML=[
+['https://www.law.cornell.edu/supremecourt/text/23-124','Tòa Tối cao Mỹ, Harrington v. Purdue Pharma','27/6/2024. Doanh thu, tiền gia đình nhận, kế hoạch phá sản cũ.'],
+['https://www.courtlistener.com/opinion/2007800/united-states-v-purdue-frederick-co-inc/','Tòa liên bang khu Tây bang Virginia, United States v. Purdue Frederick','23/7/2007. Lời nhận tội lần một và các khoản tiền.'],
+['https://www.courtlistener.com/opinion/11075169/in-re-purdue-pharma/','Tòa liên bang khu Nam bang New York, In re Purdue Pharma','16/12/2021. Tiền gia đình nhận và tiền thuế theo từng giai đoạn. Tòa cấp trên đã đảo phán quyết này, rồi Tòa Tối cao lại theo hướng của nó.'],
+['https://www.gao.gov/assets/a240885.html','GAO, toàn văn báo cáo GAO-04-110 về OxyContin','12/2003. Doanh số, cách tiếp thị, nhãn thuốc.'],
+['https://www.justice.gov/archives/opa/pr/justice-department-announces-global-resolution-criminal-and-civil-investigations-opioid','Bộ Tư pháp Mỹ, thông cáo về thỏa thuận 2020','21/10/2020. Ghi rõ phần dân sự chỉ là cáo buộc.'],
+['https://www.justice.gov/opa/pr/opioid-manufacturer-purdue-pharma-sentenced-fraud-and-kickback-conspiracies','Bộ Tư pháp Mỹ, thông cáo tuyên án','28/4/2026.'],
+['https://ag.ny.gov/press-release/2026/attorney-general-james-announces-shutdown-opioid-manufacturer-purdue-pharma','Tổng chưởng lý New York, Purdue đóng cửa','1/5/2026. Lịch trả tiền và công ty thay thế.'],
+['https://www.npr.org/2026/04/29/nx-s1-5793938/purdue-pharma-sentenced-in-criminal-opioid-case-while-company-leaders-avoid-charges','NPR, Brian Mann','29/4/2026. Khoản 225 triệu và lời của gia đình Sackler.'],
+['https://www.npr.org/2025/11/14/g-s1-97864/purdue-pharma-sackler-family-opioid-settlement','AP, đăng trên NPR','14/11/2025. Kế hoạch mới và tiền cho nạn nhân.'],
+['https://nida.nih.gov/research-topics/trends-statistics/overdose-death-rates','Viện quốc gia về lạm dụng ma túy Mỹ (NIDA)','Số liệu 1999 đến 2023, lấy từ CDC.'],
+['https://www.cdc.gov/overdose-prevention/about/understanding-the-opioid-overdose-epidemic.html','CDC, Ba đợt tử vong vì opioid','Cập nhật 28/8/2026.'],
+['https://ag.ny.gov/press-release/2025/attorney-general-james-secures-74-billion-purdue-pharma-and-sackler-family','Tổng chưởng lý New York, thỏa thuận 7,4 tỷ','23/1/2025. Gia đình tối đa 6,5 tỷ, công ty khoảng 900 triệu.']
+].map(([u,t,g],k)=>`<li id="n${k+1}"><a href="${u}">${t}</a>. ${g}</li>`).join('');
+
+const h=window.claude?.hot;h?.snapshot?.(()=>({i,doan,mo}));
+const bat=d=>{if(d&&Array.isArray(d.mo)&&d.mo.length===5){i=d.i|0;doan=d.doan|0;mo=d.mo}ve();loc()};
+if(h?.ready)h.ready(bat);else bat(h?.data);
+}
+</script>
+</body>
+</html>

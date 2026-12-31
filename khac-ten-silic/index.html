@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Khắc tên bạn lên silic</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gõ tên bạn, chọn máy quang khắc và xem chữ nhỏ tới cỡ nào thì mất dấu.">
+<link rel="stylesheet" href="ma/kieu.css">
+</head>
+<body>
+<header class="vang">
+  <div class="khung dau">
+    <h1>Khắc tên bạn lên silic</h1>
+    <p>Chip được in bằng ánh sáng, và ánh sáng có cỡ của nó. Thu nhỏ một cái tên tiếng Việt, dấu sẽ mất trước, rồi mới tới chữ.</p>
+    <div class="o-ten"><label for="ten">Tên cần khắc</label><input id="ten" type="text" maxlength="24" autocomplete="off" spellcheck="false" value="Nguyễn Văn Ngọc"><small id="ten-ghi">Tên mẫu. Tên bạn gõ chỉ nằm trong máy của bạn.</small></div>
+  </div>
+  <figure class="anh">
+    <canvas id="anh" role="img" aria-label="Hình mô phỏng cái tên sau khi in"></canvas>
+    <figcaption><span id="tin-may"></span><span id="tin-cao"></span><span id="tin-dai"></span><span class="thuoc"><i id="vach"></i><b id="tin-thuoc"></b></span></figcaption>
+  </figure>
+  <div class="khung ban-dieu">
+    <div class="doc">
+      <h2>Máy đọc lại</h2>
+      <p id="doc-lai" class="lon" aria-live="polite"></p>
+      <p id="phan-xet"></p>
+    </div>
+    <div class="keo">
+      <label for="cao">Chiều cao chữ hoa <output id="cao-so" for="cao"></output></label>
+      <input id="cao" type="range" min="0" max="1000" value="400">
+      <div class="nut-hang"><button type="button" id="nut-du">Nhỏ nhất còn đủ dấu</button><button type="button" id="nut-chu">Nhỏ nhất còn ra chữ</button></div>
+      <div class="nut-hang"><button type="button" id="nut-bui">Thả hạt bụi 100 nm</button><button type="button" id="nut-quet" hidden>Quét sạch bụi</button></div>
+    </div>
+    <div class="may" role="radiogroup" aria-labelledby="nh-may"><b id="nh-may">Máy quang khắc</b><div id="may"></div></div>
+    <div class="nhin" role="radiogroup" aria-labelledby="nh-nhin"><b id="nh-nhin">Đang xem</b><div id="nhin">
+      <label><input type="radio" name="nhin" value="khac" checked><span>Hình đã khắc</span></label>
+      <label><input type="radio" name="nhin" value="sang"><span>Ánh sáng</span></label>
+      <label><input type="radio" name="nhin" value="mat"><span>Mặt nạ gốc</span></label>
+    </div></div>
+  </div>
+</header>
+
+<main>
+<section class="vang noi">
+  <div class="khung">
+    <h2 class="to">Giữ dấu tốn silic hơn giữ chữ</h2>
+    <p class="dan" id="ti-le">Đang đo cái tên này trên sáu máy…</p>
+    <div id="bieu" class="bieu"></div>
+    <p class="chu-thich">Thanh đậm: cỡ nhỏ nhất còn đọc ra chữ. Thanh sọc: cỡ nhỏ nhất còn đủ dấu. Máy càng mới, ánh sáng càng ngắn và khẩu độ càng rộng thì nét càng nhỏ, theo công thức <a href="https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion">k₁ × bước sóng ÷ khẩu độ</a>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="khung">
+    <h2 class="to">Cả nước cùng ký tên thì hết bao nhiêu silic?</h2>
+    <p class="dan" id="ca-nuoc">102,3 triệu người, mỗi người một cái tên dài bằng tên trên, viết nhỏ nhất mà vẫn đủ dấu.</p>
+    <div id="o-vuong" class="o-vuong"></div>
+    <p class="chu-thich" id="ca-nuoc-ghi">Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so.</p>
+  </div>
+</section>
+
+<section class="toi">
+  <div class="khung">
+    <h2 class="to">Cắt ngang cái tên</h2>
+    <p class="dan">Nhìn từ trên xuống là chữ, nhìn ngang là những lớp mỏng. Đây là một lượt làm chip, trên chính hàng điểm ảnh bạn chọn.</p>
+    <canvas id="cat" role="img" aria-label="Lát cắt ngang qua cái tên, theo từng bước làm chip"></canvas>
+    <div class="cat-dieu">
+      <div id="buoc" class="buoc" role="group" aria-label="Các bước"></div>
+      <p id="buoc-loi" aria-live="polite"></p>
+      <label for="hang">Vị trí lát cắt</label><input id="hang" type="range" min="0" max="100" value="62">
+    </div>
+    <dl class="so-lon">
+      <div><dt>tới 100 lần</dt><dd>lặp lại bảy bước này cho một con chip, theo ASML</dd></div>
+      <div><dt>tới 4 tháng</dt><dd>từ thiết kế tới sản xuất hàng loạt, theo ASML. Báo Chính phủ ghi 3 tháng, 1.000 bước</dd></div>
+      <div><dt>10 hạt</dt><dd>bụi 100 đến 200 nm là mức tối đa trong 1 m³ không khí phòng sạch ISO 1, theo ASML</dd></div>
+      <div><dt>11 số 9</dt><dd>(99,999999999%) là độ sạch của silic trước khi nấu chảy ở khoảng 1.420 °C và kéo thành thỏi, theo SUMCO</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="khung">
+    <h2 class="to">Một con chip đi qua tay nhiều nơi</h2>
+    <p class="dan">Chọn một nơi để xem nơi đó nắm khâu nào.</p>
+    <div id="noi" class="nut-hang" role="group" aria-label="Chọn nơi"></div>
+    <div id="khau" class="khau"></div>
+    <p class="chu-thich">Số liệu 2020 đến 2022 của <a href="https://www.congress.gov/crs-product/R47508">cơ quan nghiên cứu Quốc hội Mỹ</a>, bản mới hơn theo từng nơi thì mình chưa đọc được. Ô viền trống là phần còn lại.</p>
+    <div class="hai-cot">
+      <p><b class="so">1 hãng</b> làm được máy EUV: ASML, Hà Lan. Cả CRS và ASML đều ghi như vậy.</p>
+      <p><b class="so">74%</b> doanh thu khắc chip thuê thuộc về TSMC, Đài Loan, trong <a href="https://www.trendforce.com/presscenter/news/20261210-13349.html">quý 3 năm 2026</a>. Samsung 5,4%, SMIC 5,1%.</p>
+    </div>
+  </div>
+</section>
+
+<section class="vang">
+  <div class="khung">
+    <h2 class="to">Việt Nam đã đóng gói chip, và đang xây nhà máy khắc chip đầu tiên</h2>
+    <ol class="moc">
+      <li><b>16/9/2023</b><span>Hana Micron khánh thành nhà máy ở khu công nghiệp Vân Trung, nay thuộc Bắc Ninh. <a href="https://baochinhphu.vn/khanh-thanh-du-an-san-xuat-chat-ban-dan-dau-tien-tai-mien-bac-102230916130344943.htm">Nguồn</a></span></li>
+      <li><b>11/10/2023</b><span>Amkor khánh thành nhà máy 1,6 tỷ USD ở Yên Phong, Bắc Ninh. <a href="https://baochinhphu.vn/nha-may-ban-dan-thu-hai-o-mien-bac-di-vao-hoat-dong-102231011133254112.htm">Nguồn</a></span></li>
+      <li><b>21/9/2024</b><span>Quyết định 1018/QĐ-TTg đặt đích cho năm 2030: ít nhất 100 doanh nghiệp thiết kế, 1 nhà máy khắc chip quy mô nhỏ, 10 nhà máy đóng gói và kiểm thử, trên 50.000 kỹ sư, cử nhân. <a href="https://baochinhphu.vn/viet-nam-dinh-huong-phat-trien-cong-nghiep-ban-dan-theo-lo-trinh-03-giai-doan-102240922000336532.htm">Nguồn</a></span></li>
+      <li><b>16/1/2026</b><span>Khởi công nhà máy khắc chip đầu tiên, 27 ha ở Hòa Lạc, do Viettel làm. Lúc đó báo viết khâu khắc chip "hiện chưa thể thực hiện trong nước". <a href="https://baochinhphu.vn/tong-bi-thu-thu-tuong-chinh-phu-du-le-khoi-cong-nha-may-che-tao-chip-ban-dan-dau-tien-tai-viet-nam-10226011609570293.htm">Nguồn</a></span></li>
+      <li><b>3/11/2026</b><span>FPT chạy thử nhà máy kiểm thử và đóng gói ở Bắc Ninh, tối đa 300 triệu chip mỗi năm. <a href="https://baochinhphu.vn/fpt-van-hanh-thu-nghiem-nha-may-dong-goi-kiem-thu-chip-tai-bac-ninh-102261103123125315.htm">Nguồn</a></span></li>
+      <li class="sau"><b>Cuối 2027</b><span>Hòa Lạc sản xuất thử. <a href="https://baochinhphu.vn/thu-tuong-nha-may-che-tao-chip-ban-dan-cong-nghe-cao-la-mat-xich-then-chot-ma-viet-nam-con-thieu-102260116112848429.htm">Một bài</a> viết là bắt đầu vào cuối năm 2027, <a href="https://baochinhphu.vn/10-su-kien-cong-nghe-thong-tin-va-truyen-thong-tieu-bieu-nam-2026-102261225112030059.htm">bài khác</a> viết là kéo dài tới hết năm 2027. Chưa bài nào nêu nét chip nhỏ tới bao nhiêu nanomet.</span></li>
+    </ol>
+    <p class="chu-thich">Intel cũng có nhà máy <a href="https://baochinhphu.vn/tang-cuong-hop-tac-voi-intel-thuc-day-phat-trien-cong-nghiep-ban-dan-viet-nam-102251225125724807.htm">đóng gói và kiểm thử ở TP.HCM</a>.</p>
+  </div>
+</section>
+
+<section class="cuoi">
+  <div class="khung hai-cot">
+    <div>
+      <h2>Trang này tính thế nào</h2>
+      <p>Mặt nạ là tên bạn, chữ trắng trên nền đen. Trang phân tích nó thành sóng, chỉ giữ phần lọt qua thấu kính có khẩu độ của từng máy, rồi cộng ánh sáng lại từ 37 hướng chiếu. Chỗ nào đủ sáng thì tính là đã in, liều sáng được chỉnh để diện tích in ra bằng diện tích trên mặt nạ.</p>
+      <p>Phần đọc lại so từng ô chữ với mọi chữ cái tiếng Việt và lấy chữ giống nhất. Mắt người có thể đọc giỏi hơn hoặc kém hơn máy một chút.</p>
+      <p><b>Còn thiếu so với nhà máy thật:</b> cản quang tự nhòe, hạt sáng rơi ngẫu nhiên ở EUV, lệch nét. Ngược lại, nhà máy sửa trước hình trên mặt nạ và chiếu nhiều lần để in nhỏ hơn thế này. Nên hãy xem các con số nanomet ở trên là ước lượng, không phải thông số máy.</p>
+      <p>Tên thế hệ chip như "3 nm" chỉ là tên gọi, <a href="https://www.congress.gov/crs-product/R47508">không phải kích thước thật</a> của nét nào trên chip.</p>
+    </div>
+    <div>
+      <h2>Nguồn</h2>
+      <p>Đọc ngày 30/12/2026.</p>
+      <ul id="nguon"></ul>
+    </div>
+  </div>
+</section>
+</main>
+<script src="ma/so-lieu.js"></script>
+<script src="ma/quang.js"></script>
+<script src="ma/doc.js"></script>
+<script src="ma/ten.js"></script>
+<script src="ma/trang.js"></script>
+</body>
+</html>

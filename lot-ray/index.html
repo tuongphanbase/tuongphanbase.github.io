@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lọt rây</title>
+<meta name="description" content="Trang tương tác tiếng Việt về vi nhựa và PFAS trong nước, đồ ăn, đồ dùng. Người đọc đổi mắt rây để thấy số hạt vi nhựa đếm được thay đổi, rồi đặt nước máy và nước sông vào ca chia vạch để so với giới hạn PFAS của Mỹ và EU. Màu vàng, đỏ, xanh của rổ và ca nhựa. Microplastics, forever chemicals explainer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Mulish:wght@400;700;800&display=swap">
+<style>
+:root{--vang:#ffc91f;--do:#df2b22;--dosam:#a81913;--xanh:#1546a0;--xanhsam:#0d2f73;--muc:#1d1535;--trang:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--vang);color:var(--muc);color-scheme:light;font:17px/1.55 Mulish,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,.so,.gia{font-family:"Baloo 2","Trebuchet MS",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,4.6vw,52px)}h2{font-size:clamp(30px,3.8vw,44px);max-width:20em}h3{font-size:23px}
+p{margin:0 0 .9em;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+.d{padding:clamp(30px,5vw,68px) max(5vw,16px)}.d>*{max-width:1180px;margin-inline:auto}
+.hai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.nho{font-size:15px}
+button,label.nut{font:800 16px/1.2 Mulish,sans-serif;color:var(--muc)}
+fieldset{border:0;padding:0;margin:0 0 18px}legend{padding:0;font-weight:800;margin-bottom:8px}
+.chon{display:flex;flex-wrap:wrap;gap:8px}
+.chon label{position:relative;display:flex;align-items:center;min-height:44px;padding:8px 16px;background:var(--trang);border-radius:8px;font-weight:700;font-size:16px;cursor:pointer}
+.chon input{position:absolute;opacity:0;inset:0;margin:0;width:100%;height:100%;cursor:pointer}
+.chon label:has(:checked){background:var(--muc);color:var(--trang)}
+.chon label:has(:focus-visible),button:focus-visible,input[type=range]:focus-visible{outline:3px solid var(--muc);outline-offset:3px}
+
+.ro{position:relative;width:min(100%,540px);aspect-ratio:1;margin:0 auto}
+.ro::before,.ro::after{content:"";position:absolute;top:41%;width:15%;height:18%;border:clamp(12px,2vw,20px) solid var(--dosam);border-radius:24px}
+.ro::before{left:-1%}.ro::after{right:-1%}
+.vanh{position:absolute;inset:5%;border-radius:50%;background:var(--do);box-shadow:12px 16px 0 #d79f00;z-index:1}
+.vanh i{position:absolute;inset:3.2%;border-radius:50%;background:var(--dosam)}
+canvas{position:absolute;inset:11%;width:78%;height:78%;border-radius:50%;z-index:2;background:#fff3c4}
+.keo{display:grid;grid-template-columns:48px 1fr 48px;gap:12px;align-items:center;max-width:480px}
+.keo button{height:48px;border:0;border-radius:8px;background:var(--do);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.keo button:disabled{background:#d79f00;color:#fff3c4;cursor:default}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--muc);cursor:pointer}
+.mat{font-weight:800;margin:4px 0 14px}
+.so{font-size:clamp(46px,7vw,82px);line-height:.95;font-variant-numeric:tabular-nums}
+.dv{font-weight:800;margin-bottom:12px}
+#ghi{min-height:9.5em}
+
+.trang{background:var(--trang)}
+.the{position:relative;width:min(100%,430px);aspect-ratio:85.6/54;background:var(--do);border-radius:16px;margin:0 auto;box-shadow:10px 12px 0 var(--vang)}
+.the::before{content:"";position:absolute;left:9%;top:30%;width:15%;height:22%;border-radius:6px;background:var(--vang)}
+.the b{position:absolute;left:9%;bottom:10%;font:800 26px/1 "Baloo 2",sans-serif;color:#fff}
+.the svg{position:absolute;right:6%;top:9%;width:46%;overflow:visible}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:13px 16px 13px 0;border-bottom:2px solid var(--muc)}
+th{font-weight:800}td:first-child{font-weight:800}td b{font:800 21px/1.2 "Baloo 2",sans-serif}
+.lam{background:var(--xanh);color:#fff}
+.lam .chon label:has(:focus-visible){outline-color:var(--vang)}
+.lam .chon label{color:var(--muc)}.lam .chon label:has(:checked){background:var(--vang);color:var(--muc)}
+#ca{display:block;width:min(100%,460px);margin:0 auto;height:auto}
+#ca text{font-family:Mulish,sans-serif;font-weight:800;font-size:15px}#ca .g{font-family:"Baloo 2",sans-serif;font-size:21px}
+#ketluan{font:800 clamp(28px,3.4vw,38px)/1.1 "Baloo 2",sans-serif;margin-bottom:8px}
+#lydo{min-height:7.5em}
+.nam{display:grid;grid-template-columns:5.2em 1fr;gap:10px 14px;align-items:center;margin:22px 0 14px}
+.nam span{font-weight:800}.nam div{background:var(--xanhsam);border-radius:8px}
+.nam i{display:block;font:800 19px/40px "Baloo 2",sans-serif;background:var(--vang);color:var(--muc);padding-left:12px;border-radius:8px;white-space:nowrap}
+.biet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:28px}
+.biet section{padding:26px clamp(18px,3vw,40px) 18px}.biet h3{font-size:30px;margin-bottom:14px}
+.biet section:first-child{background:var(--vang)}.biet section:last-child{background:var(--xanh);color:#fff}
+dt{font-weight:800}dd{margin:2px 0 18px}
+.hoi{counter-reset:h;list-style:none;padding:0;margin-top:26px!important}
+.hoi li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:8px 32px;padding:18px 0;border-top:3px solid var(--muc)}
+.hoi p{margin:0}
+.nguon{background:var(--muc);color:#fff}.nguon ul{padding-left:1.1em;columns:2;column-gap:48px;font-size:15px}.nguon li{break-inside:avoid;margin-bottom:9px}
+@media(max-width:820px){.hai,.biet{grid-template-columns:minmax(0,1fr)}.hoi li{grid-template-columns:minmax(0,1fr)}.nguon ul{columns:1}.ro{width:min(100%,420px)}#ghi,#lydo{min-height:0}
+ .dau .ro{order:-1;width:min(66%,260px)}}
+@media(max-width:600px){thead{display:none}tr{display:grid;padding:12px 0;border-bottom:2px solid var(--muc)}td{border:0;padding:2px 0}td[data-l]::before{content:attr(data-l) ": ";font-weight:800}}
+</style>
+</head>
+<body>
+
+<header class="d"><div class="hai dau">
+<div>
+<h1>Một lít nước đóng chai có bao nhiêu hạt vi nhựa?</h1>
+<p style="margin-top:14px">Còn tùy mắt rây của người đếm. Rây càng dày, số càng lớn. Đổi mắt rây để xem các phòng thí nghiệm đã đếm được gì.</p>
+<fieldset><legend>Đem gì ra rây?</legend><div class="chon" id="mon">
+<label><input type="radio" name="mon" value="chai" checked>Nước đóng chai</label>
+<label><input type="radio" name="mon" value="may">Nước máy</label>
+<label><input type="radio" name="mon" value="song">Sông Sài Gòn</label></div></fieldset>
+<div class="keo"><button id="thua" aria-label="Rây thưa hơn">−</button><input type="range" id="ray" min="0" max="3" value="1" step="1" aria-label="Mắt rây, từ thưa đến dày"><button id="day" aria-label="Rây dày hơn">+</button></div>
+<p class="mat" id="mat">Mắt rây 6,5 µm</p>
+<div aria-live="polite"><div class="so" id="so">325</div><div class="dv" id="dv">hạt trong 1 lít</div><div id="ghi"><p>Đếm lại đúng những chai ấy, lần này tính cả hạt nhỏ tới 6,5 µm.</p></div></div>
+</div>
+<div class="ro"><div class="vanh"><i></i></div><canvas id="c" width="1200" height="1200" role="img" aria-label="Rổ nhựa nhìn từ trên, mỗi chấm là một hạt đếm được"></canvas></div>
+</div>
+<p class="nho" style="margin-top:26px">Mỗi chấm trong rổ là một hạt, vẽ đủ số. Cỡ chấm và mắt lưới chỉ để hình dung, không theo tỉ lệ. 1 µm là một phần nghìn milimét. Các lần đếm khác nhau cả về chai nước, nơi lấy mẫu và cách nhận ra nhựa, nên mắt rây không giải thích hết phần chênh.</p>
+</header>
+
+<section class="d trang"><div class="hai">
+<div><h2>Mỗi tuần nuốt một chiếc thẻ nhựa?</h2>
+<p style="margin-top:14px">Câu ví ấy ứng với 5 gam, mức cao nhất trong <a href="https://pubmed.ncbi.nlm.nih.gov/33130380/">một ước tính năm 2021</a>. Cùng ước tính đó đưa ra khoảng từ 0,1 đến 5 gam mỗi tuần.</p>
+<p>Cùng năm, <a href="https://pubmed.ncbi.nlm.nih.gov/33724830/">một nhóm khác</a> quy các phép đo về cùng cỡ hạt rồi mới cộng. Họ ra 583 phần tỉ gam mỗi ngày cho người lớn, tức khoảng 0,000004 gam mỗi tuần.</p>
+<p><b>Hai con số chênh nhau từ khoảng 25 nghìn đến 1,2 triệu lần.</b> Cả hai đều là mô hình, chưa ai cân được trực tiếp lượng nhựa một người ăn vào.</p></div>
+<div><div class="the" role="img" aria-label="Thẻ nhựa 5 gam, bên cạnh là một chấm nhỏ hơn một điểm ảnh được khoanh lại"><b>5 gam</b>
+<svg viewBox="0 0 200 110"><circle cx="150" cy="34" r="20" fill="none" stroke="#fff" stroke-width="4"/><circle cx="150" cy="34" r=".6" fill="#fff"/><path d="M138 52 L112 78" stroke="#fff" stroke-width="4"/><text x="0" y="102" fill="#fff" font-size="19" font-weight="800">0,000004 gam</text></svg></div>
+<p class="nho" style="margin:30px auto 0;max-width:430px">Nếu cả tấm thẻ là 5 gam thì ước tính kia chỉ bằng một chấm rộng chưa tới một phần mười milimét, nên phải khoanh lại.</p></div>
+</div></section>
+
+<section class="d" style="background:var(--trang);padding-top:0"><div>
+<h2>Những lần đếm khác quanh ta</h2>
+<p style="margin-top:12px">Đọc cột mắt rây trước, rồi mới đọc số. Các dòng này không so trực tiếp với nhau được.</p>
+<table><thead><tr><th>Đếm ở đâu</th><th>Đếm được</th><th>Mắt rây</th><th>Cần biết thêm</th></tr></thead><tbody id="bang"></tbody></table>
+</div></section>
+
+<section class="d lam"><div>
+<h2>PFAS thì rây nào cũng lọt</h2>
+<div class="hai" style="align-items:start;margin-top:16px"><p>PFAS không phải hạt nhựa. Đó là một nhóm hóa chất nhân tạo chống nước, chống dầu mỡ, chống bám bẩn, dùng trong chảo chống dính, bao bì, vải chống thấm và bọt chữa cháy. Chúng rất khó phân hủy nên có tên hóa chất vĩnh cửu.</p>
+<p>Trong nước, chúng tan thành từng phân tử nên không ai đếm hạt mà đo khối lượng, tính bằng nanogam trên lít. 1 ng/L ngang với một giọt nước hòa vào khoảng 20 bể bơi Olympic. Ở đây câu hỏi không còn là mắt rây mà là <b>vạch giới hạn đặt ở đâu</b>.</p></div>
+</div>
+<div class="hai" style="margin-top:26px">
+<svg id="ca" viewBox="0 0 460 450" role="img" aria-label="Ca nhựa chia vạch từ 0 đến 120 nanogam trên lít"></svg>
+<div>
+<fieldset><legend>Rót nước nào vào ca?</legend><div class="chon" id="nuoc">
+<label><input type="radio" name="nuoc" value="0" checked>Nước máy TP.HCM, trung bình</label>
+<label><input type="radio" name="nuoc" value="1">Nước máy TP.HCM, cao nhất</label>
+<label><input type="radio" name="nuoc" value="2">Nước mặt miền Bắc, mức giữa</label>
+<label><input type="radio" name="nuoc" value="3">Nước mặt miền Bắc, nhóm 5% cao nhất</label></div></fieldset>
+<fieldset><legend>So với vạch của ai?</legend><div class="chon" id="vach">
+<label><input type="radio" name="vach" value="my" checked>Mỹ: 4 ng/L mỗi chất</label>
+<label><input type="radio" name="vach" value="eu">EU: 100 ng/L tổng 20 chất</label></div></fieldset>
+<div aria-live="polite"><div id="ketluan">Dưới vạch</div><p id="lydo">Cả 12 chất đo được cộng lại mới 1,79 ng/L, nên từng chất đều dưới&nbsp;4.</p></div>
+</div></div>
+<div class="hai" style="margin-top:20px;align-items:start">
+<p class="nho">Nước máy: <a href="https://pubmed.ncbi.nlm.nih.gov/43191180/">72 mẫu ở 24 quận huyện, lấy tháng 5 đến 8/2022</a>. Nước mặt: <a href="https://pubmed.ncbi.nlm.nih.gov/41906047/">khoảng 45 điểm sông, hồ, cửa sông, ven biển, đo 12 tháng</a>. Đây là nước chưa xử lý, còn hai vạch áp cho nước uống, nên so chỉ để hình dung.</p>
+<p class="nho"><a href="https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas">Mỹ</a> đặt mức 4 ng/L riêng cho PFOA và PFOS năm 2024. Tháng 5/2026 họ đề xuất giữ mức này, cho lùi hạn tới 2031 và bỏ mức của vài chất PFAS khác. <a href="https://eur-lex.europa.eu/eli/dir/2020/2184/oj/eng">EU</a> áp mức 100 ng/L từ 12/1/2026. Trang này chưa tìm được mức riêng của Việt Nam cho nước uống.</p></div>
+</section>
+
+<section class="d lam" style="padding-top:0"><div class="hai" style="align-items:start">
+<div><h2>Vào người rồi thì ở lại lâu</h2>
+<p style="margin-top:12px">Thời gian để lượng trong máu giảm còn một nửa, trung bình trên <a href="https://pubmed.ncbi.nlm.nih.gov/17805419/">26 công nhân hóa chất đã nghỉ hưu</a>:</p>
+<div class="nam"><span>PFHxS</span><div><i style="width:100%">8,5 năm</i></div><span>PFOS</span><div><i style="width:63.5%">5,4 năm</i></div><span>PFOA</span><div><i style="width:44.7%">3,8 năm</i></div></div></div>
+<div><h2>Trong đồ ăn, bao bì</h2>
+<p style="margin-top:12px"><b>Bao bì ở Việt Nam:</b> phần lớn rất thấp, mức giữa 0,341 ng/g. Riêng vài khay giấy đựng bánh mochi lên tới 372 đến 624 ng/g. <a href="https://pubmed.ncbi.nlm.nih.gov/37698798/">Nghiên cứu 2023</a></p>
+<p><b>Cá miền Bắc:</b> cá nước ngọt có từ 0,08 đến 8,06 ng/g. Nhóm tác giả đánh giá rủi ro từ việc ăn cá là thấp. <a href="https://pubmed.ncbi.nlm.nih.gov/35939932/">Nghiên cứu 2022</a></p>
+<p><b>Đường vào chính:</b> cơ quan an toàn thực phẩm châu Âu cho rằng bao bì và thiết bị chế biến góp phần nhỏ so với các nguồn khác. Họ đặt mức chịu được là 4,4 ng cho mỗi kg cân nặng mỗi tuần, cộng bốn chất. <a href="https://www.efsa.europa.eu/en/topics/per-and-polyfluoroalkyl-substances-pfas">EFSA</a></p></div>
+</div></section>
+
+<section class="d trang"><div>
+<h2>Khoa học biết tới đâu về sức khỏe</h2>
+<p style="margin-top:12px">Hai thứ hay bị nói chung một câu, nhưng bằng chứng về chúng rất khác nhau.</p>
+<div class="biet">
+<section><h3>Vi nhựa: chưa rõ nhiều</h3><dl>
+<dt>Có tín hiệu đáng lo</dt><dd>Theo dõi 257 người đã mổ lấy mảng xơ vữa động mạch cảnh, nhóm có nhựa trong mảng xơ gặp nhồi máu, đột quỵ hoặc tử vong nhiều hơn, tỉ số nguy cơ 4,53. Đây là nghiên cứu quan sát, chưa chứng minh nhựa là nguyên nhân. <a href="https://pubmed.ncbi.nlm.nih.gov/38446676/">NEJM 2024</a></dd>
+<dt>Ngay phép đo còn bị cãi</dt><dd>Các nghiên cứu tìm nhựa trong mảng xơ vữa và <a href="https://pubmed.ncbi.nlm.nih.gov/39901044/">trong não</a> đều dùng cách nung mẫu rồi phân tích khí, kèm vài phép đo khác. Một nhóm ở Úc kết luận cách này hiện chưa phù hợp để đo nhựa PE và PVC trong mẫu sinh học, vì chất khác trong mẫu gây nhiễu. <a href="https://pubmed.ncbi.nlm.nih.gov/39851066/">ES&amp;T 2025</a></dd>
+<dt>WHO nói gì</dt><dd>Năm 2019, WHO cho rằng vi nhựa trong nước uống chưa có vẻ là nguy cơ ở mức hiện tại, nhưng nhấn mạnh dữ liệu còn ít. <a href="https://www.who.int/news/item/22-08-2019-who-calls-for-more-research-into-microplastics-and-a-crackdown-on-plastic-pollution">WHO</a></dd></dl></section>
+<section><h3>PFAS: rõ hơn ở vài chất</h3><dl>
+<dt>Ung thư</dt><dd>Cơ quan nghiên cứu ung thư của WHO xếp PFOA vào nhóm 1, gây ung thư ở người, và PFOS vào nhóm 2B, có thể gây ung thư. Nhóm cho biết bằng chứng mạnh tới đâu, không cho biết nguy cơ cao tới đâu. <a href="https://www.iarc.who.int/news-events/iarc-monographs-evaluate-the-carcinogenicity-of-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos/">IARC 2023</a></dd>
+<dt>Nơi nhiễm nặng</dt><dd>Theo dõi 32.050 người ở một vùng nhiễm PFOA cao tại Mỹ, nhóm phơi nhiễm nhiều có tỉ lệ ung thư thận và tinh hoàn cao hơn. <a href="https://pubmed.ncbi.nlm.nih.gov/42442238/">Environment International 2026</a></dd>
+<dt>Miễn dịch</dt><dd>EFSA coi việc cơ thể đáp ứng kém hơn với vắc-xin là tác động quan trọng nhất khi đặt mức chịu được. <a href="https://www.efsa.europa.eu/en/topics/per-and-polyfluoroalkyl-substances-pfas">EFSA</a></dd>
+<dt>Còn bỏ ngỏ</dt><dd>PFOA và PFOS chỉ là hai chất trong một nhóm lớn. Kết quả ở nơi nhiễm nặng không suy thẳng ra được cho người uống nước ở mức vài ng/L.</dd></dl></section>
+</div></div></section>
+
+<section class="d"><div>
+<h2>Lần tới gặp một con số giật mình</h2>
+<ol class="hoi">
+<li><h3>Mắt rây bao nhiêu?</h3><p>Hai nghiên cứu chỉ so được khi cùng đếm từ một cỡ hạt trở lên. Bài báo không nói cỡ thì con số chưa dùng để so được.</p></li>
+<li><h3>Có chắc hạt đó là nhựa?</h3><p>Nước nào cũng có hạt khoáng, sợi vải, cặn. Hỏi xem họ nhận ra nhựa bằng cách nào, hay chỉ đếm mọi hạt nhìn thấy.</p></li>
+<li><h3>Đếm hạt hay cân khối lượng?</h3><p>Hàng trăm nghìn hạt nano vẫn có thể nhẹ hơn một hạt nhìn thấy được. Số hạt lớn chưa có nghĩa là nhiều nhựa.</p></li>
+<li><h3>Muốn bớt PFAS trong nước?</h3><p>Cơ quan môi trường Mỹ thấy than hoạt tính, trao đổi ion và thẩm thấu ngược đều giảm được nhiều, với điều kiện thay lõi đúng hạn. Tìm chứng nhận NSF/ANSI 53 hoặc 58 có ghi giảm PFAS. <a href="https://www.epa.gov/water-research/identifying-drinking-water-filters-certified-reduce-pfas">EPA</a></p></li>
+<li><h3>Muốn bớt vi nhựa?</h3><p>Pha trà lá thay cho túi lọc bằng nhựa là bỏ hẳn được một nguồn. Còn với nước uống, WHO khuyên ưu tiên diệt vi sinh trước, và hệ thống xử lý làm được việc đó cũng loại được vi nhựa.</p></li>
+</ol></div></section>
+
+<footer class="d nguon"><div>
+<h2>Nguồn, và chỗ chưa chắc</h2>
+<p style="margin-top:12px">Mọi nguồn được mở và đọc ngày 30/12/2026. Với bài báo khoa học, trang này dựa vào bản tóm tắt trên PubMed, chưa đọc toàn văn. Phép đổi ra tuần, số lần chênh, số bể bơi và cỡ chấm trên thẻ là do trang tự tính. Trang này để hiểu các con số, không thay lời khuyên của bác sĩ.</p>
+<ul id="nguon"></ul></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),P=n=>'https://pubmed.ncbi.nlm.nih.gov/'+n+'/';
+const MON={
+chai:{dv:'hạt trong 1 lít',lan:[
+ {mat:'Mắt rây 100 µm',so:'10',n:10,o:130,c:30,t:'259 chai của 11 nhãn hiệu, mua ở 9 nước. Chỉ tính hạt lớn hơn 100 µm thì trung bình có 10,4 hạt.',u:30255015,ten:'Mason 2018'},
+ {mat:'Mắt rây 6,5 µm',so:'325',n:325,o:64,c:13,t:'Vẫn đúng những chai ấy, lần này tính cả hạt nhỏ tới 6,5 µm. Số tăng khoảng 30 lần. Phần hạt nhỏ này chỉ nhuộm màu để đoán là nhựa, chưa xác nhận được.',u:30255015,ten:'Mason 2018'},
+ {mat:'Mắt rây 1 µm',so:'2.649',n:2649,o:30,c:7,t:'Nghiên cứu ở Đức, nước khoáng trong chai nhựa dùng một lần. Hơn 90% số hạt nhỏ hơn 5 µm. Nước chai thủy tinh trong cùng nghiên cứu còn nhiều hơn: 6.292 hạt.',u:29803096,ten:'Oßmann 2018'},
+ {mat:'Mắt rây dưới 0,1 µm',so:'240.000',n:240000,o:12,c:2,t:'Kính hiển vi laser kiểu mới nhận ra được cả hạt nhỏ hơn 0,1 µm. Khoảng 90% số hạt là nhựa nano, thứ các lần đếm trước không thấy.',u:38190543,ten:'Qian 2024'}]},
+may:{dv:'hạt trong 1 lít',lan:[
+ {mat:'Mắt rây 20 µm',so:'0,0007',n:0,o:80,c:9,t:'Rổ trống. Nước ngầm và nước máy ở Đức trung bình chỉ có 0,7 hạt trong cả một mét khối, nên phải lọc khoảng 1.400 lít mới gặp một hạt.',u:30121540,ten:'Mintenig 2019'},
+ {mat:'Mắt rây 1 µm',so:'338 đến 628',n:628,o:30,c:10,t:'Nước đã xử lý ở ba nhà máy tại Séc, trong rổ vẽ mức cao nhất. Nước nguồn ở đây khác hẳn nước ngầm ở Đức, nên không chỉ mắt rây làm số khác đi. Trang này chưa tìm được số đo vi nhựa trong nước máy Việt Nam.',u:30104017,ten:'Pivokonský 2018'}]},
+song:{dv:'hạt trong 1 mét khối',lan:[
+ {mat:'Kéo lưới mắt 300 µm',so:'10 đến 223',n:223,o:120,c:15,t:'Cùng một nhóm nghiên cứu, cùng một hệ thống sông và kênh ở TP.HCM. Kéo lưới thì được mảnh nhựa, trong rổ vẽ mức cao nhất.',u:29438952,ten:'Lahens 2018'},
+ {mat:'Xúc cả nước, không qua lưới',so:'172.000 đến 519.000',n:519000,o:14,c:2,soi:1,t:'Vẫn nhóm ấy, nhưng xúc nước lên rồi tìm sợi vải. Sợi vải rất mảnh nên dễ lọt qua lưới 300 µm. Phần lớn là sợi polyester.',u:29438952,ten:'Lahens 2018'}]}};
+const cv=$('c'),x=cv.getContext&&cv.getContext('2d',{willReadFrequently:true}),W=1200,MAU=['#1546a0','#1d1535','#0b8a4d','#1f9ad6','#ffffff','#6a2bb0'];
+let mon='chai',i=1,luot=0;
+const ngau=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+function luoi(o){x.fillStyle='#fff3c4';x.fillRect(0,0,W,W);x.fillStyle=o<20?'#f7b7a4':'#ef5a4e';const d=Math.max(2,o*.16);
+ for(let p=(W%o)/2;p<W;p+=o){x.fillRect(p,0,d,W);x.fillRect(0,p,W,d)}}
+function ve(l){if(!x)return;const k=++luot,r=ngau(l.n+7),nhanh=matchMedia('(prefers-reduced-motion:reduce)').matches,F=nhanh?1:14;luoi(l.o);
+ const diem=()=>{const g=r()*6.2832,b=Math.sqrt(r())*585;return[600+Math.cos(g)*b,600+Math.sin(g)*b]};
+ let f=0,da=0,anh,m;
+ if(l.n>3000){anh=x.getImageData(0,0,W,W);m=new Uint32Array(anh.data.buffer)}
+ const mau=MAU.map(h=>{const v=parseInt(h.slice(1),16);return(255<<24|(v&255)<<16|(v>>8&255)<<8|v>>16)>>>0});
+ (function buoc(){if(k!==luot)return;const den=Math.round(l.n*++f/F);
+  for(;da<den;da++){const[a,b]=diem();
+   if(m){const q=(b|0)*W+(a|0),c=mau[r()*4|0];if(l.soi){const s=r()<.5?1:W;for(let z=0;z<4;z++)m[q+z*s]=c}else m[q]=m[q+1]=m[q+W]=m[q+W+1]=c}
+   else{x.fillStyle=MAU[r()*6|0];x.strokeStyle='#1d1535';x.lineWidth=Math.min(3,l.c/5);x.beginPath();const g=r()*6.28,n=3+(r()*3|0);
+    for(let z=0;z<n;z++){const t=g+z*6.2832/n,e=l.c*(.65+r()*.6);x.lineTo(a+Math.cos(t)*e,b+Math.sin(t)*e)}x.closePath();x.fill();if(l.c>6)x.stroke()}}
+  if(m)x.putImageData(anh,0,0);if(f<F)requestAnimationFrame(buoc)})()}
+function hien(){const L=MON[mon].lan,l=L[i];$('ray').max=L.length-1;$('ray').value=i;$('ray').setAttribute('aria-valuetext',l.mat);
+ $('mat').textContent=l.mat;$('so').textContent=l.so;$('dv').textContent=MON[mon].dv;
+ $('ghi').innerHTML=`<p>${l.t} <a href="${P(l.u)}">${l.ten}</a></p>`;$('thua').disabled=!i;$('day').disabled=i==L.length-1;
+ cv.setAttribute('aria-label',`Rổ nhựa nhìn từ trên, có ${l.n.toLocaleString('vi-VN')} chấm, mỗi chấm một hạt`);ve(l)}
+$('mon').addEventListener('change',e=>{mon=e.target.value;i=mon=='chai'?1:0;hien()});
+$('ray').addEventListener('input',e=>{i=+e.target.value;hien()});
+$('thua').addEventListener('click',()=>{if(i)i--;hien()});
+$('day').addEventListener('click',()=>{if(i<MON[mon].lan.length-1)i++;hien()});
+
+$('bang').innerHTML=[
+['Vẹm xanh, ven biển miền Bắc','3,67 hạt mỗi gam, khoảng 25 hạt mỗi con','Nhỏ tới cỡ 1 µm','Phần lớn là mảnh nhỏ hơn 150 µm, loại PET nhiều nhất.',38160603],
+['Bụi rơi ở TP.HCM','71 đến 917 hạt mỗi m² mỗi ngày','300 µm','Chủ yếu là sợi. Hạt nhỏ hơn 300 µm không được đếm.',33582506],
+['Một túi trà bằng nhựa, pha 95 °C','11,6 tỉ hạt vi nhựa và 3,1 tỉ hạt nano','Tới cỡ nano','Đo ở Canada. Năm 2020 một nhóm ở Đức gửi <a href="'+P(33052042)+'">bài phản biện</a>, nhóm tác giả có trả lời.',31552738],
+['Nước đóng chai bán ở Việt Nam','khoảng 22 tỉ hạt mỗi lít','Tới cỡ nano','Đếm bằng máy phân tích hạt nano. Bản tóm tắt không nói cách tách hạt nhựa với hạt khác, nên đừng đặt cạnh số 240.000 ở trên.',40587018]
+].map(a=>`<tr><td>${a[0]}</td><td data-l="Đếm được"><b>${a[1]}</b></td><td data-l="Mắt rây">${a[2]}</td><td>${a[3]} <a href="${P(a[4])}">Nguồn</a></td></tr>`).join('');
+
+const NUOC=[
+ {cot:[[1.79,'1,79','tổng 12 chất']],my:['Dưới vạch','Cả 12 chất đo được cộng lại mới 1,79 ng/L, nên từng chất đều dưới\u00a04.'],eu:['Dưới vạch','Thấp hơn khoảng 56 lần. Nghiên cứu đo 12 chất, còn EU cộng 20 chất.']},
+ {cot:[[6.01,'6,01','tổng 12 chất']],my:['Chưa kết luận được','6,01 là tổng của 12 chất, còn Mỹ xét riêng PFOA và riêng PFOS. Bản tóm tắt không cho số của từng chất trong mẫu cao nhất này.'],eu:['Dưới vạch','Thấp hơn khoảng 17 lần. Nghiên cứu đo 12 chất, còn EU cộng 20 chất.']},
+ {cot:[[16.55,'16,55','PFOS'],[7.56,'7,56','PFOA']],my:['Trên vạch, cả hai chất','PFOS gấp khoảng 4 lần, PFOA gần gấp đôi. Một nửa số lần đo còn cao hơn mức này.'],eu:['Dưới vạch, nếu chỉ tính hai chất này','EU cộng 20 chất, còn nghiên cứu chỉ đo hai, nên tổng thật có thể cao hơn.']},
+ {cot:[[107.77,'107,77','PFOS'],[30.95,'30,95','PFOA']],my:['Trên vạch rất xa','PFOS gấp khoảng 27 lần, PFOA gần 8 lần. Cứ 100 lần đo thì có 5 lần từ mức này trở lên, nhiều nhất ở hạ lưu và cửa sông.'],eu:['Trên vạch','Riêng PFOS đã vượt 100 ng/L, chưa cộng chất nào khác.']}];
+let nuoc=0,vach='my';
+function ca(){const Y=v=>410-v*3,T=90,R=360,o=NUOC[nuoc],w=(R-T)/o.cot.length;let s=`<g fill="#fff"><path d="M${R} 90h46a22 22 0 0 1 22 22v170a22 22 0 0 1-22 22h-46" fill="none" stroke="#ff6a5f" stroke-width="22"/><path d="M${T-14} 26H${R+8}V398a24 24 0 0 1-24 24H${T+10}a24 24 0 0 1-24-24z" fill="#0d2f73" stroke="#ff6a5f" stroke-width="12" stroke-linejoin="round"/>`;
+ o.cot.forEach((c,k)=>{const l=T+k*w;s+=`<rect x="${l}" y="${Y(c[0])}" width="${w}" height="${410-Y(c[0])}" fill="${k?'#8fd0f2':'#4fb4ea'}"/>`});
+ for(let v=0;v<=120;v+=20)s+=`<path d="M${T} ${Y(v)}h22" stroke="#fff" stroke-width="3"/><text x="${T-26}" y="${Y(v)+5}" text-anchor="end">${v}</text>`;
+ for(const[k,v,t]of[['my',4,'Mỹ 4'],['eu',100,'EU 100']]){const b=k==vach;s+=`<path d="M${T} ${Y(v)}H${R}" stroke="${b?'#ffc91f':'#c3cde6'}" stroke-width="${b?6:2}"${b?'':' stroke-dasharray="6 7"'}/>`;if(b)s+=`<rect x="${R-(k=='my'?72:96)}" y="${Y(v)-(k=='my'?33:31)}" width="${k=='my'?70:94}" height="28" rx="6" fill="#0d2f73"/><text class="g" x="${R-10}" y="${Y(v)-(k=='my'?12:10)}" text-anchor="end" fill="#ffc91f">${t}</text>`}
+ o.cot.forEach((c,k)=>{const m=T+k*w+(o.cot.length>1?w/2:w/2-20),cao=c[0]>60,y=cao?Y(c[0])+70:Y(c[0])-44-(c[0]<12?14:0);s+=`<text class="g" x="${m}" y="${y}" text-anchor="middle"${cao?' fill="#1d1535"':''}>${c[1]}</text><text x="${m}" y="${y+20}" text-anchor="middle"${cao?' fill="#1d1535"':''}>${c[2]}</text>`});
+ $('ca').innerHTML=s+`<text x="${T-26}" y="18" text-anchor="end">ng/L</text></g>`;
+ $('ketluan').textContent=o[vach][0];$('lydo').textContent=o[vach][1]}
+$('nuoc').addEventListener('change',e=>{nuoc=+e.target.value;ca()});
+$('vach').addEventListener('change',e=>{vach=e.target.value;ca()});
+
+$('nguon').innerHTML=[
+['Mason và cộng sự 2018, nước đóng chai 9 nước',P(30255015)],['Oßmann và cộng sự 2018, nước khoáng ở Đức',P(29803096)],['Qian và cộng sự 2024, nhựa nano trong nước đóng chai',P(38190543)],['Nguyễn và cộng sự 2025, đồ uống ở Việt Nam',P(40587018)],['Mintenig và cộng sự 2019, nước máy từ nước ngầm',P(30121540)],['Pivokonský và cộng sự 2018, nước đã xử lý',P(30104017)],['Lahens và cộng sự 2018, sông Sài Gòn',P(29438952)],['Hernandez và cộng sự 2019, túi trà nhựa',P(31552738)],['Busse và cộng sự 2020, phản biện về túi trà (mới xem thông tin bài, bài không có tóm tắt)',P(33052042)],['Đỗ và cộng sự 2024, vẹm xanh miền Bắc',P(38160603)],['Trương và cộng sự 2021, bụi rơi TP.HCM',P(33582506)],['Senathirajah và cộng sự 2021, 0,1 đến 5 gam mỗi tuần',P(33130380)],['Mohamed Nor và cộng sự 2021, 583 ng mỗi ngày',P(33724830)],['Marfella và cộng sự 2024, mảng xơ vữa',P(38446676)],['Nihart và cộng sự 2025, mô não',P(39901044)],['Rauert và cộng sự 2025, độ tin cậy của phép đo',P(39851066)],['Trần và cộng sự 2026, PFAS trong nước máy TP.HCM',P(43191180)],['Bùi và cộng sự 2026, PFOA và PFOS trong nước mặt miền Bắc',P(41906047)],['Hoàng và cộng sự 2023, PFAS trong bao bì',P(37698798)],['Vi và cộng sự 2022, PFAS trong cá',P(35939932)],['Olsen và cộng sự 2007, thời gian lưu trong máu. Tác giả chính thuộc hãng 3M',P(17805419)],['Hofmann và cộng sự 2026, PFOA và ung thư',P(42442238)],
+['EPA, mức PFAS trong nước uống, cập nhật 18/5/2026','https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas'],['EPA, lõi lọc giảm PFAS, cập nhật 12/11/2026','https://www.epa.gov/water-research/identifying-drinking-water-filters-certified-reduce-pfas'],['EU, Chỉ thị 2020/2184 về nước uống','https://eur-lex.europa.eu/eli/dir/2020/2184/oj/eng'],['EFSA, trang PFAS, xem lại 22/7/2026','https://www.efsa.europa.eu/en/topics/per-and-polyfluoroalkyl-substances-pfas'],['IARC, đánh giá PFOA và PFOS, 1/12/2023','https://www.iarc.who.int/news-events/iarc-monographs-evaluate-the-carcinogenicity-of-perfluorooctanoic-acid-pfoa-and-perfluorooctanesulfonic-acid-pfos/'],['WHO, vi nhựa trong nước uống, 22/8/2019','https://www.who.int/news/item/22-08-2019-who-calls-for-more-research-into-microplastics-and-a-crackdown-on-plastic-pollution']
+].map(a=>`<li><a href="${a[1]}">${a[0]}</a></li>`).join('');
+hien();ca();
+}
+</script>
+</body>
+</html>

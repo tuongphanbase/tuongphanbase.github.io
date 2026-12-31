@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bốn dòng thải, một thang pH</title>
+<meta name="description" content="Cách xử lý nước thải công nghiệp: kéo thanh pH xem từng chất rời khỏi nước ở đâu, rồi tự xếp dây chuyền bể và so với QCVN 40:2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@600;800&family=Encode+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--giay:#f6c927;--nen:#fff;--muc:#17160f;--nhat:#5b584a;--ke:#d9d5c3;--tat:#e9e6da;--hong:#c3122f;--dat:#156b3a;--tren-giay:#17160f;--cuoi:#17160f;--chu-cuoi:#f7f3df}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--giay:#5c4a06;--nen:#1a1912;--muc:#f4f0dd;--nhat:#b9b49c;--ke:#3d3a2b;--tat:#302e22;--hong:#ff8b8b;--dat:#83d49d;--tren-giay:#fff8dc;--cuoi:#100f0a}}
+:root[data-theme=dark]{color-scheme:dark;--giay:#5c4a06;--nen:#1a1912;--muc:#f4f0dd;--nhat:#b9b49c;--ke:#3d3a2b;--tat:#302e22;--hong:#ff8b8b;--dat:#83d49d;--tren-giay:#fff8dc;--cuoi:#100f0a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--nen);color:var(--muc);font:16px/1.55 "Encode Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.so,button,.ten{font-family:"Encode Sans Condensed","Arial Narrow",sans-serif}
+h1{font-weight:800;font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin:0;max-width:19ch;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1.08;margin:0 0 12px;max-width:26ch;text-wrap:balance}
+h3{font-weight:800;font-size:21px;line-height:1.2;margin:0}
+p{margin:0 0 12px;max-width:66ch}
+a{color:inherit;text-underline-offset:3px}
+sup a{text-decoration:none;font-weight:600;padding:0 2px}
+.dai{padding:clamp(28px,4vw,60px) max(5vw,20px)}
+.trong{max-width:1200px;margin:0 auto}
+.vang{background:var(--giay);color:var(--tren-giay);padding-top:clamp(20px,2.6vw,36px)}
+button{font-weight:600;font-size:17px;line-height:1.2;min-height:44px;padding:8px 14px;border:2px solid var(--muc);background:var(--nen);color:var(--muc);border-radius:3px;cursor:pointer}
+button:hover{background:var(--tat)}
+button[aria-pressed=true]{background:var(--muc);color:var(--nen)}
+button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid #1f6fa8;outline-offset:2px}
+
+/* Dải giấy đo */
+.dau{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 40px;align-items:end;margin-bottom:18px}
+.dau p{margin:0}
+.to{background:var(--nen);color:var(--muc);padding:14px max(20px,4.2%) 18px;border-radius:3px}
+.chon{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-bottom:6px}
+.chon>span{color:var(--nhat);font-size:15px}
+.cot{display:flex}.cot button{border-radius:0;margin-left:-2px;min-width:52px}
+.do{position:relative;touch-action:pan-y;cursor:ew-resize}
+.hang{padding:5px 0 4px}
+.hang div:first-child{display:flex;justify-content:space-between;gap:12px;font-size:15px;line-height:1.3}
+.hang .ten{font-weight:600;font-size:17px}
+.hang span{position:relative;z-index:1;background:var(--nen)}
+.hang .gt{color:var(--nhat);text-align:right;flex:none;max-width:58%}
+.hang.sang .gt{color:var(--dat);font-weight:600}
+.ray{position:relative;height:15px;background:var(--tat);margin-top:3px}
+.ray i{position:absolute;top:0;bottom:0;background-repeat:no-repeat;opacity:.38}
+.hang.sang .ray i{opacity:1}
+.ray i.vuot{-webkit-mask:repeating-linear-gradient(115deg,#000 0 5px,#0000 5px 10px);mask:repeating-linear-gradient(115deg,#000 0 5px,#0000 5px 10px)}
+.kim{position:absolute;top:0;bottom:46px;width:3px;margin-left:-1.5px;background:var(--muc);pointer-events:none}
+.mau{display:grid;grid-template-columns:repeat(13,1fr);margin:6px calc(-100%/24) 0;height:46px}
+.mau b{display:grid;place-items:center;color:#fff;font:800 19px "Encode Sans Condensed","Arial Narrow",sans-serif}
+.mau b:nth-child(n+5):nth-child(-n+7){color:#17160f}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:calc(100% + 34px);margin:2px -17px 0;height:44px;background:none;cursor:ew-resize}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--muc)}
+input[type=range]::-moz-range-track{height:4px;background:var(--muc)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-15px;border-radius:50%;border:4px solid var(--muc);background:var(--mau-kim,#f29c1f)}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;border:4px solid var(--muc);background:var(--mau-kim,#f29c1f)}
+.ketqua{display:flex;gap:18px;align-items:center;margin-top:4px}
+.ketqua .so{font-weight:800;font-size:40px;line-height:1;flex:none;min-width:3.6em}
+.ketqua p{margin:0}
+
+/* Dây chuyền */
+.nut{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.day{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:36px;margin-top:22px;align-items:start}
+ol{list-style:none;margin:0;padding:0}
+.be{display:grid;grid-template-columns:minmax(0,1fr) 42%;column-gap:20px;border-bottom:1px solid var(--ke)}
+.be .noi{padding:12px 0 14px}
+.be p{font-size:15px;line-height:1.45;margin:4px 0 0}
+.be .loi{color:var(--hong);font-weight:600}
+.dk{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;align-items:center}
+.dk button{min-width:44px;padding:4px 8px;border-width:1px;font-size:16px}
+.dk .ph{font-weight:600;padding:0 6px;white-space:nowrap}
+.duong{position:relative;min-height:84px;background:repeating-linear-gradient(90deg,var(--ke) 0 1px,#0000 1px calc(100%/12))}
+.duong svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.duong path{fill:none;stroke:var(--muc);stroke-width:3;vector-effect:non-scaling-stroke}
+.duong b{position:absolute;top:50%;transform:translate(-50%,-50%);min-width:46px;padding:0 6px;height:34px;border-radius:17px;border:3px solid var(--muc);display:grid;place-items:center;font:800 17px/1 "Encode Sans Condensed","Arial Narrow",sans-serif;color:#fff;background:var(--c)}
+.duong b.toi{color:#17160f}
+.truc{display:grid;grid-template-columns:minmax(0,1fr) 42%;column-gap:20px;font-size:14px;color:var(--nhat);border-bottom:2px solid var(--muc)}
+.truc div:last-child{display:flex;justify-content:space-between}
+.them{margin-top:14px}.them p{margin:0 0 6px;font-weight:600}.them .nut{margin:0}.them button{border-style:dashed}
+.ra{border-top:6px solid var(--muc);padding-top:12px}
+@media(min-width:1000px){.ra{position:sticky;top:12px}}
+.phan{font:800 25px/1.15 "Encode Sans Condensed","Arial Narrow",sans-serif;margin:0 0 8px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-weight:600;text-align:left}
+td,th{padding:5px 8px 5px 0;border-bottom:1px solid var(--ke);vertical-align:top}
+td.n,th.n{text-align:right;padding-right:0;padding-left:10px;white-space:nowrap}
+.xau{color:var(--hong);font-weight:600}.tot{color:var(--dat);font-weight:600}
+.can{display:flex;height:34px;margin:14px 0 6px;font:600 15px/34px "Encode Sans Condensed","Arial Narrow",sans-serif;background:var(--tat)}
+.can div{overflow:hidden;white-space:nowrap}.can .bun{background:#6b5a3a;color:#fff}.can .song{background:#1f6fa8;color:#fff}
+
+/* Bốn dòng */
+.bon{border-top:2px solid var(--tren-giay)}
+.bon section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 40px;padding:20px 0;border-bottom:1px solid var(--tren-giay)}
+.bon h3{font-size:28px}.bon p:last-child{margin:0}
+.bon small{font-size:15px;display:block;margin-top:4px}
+
+.hai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+.flo div{margin-top:12px;font-size:15px;line-height:1.35}
+.flo div>span{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.flo .so{font-weight:800;font-size:22px}
+.flo i{height:16px;background:var(--muc);display:block;margin-top:3px}
+.flo .vn i{background:var(--hong)}
+.toi-mau{background:var(--cuoi);color:var(--chu-cuoi)}
+.toi-mau li{margin-bottom:9px}.nguon{padding-left:26px;list-style:decimal;font-size:15px;line-height:1.45}
+ul{margin:0;padding-left:20px}ul li{margin-bottom:8px;max-width:64ch}
+@media(max-width:860px){.dau,.day,.hai{grid-template-columns:minmax(0,1fr)}.day{gap:26px}}
+@media(max-width:560px){
+ .to{padding:12px 20px 14px;margin-inline:-8px}
+ .be{grid-template-columns:minmax(0,1fr)}.be .noi{padding-bottom:6px}.truc{grid-template-columns:minmax(0,1fr)}.truc div:first-child{display:none}
+ .duong{min-height:74px;margin-inline:14px}.truc div:last-child{margin-inline:14px}
+ .bon section{grid-template-columns:minmax(0,1fr)}
+ .hang div:first-child{font-size:14px}.hang .ten{font-size:16px}
+ .mau{height:38px}.kim{bottom:38px}.mau b{font-size:15px}
+ .ketqua{align-items:flex-start;gap:12px}.ketqua .so{font-size:32px}
+ .chon>span{flex-basis:100%}
+}
+</style>
+</head>
+<body>
+<header class="dai vang"><div class="trong">
+ <div class="dau">
+  <h1>Không nấc pH nào cứu được cả bốn dòng thải</h1>
+  <p>Axit và kiềm, florua, chất hữu cơ, kim loại nặng: mỗi thứ chịu rời khỏi nước ở một khoảng pH riêng. Đó là lý do nhà máy cần cả một dãy bể. Kéo thanh dưới đây để tự tìm một nấc chung.</p>
+ </div>
+ <div class="to">
+  <div class="chon"><span id="nhan-cot">So với cột giới hạn của QCVN 40:2025</span><div class="cot" role="group" aria-labelledby="nhan-cot" id="cot"></div><span id="nghia-cot"></span></div>
+  <div class="do" id="do"><div id="hang"></div><div class="kim" id="kim"></div><div class="mau" id="mau" aria-hidden="true"></div></div>
+  <input type="range" id="ph" min="1" max="13" step="0.1" value="9" aria-label="Độ pH của nước">
+  <div class="ketqua" aria-live="polite"><div class="so" id="so-ph"></div><p id="loi-ph"></p></div>
+ </div>
+</div></header>
+
+<main>
+<section class="dai"><div class="trong">
+ <h2>Vậy cho nước đi qua đi lại trên thang pH</h2>
+ <p>Mỗi hàng là một bể, đường kẻ là độ pH của nước khi chảy qua. Dây chuyền bày sẵn lúc đầu hỏng ở hai chỗ. Hãy đổi thứ tự, thêm bể hoặc chỉnh pH cho tới khi nước ra đạt cột bạn chọn.</p>
+ <div class="nut" id="mau-san"></div>
+ <div class="day">
+  <div>
+   <div class="truc"><div>Nước vào: pH 2,2</div><div aria-hidden="true"><span>1</span><span>3</span><span>5</span><span>7</span><span>9</span><span>11</span><span>13</span></div></div>
+   <ol id="ds"></ol>
+   <div class="them"><p>Thêm bể vào cuối dây chuyền</p><div class="nut" id="kho"></div></div>
+  </div>
+  <div class="ra" id="ra" aria-live="polite"></div>
+ </div>
+</div></section>
+
+<section class="dai vang"><div class="trong">
+ <h2>Bốn dòng thải, bốn cách lấy ra</h2>
+ <div class="bon">
+  <section><div><h3>Axit và kiềm</h3><small>Chỉ cần đưa pH về giữa thang</small></div><div>
+   <p>Cách rẻ nhất là cho hai dòng tự triệt nhau: trộn nước axit với nước kiềm, thiếu bên nào mới thêm hóa chất bên đó, thường đưa về pH 6 đến 9.<sup><a href="#n4">4</a></sup> Trước đó có một bể điều hòa để gom nước lúc nhiều lúc ít, lúc đậm lúc nhạt thành một dòng đều.<sup><a href="#n6">6</a></sup></p>
+   <p>Nước có pH từ 2 trở xuống hoặc từ 12,5 trở lên bị Mỹ xếp vào chất thải nguy hại vì tính ăn mòn.<sup><a href="#n12">12</a></sup></p></div></section>
+  <section><div><h3>Florua</h3><small>Canxi bắt được phần lớn, không bắt được hết</small></div><div>
+   <p>Florua đến từ axit flohydric dùng để khắc và rửa, nhất là ở nhà máy bán dẫn. Vôi mang canxi vào, canxi giữ florua lại thành hạt canxi florua rồi lắng xuống.<sup><a href="#n4">4</a></sup></p>
+   <p>Chính hạt đó vẫn tan một chút: khoảng 7,8 mg florua mỗi lít ở 18 °C, lúc mới kết tủa thì khoảng 10. Các nhà máy EPA khảo sát năm 1982 ra trung bình 14 mg/L, lọc thêm chỉ bớt khoảng 3% vì phần còn lại đã tan hẳn.<sup><a href="#n4">4</a></sup> Muốn thấp hơn phải có bậc hai. Một thí nghiệm dùng nhôm hoạt tính đưa từ 30 xuống 2 mg/L.<sup><a href="#n5">5</a></sup></p></div></section>
+  <section><div><h3>Chất hữu cơ</h3><small>Để vi sinh vật ăn, miễn là đừng đầu độc chúng</small></div><div>
+   <p>Bùn hoạt tính là những cụm vi sinh vật sống được sục khí. Chúng biến chất hữu cơ thành khí cacbonic, nước và thêm sinh khối, rồi một phần bùn được đưa quay lại bể.<sup><a href="#n6">6</a></sup></p>
+   <p>Chúng quen với pH khoảng 6,5 đến 7,0 và chịu được khi lệch một nấc, sốc axit hại hơn sốc kiềm.<sup><a href="#n7">7</a></sup> Từ khoảng 1 mg đồng hoặc crom VI mỗi lít đã có ghi nhận bùn bị ức chế,<sup><a href="#n8">8</a></sup> nên kim loại phải ra trước.</p></div></section>
+  <section><div><h3>Kim loại nặng</h3><small>Nâng pH cho kết tủa, quá tay thì tan lại</small></div><div>
+   <p>Khi pH tăng, kim loại kết hợp với gốc hydroxit thành cặn. Mỗi kim loại có điểm ít tan nhất ở một pH khác nhau, đi quá điểm đó về hai phía thì cặn tan trở lại.<sup><a href="#n9">9</a></sup> Với crom III và niken cùng lúc, một nhà máy mạ ở Tunisia chọn pH 8,5 đến 9,0 làm mức dung hòa.<sup><a href="#n10">10</a></sup></p>
+   <p>Crom VI thì không chịu kết tủa kiểu này. Phải khử nó thành crom III trước, ở pH 2 đến 3. Trên pH 5 phản ứng chậm hẳn.<sup><a href="#n6">6</a></sup> Nước có chất tạo phức như EDTA hay amoniac cũng giữ kim loại lại trong nước, nên cần tách riêng.<sup><a href="#n9">9</a></sup></p></div></section>
+ </div>
+</div></section>
+
+<section class="dai"><div class="trong">
+ <h2>Giới hạn florua quyết định có cần bậc hai hay không</h2>
+ <div class="hai">
+  <div class="flo" id="flo"></div>
+  <div>
+   <p>Kết tủa bằng vôi dừng ở khoảng 14 mg/L. Con số đó vừa lọt cột B và C của Việt Nam, nhưng gấp hơn bốn lần cột A. Xả vào nguồn cấp nước sinh hoạt thì gần như chắc chắn phải có thêm một bậc xử lý. Đây là suy luận của trang từ hai con số, không phải lời của quy chuẩn.</p>
+   <p>QCVN 40:2025/BTNMT có hiệu lực từ 1/9/2025. Cơ sở đã chạy hoặc đã nộp hồ sơ môi trường hợp lệ trước ngày đó được dùng quy chuẩn cũ đến hết 31/12/2031,<sup><a href="#n1">1</a></sup> nên hiện nay hai bộ số cùng tồn tại.</p>
+   <p>Cột A dành cho nguồn nước cấp cho sinh hoạt, hoặc nơi cần giữ chất lượng tương đương. Cột B là mức kế tiếp, cũng là cột áp dụng khi địa phương chưa phân vùng. Cột C là các nguồn còn lại.<sup><a href="#n1">1</a></sup></p>
+  </div>
+ </div>
+ <h2 style="margin-top:44px">Các giới hạn dùng trong trang này</h2>
+ <table><thead><tr><th>Thông số, mg/L</th><th class="n">Cột A</th><th class="n">Cột B</th><th class="n">Cột C</th></tr></thead><tbody id="qc"></tbody></table>
+ <p style="margin-top:10px;font-size:15px;color:var(--nhat)">COD và chất rắn lơ lửng lấy ở mức xả từ 2.000 m³/ngày trở xuống. Xả nhiều hơn thì giới hạn chặt hơn.<sup><a href="#n1">1</a></sup> Quy chuẩn còn nhiều thông số khác không có ở đây.</p>
+</div></section>
+
+<section class="dai toi-mau"><div class="trong hai">
+ <div>
+  <h2>Chỗ nào là mô phỏng</h2>
+  <ul>
+   <li>Trang để hiểu nguyên lý, không dùng để thiết kế hay vận hành. Trạm thật phải thử trên chính nước của mình. Đừng tự pha axit, kiềm hay hóa chất xử lý.</li>
+   <li>Nước vào là mẫu giả định: pH 2,2; đồng 40, kẽm 30, niken 30, crom III 20, crom VI 20, florua 200, COD 800 mg/L.</li>
+   <li>Đường tan của kim loại tính từ hằng số cân bằng ở 25 °C, nước loãng, không có chất tạo phức.<sup><a href="#n11">11</a></sup> Nước thật thường khó hơn. Đường của crom III dùng dạng cặn tan nhiều hơn trong hai dạng của bộ số liệu.</li>
+   <li>Đồng, kẽm chỉ có số tính toán. Trang chưa tìm được số đo từ nhà máy cho pH tốt nhất của hai chất này.</li>
+   <li>Hiệu suất tự đặt cho dễ thấy: lắng bỏ 98% cặn, lọc bỏ 95% phần còn lại, vi sinh ăn 93% COD. Khử crom lấy 99,7% theo EPA.<sup><a href="#n6">6</a></sup></li>
+   <li>Vi sinh "sống" khi pH từ 5,5 đến 8,0 và kim loại tan dưới ngưỡng: đồng 1, crom VI 1, niken 2,5, kẽm 5 mg/L. Ngưỡng thật dao động rộng, bùn quen dần có thể chịu hơn.</li>
+   <li>Nhiều tài liệu EPA ở đây từ 1971 đến 1983. Hóa học không đổi, nhưng trạm ngày nay có thể làm tốt hơn.</li>
+  </ul>
+ </div>
+ <div>
+  <h2>Nguồn</h2>
+  <ol class="nguon" id="nguon">
+   <li id="n1">Bộ Tài nguyên và Môi trường, <a href="https://luatvietnam.vn/cong-nghiep/thong-tu-06-2025-tt-btnmt-cua-bo-tai-nguyen-va-moi-truong-ban-hanh-quy-chuan-ky-thuat-quoc-gia-ve-nuoc-thai-cong-nghiep-391757-d1.html">Thông tư 06/2025/TT-BTNMT kèm QCVN 40:2025/BTNMT</a>, 28/2/2025, đọc trên LuatVietnam.</li>
+   <li id="n2">eCFR, <a href="https://www.ecfr.gov/current/title-40/chapter-I/subchapter-N/part-469/subpart-A">40 CFR 469, nhóm A: bán dẫn</a>, bản ngày 28/12/2026.</li>
+   <li id="n3">eCFR, <a href="https://www.ecfr.gov/current/title-40/chapter-I/subchapter-N/part-433/subpart-A/section-433.14">40 CFR 433.14: hoàn thiện kim loại</a>, bản ngày 28/12/2026.</li>
+   <li id="n4">US EPA, <a href="https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=10004DO7.txt">Electrical and Electronic Components, EPA 440/1-82/075-b</a>, 7/1982, chương 7.</li>
+   <li id="n5">US EPA, <a href="https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=10004JUG.txt">Pressed and Blown Glass, tài liệu xây dựng giới hạn xả thải</a>, 1/1975, trang 108.</li>
+   <li id="n6">US EPA, <a href="https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=40000SGR.txt">Metal Finishing, EPA 440/1-83/091</a>, 6/1983, chương 7.</li>
+   <li id="n7">Gaudy và Gaudy, US EPA, <a href="https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9100WCAL.txt">Biological Concepts for Design and Operation of the Activated Sludge Process</a>, 9/1971, trang 94.</li>
+   <li id="n8">US EPA, <a href="https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30005YTL.txt">Local Limits Development Guidance, phụ lục G</a>, 7/2004.</li>
+   <li id="n9">US EPA, <a href="https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30004EDD.txt">Sulfide Precipitation, EPA 625/8-80-003</a>, 4/1980.</li>
+   <li id="n10">Ibrahimi và cộng sự, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13496402/">PLoS One 21(8): e0345965</a>, 21/8/2026.</li>
+   <li id="n11">USGS, <a href="https://github.com/usgs-coupled/phreeqc3/blob/master/database/minteq.v4.dat">bộ hằng số minteq.v4 của phần mềm PHREEQC</a>.</li>
+   <li id="n12">US EPA, <a href="https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes">Defining Hazardous Waste</a>, mục D002.</li>
+   <li id="n13">eCFR, <a href="https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-261/subpart-D/section-261.31">40 CFR 261.31: mã F006, bùn từ xử lý nước thải mạ điện</a>.</li>
+  </ol>
+  <p style="font-size:15px;margin-top:14px">Đọc các nguồn ngày 30/12/2026.</p>
+ </div>
+</div></section>
+</main>
+
+<script id="mo-hinh">
+// Mô hình thuần, không chạm vào trang. mg/L ở mọi chỗ.
+const KL={
+ // k: M(OH)2 + 2H+ = M2+; b: hằng số thủy phân cộng dồn (minteq.v4)
+ cu:{ten:'đồng',Ten:'Đồng',M:63.546,k:8.674,b:[0,-7.497,-16.194,-26.879,-39.98],ran:1.535},
+ zn:{ten:'kẽm',Ten:'Kẽm',M:65.38,k:12.474,b:[0,-8.997,-17.794,-28.091,-40.488],ran:1.52},
+ ni:{ten:'niken',Ten:'Niken',M:58.693,k:12.794,b:[0,-9.897,-18.994,-29.991],ran:1.58},
+ cr:{ten:'crom III',Ten:'Crom III',M:51.996,ran:1.98}
+};
+const mu=x=>Math.pow(10,x);
+function tan(m,p){ // nồng độ tan tối đa ở độ pH p
+ const K=KL[m];
+ if(m==='cr')return mu(1.3355-p)*(1+mu(9.5688-2*p)+mu(5.9118-p)+mu(p-8.4222)+mu(2*p-17.8192))*K.M*1e3;
+ return mu(K.k-2*p)*K.b.reduce((s,b,i)=>s+mu(b+i*p),0)*K.M*1e3;
+}
+const GH={ // QCVN 40:2025, Bảng 1 (F ≤ 2.000 m3/ngày) và Bảng 2
+ A:{cod:65,tss:40,f:3,cr6:.1,crt:.5,cu:1,zn:1,ni:.1},
+ B:{cod:90,tss:80,f:15,cr6:.5,crt:2,cu:3,zn:5,ni:3},
+ C:{cod:130,tss:120,f:15,cr6:.5,crt:2,cu:3,zn:5,ni:3}
+};
+const VAO={ph:2.2,cu:40,zn:30,ni:30,cr:20,cr6:20,f:200,cod:800};
+const NGUONG={cu:1,ni:2.5,zn:5};
+const MS=['cu','zn','ni','cr'];
+const so=(x,d)=>{ if(d===undefined)d=x>=100?0:x>=10?1:x>=1?1:2; if(x>0&&x<.005)return '<0,01'; return x.toLocaleString('vi-VN',{maximumFractionDigits:d,minimumFractionDigits:0}); };
+function chay(ds){
+ const w={ph:VAO.ph,d:{},s:{},cr6:VAO.cr6,f:VAO.f,caf:0,cod:VAO.cod,loang:1};
+ MS.forEach(m=>{w.d[m]=VAO[m];w.s[m]=0});
+ const can=()=>MS.forEach(m=>{const t=w.d[m]+w.s[m];w.d[m]=Math.min(t,tan(m,w.ph));w.s[m]=t-w.d[m]});
+ const tss=()=>MS.reduce((a,m)=>a+w.s[m]*KL[m].ran,0)+w.caf;
+ const buoc=[];
+ for(const b of ds){
+  const truoc=w.ph;let loi='',ghi='';
+  const s0=MS.reduce((a,m)=>a+w.s[m],0);
+  if(b.k==='khu'){
+   w.ph=2.5;w.d.cr+=w.cr6*.997;const c0=w.cr6;w.cr6*=.003;can();
+   ghi=c0>.1?`Crom VI giảm từ ${so(c0)} xuống ${so(w.cr6)} mg/L, thành crom III.`:'Không còn crom VI để khử.';
+  }else if(b.k==='voi'){
+   w.ph=b.ph;can();const f0=w.f;if(w.f>14){w.caf+=(w.f-14)*78.07/38;w.f=14}
+   ghi=(f0>14?`Florua từ ${so(f0)} xuống 14 mg/L. `:'')+'Kim loại còn tan: '+MS.map(m=>`${KL[m].ten} ${so(w.d[m])}`).join(', ')+'.';
+   if(w.cr6>1)loi='Crom VI không kết tủa, vẫn còn '+so(w.cr6)+' mg/L.';
+  }else if(b.k==='lang'){
+   const t=tss();MS.forEach(m=>w.s[m]*=.02);w.caf*=.02;
+   if(t<1)loi='Chưa có cặn nào để lắng.';else ghi=`Cặn lơ lửng từ ${so(t,0)} xuống ${so(tss())} mg/L, phần kia nằm lại thành bùn.`;
+  }else if(b.k==='loc'){
+   const t=tss();
+   if(t>150)loi=`Lớp lọc tắc vì ${so(t,0)} mg/L cặn. Cần lắng trước.`;
+   else{MS.forEach(m=>w.s[m]*=.05);w.caf*=.05;ghi=`Giữ lại cặn mịn, còn ${so(tss())} mg/L.`}
+  }else if(b.k==='trung'){
+   w.ph=b.ph;can();ghi=`Đưa pH từ ${so(truoc,1)} về ${so(b.ph,1)}.`;
+  }else if(b.k==='sinh'){
+   const l=[];
+   if(w.ph<5.5||w.ph>8)l.push(`pH ${so(w.ph,1)}`);
+   if(w.cr6>1)l.push(`crom VI ${so(w.cr6)} mg/L`);
+   for(const m in NGUONG)if(w.d[m]>NGUONG[m]*1.0001)l.push(`${KL[m].ten} ${so(w.d[m])} mg/L`);
+   if(l.length)loi='Vi sinh không sống nổi vì '+l.join(', ')+'. Chất hữu cơ còn nguyên.';
+   else{const c=w.cod;w.cod*=.07;ghi=`COD từ ${so(c,0)} xuống ${so(w.cod,0)} mg/L.`}
+  }else if(b.k==='nhom'){
+   if(tss()>20)loi=`Cột bị tắc vì còn ${so(tss(),0)} mg/L cặn.`;
+   else if(w.f>30){const f0=w.f;w.f-=28;loi=`Cột no rất nhanh: florua chỉ từ ${so(f0,0)} xuống ${so(w.f,0)} mg/L. Dùng vôi trước.`}
+   else{const f0=w.f;w.f=Math.min(w.f,2);ghi=`Florua từ ${so(f0)} xuống ${so(w.f)} mg/L.`}
+  }else if(b.k==='pha'){
+   w.loang*=10;MS.forEach(m=>{w.d[m]/=10;w.s[m]/=10});w.cr6/=10;w.f/=10;w.caf/=10;w.cod/=10;
+   w.ph=w.ph<7?Math.min(7,w.ph+1):Math.max(7,w.ph-1);can();
+   loi='Con số nhỏ đi mười lần, lượng nước nhiều lên mười lần. Số kilôgam chất độc ra sông vẫn y nguyên.';
+  }
+  const s1=MS.reduce((a,m)=>a+w.s[m],0);
+  if((b.k==='trung'||b.k==='khu')&&s0-s1>5)loi=`Cặn chưa lắng nên ${so(s0-s1,0)} mg/L kim loại tan trở lại.`;
+  buoc.push({truoc,ph:w.ph,ghi,loi});
+ }
+ const T=m=>w.d[m]+w.s[m];
+ const ra={ph:w.ph,cu:T('cu'),zn:T('zn'),ni:T('ni'),crt:T('cr')+w.cr6,cr6:w.cr6,f:w.f,cod:w.cod,tss:tss()};
+ const vaoKL=VAO.cu+VAO.zn+VAO.ni+VAO.cr+VAO.cr6;
+ const song=(ra.cu+ra.zn+ra.ni+ra.crt)*w.loang;
+ return{buoc,ra,loang:w.loang,vaoKL,song,bun:Math.max(0,vaoKL-song)};
+}
+function cham(ra,cot){
+ const g=GH[cot],h=[['pH','ph',ra.ph>=6&&ra.ph<=9,'6 đến 9']];
+ [['Đồng','cu'],['Kẽm','zn'],['Niken','ni'],['Tổng crom','crt'],['Crom VI','cr6'],['Florua','f'],['COD','cod'],['Chất rắn lơ lửng','tss']].forEach(([t,k])=>h.push([t,k,ra[k]<=g[k]+1e-9,so(g[k])]));
+ return h;
+}
+// Các khoảng pH ở phần đầu
+function khoang(cot){
+ const g=GH[cot],q=(m,gh)=>{let lo=null,hi=null;for(let i=100;i<=1300;i++){const p=i/100;if(tan(m,p)<=gh){if(lo===null)lo=p;hi=p}}return[lo,hi]};
+ const kl=(m,gh)=>({ten:KL[m].Ten+' thành cặn',v:q(m,gh),gt:p=>`còn tan ${tan(m,p)>1000?'hơn 1.000':so(tan(m,p))} / ${so(gh)} mg/L`});
+ return[
+  {ten:'Khử crom VI',v:[2,3],gt:p=>p<=3?(p<2?'dư axit':'phản ứng chạy tốt'):p<=5?'chậm dần':'rất chậm'},
+  kl('cr',g.crt),kl('cu',g.cu),kl('ni',g.ni),kl('zn',g.zn),
+  {ten:'Florua gặp vôi',v:[9,11],vuot:g.f<14,gt:()=>g.f<14?'còn khoảng 14, vượt giới hạn '+so(g.f):'còn khoảng 14 / '+so(g.f)+' mg/L',ngoai:'nhà máy kính chạy ở pH 9 đến 11'},
+  {ten:'Vi sinh ăn chất hữu cơ',v:[5.5,8],gt:p=>p<5.5?'quá axit':p>8?'quá kiềm':'sống được'},
+  {ten:'Được phép xả ra',v:[6,9],gt:p=>p<6?'quá axit':p>9?'quá kiềm':'pH hợp lệ'}
+ ];
+}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const MAU=[[1,'c8102e'],[3,'e0521c'],[5,'f29c1f'],[6,'efc71c'],[7,'8fbf3a'],[8,'2f8a4e'],[9,'157a78'],[10,'1f6fa8'],[11,'2c4f9e'],[12,'4a3a8f'],[13,'5b2a7a']];
+const hx=h=>[0,2,4].map(i=>parseInt(h.slice(i,i+2),16));
+const mauPh=p=>{p=Math.max(1,Math.min(13,p));let i=0;while(i<MAU.length-2&&p>MAU[i+1][0])i++;const[a,x]=MAU[i],[b,y]=MAU[i+1],t=(p-a)/(b-a),u=hx(x),v=hx(y);return`rgb(${u.map((c,j)=>Math.round(c+(v[j]-c)*t)).join(',')})`};
+const DAI='linear-gradient(90deg,'+MAU.map(([p,h])=>`#${h} ${(p-1)/12*100}%`).join(',')+')';
+const px=p=>(p-1)/12*100;
+const LOAI={
+ khu:{ten:'Khử crom VI',ph:null},voi:{ten:'Bể vôi',lo:7,hi:12,ph:9},lang:{ten:'Bể lắng'},loc:{ten:'Bể lọc'},
+ trung:{ten:'Trung hòa',lo:6,hi:9,ph:7},sinh:{ten:'Bể vi sinh'},nhom:{ten:'Cột nhôm hoạt tính'},pha:{ten:'Pha loãng 10 lần'}};
+const SAN=[
+ ['Dây chuyền hỏng hai chỗ',null,'voi9 trung7 lang sinh'],
+ ['Đổ hết vào một bể vôi',null,'voi9 lang'],
+ ['Vi sinh làm trước',null,'trung7 sinh voi9 lang'],
+ ['Một cách đạt cột B','B','khu voi9 lang trung7 sinh'],
+ ['Một cách đạt cột A','A','khu voi10 lang loc trung7 sinh nhom']];
+const doc=s=>s.split(' ').map(x=>{const m=x.match(/^([a-z]+)([\d.]*)$/);return m[2]?{k:m[1],ph:+m[2]}:{k:m[1]}});
+let S={cot:'B',ph:9,ds:doc(SAN[0][2])},cu=[];
+const NGHIA={A:'nguồn cấp nước sinh hoạt',B:'mức kế tiếp, và nơi chưa phân vùng',C:'các nguồn nước còn lại'};
+
+function veDo(){
+ const K=khoang(S.cot);
+ $('cot').innerHTML=['A','B','C'].map(c=>`<button id="cot-${c}" aria-pressed="${c===S.cot}" data-c="${c}">${c}</button>`).join('');
+ $('nghia-cot').textContent=NGHIA[S.cot];
+ let dat=0;const thieu=[];
+ $('hang').innerHTML=K.map(r=>{
+  const[a,b]=r.v,trong=S.ph>=a-1e-9&&S.ph<=b+1e-9,sang=trong&&!r.vuot;
+  if(sang)dat++;else thieu.push(r.ten[0].toLowerCase()+r.ten.slice(1));
+  const w=b-a;
+  return`<div class="hang${sang?' sang':''}"><div><span class="ten">${r.ten}</span><span class="gt">${!trong&&r.ngoai?r.ngoai:r.gt(S.ph)}</span></div><div class="ray"><i class="${r.vuot?'vuot':''}" style="left:${px(a)}%;width:${w/12*100}%;background-image:${DAI};background-size:${1200/w}% 100%;background-position:${(a-1)/(12-w)*100}% 0"></i></div></div>`}).join('');
+ $('kim').style.left=px(S.ph)+'%';
+ $('ph').value=S.ph;$('ph').style.setProperty('--mau-kim',mauPh(S.ph));
+ $('ph').setAttribute('aria-valuetext','pH '+so(S.ph,1));
+ $('so-ph').textContent='pH '+so(S.ph,1);
+ $('loi-ph').textContent=`${dat} trên ${K.length} vạch sáng. Còn thiếu: ${thieu.join(', ')}.`;
+}
+function veDay(){
+ const R=chay(S.ds);
+ $('mau-san').innerHTML=SAN.map(([t],i)=>`<button id="san-${i}" data-s="${i}" aria-pressed="${JSON.stringify(doc(SAN[i][2]))===JSON.stringify(S.ds)}">${t}</button>`).join('')+`<button id="hoan" ${cu.length?'':'disabled'}>Hoàn tác</button>`;
+ $('ds').innerHTML=S.ds.map((b,i)=>{
+  const L=LOAI[b.k],r=R.buoc[i],x=px(r.truoc),y=px(r.ph);
+  return`<li class="be"><div class="noi"><h3>${L.ten}</h3>${r.ghi?`<p>${r.ghi}</p>`:''}${r.loi?`<p class="loi">${r.loi}</p>`:''}
+  <div class="dk">${L.lo?`<button id="g-${i}" data-v="giam" data-i="${i}" aria-label="Giảm pH của ${L.ten}" ${b.ph<=L.lo?'disabled':''}>−</button><span class="ph">pH ${so(b.ph,1)}</span><button id="t-${i}" data-v="tang" data-i="${i}" aria-label="Tăng pH của ${L.ten}" ${b.ph>=L.hi?'disabled':''}>+</button>`:''}
+  <button id="l-${i}" data-v="len" data-i="${i}" aria-label="Đưa ${L.ten} lên trước" ${i?'':'disabled'}>↑</button><button id="x-${i}" data-v="xuong" data-i="${i}" aria-label="Đưa ${L.ten} ra sau" ${i<S.ds.length-1?'':'disabled'}>↓</button><button id="b-${i}" data-v="bo" data-i="${i}" aria-label="Bỏ ${L.ten}">Bỏ</button></div></div>
+  <div class="duong" aria-label="pH ${so(r.ph,1)}"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M${x} 0L${y} 50L${y} 100" fill="none" stroke-linejoin="round"/></svg><b class="${r.ph>4.4&&r.ph<7.5?'toi':''}" style="left:${y}%;--c:${mauPh(r.ph)}">${so(r.ph,1)}</b></div></li>`}).join('')||'<li class="be"><div class="noi"><p>Chưa có bể nào, nước thải chảy thẳng ra sông.</p></div><div></div></li>';
+ $('kho').innerHTML=Object.entries(LOAI).map(([k,L])=>`<button id="them-${k}" data-k="${k}" ${S.ds.length>=10?'disabled':''}>${L.ten}</button>`).join('');
+ const H=cham(R.ra,S.cot),hong=H.filter(h=>!h[2]).length;
+ const tb=R.vaoKL,ps=Math.max(0,Math.min(100,R.song/tb*100));
+ const kq=R.loang>1?'Không tính: đây là pha loãng, không phải xử lý':hong?`Chưa xả được: ${hong} trên ${H.length} chỉ tiêu vượt cột ${S.cot}`:`Đạt cột ${S.cot}`;
+ $('ra').innerHTML=`<p class="phan ${hong||R.loang>1?'xau':'tot'}">${kq}</p>
+ <table><thead><tr><th>Nước ra, mg/L</th><th class="n">Còn lại</th><th class="n">Cột ${S.cot}</th></tr></thead><tbody>${H.map(([t,k,ok,g])=>`<tr><td>${t}</td><td class="n ${ok?'':'xau'}">${k==='ph'?so(R.ra.ph,1):so(R.ra[k])}</td><td class="n">${g}</td></tr>`).join('')}</tbody></table>
+ <div class="can" role="img" aria-label="Kim loại trong bùn ${so(R.bun,0)} kg, ra sông ${so(R.song)} kg"><div class="bun" style="width:${100-ps}%">${ps<75?'&nbsp; trong bùn':''}</div><div class="song" style="width:${ps}%">${ps>25?'&nbsp; ra sông':''}</div></div>
+ <p style="font-size:15px">Cứ 1.000 m³ nước vào mang theo ${so(tb,0)} kg kim loại. Dây chuyền này giữ <b>${so(R.bun)} kg</b> trong bùn, thả <b>${so(R.song)} kg</b> ra sông. Kim loại không biến mất, nó đổi chỗ. Ở Mỹ, bùn từ nước thải mạ điện là chất thải nguy hại.<sup><a href="#n13">13</a></sup></p>${R.loang>1?'<p style="font-size:15px">Quy định Mỹ cho ngành hoàn thiện kim loại cấm dùng pha loãng thay cho xử lý.<sup><a href="#n3">3</a></sup></p>':''}`;
+}
+function ve(){veDo();veDay();window.claude?.hot?.snapshot?.(()=>S)}
+function doi(f){cu.push(JSON.stringify(S.ds));if(cu.length>40)cu.shift();f();giu(ve)}
+function giu(f){const id=document.activeElement?.id;f();if(id){const e=$(id);if(e&&!e.disabled)e.focus({preventScroll:true})}}
+
+$('mau').innerHTML=Array.from({length:13},(_,i)=>`<b style="background:${mauPh(i+1)}">${i+1}</b>`).join('');
+$('ph').addEventListener('input',e=>{S.ph=+e.target.value;veDo()});
+$('cot').addEventListener('click',e=>{const c=e.target.dataset.c;if(c){S.cot=c;giu(ve)}});
+const keo=e=>{const r=$('hang').getBoundingClientRect();if(!r.width)return;S.ph=Math.round(Math.max(1,Math.min(13,1+(e.clientX-r.left)/r.width*12))*10)/10;veDo()};
+$('do').addEventListener('pointerdown',e=>{keo(e);try{$('do').setPointerCapture(e.pointerId)}catch{}});
+$('do').addEventListener('pointermove',e=>{if(e.buttons)keo(e)});
+$('mau-san').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='hoan'){if(cu.length){S.ds=JSON.parse(cu.pop());giu(ve)}return}
+ const m=SAN[+b.dataset.s];doi(()=>{S.ds=doc(m[2]);if(m[1])S.cot=m[1]})});
+$('kho').addEventListener('click',e=>{const k=e.target.dataset.k;if(k)doi(()=>S.ds.push(LOAI[k].lo?{k,ph:LOAI[k].ph}:{k}))});
+$('ds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,v=b.dataset.v,L=LOAI[S.ds[i].k];
+ doi(()=>{const d=S.ds;
+  if(v==='giam')d[i]={...d[i],ph:Math.max(L.lo,d[i].ph-.5)};
+  if(v==='tang')d[i]={...d[i],ph:Math.min(L.hi,d[i].ph+.5)};
+  if(v==='len')[d[i-1],d[i]]=[d[i],d[i-1]];
+  if(v==='xuong')[d[i+1],d[i]]=[d[i],d[i+1]];
+  if(v==='bo')d.splice(i,1)})});
+
+$('flo').innerHTML='<h3>Florua, mg/L</h3>'+[['Tan lại từ chính cặn canxi florua, 18 °C',7.8,'',4],['Nhà máy dùng vôi, trung bình năm 1982',14,'',4],['Việt Nam, cột A',3,'vn',1],['Việt Nam, cột B và C',15,'vn',1],['Mỹ, nhà máy bán dẫn, trung bình 30 ngày',17.4,'',2],['Mỹ, nhà máy bán dẫn, cao nhất một ngày',32,'',2]].map(([t,v,c,n])=>`<div class="${c}"><span><span>${t}<sup><a href="#n${n}">${n}</a></sup></span><span class="so">${so(v,1)}</span></span><i style="width:${v/32*100}%"></i></div>`).join('');
+$('qc').innerHTML='<tr><td>pH</td>'+'<td class="n">6 đến 9</td>'.repeat(3)+'</tr>'+[['Florua','f'],['Đồng','cu'],['Kẽm','zn'],['Niken','ni'],['Tổng crom','crt'],['Crom VI','cr6'],['COD','cod'],['Chất rắn lơ lửng','tss']].map(([t,k])=>`<tr><td>${t}</td>${['A','B','C'].map(c=>`<td class="n">${so(GH[c][k])}</td>`).join('')}</tr>`).join('');
+
+const batDau=d=>{if(d&&d.cot&&Array.isArray(d.ds))S={cot:d.cot,ph:+d.ph||9,ds:d.ds.filter(b=>LOAI[b.k])};ve()};
+ve();
+if(window.claude?.hot?.ready)window.claude.hot.ready(batDau);else if(window.claude?.hot?.data)batDau(window.claude.hot.data);
+}
+</script>
+</body>
+</html>

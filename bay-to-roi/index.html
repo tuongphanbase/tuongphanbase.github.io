@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bảy tờ rơi</title>
+<meta name="description" content="Bóc một tờ rơi hiền lành, đi từng bước theo hồ sơ tòa án và điều tra chính thức, chọn chỗ dừng rồi mới biết tên nhóm.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Lora:wght@500;700&family=Patrick+Hand&family=Saira+Condensed:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--tuong:light-dark(#e2a92f,#4a3810);--tuong2:light-dark(#cf9620,#3b2c0b);--chan:light-dark(#476556,#22332b);
+--muc:light-dark(#1b1710,#f3ead6);--giay:light-dark(#fffefa,#1d1a14);--mo:light-dark(#5a5243,#b9ae97);
+--ke:light-dark(#1b171033,#f3ead633);--do:light-dark(#b3131b,#ff8a7d);--nut:light-dark(#1b1710,#f3ead6);--nutchu:light-dark(#fffefa,#1d1a14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--giay);color:var(--muc);font:16px/1.6 "Be Vietnam Pro",Inter,"DejaVu Sans",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--do);outline-offset:3px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.trong{max-width:1180px;margin:0 auto}
+h1,h2,h3,p,ul,ol,dl{margin:0}
+h1{font:400 clamp(34px,5.4vw,52px)/1.18 Anton,"Saira Condensed",Impact,sans-serif}
+h2{font:400 clamp(26px,3.4vw,36px)/1.25 Anton,"Saira Condensed",Impact,sans-serif;margin-bottom:14px}
+h3{font-size:17px;line-height:1.4}
+.doc{max-width:66ch}
+.doc>*+*{margin-top:12px}
+[hidden]{display:none!important}
+
+/* bức tường */
+#tuong,#ho-so{background:var(--tuong);border-bottom:clamp(20px,4vw,46px) solid var(--chan)}
+.dau{display:grid;gap:10px 40px;margin-bottom:clamp(24px,3vw,40px)}
+@media(min-width:860px){.dau{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end}}
+.mang{display:grid;gap:26px 22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,232px),1fr));align-items:start}
+
+/* tờ rơi */
+.to{display:block;color:#161310;text-decoration:none;transform:rotate(var(--ng))}
+a.to:hover{transform:rotate(0)}
+.to .ruot{background:var(--nen);box-shadow:3px 0 0 #0002;padding:16px 14px 12px;text-align:center}
+.to b{display:block;font:var(--fo);line-height:1.2;margin-bottom:8px}
+.to svg{display:block;width:112px;height:84px;margin:0 auto 8px;fill:none;stroke:#161310;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.to p{font-size:14px;line-height:1.45}
+.to .da{display:block;font-size:13px;font-weight:600;margin-top:8px;border:1.5px solid;padding:3px 6px}
+.manh{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));}
+.manh i{height:52px;background:linear-gradient(#161310,#161310) 38% 50%/2px 60% no-repeat,linear-gradient(#161310,#161310) 62% 40%/2px 40% no-repeat,var(--nen);border-top:1.5px dashed #0008;border-left:1.5px dashed #0008;transition:transform .45s,opacity .45s}
+.manh i:first-child{border-left:0}
+.manh i.roi{transform:translateY(34px) rotate(14deg);opacity:0}
+@media(prefers-reduced-motion:reduce){.manh i,.to{transition:none}}
+
+/* hồ sơ */
+.ban{display:grid;gap:24px 40px}
+@media(min-width:860px){.ban{grid-template-columns:270px minmax(0,1fr);align-items:start}.trai{position:sticky;top:20px}}
+.trai .to{max-width:270px}
+.dadua{margin-top:16px;font-size:15px}
+.dadua b{display:block}
+.to-giay{background:var(--giay);padding:clamp(18px,3vw,34px);box-shadow:3px 5px 0 #0002}
+.buoc{list-style:none;padding:0}
+.buoc li{padding:16px 0;border-top:1px solid var(--ke)}
+.buoc li:first-child{border-top:0;padding-top:0}
+.buoc li.sau{color:var(--mo)}
+.nhan{font-size:14px;color:var(--mo);display:block;margin-top:6px}
+.moc{margin:4px 0;padding:10px 0;border-top:3px solid var(--do);color:var(--do);font-weight:700}
+.nut{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+button{font-family:inherit;font-size:16px;font-weight:600;line-height:1.3;min-height:46px;padding:10px 18px;border:2px solid var(--nut);background:none;color:var(--nut);cursor:pointer}
+button.chinh{background:var(--nut);color:var(--nutchu)}
+.mo-ten{margin-top:26px;padding-top:22px;border-top:3px solid}
+.mo-ten h2{margin-bottom:4px}
+.mo-ten h3{margin-top:20px}
+.mo-ten ul{padding-left:20px;margin-top:6px}
+.mo-ten li+li{margin-top:6px}
+.nguon{font-size:14px;padding-left:20px;margin-top:6px;overflow-wrap:anywhere}
+
+/* bảng cách giữ người */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--ke);padding:9px 8px;text-align:center;font-weight:400}
+thead th{font-size:13px;line-height:1.35;vertical-align:bottom;font-weight:600}
+th.name{text-align:left;font-weight:600;min-width:120px}
+td span{display:inline-block;width:18px;height:18px;background:var(--do)}
+td em{font-style:normal;color:var(--mo)}
+@media(max-width:600px){table{font-size:13px}.scroll .name{position:sticky;left:0;background:var(--giay);width:104px;min-width:104px}th,td{padding:8px 5px}thead th{min-width:74px}}
+
+.hai{display:grid;gap:30px 56px}
+@media(min-width:860px){.hai{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gach{border-top:1px solid var(--ke)}
+.xam{background:var(--chan);color:light-dark(#fffefa,#f3ead6)}
+.hai ul,.hai ol{padding-left:20px}.hai li+li{margin-top:8px}
+summary{cursor:pointer;font-weight:600;min-height:44px;padding:10px 0}
+</style>
+</head>
+<body>
+
+<section id="tuong" class="band"><div class="trong">
+  <div class="dau">
+    <h1>Bảy tờ rơi, bảy lời mời tử tế</h1>
+    <div class="doc">
+      <p>Không ai được mời vào một giáo phái. Người ta được mời đi tập yoga, học nâng cao, xem tên miễn phí. Bóc một tờ, đi từng bước như hồ sơ ghi lại, và chọn chỗ bạn sẽ quay về. Lúc đó tên nhóm mới hiện ra.</p>
+      <p id="tien-do"></p>
+    </div>
+  </div>
+  <div class="mang" id="mang"></div>
+  <p style="margin-top:26px;font-size:14px">Tờ rơi do trang này vẽ lại theo điều hồ sơ kể, không phải tờ rơi thật của nhóm nào.</p>
+</div></section>
+
+<section id="ho-so" class="band" hidden><div class="trong">
+  <p style="margin-bottom:18px"><a href="#tuong" id="ve">Quay lại bức tường</a></p>
+  <div class="ban">
+    <div class="trai"><div id="to-dang-xem"></div><p class="dadua" id="dadua" aria-live="polite"></p></div>
+    <div class="to-giay">
+      <h2 id="dau-hs" tabindex="-1"></h2>
+      <p id="cua" class="doc"></p>
+      <div id="noi" style="margin-top:20px" aria-live="polite"></div>
+      <div class="nut" id="nut"></div>
+      <div id="lo" class="mo-ten" hidden></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="trong">
+  <h2>Cả bảy đều làm cho việc bỏ đi đắt hơn việc ở lại</h2>
+  <p class="doc" style="margin-bottom:18px">Ô đỏ là điều hồ sơ có ghi. Có ô chỉ dựa vào cáo buộc hoặc lời khai của một người; mở từng tờ để xem loại nguồn. Ô gạch ngang chỉ có nghĩa là nguồn mình đọc không nhắc tới. Cách chia cột là của trang này, dựa theo các bước trong hồ sơ.</p>
+  <div class="scroll"><table id="bang"></table></div>
+  <p class="nut"><button id="hien-ten" aria-pressed="false">Hiện tên thật của cả bảy nhóm</button></p>
+</div></section>
+
+<section class="band gach"><div class="trong hai">
+  <div class="doc">
+    <h2>Vì sao là bảy nhóm này</h2>
+    <p>Trang không tự gọi nhóm nào là tà giáo. Một nhóm có mặt ở đây khi đủ cả hai điều:</p>
+    <ol>
+      <li>Tòa án hoặc cơ quan nhà nước kết luận người đứng đầu, hay chính tổ chức, đã gây hại cho người khác.</li>
+      <li>Hồ sơ mở ra đọc được có tả cách họ kéo người vào và giữ người lại.</li>
+    </ol>
+    <p>Đức tin không phải tiêu chí. Tòa Lao động New Zealand, trong một vụ ở đây, cũng nói rõ là tòa không xét nếp sống hay nền tảng tôn giáo của nhóm. Với nhóm còn hoạt động, thành viên và người chỉ trích có thể nhìn rất khác nhau, nên trang ghi cả lời họ nói.</p>
+    <p>Danh sách này thiếu nhiều. Chưa có nhóm nào ở Việt Nam hay châu Phi, vì mình chưa đọc được bản án hoặc báo cáo điều tra nào đủ hai điều trên. Vắng mặt không có nghĩa là vô can. Cộng đồng Rajneeshpuram ở Mỹ có người cầm đầu bị kết án, nhưng <a href="https://www.oregonencyclopedia.org/articles/rajneeshees/">nguồn mình đọc</a> không tả cách giữ người, nên cũng để ngoài.</p>
+  </div>
+  <div class="doc">
+    <h2>Dấu hiệu mà nước Pháp dùng</h2>
+    <p>Miviludes, cơ quan của chính phủ Pháp chuyên việc này, nói thẳng là không thể định nghĩa bằng luật. Họ xét một chùm mười dấu hiệu. Chỉ một dấu hiệu thì chưa đủ, nhưng dấu hiệu đầu tiên luôn có mặt.</p>
+    <ol>
+      <li>Thao túng, làm rối loạn tinh thần.</li>
+      <li>Đòi hỏi tiền bạc quá đáng.</li>
+      <li>Cắt đứt với môi trường cũ.</li>
+      <li>Xâm hại thân thể và tinh thần.</li>
+      <li>Lôi kéo, khép trẻ em vào khuôn.</li>
+      <li>Lời lẽ chống xã hội, coi thế giới bên ngoài là quỷ dữ.</li>
+      <li>Gây rối trật tự công cộng.</li>
+      <li>Vướng nhiều vụ kiện tụng lớn.</li>
+      <li>Có thể lách các kênh kinh tế thông thường.</li>
+      <li>Tìm cách len vào chính quyền và giới kinh doanh.</li>
+    </ol>
+    <p><a href="https://www.miviludes.interieur.gouv.fr/agir-et-etre-aide/comment-aider-proche">Miviludes, "Comment aider un proche ?"</a>, đọc 31/12/2026.</p>
+  </div>
+</div></section>
+
+<section class="band xam"><div class="trong hai">
+  <div class="doc">
+    <h2>Khi người trong nhà đang ở trong đó</h2>
+    <p>Miviludes khuyên thế này. Lý do chung là giữ được sợi dây cuối cùng với bên ngoài.</p>
+    <ul>
+      <li>Lắng nghe, giữ chuyện trò. Bị cô lập là điều đáng sợ nhất.</li>
+      <li>Đừng làm họ thấy có lỗi, đừng phán xét, đừng chê thẳng nhóm hay người thầy. Làm thế dễ mất lòng tin của họ.</li>
+      <li>Nếu có thể, nói rõ rằng nhà luôn sẵn chỗ khi họ cần.</li>
+      <li>Tìm hiểu cách nhóm ấy vận hành, và hỏi tổ chức chuyên về việc này.</li>
+    </ul>
+  </div>
+  <div class="doc">
+    <h2>Tìm thêm ở đâu</h2>
+    <p><a href="https://internationalculticstudies.org/">ICSA</a> có thư viện và hướng dẫn cho người đã rời nhóm và gia đình, bằng tiếng Anh. Mình chưa tìm được nơi tư vấn chuyên về việc này ở Việt Nam.</p>
+    <p>Nếu có người đang bị nhốt, bị đánh hoặc bị ép giao tài sản, gọi công an 113. Nếu ai đó có ý định tự làm hại mình, gọi cấp cứu 115 và ở lại bên họ.</p>
+    <p>Đọc xong mà thấy mình sẽ dừng rất sớm thì cũng nên nhớ: người trong cuộc không được thấy trước bước sau. Bạn vừa được thấy.</p>
+  </div>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const COT=[['an','Giấu tên hoặc mục đích'],['tien','Thu tiền, tài sản, hoặc không cho có tiền riêng'],['rieng','Nắm chuyện riêng'],['nha','Để mắt, tách khỏi bên ngoài'],['cong','Bị bắt làm nhiều, có nơi gần như không công'],['doa','Dọa dẫm, hoặc chặn người muốn đi']];
+const F={anton:'400 25px Anton,Impact,sans-serif',saira:'700 27px "Saira Condensed","Arial Narrow",sans-serif',lora:'700 23px Lora,"DejaVu Serif",serif',tay:'400 28px "Patrick Hand",cursive'};
+// mỗi bước: [tiêu đề, nội dung, loại nguồn, thứ đã trao đi, các cột]
+const N=[
+{id:'to-yoga',nen:'#f6b9c4',fo:F.lora,ng:-1.4,ten:'Lớp yoga',
+ dau:'Học yoga, tâm lý, sức khỏe tinh thần',phu:'Tìm bạn cùng sinh hoạt. Dưới 30 tuổi. Ai tập cũng được.',
+ ve:'<circle cx="56" cy="16" r="9"/><path d="M56 26v24M56 32c-14 4-24 12-32 20M56 32c14 4 24 12 32 20M56 50c-10 10-22 14-34 14 14 8 44 8 68 0-12 0-24-4-34-14"/>',
+ cua:'Nhóm này khởi đầu từ một lớp phát triển năng lực, năm 1984 đổi thành phòng tập yoga. Ngày nay, theo cơ quan an ninh nước sở tại, một nhóm kế thừa vẫn quảng cáo trên mạng bằng những lớp như trên tờ rơi, nhắm người dưới 30 vì họ ít nghe về chuyện cũ.',
+ b:[['Vào câu lạc bộ, rồi vào buổi học','Bạn được mời dự qua video. Người mời không nói tên nhóm. (Cách mời ngày nay.)','Cơ quan nhà nước mô tả','sự cảnh giác',['an']],
+ ['Có người chịu nghe bạn tâm sự','Họ đóng vai giảng viên, trợ giảng, cả bạn cùng lớp, hỏi ra nỗi lo riêng của bạn để gây thân tình. Bài học ngả dần sang tôn giáo. (Cách mời ngày nay.)','Cơ quan nhà nước mô tả','nỗi lo riêng',['rieng']],
+ ['Giờ họ mới nói tên nhóm','Tên chỉ được nói ra khi thấy bạn không tỏ ra e ngại. Ai chần chừ thì bị ép: học đến giờ mà bỏ là uổng hết. (Cách mời ngày nay.)','Cơ quan nhà nước mô tả','công đã bỏ ra',['doa']],
+ ['Xuất gia, giao hết','Giao cả đời, thân mình và toàn bộ tài sản cho nhóm, cắt liên lạc với người thân, bạn bè. Phải chép tay một tờ cam kết theo mẫu. (Trước năm 1995.)','Cơ quan nhà nước mô tả','tài sản và gia đình',['tien','nha']],
+ ['Xin về nhà','Có thành viên đòi về bị nhốt trong container rồi bị giết, năm 1989. Có người bỏ trốn, và người thân bị bắt cóc để ép khai chỗ trốn. (Trước năm 1995.)','Vụ án đã xử','đường về',['doa']]],
+ that:'Aum Shinrikyo',noi:'Nhật Bản, từ 1984',
+ kl:['Tòa Tokyo ra lệnh giải thể pháp nhân tôn giáo ngày 30/10/1995.','Vụ tàu điện ngầm Tokyo ngày 20/3/1995 làm 13 người chết, hơn 5.800 người bị thương. Một người nữa mất năm 2020 vì di chứng. Vụ Matsumoto năm 1994 làm 8 người chết.','Thủ lĩnh Asahara Shoko bị tuyên tử hình ngày 27/2/2004 trong 13 vụ án. Tòa gọi ông ta là nguồn gốc và kẻ chủ mưu. Mười ba người bị thi hành án tháng 7/2018.'],
+ nay:['Vẫn còn, dưới ba nhóm: Aleph, "nhóm Yamada" và Hikari no Wa. Cơ quan an ninh Nhật đếm khoảng 1.600 thành viên, 29 cơ sở (cập nhật 4/12/2026).','Aleph đang bị cấm dùng một số cơ sở và cấm nhận tiền, theo các quyết định gia hạn từng sáu tháng từ tháng 3/2023.'],
+ ho:'Mình chưa đọc được trang của các nhóm kế thừa, nên phần này chỉ là lời phía nhà nước.',
+ sua:'Nhiều người tưởng nhóm đã biến mất sau 1995. Nhóm mất tư cách pháp nhân, còn đề nghị giải tán theo luật chống lật đổ thì bị bác năm 1997.',
+ ng2:[['Cơ quan Điều tra An ninh Công cộng Nhật, trang chuyên đề về Aum, 4/12/2026','https://www.moj.go.jp/psia/aum.top/index.html'],['Cùng cơ quan, lưu trữ theo từ khóa','https://www.moj.go.jp/psia/aumarchive/keyword/'],['Cùng cơ quan, lưu trữ theo thời gian','https://www.moj.go.jp/psia/aumarchive/timeline/'],['Cùng cơ quan, tóm tắt các vụ án','https://www.moj.go.jp/psia/aumarchive/incident/']]},
+{id:'to-khoa-hoc',nen:'#fffdf4',fo:F.saira,ng:1.1,ten:'Khóa cho người thành đạt',
+ dau:'CHƯƠNG TRÌNH THÀNH CÔNG CHO NHÀ ĐIỀU HÀNH',phu:'Hội thảo giới thiệu tối nay. Hiểu mình hơn, làm được nhiều hơn.',
+ ve:'<path d="M12 72h88M20 72V54h14v18M44 72V40h14v32M68 72V24h14v48M16 38 44 22l14 6 32-20M78 8h12v12"/>',
+ cua:'Một chuỗi hội thảo hoàn thiện bản thân cho người đi làm. Có trung tâm ở Mỹ, Canada, Mexico, có tổ chức buổi giới thiệu.',
+ b:[['Đóng học phí','Mỗi khóa vài nghìn đô la. Muốn lên bậc thì học thêm, và rủ thêm người vào.','Đơn buộc tội năm 2018','học phí và bạn bè',['tien']],
+ ['Lời mời thứ hai, kín hơn','Một nhóm cố vấn chỉ dành cho phụ nữ. Người mới không được cho biết ông thủ lĩnh đứng trên cùng.','Công tố, sau khi có bản án; chi tiết giấu thủ lĩnh lấy từ đơn buộc tội','sự thật về nhóm',['an']],
+ ['Nộp vật làm tin','Lời thú nhận gây hại cho mình và người thân, đúng hay không cũng được, quyền với tài sản, ảnh nhạy cảm. Để bạn không bỏ nhóm và không kể với ai.','Công tố, sau khi có bản án','chuyện riêng',['rieng','doa']],
+ ['Thề vâng lời','Sau khi vào mới biết mình đã thề vâng lời một người khác. Phải làm việc theo lệnh.','Công tố, sau khi có bản án','ý mình',['cong']],
+ ['Muốn ra khỏi phòng','Một phụ nữ khác trong tổ chức bị giữ trong một căn phòng gần hai năm, bị dọa rằng bước ra là bị đưa về Mexico, không giấy tờ.','Công tố, sau khi có bản án','tự do',['doa','nha']]],
+ that:'NXIVM',noi:'Mỹ',
+ kl:['Tháng 6/2019, bồi thẩm đoàn liên bang ở Brooklyn kết tội Keith Raniere về hoạt động tội phạm có tổ chức, buôn người vì mục đích tình dục, âm mưu cưỡng bức lao động và âm mưu lừa đảo.','Ngày 27/10/2020: 120 năm tù, phạt 1,75 triệu đô la. Ngày 9/12/2022, tòa phúc thẩm giữ nguyên phần kết tội buôn người vì mục đích tình dục.','Nancy Salzman, người cùng lập, nhận tội và lĩnh 42 tháng tù.'],
+ nay:['Raniere đang thụ án. Mình chưa mở được nguồn để ghi chắc ngày công ty ngừng hoạt động.'],
+ ho:'Raniere kháng cáo, cho rằng chứng cứ không đủ để kết tội buôn người. Tòa bác.',
+ sua:'Không phải học viên nào cũng ở trong nhóm kín. Nhóm kín lập cuối 2015, theo đơn buộc tội thì tuyển phần lớn từ người đã theo học.',
+ ng2:[['Bộ Tư pháp Mỹ, thông cáo về bản án, 27/10/2020','https://www.justice.gov/usao-edny/pr/nxivm-leader-keith-raniere-sentenced-120-years-prison-racketeering-and-sex-trafficking'],['Bộ Tư pháp Mỹ, thông cáo lúc bắt, 26/3/2018 (cáo buộc)','https://www.justice.gov/usao-edny/pr/founder-nxivm-purported-self-help-organization-based-albany-ny-arrested-sex-trafficking'],['Bộ Tư pháp Mỹ, án của Nancy Salzman, 8/9/2021','https://www.justice.gov/usao-edny/pr/nxivm-president-nancy-salzman-sentenced-42-months-imprisonment-racketeering-conspiracy'],['Tòa phúc thẩm Khu vực 2, số 20-3520, 9/12/2022 (đọc bản tóm tắt)','https://law.justia.com/cases/federal/appellate-courts/ca2/20-3520/20-3520-2022-12-09.html']]},
+{id:'to-xem-ten',nen:'#fbe36a',fo:F.anton,ng:-.7,ten:'Xem tên miễn phí',
+ dau:'XEM TÊN, XEM CHỈ TAY MIỄN PHÍ',phu:'Chỉ vài phút thôi, mời anh chị thử.',
+ ve:'<path d="M38 78V50L24 36c-4-5 3-10 7-6l10 9V14c0-7 9-7 9 0v18V8c0-7 9-7 9 0v24V12c0-7 9-7 9 0v22-14c0-7 9-7 9 0v34c0 10-5 16-9 24M42 56c10-10 20-10 30-4M46 66c8-4 14-4 20 0"/>',
+ cua:'Có người mời bạn xem tên, xem chỉ tay, không lấy tiền. Sau đó là lời mời tới một trung tâm xem video.',
+ b:[['Xem video ở trung tâm','Tòa ghi nhận những người kiện đã bắt đầu học mà không biết đó là hoạt động truyền đạo.','Bản án dân sự năm 2003','sự cảnh giác',['an']],
+ ['Hội thảo hai ngày, ba ngày, bốn ngày','Mục đích vẫn được giấu. Người ta kể chuyện nghiệp tổ tiên, xoáy vào chỗ yếu lòng để bạn lo.','Bản án dân sự năm 2003','sự yên tâm',['an']],
+ ['Nghe rằng bỏ thì mang tội','Rời khỏi đây thì tội nặng hơn, đường cứu tổ tiên bị cắt.','Bản án dân sự năm 2003','quyền đổi ý',['doa']],
+ ['Đi bán hàng, nặng về doanh số','Tòa nói những người đã hiến thân sống khắc nghiệt. Sổ tay ghi giờ ngủ là từ bốn tiếng trở lên.','Bản án dân sự năm 2003','giấc ngủ và sức làm',['cong']],
+ ['Dâng tiền tiết kiệm','Một người kiện đã dâng hết tiền gửi ngân hàng. Tòa cũng nói không thể coi họ có tự do từ chối lễ cưới tập thể.','Bản án dân sự năm 2003','tiền tiết kiệm',['tien']]],
+ that:'Giáo hội Thống nhất ở Nhật',noi:'Tên hiện nay: Liên đoàn Gia đình vì Hòa bình Thế giới và Thống nhất',
+ kl:['Ngày 28/8/2003, Tòa cấp cao Tokyo xử dân sự: cách mời gọi như trên là trái pháp luật.','Ngày 25/3/2025, Tòa quận Tokyo ra lệnh giải thể pháp nhân. Tòa cấp cao giữ nguyên ngày 4/3/2026, Tối cao Pháp viện giữ nguyên cuối tháng 6/2026.','Đây là án dân sự và lệnh về pháp nhân, không phải án hình sự với giáo hội.'],
+ nay:['Mất tư cách pháp nhân ở Nhật, đang thanh lý tài sản. Người theo đạo vẫn được sinh hoạt.','Một giáo sư Đại học Hokkaido ước tính năm 2022: 50.000 đến 70.000 tín đồ ở Nhật, 100.000 đến 200.000 trên thế giới.'],
+ ho:'Trong vụ 2003, giáo hội nói các việc ấy do nhóm tín đồ tự làm, không do giáo hội chỉ đạo. Tòa không chấp nhận. Mình chưa mở được phát biểu của họ sau tháng 6/2026.',
+ sua:'Nói "bị Nhật cấm" là chưa đúng. Lệnh giải thể bỏ tư cách pháp nhân, không cấm người ta tin.',
+ ng2:[['Tòa cấp cao Tokyo, bản án 28/8/2003 (đăng ở trang của mạng luật sư bên bị hại)','https://www.stopreikan.com/seisyun_kaese/tokyo_h150828.htm'],['Mạng luật sư, tuyên bố 7/3/2026, trích quyết định của tòa','https://www.stopreikan.com/seimei_iken/2026.03.07_seimei.htm'],['Nippon.com, dòng thời gian tháng 6/2026','https://www.nippon.com/en/articles/-/20186'],['Nippon.com, phỏng vấn GS Sakurai Yoshihide, 28/10/2022','https://www.nippon.com/en/articles/-/14906']]},
+{id:'to-nha-tho',nen:'#a9d3ea',fo:F.lora,ng:1.6,ten:'Nhà thờ của mọi màu da',
+ dau:'Nhà thờ của mọi màu da',phu:'Chăm người già. Giúp người cai nghiện. Cửa mở cho tất cả.',
+ ve:'<path d="M26 78V42l30-20 30 20v36zM56 22V4M49 10h14M48 78V60c0-10 16-10 16 0v18M34 54h6M72 54h6"/>',
+ cua:'Một nhà thờ trộn mọi sắc dân, lo cho người già, người nghiện. Báo cáo điều tra viết rằng nhiều người vào vì vị tha và lý tưởng, còn người già tìm thấy ở đây hơi ấm gia đình.',
+ b:[['Góp một phần tư thu nhập','Góp tới 25% thu nhập, rồi sang tên nhà đất và tài sản khác cho nhà thờ.','Điều tra của Hạ viện','tiền và nhà',['tien']],
+ ['Ký giấy tự thú','Ký nhận những việc xấu, có khi ký cả trang trắng để người khác điền sau. Giấy ấy được dùng để bôi nhọ người bỏ đi.','Điều tra của Hạ viện','chuyện riêng',['rieng','doa']],
+ ['Không ai dám tin ai','Con tố cha mẹ, anh em tố nhau, vợ chồng báo về nhau. Dây nối giữa con và cha mẹ bị phá.','Điều tra của Hạ viện','người nhà',['nha']],
+ ['Chuyển tới một nước khác','Một ngôi làng tách biệt ở nước ngoài. Mọi nguồn tin cũ bị cắt, chỉ còn lời người đứng đầu. Một người cũ khai làm đồng từ 7 giờ sáng đến 6 giờ chiều, sáu ngày một tuần, chủ nhật làm tới 2 giờ chiều.','Điều tra của Hạ viện; giờ làm lấy từ một lời khai có tuyên thệ','thế giới bên ngoài',['nha','cong']],
+ ['Xin rời làng','Không ai được đi nếu không có việc được giao. Khi khách tới, cả làng phải diễn.','Một lời khai có tuyên thệ','đường về',['doa']]],
+ that:'Peoples Temple, tức vụ Jonestown',noi:'Mỹ rồi Guyana, tan rã năm 1978',
+ kl:['Ngày 18/11/1978, 909 người chết ở Jonestown, tính cả Jim Jones. Báo cáo của Hạ viện Mỹ gọi đó là tự sát và giết người tập thể.','Cùng buổi chiều hôm đó, dân biểu Leo Ryan, ba nhà báo và một người đang rời làng bị bắn chết ở sân bay gần đấy. Bốn người nữa chết ở thủ đô Georgetown.','Nhóm điều tra của Hạ viện (15/5/1979) kết luận Jones trước hết là bậc thầy điều khiển tâm trí.'],
+ nay:['Đã giải thể. Tháng 12/1978, chính những người còn lại xin giải thể, viết rằng tổ chức không thể tồn tại tiếp cả về thực tế lẫn đạo lý.'],
+ ho:'Lời dẫn của báo cáo ghi rõ đây là kết luận của nhóm điều tra, không nhất thiết của cả ủy ban.',
+ sua:'"Cả làng tự nguyện chết" là sai. Báo cáo chính thức luôn viết gộp hai chữ: tự sát và giết người. Chiều hôm ấy có 15 người xin theo đoàn dân biểu để về.',
+ ng2:[['Hạ viện Mỹ, báo cáo nhóm điều tra, 15/5/1979 (Đại học San Diego State lưu)','https://jonestown.sdsu.edu/?page_id=13674'],['Lời khai có tuyên thệ của một cựu thành viên, 6/1978','https://jonestown.sdsu.edu/?page_id=18599'],['Đại học San Diego State, việc giải thể','https://jonestown.sdsu.edu/?page_id=13665']]},
+{id:'to-chua-lanh',nen:'#cfe6b8',fo:F.tay,ng:-1.1,ten:'Lớp chữa lành',
+ dau:'Lớp chữa lành cho phụ nữ trẻ',phu:'Vết thương cũ rồi sẽ lành. Hãy bắt đầu với chính mình.',
+ ve:'<path d="M56 74C34 60 20 46 20 32 20 20 30 14 40 16 48 18 54 24 56 30 58 24 64 18 72 16 82 14 92 20 92 32 92 46 78 60 56 74zM38 40h10l6-10 6 20 5-10h10"/>',
+ cua:'Một công ty chăm sóc tinh thần quảng cáo rằng khóa học giúp lành những tổn thương cũ. Nhiều phụ nữ trẻ tìm tới để lành lại và để lớn lên về tinh thần.',
+ b:[['Quẹt thẻ, vay tiền để học','Khóa học đắt. Bạn được khuyến khích mở thêm hạn mức tín dụng để trả.','Công tố, sau khi có bản án','tiền và món nợ',['tien']],
+ ['Dọn vào nhà chung','Ở chung và bị để mắt liên tục.','Công tố, sau khi có bản án','chỗ riêng tư',['nha']],
+ ['Kể hết chuyện cũ','Những chuyện đau lòng và riêng tư nhất của bạn được thu thập lại.','Công tố, sau khi có bản án','chuyện riêng',['rieng']],
+ ['Thường làm bảy ngày một tuần','Gần như không lương, thiếu ngủ. Có người bị lạm dụng.','Công tố, sau khi có bản án','sức làm',['cong']],
+ ['Không làm theo ý họ','Nhiều nhân chứng khai họ bị dọa mất việc, giáng chức, xa lánh, tán gia bại sản và lụi bại về tinh thần, để phải làm chuyện tình dục với khách và nhà đầu tư của công ty.','Lời khai nhân chứng, theo công tố','quyền nói không',['doa']]],
+ that:'OneTaste',noi:'Mỹ',
+ kl:['Tháng 6/2025, bồi thẩm đoàn liên bang ở Brooklyn kết tội hai người cầm đầu về âm mưu cưỡng bức lao động.','Ngày 30/3/2026: Nicole Daedone 9 năm tù, Rachel Cherwitz 78 tháng. Tịch thu 12 triệu đô la, bồi thường gần 888.000 đô la cho bảy nạn nhân.'],
+ nay:['Daedone đã bán công ty năm 2017. Mình chưa rõ tình trạng kháng cáo sau tháng 3/2026.'],
+ ho:'Daedone nói công ty đặt trọn trên sự đồng thuận. Bên bào chữa nói vụ án biến nỗi hối tiếc chục năm trước thành tội, và cho biết sẽ kháng cáo.',
+ sua:'Đây là một công ty, tự giới thiệu là dạy về sức khỏe tình dục, không phải tôn giáo. Tòa kết tội hai người về lao động cưỡng bức, không phán công ty là giáo phái.',
+ ng2:[['Bộ Tư pháp Mỹ, thông cáo về bản án, 30/3/2026','https://www.justice.gov/usao-edny/pr/onetaste-founder-nicole-daedone-sentenced-nine-years-prison-forced-labor-conspiracy'],['NBC News, 18/3/2026, có lời phía bào chữa','https://www.nbcnews.com/news/us-news/alan-dershowitz-plans-seek-trump-pardon-orgasmic-meditation-leaders-aw-rcna264104']]},
+{id:'to-benh-vien',nen:'#fffdf4',fo:F.saira,ng:.8,ten:'Bệnh viện từ thiện',
+ dau:'BỆNH VIỆN CỦA HỘI TỪ THIỆN',phu:'Nông trại người Đức. Sạch sẽ, ngăn nắp. Nhận trẻ quanh vùng vào sinh hoạt.',
+ ve:'<path d="M18 78V30h76v48zM18 30l38-20 38 20M56 38v20M46 48h20M28 78V64h12v14M72 78V64h12v14"/>',
+ cua:'Một hội mang tên từ thiện và giáo dục mở bệnh viện, giúp đỡ dân trong vùng. Nhìn từ ngoài, ai cũng thấy một cộng đồng gương mẫu.',
+ b:[['Tin vì họ tốt bụng','Các sử gia viết rằng bệnh viện là mặt tiền từ thiện, còn những việc giúp đỡ tạo nên một mạng người ủng hộ.','Lưu trữ của Đại học Tự do Berlin','sự cảnh giác',['an']],
+ ['Gửi con vào nội trú','Trẻ em quanh vùng tới sinh hoạt, có em ở lại trong khu nội trú.','Lưu trữ của Đại học Tự do Berlin','đứa con',['nha']],
+ ['Xưng tội, và tố người khác','Trong những buổi cầu nguyện và xưng tội, phải khai ý nghĩ thầm kín nhất, lỗi của mình và cả điều thấy ở người khác.','Lưu trữ của Đại học Tự do Berlin','chuyện riêng',['rieng']],
+ ['Làm việc từ nhỏ','Lao động bắt buộc từ tuổi thơ. Văn bản ở Quốc hội Đức dùng cả chữ nô lệ.','Quốc hội Đức; Đại học Tự do Berlin','tuổi thơ',['cong']],
+ ['Không nghe lời','Đánh đập, bỏ đói, bỏ khát, dùng thuốc để khống chế. Khu đất nằm biệt lập.','Lưu trữ của Đại học Tự do Berlin','tự do',['doa','nha']]],
+ that:'Colonia Dignidad',noi:'Chile, 1961 đến 2005, do người Đức lập',
+ kl:['Tư pháp Chile xác định đây là một tổ chức tội phạm, đồng thời là nơi chế độ độc tài quân sự giam giữ và thủ tiêu người.','Ngày 25/1/2013, Tối cao Pháp viện Chile tuyên án tù nhiều năm với sáu người trong nhóm cầm đầu, trong vụ lạm dụng trẻ em.','Người đứng đầu, Paul Schäfer, bị bắt năm 2005 ở Argentina, chết trong tù tháng 4/2010.'],
+ nay:['Khu đất đổi tên thành Villa Baviera, sống bằng nhà hàng, khách sạn, nông lâm nghiệp. Năm 2017 còn khoảng 100 người ở, có cả nạn nhân lẫn người từng gây hại.'],
+ ho:'Theo Đại học Tự do Berlin, một số người ở lại coi chuyện cũ đã khép lại nhờ sự tha thứ trong đạo, và không muốn nhắc nữa.',
+ sua:'Phần lớn thành viên không vào từ tờ rơi này. Họ theo thầy giảng từ Đức sang. Tờ rơi là điều người Chile quanh đó nhìn thấy.',
+ ng2:[['Quốc hội Đức, văn bản 18/12943, 27/6/2017 (đề nghị của ba khối nghị sĩ, đọc trang 1 và 2)','https://dserver.bundestag.de/btd/18/129/1812943.pdf'],['Đại học Tự do Berlin, lịch sử Colonia Dignidad','https://www.cdoh.net/colonia-dignidad/geschichte-colonia-dignidad/index.html']]},
+{id:'to-trang',nen:'#fffdf4',fo:F.tay,ng:-1.7,ten:'Tờ giấy trắng',
+ dau:'(không có tờ rơi)',phu:'Không ai mời bạn. Bạn sinh ra ở đây.',
+ ve:'<path d="M22 60c0 12 68 12 68 0M22 60V44h68v16M30 44c0-24 40-30 48-8M34 72l-8 8M78 72l8 8"/>',
+ cua:'Phần lớn người trong hồ sơ không hề chọn vào. Họ ra đời trong một cộng đồng Kitô giáo khép kín, sống chung, ăn chung.',
+ b:[['Học vâng lời','Từ nhỏ được dạy phục tùng những người đàn ông lãnh đạo trong mọi mặt đời sống.','Tòa Lao động, theo đài RNZ','ý mình',[]],
+ ['Đi học, nhưng chỉ đủ để ở lại','Theo thẩm phán, chính người đứng đầu thừa nhận trẻ được dạy sao cho không đủ hành trang để ra ngoài.','Tòa Lao động, theo đài RNZ','cánh cửa ra ngoài',['nha']],
+ ['Đi làm từ sáu tuổi','Tòa xác định ba người đàn ông là người lao động từ khi lên sáu. Phụ nữ nấu ăn, giặt giũ cho khoảng 600 người.','Tòa Lao động, theo đài RNZ','tuổi thơ',['cong']],
+ ['Không có đồng nào của mình','Công được trả bằng chỗ ở, đồ ăn và lời hứa cứu rỗi.','Tòa Lao động, theo đài RNZ','tiền để đi',['tien']],
+ ['Nghĩ tới chuyện đi','Đi là mất gia đình, bạn bè, tất cả những gì quen thuộc, để tới một thế giới bạn được dạy phải sợ. Văn bản của nhóm cấm báo cơ quan bên ngoài.','Tòa Lao động, theo đài RNZ','gia đình',['doa']]],
+ that:'Gloriavale',noi:'New Zealand',
+ kl:['Tòa Lao động (5/2022 và 13/7/2023) xác định các cựu thành viên đi kiện là người lao động, không phải tình nguyện viên. Trong vụ thứ hai, thẩm phán nói cái gọi là lựa chọn của sáu phụ nữ phần lớn là ảo.','Ngày 22/9/2026, Ban Đăng ký Từ thiện xóa đăng ký của quỹ trong ba năm vì sai phạm nghiêm trọng.','Yêu cầu tuyên đây là nô dịch: tòa chưa phán.'],
+ nay:['Vẫn còn, hơn 560 người theo chính quỹ. Trường học của họ đóng cửa giữa tháng 12/2026.'],
+ ho:'Tháng 5/2022, lãnh đạo xin lỗi công khai vì đã không bảo vệ người bị bóc lột và lạm dụng. Có thành viên ra tòa nói không ai bị ép, họ làm vì yêu thương.',
+ sua:'Tòa không xét đạo của họ đúng hay sai, chỉ xét quan hệ lao động.',
+ ng2:[['RNZ, 14/7/2023, phán quyết về sáu phụ nữ','https://www.rnz.co.nz/news/crime-and-justice/493716/gloriavale-employment-case-judge-says-suggestion-women-had-choice-largely-illusory'],['RNZ, 17/7/2023, về trường học','https://www.rnz.co.nz/news/education/493872/education-review-office-reviewing-gloriavale-school-after-employment-court-case'],['RNZ, 9/12/2023, kháng cáo','https://www.rnz.co.nz/news/crime-and-justice/504301/gloriavale-s-bid-to-appeal-employment-ruling-largely-fails'],['RNZ, 13/8/2026, vụ kiện thanh tra lao động','https://www.rnz.co.nz/news/crime-and-justice/987092/former-gloriavale-members-seek-damages-after-employment-court-win-against-labour-inspectorate'],['RNZ, 22/9/2026, quỹ từ thiện','https://www.rnz.co.nz/news/community/1517148/gloriavale-s-christian-church-community-trust-loses-charity-status'],['RNZ, 21/12/2026, trường đóng cửa','https://www.rnz.co.nz/news/education/3296271/gloriavale-gives-up-fight-to-keep-school-open']]}
+];
+
+let dung={};try{dung=JSON.parse(localStorage.getItem('bay-to-roi'))||{}}catch{}
+if(typeof dung!=='object'||Array.isArray(dung))dung={};
+let xem=null,k=0,hienTen=false;
+const luu=()=>{try{localStorage.setItem('bay-to-roi',JSON.stringify(dung))}catch{}};
+const xong=n=>Number.isInteger(dung[n.id])&&dung[n.id]>=0&&dung[n.id]<=n.b.length;
+const loiDung=(n,s)=>s===0?'quay về ngay ở cửa':s===n.b.length?'đi hết đường':`dừng sau bước ${s}`;
+
+// hình vẽ là hằng số trong trang, không nhận dữ liệu ngoài
+const to=(n,the,mat)=>{const e=el(the,null,'to');e.style.setProperty('--nen',n.nen);e.style.setProperty('--ng',(the==='a'?n.ng:0)+'deg');e.style.setProperty('--fo',n.fo);
+ const r=el('span',null,'ruot');r.style.display='block';r.append(el('b',n.dau));const h=el('span');h.innerHTML=`<svg viewBox="0 0 112 84" aria-hidden="true">${n.ve}</svg>`;r.append(h.firstChild,el('p',n.phu));
+ if(the==='a'&&xong(n))r.append(el('span',n.that+': bạn '+loiDung(n,dung[n.id]),'da'));
+ const m=el('span',null,'manh');m.setAttribute('aria-hidden','true');for(let i=0;i<5;i++)m.append(el('i','',i<mat?'roi':''));
+ e.append(r,m);if(the==='a')e.href='#'+n.id;return e};
+
+const veTuong=()=>{$('mang').replaceChildren(...N.map(n=>to(n,'a',xong(n)?dung[n.id]:0)));
+ const d=N.filter(xong).length;$('tien-do').textContent=d?`Bạn đã bóc ${d} trên 7 tờ.`:''};
+
+const veBang=()=>{const h=el('thead'),r=el('tr');r.append(el('th','Tờ rơi','name'),...COT.map(c=>{const t=el('th',c[1]);t.scope='col';return t}));h.append(r);
+ const b=el('tbody');for(const n of N){const r=el('tr'),t=el('th',hienTen||xong(n)?n.that:n.ten,'name');t.scope='row';r.append(t);
+  for(const [c,l] of COT){const o=el('td'),co=n.b.some(x=>x[4].includes(c));if(co){const s=el('span');s.role='img';s.setAttribute('aria-label','Có: '+l);o.append(s)}else o.append(el('em','–'));r.append(o)}b.append(r)}
+ $('bang').replaceChildren(h,b)};
+
+const buoc=(b,i,sau)=>{const l=el('li',null,sau?'sau':'');l.append(el('h3',`${i+1}. ${b[0]}`),el('p',b[1]),el('span',b[2],'nhan'));return l};
+const ds=(t,a)=>{const u=el('ul');u.append(...a.map(x=>el('li',x)));return [el('h3',t),u]};
+
+const veHoSo=()=>{const n=xem,x=xong(n),s=x?dung[n.id]:k;
+ $('to-dang-xem').replaceChildren(to(n,'div',s));$('dau-hs').textContent=n.dau==='(không có tờ rơi)'?'Không có lời mời nào':n.ten;$('cua').textContent=n.cua;
+ const d=$('dadua');d.replaceChildren();if(s){d.append(el('b','Đã trao đi:'),n.b.slice(0,s).map(b=>b[3]).join(', ')+'.')}
+ const o=el('ol',null,'buoc');n.b.forEach((b,i)=>{if(i<s)o.append(buoc(b,i,false));else if(x){if(i===s){const m=el('li','Bạn dừng ở đây. Người ở lại thì đi tiếp:','moc');o.append(m)}o.append(buoc(b,i,true))}});$('noi').replaceChildren(o);
+ const g=$('nut');g.replaceChildren();const nut=(t,f,c)=>{const b=el('button',t,c);b.type='button';b.onclick=f;g.append(b);return b};
+ const L=$('lo');L.hidden=!x;L.replaceChildren();
+ if(!x){const cuoi=k===n.b.length-1,sinh=n.id==='to-trang';
+  nut(k===0?(sinh?'Lớn lên':'Vào xem thử'):cuoi?'Xem bước cuối':'Đi tiếp',()=>{k++;if(k===n.b.length)chot(k);else{veHoSo();$('noi').querySelector('li:last-child')?.scrollIntoView({block:'nearest'})}},'chinh');
+  nut(k===0?(sinh?'Bỏ qua, xem đây là đâu':'Không quan tâm, đi về'):'Tới đây thì tôi về',()=>chot(k));
+ }else{
+  L.append(el('h2',n.that),el('p',n.noi),...ds('Tòa và cơ quan điều tra kết luận',n.kl),...ds('Bây giờ',n.nay),el('h3','Phía họ, và giới hạn của hồ sơ'),el('p',n.ho),el('h3','Hay hiểu nhầm'),el('p',n.sua),el('h3','Nguồn, đọc ngày 30 và 31/12/2026'));
+  const u=el('ul',null,'nguon');for(const [t,h] of n.ng2){const l=el('li'),a=el('a',t);a.href=h;l.append(a);u.append(l)}L.append(u);
+  const con=N.find(m=>!xong(m));nut(con?'Bóc tờ khác':'Quay lại bức tường',()=>{location.hash='#tuong'},'chinh');nut('Đi lại từ đầu',()=>{delete dung[n.id];k=0;luu();tatCa()});
+ }};
+const chot=s=>{dung[xem.id]=s;luu();tatCa();$('lo').scrollIntoView({block:'nearest'})};
+const tatCa=()=>{veTuong();veBang();if(xem)veHoSo()};
+const di=dau=>{const n=N.find(n=>'#'+n.id===location.hash);xem=n||null;k=0;$('tuong').hidden=!!n;$('ho-so').hidden=!n;tatCa();
+ if(n){scrollTo(0,0);$('dau-hs').focus({preventScroll:true})}else if(!dau)scrollTo(0,0)};
+$('ve').onclick=e=>{e.preventDefault();location.hash='#tuong'};
+$('hien-ten').onclick=e=>{hienTen=!hienTen;e.target.setAttribute('aria-pressed',hienTen);e.target.textContent=hienTen?'Giấu tên lại':'Hiện tên thật của cả bảy nhóm';veBang()};
+addEventListener('hashchange',()=>di(false));di(true);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kéo sợi chỉ thời trang nhanh</title>
+<meta name="description" content="Chín con số hay được nhắc về thời trang nhanh, thêu trên một chiếc áo. Kéo chỉ để lần ngược tới nơi nói đầu tiên.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+<style>
+:root{--nen:#c2331f;--trennen:#fff;--ao:#fbfbfa;--bong:#e3e4e8;--duong:#c9cbd2;--muc:#17181c;--mo:#54565e;--nhan:#fff;--ke:#c4c6cd;
+--xanh:#1b4a97;--trenxanh:#fff;--trang:#fff;--c1:#1b4a97;--c2:#c2331f;--c3:#0b7350;--do:#b32c19;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--nen:#6a1b10;--ao:#1d1e23;--bong:#15161a;--duong:#3a3c45;--muc:#f1f1ee;--mo:#b4b6bf;--nhan:#24252b;--ke:#4a4c56;--xanh:#12305f;--trang:#17181c;--c1:#8db4ff;--c2:#ff8a73;--c3:#5fd3a2;--do:#ff9a85;color-scheme:dark}}
+:root[data-theme=dark]{--nen:#6a1b10;--ao:#1d1e23;--bong:#15161a;--duong:#3a3c45;--muc:#f1f1ee;--mo:#b4b6bf;--nhan:#24252b;--ke:#4a4c56;--xanh:#12305f;--trang:#17181c;--c1:#8db4ff;--c2:#ff8a73;--c3:#5fd3a2;--do:#ff9a85;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--nen);color:var(--muc);font:16.5px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-weight:700;font-stretch:80%;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,4.3vw,54px)}
+h2{font-size:clamp(28px,3.4vw,42px);max-width:22ch}
+p{margin:0 0 .8em;max-width:62ch}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;font-weight:600;color:inherit;background:none;border:2px solid currentColor;border-radius:3px;min-height:44px;padding:8px 16px;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.dai{padding:clamp(36px,5vw,76px) max(5vw,16px)}
+.dai>*{max-width:1180px;margin-inline:auto}
+
+#dau{background:var(--nen);color:var(--trennen);display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:12px;padding:0 max(3vw,16px) 0 0;overflow:clip}
+#khung{grid-column:1;grid-row:1/3;margin-left:-5vw}
+#khung svg{display:block;width:100%;height:auto;overflow:visible;user-select:none;-webkit-user-select:none}
+#loi{grid-column:2;grid-row:1;padding-top:clamp(28px,4vw,56px)}
+#loi p{margin-top:14px;font-size:18px;max-width:46ch}
+.nut{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+#dem{font-weight:600;margin:0}
+
+.so{cursor:grab;touch-action:pan-y;outline:none}
+.so:active{cursor:grabbing}
+.so .mui{fill:none;stroke-width:2.7}
+.so .lo{fill:var(--duong)}
+.so .day{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.so text{font-weight:600;font-size:22px;font-stretch:80%;fill:var(--muc);text-anchor:middle}
+.so text.vien{fill:var(--ao);stroke:var(--ao);stroke-width:6;stroke-linejoin:round}
+.so.chon text.vien,.so:hover text.vien{fill:var(--bong);stroke:var(--bong)}
+.so .vung{fill:transparent}
+.so.chon .vung,.so:hover .vung{fill:var(--bong)}
+.so:focus-visible .vung{stroke:var(--muc);stroke-width:3}
+.m1{stroke:var(--c1)}.m2{stroke:var(--c2)}.m3{stroke:var(--c3)}
+
+#nhan{grid-column:2;grid-row:2;align-self:start;margin:24px 0 48px;background:var(--nhan);color:var(--muc);padding:26px 24px 22px;position:relative;box-shadow:0 10px 0 -2px rgba(0,0,0,.16)}
+#nhan::before{content:"";position:absolute;inset:8px 10px auto;border-top:3px dashed var(--ke)}
+#nhan h2{font-size:clamp(24px,2.3vw,31px);max-width:none;margin:4px 0 14px}
+#nhan ol{list-style:none;margin:0;padding:0}
+#nhan li{position:relative;padding:0 0 16px 30px}
+#nhan li::before{content:"";position:absolute;left:7px;top:9px;bottom:-9px;border-left:3px solid var(--chi)}
+#nhan li::after{content:"";position:absolute;left:1px;top:5px;width:15px;height:15px;border-radius:50%;background:var(--nhan);border:3px solid var(--chi)}
+#nhan li.an{display:none}
+#nhan li.cuoi::before{display:none}
+#nhan li.cuoi.giu::after{background:var(--chi)}
+#nhan li.cuoi.bung::after{border-style:dotted}
+#nhan li b{display:block;font-stretch:88%}
+#nhan li span{color:var(--mo);font-size:14.5px}
+.kl{border-top:2px solid var(--muc);padding-top:14px;margin-top:4px}
+.kl strong{font-size:22px;font-stretch:82%;line-height:1.2;display:block;margin-bottom:6px}
+.kl p:last-child{margin-bottom:0}
+.cho{color:var(--mo);margin:0}
+
+.soc{height:26px;background:repeating-linear-gradient(90deg,#c2331f 0 26px,#fff 26px 34px,#1b4a97 34px 60px,#fff 60px 68px)}
+#nuoc{background:var(--xanh);color:var(--trenxanh)}
+#nuoc .mo{color:#d5e2f8}
+.hai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,4vw,64px);align-items:start}
+.hai h2+p{margin-top:18px}
+.cot{font-variant-numeric:tabular-nums}
+.cot>div{display:grid;grid-template-columns:112px minmax(0,1fr) 124px;gap:12px;align-items:center;margin-bottom:6px}
+.cot i{display:flex;height:20px}
+.cot i u{background:#fff;height:100%}.cot i s{background:#7fa9e6;height:100%}
+.cot em{font-style:normal;text-align:right}
+.cot .tb{font-weight:700}
+.cot .dau{font-size:14px;color:#d5e2f8}
+.cot .dau i{height:auto;gap:18px;flex-wrap:wrap}
+.cot .dau i span::before{content:"";display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-1px;background:#fff}
+.cot .dau i span+span::before{background:#7fa9e6}
+
+#khau{background:var(--trang)}
+.kh{margin:28px auto 0;display:grid;gap:14px}
+.kh div{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:4px 20px;align-items:center}
+.kh i{display:flex;align-items:center;gap:12px;font-style:normal;font-weight:700;font-size:22px;font-stretch:82%}
+.kh i::before{content:"";height:38px;width:calc(var(--w)*.84);background:var(--c1)}
+.kh .to i::before{background:var(--do)}
+.kh small{display:block;font-size:14.5px;color:var(--mo)}
+.mo{color:var(--mo)}
+
+#mac{background:var(--nen);color:var(--trennen)}
+#mac .mo{color:#ffe1da}
+#lan{width:100%;height:44px;accent-color:#fff;margin:8px 0 2px;cursor:pointer}
+.kq{display:flex;flex-wrap:wrap;gap:10px 48px;margin:18px 0 10px}
+.kq div{font-stretch:80%}
+.kq b{display:block;font-size:clamp(40px,6vw,72px);line-height:1;font-variant-numeric:tabular-nums}
+
+#nguon{background:var(--trang)}
+#nguon h3{font-size:20px;font-stretch:85%;margin:30px auto 10px}
+#nguon ul{padding-left:1.1em;margin-block:0;columns:2;column-gap:48px}
+#nguon ul.mot{columns:1}
+#nguon li{margin-bottom:10px;break-inside:avoid;overflow-wrap:anywhere}
+
+@media(max-width:900px){
+#dau{display:flex;flex-direction:column;padding:0}
+#loi{order:-1;padding:30px 16px 4px}
+#khung{margin:0;width:min(170vw,900px);position:relative;left:50%;transform:translateX(-50%)}
+#nhan{margin:8px 16px 40px}
+.hai{grid-template-columns:minmax(0,1fr)}
+#nguon ul{columns:1}
+}
+@media(max-width:560px){
+.cot{font-size:14.5px}.cot>div{grid-template-columns:88px minmax(0,1fr) 92px;gap:8px}
+.kh div{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<main>
+<section id="dau">
+<div id="khung"></div>
+<div id="loi">
+<h1>Kéo sợi chỉ xem con số nào bung</h1>
+<p>Chín con số hay được nhắc về thời trang nhanh, thêu trên một chiếc áo. Kéo một sợi, bạn lần ngược từ người nhắc lại tới người nói đầu tiên. Có số gỡ nút ra vẫn chắc, có số tuột sạch.</p>
+<div class="nut"><button id="keohet" type="button">Kéo hết</button><button id="khaulai" type="button">Khâu lại</button><p id="dem" aria-live="polite"></p></div>
+</div>
+<div id="nhan" aria-live="polite"></div>
+</section>
+
+<div class="soc"></div>
+<section class="dai" id="nuoc"><div class="hai">
+<div>
+<h2>Cùng một áo thun, nước tưới chênh nhau 23 lần</h2>
+<p>Con số 2.700 lít có gốc, nhưng nó là trung bình thế giới, và bốn phần mười là nước mưa rơi xuống ruộng bông. Bông Brazil hầu như chỉ uống nước mưa. Bông Turkmenistan và Uzbekistan gần như chỉ sống bằng nước tưới.</p>
+<p>Hỏi “bông trồng ở đâu” có ích hơn hỏi “áo tốn bao nhiêu nước”.</p>
+<p class="mo">Lít nước cho 250 g vải bông thành phẩm, chưa tính phần nước để pha loãng chất thải. Mình chia từ bảng 3.5 của báo cáo UNESCO-IHE 2005, số liệu mùa vụ 1997 đến 2001, nên hãy đọc như so sánh giữa các nơi, đừng đọc như số của năm nay.</p>
+</div>
+<div class="cot" id="cot"></div>
+</div></section>
+
+<section class="dai" id="khau">
+<h2>Hơn nửa khí thải nằm ở khâu dệt, nhuộm và hoàn tất vải</h2>
+<div class="kh">
+<div><span>Trồng bông, khai thác nguyên liệu<small>241 triệu tấn CO₂ tương đương</small></span><i style="--w:46.2%">24%</i></div>
+<div><span>Kéo sợi<small>156 triệu tấn</small></span><i style="--w:28.8%">15%</i></div>
+<div class="to"><span>Dệt, nhuộm, hoàn tất vải<small>536 triệu tấn</small></span><i style="--w:100%">52%</i></div>
+<div><span>Cắt may<small>91 triệu tấn</small></span><i style="--w:17.3%">9%</i></div>
+</div>
+<p class="mo" style="margin-top:22px">Viện Tài nguyên Thế giới (WRI) và Apparel Impact Institute ước tính cho năm 2019, tổng 1,025 tỉ tấn. Chưa tính giặt, sấy và vứt bỏ. Chính nhóm tác giả gọi đây là ước tính thô, dùng để biết nên sửa khâu nào trước.</p>
+</section>
+
+<section class="dai" id="mac">
+<h2>Phần đã tốn rồi thì chỉ còn cách mặc nhiều lần hơn</h2>
+<div>
+<p style="margin-top:18px"><label for="lan">Một áo thun bông 250 g, mặc <b id="lanso">7</b> lần rồi bỏ. Mỗi lần mặc gánh:</label></p>
+<input id="lan" type="range" min="1" max="200" value="7">
+<div class="kq"><div><b id="kqn"></b>lít nước</div><div><b id="kqc"></b>gam CO₂ tương đương</div></div>
+<p class="mo">Lấy 2.720 lít nước (UNESCO-IHE) và 17 kg CO₂ tương đương cho mỗi kg vải (Quỹ Ellen MacArthur, trung bình mọi loại vải) rồi chia đều. Chưa tính giặt giũ, nên đây là cách hình dung, không phải dấu chân thật của chiếc áo bạn đang mặc.</p>
+</div>
+</section>
+<div class="soc"></div>
+
+<section class="dai" id="nguon">
+<h2>Đọc từ đâu, và chỗ nào chưa lần được</h2>
+<h3>Các nguồn đã mở, đọc ngày 30/12/2026</h3>
+<ul id="ds"></ul>
+<h3>Chưa lần được</h3>
+<ul class="mot">
+<li><b>Thông cáo UNECE tháng 7/2018</b>, nơi Liên Hợp Quốc dẫn cho con số 10%. Trang chặn trình duyệt của mình, nên mình không biết trong đó có dẫn tiếp nguồn nào không.</li>
+<li><b>Bài của Alden Wicker trên Racked và Vox, bài của New York Times</b> về câu “ngành ô nhiễm thứ hai”. Mình chỉ đọc lời kể lại trong báo cáo của Transformers Foundation.</li>
+<li><b>92 triệu tấn rác dệt may mỗi năm</b> và <b>bông dùng 25% thuốc trừ sâu thế giới</b>: hai số rất hay gặp, mình chưa mở được nguồn gốc nên không thêu lên áo.</li>
+<li><b>Dữ liệu bán hàng của Euromonitor</b>, gốc của “100 tỉ món” và “giảm 36% số lần mặc”: phải mua mới xem được.</li>
+</ul>
+<h3>Cách xếp loại</h3>
+<ul class="mot">
+<li><b>Giữ được:</b> tìm ra phép tính gốc, và nó nói đúng điều người ta nhắc lại.</li>
+<li><b>Sờn:</b> có gốc, nhưng dọc đường rơi mất chữ, đổi nghĩa, hoặc gốc yếu hơn lời nhắc lại.</li>
+<li><b>Bung hết:</b> mình không tìm ra phép tính hay phép đo nào đứng sau. Bung không có nghĩa là ngành này sạch, chỉ là con số ấy chưa chứng minh được gì.</li>
+<li>Transformers Foundation do các hãng denim và bông góp tiền, nên mình chỉ dùng báo cáo của họ cho việc ai đã đi tìm nguồn, không dùng cho số liệu về bông.</li>
+</ul>
+</section>
+</main>
+<script>
+{
+const NG={
+wri:['WRI và Apparel Impact Institute, Roadmap to Net Zero, 11/2021, trang 1, 5 và 11','https://files.wri.org/d8/s3fs-public/2021-11/roadmap-net-zero-delivering-science-based-targets-apparel-sector.pdf'],
+unfccc:['UN Climate Change (UNFCCC), 6/9/2018','https://unfccc.int/news/un-helps-fashion-industry-shift-to-low-carbon'],
+un:['UN News, 25/3/2019','https://news.un.org/en/story/2019/03/1035161'],
+emf:['Quỹ Ellen MacArthur, A New Textiles Economy, 11/2017, trang 18 đến 21, 36 đến 38, 125 đến 127, 132 và 133','https://content.ellenmacarthurfoundation.org/m/6d5071bb8a5f05a2/original/A-New-Textiles-Economy-Redesigning-fashions-future.pdf'],
+kant:['Rita Kant, Textile dyeing industry an environmental hazard, Natural Science, 1/2012','https://www.scirp.org/journal/paperinformation?paperid=17027'],
+unesco:['Chapagain, Hoekstra và cộng sự, The water footprint of cotton consumption, UNESCO-IHE, 9/2005, trang 18 và 21','https://www.waterfootprint.org/resources/Report18.pdf'],
+mck:['McKinsey, Style that’s sustainable, 20/10/2016, bản đã đính chính','https://www.mckinsey.com/capabilities/sustainability/our-insights/style-thats-sustainable-a-new-fast-fashion-formula'],
+iucn:['IUCN, Primary Microplastics in the Oceans, 2017, trang 20 và 21','https://portals.iucn.org/library/sites/library/files/documents/2017-002-En.pdf'],
+eea:['Cơ quan Môi trường châu Âu, Microplastics from textiles, 10/2/2022','https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe'],
+nd:['Thời Nay, báo Nhân Dân, 8/3/2023','https://nhandan.vn/anh-huong-cua-thoi-trang-nhanh-voi-moi-truong-post741842.html'],
+eco:['EcoWatch, Fast Fashion 101, 23/9/2021','https://www.ecowatch.com/fast-fashion-guide-2655084121.html'],
+tf:['Transformers Foundation, Cotton: A Case Study in Misinformation, 2021, trang 3, 6 và 8','https://www.transformersfoundation.org/projects/cotton-misinformation'],
+morgan:['Morgan và Birtwistle, An investigation of young fashion consumers’ disposal habits, 2009, chỉ đọc tóm tắt','https://doi.org/10.1111/j.1470-6431.2009.00756.x'],
+barn:['Barnardo’s, trang tin mà link cũ của khảo sát 2015 nay dẫn tới','https://www.barnardos.org.uk/news']
+};
+// k: bung | son | giu. r: phần chỉ kéo ra được. h: [ai nói, nói gì, mã nguồn]
+const SO=[
+{s:'10%',t:['khí thải','toàn cầu'],k:'bung',q:'Thời trang gây 10% khí thải toàn cầu',h:[
+['EcoWatch, 2021','Viết rằng Quỹ Ellen MacArthur quy cho ngành thời trang 10% CO₂ toàn cầu.','eco'],
+['Quỹ Ellen MacArthur, 2017','Ở các trang về khí hậu mình đọc, báo cáo này ghi 1,2 tỉ tấn và 2% ngân sách carbon. Không thấy 10%.','emf'],
+['UN Climate Change, 9/2018','Ghi "khoảng 10%" và dẫn sang một thông cáo của UNECE. Sáu tháng sau, UN News ghi 8%.','unfccc'],
+['Thông cáo UNECE, 7/2018','Trang chặn trình duyệt của mình, chỉ đứt ở đây.',null]],
+c:'Các nhóm có phép tính ra từ 2% đến gần 7%',d:'WRI ra khoảng 2% cho năm 2019. Bảng so sánh của họ ghi 4% cho McKinsey và Global Fashion Agenda, 6,7% cho Quantis. WRI còn dặn: các ước tính này, kể cả của họ, không đủ chắc để tuyên bố ngành may chiếm bao nhiêu phần trăm.'},
+{s:'2.700',t:['lít nước','một áo thun'],k:'giu',q:'Một áo thun bông tốn 2.700 lít nước',h:[
+['Lời nhắc lại','Thường chỉ có con số, không nói đó là nước gì, trồng ở đâu.',null],
+['UNESCO-IHE, 2005','Bảng 4.4: áo thun 250 g tốn 2.720 lít. Gồm 1.230 lít nước tưới và nước nhà máy, 1.110 lít nước mưa, 380 lít để pha loãng chất thải.','unesco']],
+c:'2.720 lít, và 1.110 lít trong đó là nước mưa',d:'Số liệu mùa vụ 1997 đến 2001, tính trung bình thế giới. Bông trồng ở nơi khô hạn và nơi mưa nhiều khác nhau rất xa, xem dải xanh bên dưới.'},
+{s:'20%',t:['nước thải','toàn cầu'],k:'bung',q:'Thời trang thải ra 20% nước thải toàn cầu',h:[
+['UN News, 2019','"20% nước thải toàn cầu", không ghi nguồn.','un'],
+['UN Climate Change, 2018','Cũng câu ấy, cũng không ghi nguồn.','unfccc'],
+['Quỹ Ellen MacArthur, 2017','Nói khác: 20% "ô nhiễm nước công nghiệp", dẫn bài của Rita Kant.','emf'],
+['Rita Kant, 2012','"Ngân hàng Thế giới ước tính 17 đến 20%". Câu này không có số chú thích, và cả mười tài liệu tham khảo không có cái nào của Ngân hàng Thế giới.','kant']],
+c:'Khoảng 124 lít nước thải nhà máy cho một áo thun',d:'Đây là số đo ở khâu tẩy, nhuộm, in và hoàn tất: 496 m³ cho mỗi tấn vải bông, theo số của Cơ quan Bảo vệ Môi trường Mỹ năm 1996 dẫn trong báo cáo UNESCO-IHE. Mình chia ra 250 g. Tỉ lệ trên toàn thế giới thì mình không tìm được phép tính nào.'},
+{s:'7',t:['lần mặc','rồi vứt'],k:'son',q:'Mỗi món đồ chỉ được mặc 7 lần rồi vứt',h:[
+['McKinsey, 2016','"Một số ước tính" cho thấy người ta bỏ đồ rẻ nhất sau 7 hoặc 8 lần mặc. Không ghi ước tính của ai.','mck'],
+['Quỹ Ellen MacArthur, 2017','"Một số món" bị bỏ sau 7 đến 10 lần. Dẫn khảo sát của hội từ thiện Barnardo’s và một nghiên cứu về nữ giới trẻ.','emf'],
+['Barnardo’s, Anh, 2015','Khảo sát 1.500 phụ nữ, do chính hội công bố. Link cũ nay chỉ về trang tin chung, bài trước 2020 phải hỏi phòng báo chí.','barn']],
+c:'Số lần mặc giảm 36% trong 15 năm',d:'Đây là phép tính cho cả thế giới của Quỹ Ellen MacArthur, dựa trên dữ liệu bán hàng. Con số 7 là của một nhóm người ở Anh, về một phần tủ đồ, không phải của mọi chiếc áo.'},
+{s:'1',t:['xe rác','mỗi giây'],k:'giu',q:'Mỗi giây một xe rác quần áo bị chôn hoặc đốt',h:[
+['UN News, 2019','Nhắc đúng nguyên văn, không ghi nguồn.','un'],
+['Quỹ Ellen MacArthur, 2017','Trang 37 có câu này, chú thích 61 cho biết cỡ xe: 17,5 m³, nén 150 kg mỗi m³, tức khoảng 2,6 tấn.','emf']],
+c:'Đúng cỡ, hơi làm tròn lên',d:'Mình tính lại bằng số của chính báo cáo: 87% của 53 triệu tấn sợi làm quần áo là một xe mỗi 1,8 giây. Lấy cả 71 triệu tấn vải các loại, giả sử cùng tỉ lệ, là một xe mỗi 1,3 giây.'},
+{s:'35%',t:['vi nhựa','ngoài biển'],k:'son',q:'35% vi nhựa trong đại dương là từ giặt quần áo',h:[
+['Báo Nhân Dân, 2023','Khoảng 35% hạt vi nhựa trong đại dương là do giặt vải tổng hợp, theo IUCN.','nd'],
+['Cơ quan Môi trường châu Âu, 2022','Đưa cả khoảng: 16 đến 35% trên thế giới, riêng châu Âu 8%.','eea'],
+['IUCN, 2017','34,8% lượng vi nhựa nguyên sinh thải ra biển mỗi năm, theo kịch bản giữa. Nguyên sinh là hạt ra môi trường khi đã nhỏ sẵn, chưa tính rác nhựa vỡ vụn dần.','iucn']],
+c:'35% của phần nguyên sinh, khoảng 5,5% nếu gộp cả rác nhựa',d:'Chữ "nguyên sinh" rơi mất dọc đường. Con số 5,5% là mình tính từ kịch bản giữa của IUCN: 0,52 triệu tấn sợi vải trên 1,5 triệu tấn vi nhựa nguyên sinh cộng 8 triệu tấn rác nhựa. Vải rụng nhiều nhất ở 5 đến 10 lần giặt đầu, nên mua mới liên tục là rụng nhiều.'},
+{s:'2',t:['đứng thứ hai','về ô nhiễm'],k:'bung',q:'Thời trang là ngành gây ô nhiễm thứ hai thế giới',h:[
+['UN News, 2019','"Nhiều người tin là" ngành ô nhiễm thứ hai. Không nói ai tin.','un'],
+['EcoWatch, 2015','Bài có câu này ngay ở tựa. Link cũ nay chuyển sang một bài khác.','eco'],
+['Alden Wicker, 2017, rồi New York Times','Hai lần đi tìm nguồn gốc, hai lần về tay không, theo lời kể của Transformers Foundation.','tf']],
+c:'Không ai có bảng xếp hạng',d:'Muốn xếp hạng thì phải quyết định so khí thải, nước hay hóa chất, và gộp ngành ra sao. Điều có phép tính là: làm vải năm 2015 thải 1,2 tỉ tấn CO₂ tương đương, nhiều hơn mọi chuyến bay quốc tế và tàu biển cộng lại, theo Quỹ Ellen MacArthur.'},
+{s:'3/5',t:['bị vứt trong','vòng một năm'],k:'son',q:'Ba phần năm quần áo bị vứt trong vòng một năm',h:[
+['Quỹ Ellen MacArthur, 2017','Hơn một nửa đồ thời trang nhanh bị bỏ khi chưa đầy một năm. Dẫn McKinsey.','emf'],
+['McKinsey, 2016','Bản hiện nay ghi: cứ 5 món làm ra thì có lượng tương đương 3 món bị chôn hoặc đốt mỗi năm. Cuối bài có lời đính chính đúng con số này.','mck']],
+c:'Mỗi năm vứt lượng bằng 3/5 lượng làm ra',d:'Đồ bị vứt năm nay có thể đã mua từ nhiều năm trước. Bài gốc, ở bản đã sửa, không nói chiếc áo mới mua sẽ vào thùng rác trong 12 tháng.'},
+{s:'100',t:['tỉ món','mỗi năm'],k:'giu',q:'Mỗi năm thế giới làm ra 100 tỉ món quần áo',h:[
+['McKinsey, 2016','Sản lượng gấp đôi từ năm 2000, lần đầu vượt 100 tỉ món vào năm 2014, gần 14 món mỗi người.','mck'],
+['Quỹ Ellen MacArthur, 2017','Khoảng 50 tỉ món năm 2000, hơn 100 tỉ món năm 2015.','emf'],
+['Euromonitor, 2016','Dữ liệu bán hàng mà báo cáo trên dẫn. Phải mua mới xem được, nên mình dừng trước cửa.',null]],
+c:'Gấp đôi trong khoảng 15 năm',d:'Hai nơi nói khớp nhau. Đây cũng là con số giải thích nhiều nhất: quần áo tăng gấp đôi trong khi mỗi món được mặc ít lần hơn. Cả hai dừng ở 2014 và 2015, mình chưa có số mới hơn.'}
+];
+const TEN={bung:'Bung hết',son:'Sờn',giu:'Giữ được'},KEO={bung:1,son:.6,giu:.28};
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const esc=t=>String(t).replace(/"([^"]*)"/g,'“$1”').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const vn=(n,d=0)=>n.toLocaleString('vi-VN',{maximumFractionDigits:d,minimumFractionDigits:d});
+
+// Bộ chữ một nét: L là đường gãy, A là cung [tâm x, tâm y, rx, ry, góc đầu, góc cuối]
+const CHU={
+'0':[12,[['A',6,10,5.4,9.4,-90,270]]],
+'1':[6,[['L',.6,4.6,4.4,.8,4.4,19.4]]],
+'2':[12,[['A',6,6,5.1,5.3,185,400],['+',.8,19.2,11.6,19.2]]],
+'3':[11,[['A',5.2,5.4,4.6,4.8,205,450],['A',5.2,14.8,5.1,4.6,270,515]]],
+'5':[11.5,[['L',10.4,.8,2.4,.8,1.7,8.8],['A',5.4,13.3,5.4,6,222,510]]],
+'7':[11.5,[['L',.6,.8,11,.8,4.4,19.4]]],
+'%':[17,[['A',3.9,5,3.4,4.2,0,360],['L',14.4,.8,3.4,19.4],['A',13.6,15.2,3.4,4.2,0,360]]],
+'/':[9,[['L',8.2,.6,.8,19.6]]],
+'.':[2.4,[['L',.9,19,1.9,19]]]};
+const rong=s=>[...s].reduce((a,c)=>a+CHU[c][0]+3.6,-3.6);
+function mui(s,cx,cy){ // trả về các mũi [x,y,góc] theo đúng thứ tự khâu
+  const w=rong(s),k=Math.min(4.3,138/w),B=8.4,ra=[];let x0=cx-w*k/2;const y0=cy-10*k;
+  for(const c of s){
+    const net=[];
+    for(const [l,...v] of CHU[c][1]){
+      if(l==='A'){const p=[];for(let i=0;i<=40;i++){const g=(v[4]+(v[5]-v[4])*i/40)*Math.PI/180;p.push([v[0]+v[2]*Math.cos(g),v[1]+v[3]*Math.sin(g)])}net.push(p)}
+      else{const p=[];for(let i=0;i<v.length;i+=2)p.push([v[i],v[i+1]]);l==='+'?net[net.length-1].push(...p):net.push(p)}
+    }
+    for(const p of net){
+      const d=p.map(([x,y])=>[x0+x*k,y0+y*k]),L=[0];
+      for(let i=1;i<d.length;i++)L.push(L[i-1]+Math.hypot(d[i][0]-d[i-1][0],d[i][1]-d[i-1][1]));
+      const T=L[L.length-1],n=Math.max(1,Math.round(T/B));let j=1;
+      for(let m=0;m<n;m++){const t=(m+.5)*T/n;while(j<L.length-1&&L[j]<t)j++;
+        const f=(t-L[j-1])/(L[j]-L[j-1]||1),a=d[j-1],b=d[j];
+        ra.push([a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI])}
+    }
+    x0+=(CHU[c][0]+3.6)*k;
+  }
+  return ra;
+}
+const el=(t,a,cha)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(cha)cha.append(e);return e};
+const nhich=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+$('khung').innerHTML=`<svg viewBox="0 0 1000 1064" role="group" aria-label="Áo thun thêu chín con số"><defs><clipPath id="cl"><path id="hinh" d="M405 66C340 82 290 100 250 118C190 150 130 250 70 372L205 440C222 405 234 382 246 362C250 560 246 780 240 985Q500 1006 760 985C754 780 750 560 754 362C766 382 778 405 795 440L930 372C870 250 810 150 750 118C710 100 660 82 595 66C575 142 425 142 405 66Z"/></clipPath></defs>
+<use href="#hinh" x="16" y="24" style="fill:rgba(0,0,0,.18)"/>
+<path d="M405 66Q500 96 595 66C575 142 425 142 405 66Z" style="fill:var(--duong)"/>
+<use href="#hinh" style="fill:var(--ao)"/>
+<g clip-path="url(#cl)" style="fill:var(--bong)"><path d="M754 330C738 520 742 800 730 1000H800V330Z"/><path d="M750 118C764 220 762 300 754 362L795 440L860 420C820 330 790 220 750 118Z"/><path d="M250 118C236 220 238 300 246 362L205 440L180 420C205 330 230 220 250 118Z"/><path d="M246 420C300 452 330 456 350 450C318 470 280 474 246 462Z"/><path d="M246 905C330 930 380 962 400 1000H246Z" opacity=".7"/><path d="M600 1000C640 940 700 900 760 890V1000Z" opacity=".7"/></g>
+<g style="fill:none;stroke:var(--duong);stroke-width:3"><path d="M388 70C412 164 588 164 612 70"/><path d="M250 118C234 220 238 300 246 362"/><path d="M750 118C766 220 762 300 754 362"/><path d="M242 958Q500 979 758 958" stroke-dasharray="9 6"/><path d="M82 350L216 418M918 350L784 418" stroke-dasharray="9 6"/></g>
+<g id="cacso"></g></svg>`;
+
+const X=[331,500,669],Y=[262,500,738];
+let chon=0;
+SO.forEach((o,i)=>{
+  const cx=X[i%3],cy=Y[i/3|0];o.i=i;o.cx=cx;o.cy=cy;o.p=0;o.m=mui(o.s,cx,cy);o.max=KEO[o.k];
+  const g=o.g=el('g',{class:'so',tabindex:0,role:'button','aria-label':'Kéo chỉ: '+o.q},$('cacso'));
+  el('rect',{class:'vung',x:cx-82,y:cy-62,width:164,height:176,rx:8},g);
+  o.lo=el('g',{class:'lo'},g);o.m.forEach(([x,y])=>el('circle',{cx:x,cy:y,r:1.9},o.lo));
+  o.e=o.m.map(([x,y,a])=>el('ellipse',{class:'mui m'+(i%3+1),rx:6.3,ry:3,transform:`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(0)})`},g));
+  o.soi=el('path',{class:'day m'+(i%3+1)},g);
+  for(const c of['vien','chu'])o.t.forEach((t,j)=>{el('text',{class:c,x:cx,y:cy+74+j*25},g).textContent=t});
+  let bd=null;
+  g.addEventListener('pointerdown',e=>{bd={x:e.clientX,y:e.clientY,p:o.p,k:0};mo(i)});
+  g.addEventListener('pointermove',e=>{if(!bd)return;const d=Math.hypot(e.clientX-bd.x,e.clientY-bd.y);
+    if(!bd.k&&d<8)return;if(!bd.k){bd.k=1;cancelAnimationFrame(o.r);try{g.setPointerCapture(e.pointerId)}catch{}}
+    const r=$('khung').firstChild.getBoundingClientRect(),z=1000/r.width;
+    dat(o,Math.max(bd.p,Math.min(o.max,d/230)),[(e.clientX-r.left)*z,(e.clientY-r.top)*z])});
+  const tha=()=>{if(!bd)return;const k=bd.k;bd=null;if(k&&o.p<o.max*.55)dat(o,o.p);else keo(o,1)};
+  g.addEventListener('pointerup',tha);g.addEventListener('pointercancel',()=>{if(bd){bd=null;dat(o,o.p)}});
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();mo(i);keo(o,1)}});
+});
+// Vẽ sợi chỉ đã tuột: còn mắc thì rủ từ mũi cuối, bung hết thì rơi xuống gấu áo
+function soi(o,tay){
+  const con=Math.round(o.m.length*(1-o.p));
+  if(!o.p)return'';
+  if(con<=0&&!tay){let d='',x=o.cx-62,y=1024+(o.i%3)*4;for(let t=0;t<=64;t++){const a=t*.62;d+=(t?'L':'M')+(x+t*1.75+13*Math.sin(a)).toFixed(1)+' '+(y+9*Math.cos(a*1.13)+3*Math.sin(t)).toFixed(1)}return d}
+  const [x,y]=o.m[Math.max(0,con-1)];
+  const [hx,hy]=tay||[x+16,y+50+o.p*(o.k==='giu'?90:120)];
+  const L=Math.hypot(hx-x,hy-y)||1,ux=(hx-x)/L,uy=(hy-y)/L,n=Math.max(12,Math.round(L/4));let d='M'+x.toFixed(1)+' '+y.toFixed(1);
+  for(let t=1;t<=n;t++){const f=t/n,a=Math.sin(t*1.25)*4.2*Math.min(1,f*3),r=tay?0:Math.sin(f*3.1)*12;d+='L'+(x+(hx-x)*f-uy*a+r).toFixed(1)+' '+(y+(hy-y)*f+ux*a).toFixed(1)}
+  if(!tay&&o.k==='giu'&&o.p>=o.max)d+='m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0m2 0a3 3 0 1 0 6 0';
+  return d;
+}
+function dat(o,p,tay){
+  o.p=p;const con=Math.round(o.m.length*(1-p));
+  o.e.forEach((e,j)=>e.style.display=j<con?'':'none');
+  o.soi.setAttribute('d',soi(o,tay));
+  if(chon===o.i)nhanlai();
+}
+function keo(o,xem){
+  cancelAnimationFrame(o.r);
+  const a=o.p,b=o.max;
+  const xong=()=>{dat(o,b);tong();if(xem&&innerWidth<=900)$('nhan').scrollIntoView({behavior:nhich?'auto':'smooth',block:'start'})};
+  if(nhich||a>=b)return xong();
+  const t0=performance.now(),T=1100*(b-a)+200;
+  const buoc=t=>{const f=Math.min(1,(t-t0)/T);if(f<1){dat(o,a+(b-a)*f*f*(3-2*f));o.r=requestAnimationFrame(buoc)}else xong()};
+  o.r=requestAnimationFrame(buoc);
+}
+function mo(i){chon=i;SO.forEach((o,j)=>o.g.classList.toggle('chon',j===i));ve='';nhanlai()}
+let ve='';
+function nhanlai(){
+  const o=SO[chon],f=o.p/o.max,n=o.p?Math.min(o.h.length,Math.ceil(f*o.h.length)):0,xong=f>=.999,ma=chon+'|'+n+'|'+xong;
+  if(ma===ve)return;ve=ma;
+  $('nhan').style.setProperty('--chi','var(--c'+(chon%3+1)+')');
+  $('nhan').innerHTML=`<h2>“${esc(o.q)}”</h2>`+(n?`<ol>${o.h.slice(0,n).map(([a,b,c],j)=>`<li class="${j===o.h.length-1?'cuoi '+o.k:''}"><b>${esc(a)}</b>${esc(b)}${c?` <a href="${NG[c][1]}" target="_blank" rel="noopener">Mở nguồn</a>`:''}</li>`).join('')}</ol>`:`<p class="cho">Kéo sợi chỉ trên áo để xem ai nói trước.</p>`)
+  +(xong?`<div class="kl"><p><b>${TEN[o.k]}.</b> ${o.k==='giu'?'Đọc cho đúng là':'Nói được gì thay vào đó'}:</p><strong>${esc(o.c)}</strong><p>${esc(o.d)}</p></div>`:'');
+}
+function tong(){
+  const x=SO.filter(o=>o.p>=o.max),d=k=>x.filter(o=>o.k===k).length;
+  $('dem').textContent=x.length?`Đã kéo ${x.length}/9: ${d('bung')} bung hết, ${d('son')} sờn, ${d('giu')} giữ được`:'Chưa kéo sợi nào';
+}
+$('keohet').onclick=()=>SO.forEach((o,i)=>setTimeout(()=>keo(o),nhich?0:i*140));
+$('khaulai').onclick=()=>{SO.forEach(o=>{cancelAnimationFrame(o.r);dat(o,0)});ve='';nhanlai();tong()};
+
+// Nước theo nơi trồng bông, m³ mỗi tấn vải thành phẩm: tưới và nhà máy, mưa (bảng 3.5)
+const BONG=[['Turkmenistan',14122,991],['Uzbekistan',11140,203],['Ai Cập',10787,0],['Pakistan',9884,2563],['Syria',8405,213],['Thổ Nhĩ Kỳ',7336,701],['Argentina',6107,13118],['Ấn Độ',5726,15837],['Trung bình',4917,4443],['Hy Lạp',4894,1289],['Mexico',4522,2073],['Mali',4067,9120],['Úc',3921,2116],['Trung Quốc',2345,3059],['Mỹ',1897,4070],['Brazil',608,6263]];
+$('cot').innerHTML='<div class="dau"><span>Bông trồng ở</span><i><span>tưới, nhà máy</span><span>mưa</span></i><em>lít tưới, nhà máy</em></div>'+BONG.map(([t,a,b])=>`<div class="${t==='Trung bình'?'tb':''}"><span>${t}</span><i title="${t}: ${vn(a/4)} lít tưới và nhà máy, ${vn(b/4)} lít mưa"><u style="width:${a/215.63}%"></u><s style="width:${b/215.63}%"></s></i><em>${vn(a/4)}</em></div>`).join('');
+
+const lan=$('lan'),chia=()=>{const n=+lan.value;$('lanso').textContent=n;$('kqn').textContent=vn(2720/n,n>60?1:0);$('kqc').textContent=vn(4250/n)};
+lan.oninput=chia;
+$('ds').innerHTML=Object.values(NG).map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('');
+
+const h=window.claude?.hot,bd=d=>{(d?.p||[1]).forEach((p,i)=>{if(p)dat(SO[i],SO[i].max)});if(d?.l)lan.value=d.l;mo(d?.c||0);tong();chia()};
+h?.snapshot?.(()=>({p:SO.map(o=>+(o.p>=o.max)),c:chon,l:lan.value}));
+h?.ready?h.ready(bd):bd(h?.data);
+}
+</script>
+</body>
+</html>
