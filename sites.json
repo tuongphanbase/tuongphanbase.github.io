@@ -180,6 +180,11 @@
           "description": "Làm thiệp Tết và bao lì xì theo bốn mẫu, tải ảnh hoặc PDF A4 để in."
         },
         {
+          "repo": "ma-bam",
+          "title": "Mã băm MD5 và kiểm tra mật khẩu",
+          "description": "Tính MD5, SHA-1, SHA-256 của chữ hoặc tệp, so mật khẩu với mã có sẵn, xem mật khẩu đã lộ chưa. Chạy trên máy, không gửi mật khẩu đi."
+        },
+        {
           "repo": "claude-release-watch",
           "title": "Theo dõi bản phát hành Claude",
           "description": "Tin mới về các bản phát hành Claude, cập nhật mỗi ngày."

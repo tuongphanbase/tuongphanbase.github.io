@@ -15,3 +15,5 @@ jobs:
         working-directory: tu-co
       - run: npm test
         working-directory: ha-noi-xua
+      - run: npm test
+        working-directory: ma-bam

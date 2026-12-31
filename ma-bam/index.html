@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.pwnedpasswords.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Mã băm MD5, SHA-1, SHA-256 và kiểm tra mật khẩu lộ</title>
+<meta name="description" content="Tính mã MD5, SHA-1, SHA-256 của chữ hoặc tệp, so mật khẩu với một mã có sẵn, và xem mật khẩu đã lộ trong các vụ rò rỉ chưa. Mọi phép tính chạy trên máy bạn.">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header>
+  <h1><a href="./">Mã băm</a></h1>
+  <p class="mo">Tính mã MD5, SHA-1, SHA-256 của chữ hoặc tệp, so một mật khẩu với mã có sẵn, và xem mật khẩu đã lộ chưa. Mọi phép tính chạy ngay trên máy bạn, không gửi mật khẩu đi đâu.</p>
+</header>
+<main>
+  <p id="khong-js" class="canh">Trang cần JavaScript để tính mã.</p>
+  <div id="js" hidden>
+  <aside class="canh">
+    <strong>MD5 không còn an toàn để lưu mật khẩu.</strong>
+    Máy tính thường thử được hàng tỉ mã MD5 mỗi giây, và đã có cách tạo hai nội dung khác nhau cùng một mã. SHA-1, SHA-256 trơn cũng quá nhanh để giữ mật khẩu. Nếu bạn viết phần mềm, hãy lưu mật khẩu bằng Argon2id, bcrypt hoặc scrypt, có muối riêng cho từng người. Trang này hợp để kiểm tra, so khớp và đối chiếu tệp tải về.
+  </aside>
+
+  <section>
+    <h2>1. Tính mã</h2>
+    <label for="chu">Mật khẩu hoặc chữ bất kỳ</label>
+    <input id="chu" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <label class="nho"><input id="hien" type="checkbox"> Hiện chữ</label>
+    <table class="ma">
+      <tr><th>MD5</th><td><code id="md5-chu">—</code></td><td><button type="button" data-chep="md5-chu">Chép</button></td></tr>
+      <tr><th>SHA-1</th><td><code id="sha1-chu">—</code></td><td><button type="button" data-chep="sha1-chu">Chép</button></td></tr>
+      <tr><th>SHA-256</th><td><code id="sha256-chu">—</code></td><td><button type="button" data-chep="sha256-chu">Chép</button></td></tr>
+    </table>
+    <p id="nfc" class="u" hidden>Chữ có dấu của bạn đang ở dạng tổ hợp (NFD), nên mã khác với dạng dựng sẵn (NFC) hay gặp hơn. MD5 của dạng NFC: <code id="md5-nfc"></code></p>
+    <p class="u">Chữ được đổi sang byte theo UTF-8, đúng như hầu hết phần mềm làm. Dấu cách ở đầu, ở cuối cũng được tính.</p>
+
+    <label for="tep">Hoặc chọn một tệp</label>
+    <input id="tep" type="file">
+    <div id="kq-tep" hidden>
+      <p id="tep-tt" class="u"></p>
+      <table class="ma">
+        <tr><th>MD5</th><td><code id="md5-tep">—</code></td><td><button type="button" data-chep="md5-tep">Chép</button></td></tr>
+        <tr><th>SHA-1</th><td><code id="sha1-tep">—</code></td><td><button type="button" data-chep="sha1-tep">Chép</button></td></tr>
+        <tr><th>SHA-256</th><td><code id="sha256-tep">—</code></td><td><button type="button" data-chep="sha256-tep">Chép</button></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. So với mã có sẵn</h2>
+    <label for="ma">Dán một mã MD5, SHA-1 hoặc SHA-256</label>
+    <input id="ma" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="vd. 5f4dcc3b5aa765d61d8327deb882cf99">
+    <p id="so" class="kq" aria-live="polite"></p>
+    <p class="u">Trang tự nhận loại mã theo độ dài và so với chữ ở ô 1, cùng tệp đã chọn nếu có. Chữ hoa hay chữ thường đều được.</p>
+  </section>
+
+  <section>
+    <h2>3. Mật khẩu đã lộ chưa?</h2>
+    <p>Hỏi kho <a href="https://haveibeenpwned.com/Passwords">Pwned Passwords</a> của Have I Been Pwned, nơi gom hàng trăm triệu mật khẩu từ các vụ rò rỉ. Trang chỉ gửi 5 ký tự đầu của mã SHA-1 (<code id="gui"></code>), kho trả về mọi mã bắt đầu như thế, rồi trang so phần còn lại ngay trên máy. Kho không biết bạn hỏi mật khẩu nào.</p>
+    <button id="nut-lo" type="button">Kiểm tra rò rỉ</button>
+    <p id="lo" class="kq" aria-live="polite"></p>
+  </section>
+  </div>
+</main>
+<footer>
+  <p>Trang tĩnh. MD5 viết sẵn trong <code>md5.js</code>, SHA-1 và SHA-256 dùng bộ mã hoá có sẵn của trình duyệt. Chỉ khi bấm “Kiểm tra rò rỉ”, trang mới kết nối tới api.pwnedpasswords.com, và chỉ gửi 5 ký tự đầu của mã SHA-1.</p>
+  <p>Mã nguồn: <a href="https://github.com/tuongphanbase/tuongphanbase.github.io/tree/main/ma-bam">thư mục ma-bam trong repo tuongphanbase.github.io</a>.</p>
+</footer>
+<script src="md5.js?v=1"></script>
+<script src="lib.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
