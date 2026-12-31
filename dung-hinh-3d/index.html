@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dựng hình 3D</title>
+<meta name="claude:search" content="Công cụ dựng và xem mô hình 3D trong trình duyệt: mở mô hình ngôi nhà dựng từ video, dựng khối nổi từ một tấm ảnh, xoay, đo, cắt bớt rồi lưu GLB, OBJ, STL, PLY. Màn hình là khung nhìn 3D lớn với bảng thông số bên phải, như một phần mềm dựng hình.">
+<link rel="stylesheet" href="kieu.css">
+</head>
+<body>
+<h1 class="an">Dựng hình 3D</h1>
+<div class="thanh" role="toolbar" aria-label="Thanh lệnh">
+  <button id="mo">Mở mô hình</button>
+  <span class="chua"><button id="luu" aria-haspopup="true" aria-expanded="false">Lưu</button>
+    <span class="thuc" id="luu-ds" hidden>
+      <button data-luu="glb">GLB, có màu, một tệp</button>
+      <button data-luu="obj">OBJ kèm ảnh, cho Blender, SketchUp</button>
+      <button data-luu="stl">STL, để in 3D</button>
+      <button data-luu="ply">PLY, màu theo điểm</button>
+      <button data-luu="png">Ảnh chụp khung nhìn</button>
+    </span></span>
+  <i></i>
+  <button data-nhin="truoc">Trước</button><button data-nhin="phai">Phải</button><button data-nhin="sau">Sau</button><button data-nhin="trai">Trái</button><button data-nhin="tren">Trên</button><button data-nhin="vua">Vừa khung</button>
+  <i></i>
+  <button data-ve="anh" aria-pressed="true">Ảnh màu</button><button data-ve="xam" aria-pressed="false">Khối xám</button><button data-ve="luoi" aria-pressed="false">Khung lưới</button>
+  <i></i>
+  <button id="do" aria-pressed="false">Đo</button><button id="cat" aria-pressed="false">Cắt bớt</button><button id="quay" aria-pressed="false">Tự xoay</button>
+</div>
+<main id="khung">
+  <canvas id="ve" tabindex="0" aria-label="Khung nhìn 3D. Kéo để xoay, lăn để phóng, kéo chuột phải để dời."></canvas>
+  <div id="so-do" hidden></div>
+  <div id="cho" hidden><span id="cho-chu"></span><progress id="cho-so" max="1"></progress></div>
+  <div id="tha" hidden>Thả tệp vào đây</div>
+  <form id="hop-cat" class="hop" hidden>
+    <b>Cắt bớt</b>
+    <label>Bỏ phần dưới <input type="range" id="c-duoi" min="0" max="1" step=".005" value="0"></label>
+    <label>Bỏ phần trên <input type="range" id="c-tren" min="0" max="1" step=".005" value="0"></label>
+    <label>Bỏ vòng ngoài <input type="range" id="c-ngoai" min="0" max=".9" step=".005" value="0"></label>
+    <div><button type="button" id="c-thoi">Trả lại</button> <small>Tệp lưu ra cũng được cắt như đang thấy.</small></div>
+  </form>
+  <form id="hop-do" class="hop" hidden>
+    <b>Đo</b>
+    <p id="do-chu">Chạm hai điểm trên mô hình.</p>
+    <label id="do-that" hidden>Chiều dài thật của đoạn này (m) <span class="hang"><input type="number" id="do-m" min="0.001" step="any" inputmode="decimal"> <button id="do-dat">Đặt tỉ lệ</button></span></label>
+  </form>
+</main>
+<aside>
+  <div class="the" role="tablist" aria-label="Cách dựng">
+    <button role="tab" id="t-nha" aria-controls="p-nha" aria-selected="true">Ngôi nhà</button>
+    <button role="tab" id="t-anh" aria-controls="p-anh" aria-selected="false">Một ảnh</button>
+    <button role="tab" id="t-vat" aria-controls="p-vat" aria-selected="false">Đồ vật</button>
+  </div>
+  <section role="tabpanel" id="p-nha" aria-labelledby="t-nha">
+    <h2>Dựng cả ngôi nhà từ video</h2>
+    <ol>
+      <li><b>Quay.</b> Đi chậm trọn một vòng, máy luôn hướng vào nhà. Đi thêm một vòng cao hơn mái bằng flycam, vì chỗ nào máy không thấy sẽ bị trống. Quay ngang, 1 đến 3 phút.</li>
+      <li><b>Chạy trên Google Colab.</b> Mở <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Colab</a>, tạo sổ mới, chọn <b>Runtime</b>, <b>Change runtime type</b>, <b>T4 GPU</b>. Dán ô mã rồi chạy, chọn video khi được hỏi.
+        <button id="chep">Chép ô mã</button></li>
+      <li><b>Mở kết quả.</b> Colab tải về tệp <code>mo-hinh.glb</code>.
+        <button id="mo2">Mở tệp GLB</button></li>
+    </ol>
+    <p class="nho">Chỉ quay từ mặt đất thì tường vẫn ra đẹp nhưng mái sẽ trống. Cây sát nhà, kính và lan can mảnh hay bị lỗi.</p>
+    <p class="nho">Video được đưa lên máy Colab trong tài khoản Google của bạn, không qua trang này.</p>
+    <h3>Nhà mẫu đang mở</h3>
+    <video src="mau/nha.mp4" poster="mau/nha.jpg" controls muted playsinline preload="none"></video>
+    <p class="nho" id="mau-chu"></p>
+    <button id="mau">Mở lại nhà mẫu</button>
+  </section>
+  <section role="tabpanel" id="p-anh" aria-labelledby="t-anh" hidden>
+    <h2>Dựng khối nổi từ một ảnh</h2>
+    <div class="hang"><button id="chon-anh">Chọn ảnh</button><button id="anh-mau">Dùng ảnh nhà mẫu</button></div>
+    <img id="xem-anh" alt="Ảnh đang dùng" hidden>
+    <fieldset><legend>Trong ảnh là</legend>
+      <label><input type="radio" name="loai" value="nha" checked> Mặt tiền nhà</label>
+      <label><input type="radio" name="loai" value="vat"> Đồ vật, tượng, người</label></fieldset>
+    <dl class="so">
+      <dt><label for="a-noi">Độ nổi</label></dt><dd><input type="range" id="a-noi" min="0.02" max="0.8" step="0.01" value="0.1"><output for="a-noi"></output></dd>
+      <dt><label for="a-day">Độ dày đế</label></dt><dd><input type="range" id="a-day" min="0.005" max="0.15" step="0.005" value="0.02"><output for="a-day"></output></dd>
+      <dt><label for="a-muot">Làm mịn</label></dt><dd><input type="range" id="a-muot" min="0" max="1" step="0.05" value="0.4"><output for="a-muot"></output></dd>
+      <dt><label for="a-luoi">Độ mau lưới</label></dt><dd><input type="range" id="a-luoi" min="150" max="900" step="50" value="400"><output for="a-luoi"></output></dd>
+    </dl>
+    <label class="tick"><input type="checkbox" id="a-phang" checked> Nắn tường cho phẳng</label>
+    <label class="tick"><input type="checkbox" id="a-troi" checked> Bỏ trời và phần xa phía sau</label>
+    <label class="tick"><input type="checkbox" id="a-nen"> Tách vật khỏi nền</label>
+    <button id="dung" class="chinh" disabled>Dựng khối</button>
+    <p id="a-bao" role="status"></p>
+    <p class="nho">Ảnh ở lại trên máy bạn. Lần đầu, trang tải khoảng 45 đến 59 MB mô hình đo chiều sâu từ chính trang này. Khối chỉ có mặt trước, lưng phẳng, và chiều sâu là ước đoán nên không dùng để đo.</p>
+  </section>
+  <section role="tabpanel" id="p-vat" aria-labelledby="t-vat" hidden>
+    <h2>Dựng đồ vật từ video</h2>
+    <ol>
+      <li><b>Đặt vật</b> trên bàn có hoa văn hoặc tờ báo, nơi sáng đều. Vật đứng yên, bạn đi quanh.</li>
+      <li><b>Quay</b> hai vòng, một vòng ngang và một vòng chếch từ trên xuống, khoảng 1 phút.</li>
+      <li><b>Chạy cùng ô mã Colab</b> như phần Ngôi nhà, đổi dòng <code>LOAI</code> thành <code>Đồ vật</code>. <button id="chep2">Chép ô mã</button></li>
+    </ol>
+    <p class="nho">Vật bóng, trong suốt hoặc một màu trơn thường bị thủng. Mặt úp xuống bàn không quay được nên sẽ hở.</p>
+    <h3>Tượng mẫu</h3>
+    <p class="nho">Dựng bằng đúng ô mã này từ 67 ảnh chụp thật, lưới 200.000 mặt.</p>
+    <button id="mau2">Mở tượng mẫu</button>
+    <p class="nho">Ảnh gốc: <a href="https://github.com/alicevision/dataset_buddha" target="_blank" rel="noopener">Buddha Dataset</a>, S. Gasparini, F. Castan, Y. Lanthony, giấy phép CC BY 4.0. Mô hình ở đây do trang dựng lại từ các ảnh đó.</p>
+  </section>
+  <details><summary>Phần mềm dùng ở đây</summary>
+    <p class="nho">Trong trang: three.js (MIT), onnxruntime-web (MIT), Depth Anything V2 Small đã nén lại (Apache 2.0), U²-Net (Apache 2.0). Trên Colab: COLMAP (BSD), OpenMVS (AGPL 3.0), FFmpeg (GPL). Mọi tệp trang cần đều nằm ngay trên trang.</p></details>
+</aside>
+<footer><span id="tt">Chưa mở mô hình</span><span class="meo">Kéo để xoay, lăn để phóng, chuột phải hoặc hai ngón để dời</span></footer>
+<input type="file" id="f-mo" accept=".glb,.ply,.stl,.obj" hidden><input type="file" id="f-anh" accept="image/*" hidden>
+<div id="bao" role="alert" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

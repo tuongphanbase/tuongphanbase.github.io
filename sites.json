@@ -203,6 +203,11 @@
           "repo": "claude-release-watch",
           "title": "Theo dõi bản phát hành Claude",
           "description": "Tin mới về các bản phát hành Claude, cập nhật mỗi ngày."
+        },
+        {
+          "repo": "dung-hinh-3d",
+          "title": "Dựng hình 3D",
+          "description": "Dựng cả ngôi nhà hoặc đồ vật thành mô hình 3D từ video, hoặc khối nổi từ một ảnh; xem, đo và tải về."
         }
       ]
     },

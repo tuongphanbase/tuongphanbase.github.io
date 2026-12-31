@@ -19,3 +19,4 @@ Mỗi trang dưới đây là một thư mục. Khi tách ra kho cùng tên thì
 - Rừng đêm 165 triệu năm trước: https://tuongphanbase.github.io/rung-ky-jura/
 - Mặt đất đang nhấc nhà bạn: https://tuongphanbase.github.io/mat-dat-nhac-nha/
 - Đá cầu trên hành tinh khác: https://tuongphanbase.github.io/da-cau-hanh-tinh/
+- Dựng hình 3D: https://tuongphanbase.github.io/dung-hinh-3d/ (thư viện và mô hình trong `ort/`, `model/`, xem `dung-hinh-3d/README.md`)
