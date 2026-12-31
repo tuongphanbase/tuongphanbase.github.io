@@ -7,6 +7,8 @@
    Tuyết tự tắt khi máy đặt chế độ giảm chuyển động. */
 (function () {
   'use strict';
+  // Kindle và máy đọc sách e-ink giữ giao diện cũ: không thanh tiêu đề, không tuyết.
+  if (/Kindle|Silk\/|PocketBook|Kobo|Tolino|E-?ink|Boox/i.test(navigator.userAgent || '')) return;
   var the = document.currentScript || {};
   var tuy = function (k, md) { var v = the.getAttribute ? the.getAttribute('data-' + k) : null; return v == null ? md : v; };
   var nho = {

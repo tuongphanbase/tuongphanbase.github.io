@@ -77,7 +77,8 @@ test('tệp trang dẫn tới đều có', () => {
   const html = read('index.html');
   for (const m of html.matchAll(/(?:src|href)="([^"#:]+?)(?:\?[^"]*)?"/g)) {
     if (m[1] === './') continue;
-    assert.ok(fs.existsSync(new URL('../' + m[1], import.meta.url)), m[1]);
+    // Đường bắt đầu bằng / là tệp ở gốc kho tuongphanbase.github.io (giao diện chung /retro/).
+    assert.ok(fs.existsSync(new URL(m[1].startsWith('/') ? '../..' + m[1] : '../' + m[1], import.meta.url)), m[1]);
   }
   assert.match(html, /chưa có chuyên gia duyệt/);
   assert.match(html, /CC BY-SA 4\.0/);

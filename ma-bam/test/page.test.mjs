@@ -137,7 +137,7 @@ test('nút Chép chỉ chép mã', async () => {
 
 test('trang tĩnh: không tải tệp từ ngoài, chỉ kết nối kho rò rỉ', () => {
   assert.match(html, /Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https:\/\/api\.pwnedpasswords\.com;/);
-  for (const m of html.matchAll(/<(?:script|link)[^>]+(?:src|href)="([^"]+)"/g)) assert.match(m[1], /^[a-z0-9-]+\.(js|css)\?v=\d+$/, m[1]);
+  for (const m of html.matchAll(/<(?:script|link)[^>]+(?:src|href)="([^"]+)"/g)) assert.match(m[1], /^([a-z0-9-]+|\/retro\/retro)\.(js|css)\?v=\d+$/, m[1]); // /retro/ là giao diện chung cùng tên miền
   assert.doesNotMatch(html, /style="/, 'CSP chặn style trong thẻ');
   assert.doesNotMatch(html, /<script>/, 'CSP chặn script trong trang');
   for (const f of ['app.js', 'lib.js', 'md5.js']) {

@@ -86,7 +86,7 @@ ${g.fonts.map((f) => card(f, first)).join('\n')}
 </section>`).join('\n');
   const buttons = data.samples.map((s, i) => `<button type="button" data-mau="${esc(s.id)}"${i === 0 ? ' aria-pressed="true"' : ' aria-pressed="false"'}>${esc(s.label)}</button>`).join('');
   return `<!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" data-rt-giu-chu>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -94,6 +94,8 @@ ${g.fonts.map((f) => card(f, first)).join('\n')}
 <meta name="description" content="Gõ thử và tải phông chữ Nôm, Hán Nôm và chữ quốc ngữ kiểu in xưa, đều có giấy phép tự do.">
 <link rel="stylesheet" href="phong.css?v=${ver('phong.css')}">
 <link rel="stylesheet" href="style.css?v=${ver('style.css')}">
+<link rel="stylesheet" href="/retro/retro.css?v=1">
+<script src="/retro/retro.js?v=1" defer></script>
 </head>
 <body>
 <main>
