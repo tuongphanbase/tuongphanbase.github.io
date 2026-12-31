@@ -26,10 +26,10 @@ export function fontCss(data) {
     for (const f of g.fonts) {
       for (const face of f.faces) {
         const fmt = face.file.endsWith('.woff2') ? 'woff2' : 'truetype';
-        rules.push(`@font-face{font-family:"${family(f)}";src:url("${face.file}") format("${fmt}");font-weight:${face.weight};font-style:${face.style};font-display:swap}`);
+        rules.push(`@font-face{font-family:"${family(f)}";src:url("${face.file}?v=${ver(face.file)}") format("${fmt}");font-weight:${face.weight};font-style:${face.style};font-display:swap}`);
       }
       if (f.preview) {
-        rules.push(`@font-face{font-family:"${previewFamily(f)}";src:url("${f.preview}") format("woff2");font-display:block}`);
+        rules.push(`@font-face{font-family:"${previewFamily(f)}";src:url("${f.preview}?v=${ver(f.preview)}") format("woff2");font-display:block}`);
       }
       // Phông có bản rút gọn thì lúc đầu chỉ dùng bản rút gọn; app.js thêm lớp "du" khi cần cả phông.
       const stack = f.preview ? `"${previewFamily(f)}",serif` : `"${family(f)}",serif`;
