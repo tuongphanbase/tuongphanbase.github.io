@@ -1,4 +1,5 @@
 :root { --nen: #fbf8f1; --chu: #222; --phu: #666; --vien: #ddd3bf; --nhan: #8a1c1c; --thap: #fff1b8; }
+[hidden] { display: none !important; }
 * { box-sizing: border-box; }
 body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: var(--nen); color: var(--chu); }
 header, main, footer { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
