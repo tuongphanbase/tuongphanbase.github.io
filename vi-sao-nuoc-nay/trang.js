@@ -132,7 +132,8 @@ function diNuoc(m) {
   v.ds = v.ds.slice(0, v.vt); v.ds.push(L.uci(nay.P, m)); v.vt++; vaoThe();
 }
 function vaoThe(lamLai) { cam = -1; xt = null; bay = null; hop = ''; dong = 0; nhan = null; dungChay(); nay = theO(v.vt); luu(); datBan(lamLai); veLoi(); phan(); }
-function moThe(fen, ds) { v = { g: v.g, fen, ds: ds || [], vt: (ds || []).length, x: v.x }; vaoThe(true); }
+// may: vị trí máy không tự đi. Mở thế mới thì máy chờ người đi trước, không đi thay người.
+function moThe(fen, ds) { const n = (ds || []).length; v = { g: v.g, fen, ds: ds || [], vt: n, x: v.x, may: n }; vaoThe(true); }
 const nhay = k => { if (k < 0 || k > v.ds.length) return; v.vt = k; vaoThe(); };
 
 /* kéo thả */
@@ -354,7 +355,8 @@ $('xoay').onclick = () => { v.x = !v.x; luu(); datBan(true); };
 $('bay').onclick = () => bay ? vaoThe(true) : batBay();
 $('dan').onclick = () => hop === 'dan' ? vaoThe() : batDan();
 $('moi').onclick = () => { $('mau').value = ''; moThe(L.DAU[v.g]); };
-$('dap').onchange = e => { dap = e.target.checked; luu(); if (dap && v.vt) { v.may = 0; phan(); } };
+// Bật lên thì máy chỉ đáp nếu nước cuối là của người; ở thế vừa mở, máy chờ người đi.
+$('dap').onchange = e => { dap = e.target.checked; luu(); if (dap && v.vt) phan(); };
 $('chu').onchange = e => { chuViet = e.target.checked; luu(); datBan(true); if (bay) veBay(); };
 addEventListener('keydown', e => { if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || bay || hop === 'dan') return; if (e.key === 'ArrowLeft') $('lui').click(); else if (e.key === 'ArrowRight') $('toi').click(); else if (e.key === 'Escape' && xt) veVe(); });
 
@@ -366,7 +368,7 @@ new MutationObserver(doiMau).observe(document.documentElement, { attributes: tru
 
 /* ---------- mở trang ---------- */
 let co = null; try { co = JSON.parse(localStorage.getItem(TOI)); } catch (e) {}
-try { if (co && co.v) { chuViet = !!co.chuViet; dap = !!co.dap; Object.assign(cat, co.cat); v = co.v; theO(v.vt); } else co = null; } catch (e) { co = null; v = { g: 'vua', fen: L.DAU.vua, ds: [], vt: 0, x: false }; }
+try { if (co && co.v) { chuViet = !!co.chuViet; dap = !!co.dap; Object.assign(cat, co.cat); v = co.v; if (v.may === undefined) v.may = v.vt; theO(v.vt); } else co = null; } catch (e) { co = null; v = { g: 'vua', fen: L.DAU.vua, ds: [], vt: 0, x: false }; }
 $('chu').checked = chuViet; $('dap').checked = dap; $('mau').innerHTML = dsMau(); tab();
 self.MatBan.nenDa($('da'), toiMau());
 nay = theO(co ? v.vt : 0); if (co) vaoThe(true); else moMau(0);
