@@ -1,0 +1,16 @@
+ai: tay
+~ dung instrument-visualizer
+
+Bot Reddit bỏ Reddit, sang đọc Hacker News. Tính từ ngày bị chặn cửa đã hơn hai tháng. Kho vẫn giữ tên cũ.
+= reddit-top-post-emailer 5bee74118edfac68cb2c1f293177e5215315e235
+
+Huyện Thanh Trì biến mất khỏi trang mogi.vn. Bot Giá nhà bỏ huyện ấy, rồi lại đi tìm, trong ngày thì thấy tên nằm ở cột bên trang Hà Nội.
+= house-price-emailer ab9989a4af0094a40029f0a4de3dad2e0d7e29ac
+= house-price-emailer d58fc713e460292d376d2566f00e4628d883a5fa
+= house-price-emailer b0043a5d66b4734a266695f02d80e01de917ec20
+
+VPBank vẽ bảng lãi thành tranh. Bot Lãi suất phải tập đọc tranh.
+= interest-rate-emailer c87e86fa5dec97ca07c7dc76152fdfe4b1cdfc11
+
+Dựng trang Nhận diện nhạc cụ.
+= instrument-visualizer f78ac0686cacf63c8cdf91f1f4264b5df9d398ad

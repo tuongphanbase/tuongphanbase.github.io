@@ -1,0 +1,5 @@
+ai: tay
+~ day tech-price-mailer
+
+Hết tháng. Không dựng kho mới, không sửa kho cũ. Các bot vẫn tự chạy.
+= emailer-dashboard 20d192442a2961ea7be15ad4426644746fdff9f8

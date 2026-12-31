@@ -1,0 +1,5 @@
+ai: tay
+~ do interest-rate-emailer
+
+Bot Lãi suất đổ. Qua hôm sau thì yên.
+= emailer-dashboard 868f071e9c3dd7adbd96e6698fce8b219c7eb166

@@ -1,0 +1,3 @@
+ai: tay
+
+Tháng mỏng sử là tháng yên. Đời xưa dân chỉ mong được sống vào những năm sử chẳng có gì để chép. Kho mã cũng vậy: bot tự dậy, tự đi hỏi giá, tự ghi sổ, đổ một hai lần rồi lại đứng lên, không cần ai trông. Người làm ra nó được nghỉ tay, ấy mới là lúc nó xong việc.

@@ -1,0 +1,8 @@
+ai: tay
+~ do 9gag-meme-emailer
+~ do tech-price-mailer
+~ do gold-price-emailer
+
+Tối ấy ba bot nối nhau đổ: 9GAG trước, Giá RAM sau, gần nửa đêm đến Giá vàng. Qua hôm sau thì đều yên.
+= emailer-dashboard 1344f3270628280e23ac153af31f981f7934a451
+= emailer-dashboard 92aeda657dc69f3f64f997f56e6532857fc322c6

@@ -1,0 +1,3 @@
+ai: tay
+
+Mười bốn kho mất rồi lại có trong một ngày, ấy là nhờ bản sao cất sẵn từ lúc chưa ai cần đến. Kho nào không có bản sao thì phải đi xin lại mã của người ngoài. Nước trữ thóc phòng năm đói, nhà cất bản sao phòng ngày mất, lẽ ấy là một. Còn bot Tỷ giá đổ bốn mươi sáu lần vì mấy ô bỏ trống, đủ biết chỗ không ghi gì cũng hại chẳng kém chỗ ghi sai.

@@ -1,0 +1,7 @@
+ai: tay
+~ dung dai-viet-su-ky-toan-thu
+~ dung nhat-thuc-thang-long
+
+Dựng trang Đại Việt sử ký toàn thư, rồi dựng trang Nhật thực Thăng Long để soát chín mươi lần nhật thực chép trong bộ sử ấy. Bộ sử này học giọng từ đó.
+= dai-viet-su-ky-toan-thu a6e4ebf7f3e3e43a1d3c8799aeec2a1798d67a72
+= nhat-thuc-thang-long bb4517c59c4926344fe3098eb53dab7bedceed8b

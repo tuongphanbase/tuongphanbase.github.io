@@ -1,0 +1,4 @@
+ai: tay
+
+Sửa bot Giá RAM. Từ đây đến mùng mười còn sửa nhiều lần. Sổ kho chỉ chép một chữ “Update” nối nhau, không nói sửa gì. Sử đành để khuyết chỗ ấy.
+= tech-price-mailer ec6a6502709de4b17b3ea173b4200d5579fcb9f9

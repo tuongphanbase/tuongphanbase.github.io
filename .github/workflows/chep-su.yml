@@ -1,0 +1,39 @@
+name: Chép sử
+# Mỗi ngày sau nửa đêm giờ Việt Nam: chép ngày vừa trọn, dựng lại trang chinh-su-kho-ma/.
+# Chỉ commit trong thư mục chinh-su-kho-ma/.
+on:
+  schedule:
+    - cron: "25 17 * * *"   # 00:25 giờ Việt Nam
+    - cron: "40 22 * * *"   # 05:40, chạy lại phòng khi lần trước bị bỏ lỡ
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: chep-su
+  cancel-in-progress: false
+jobs:
+  chep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chép và dựng trang
+        working-directory: chinh-su-kho-ma
+        run: |
+          python3 -m unittest discover -s thu
+          python3 ma/chep.py
+          python3 ma/dung.py
+      - name: Đưa lên main
+        run: |
+          git add chinh-su-kho-ma/su chinh-su-kho-ma/ban chinh-su-kho-ma/index.html
+          if git diff --cached --quiet; then echo "Không có gì mới"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Chép sử đến $(cat chinh-su-kho-ma/su/da-chep)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # Commit bằng GITHUB_TOKEN có thể không tự làm Pages dựng lại, nên gọi thêm một lần.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Không gọi được Pages dựng lại"

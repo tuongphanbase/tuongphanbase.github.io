@@ -1,0 +1,30 @@
+ai: tay
+~ dung kindle
+~ do currency-rate-emailer
+
+Vua đổi hiệu thành tuongphanbase. Đường cũ dẫn tới các trang đều đứt, phải sửa lại ở chín kho.
+= apps-gone-free-emailer f0b37771143a9b907a7d06e626a5c73e67f1d822
+= study-lab 373e9a59d444855923ac36806b48a415502bfe18
+= su-viet 8e5b344575d6ec9c04407499f9349f25cc3bc9fe
+= tech-price-mailer d3f22883fd450afe8110448b69d3c618aa2ddb42
+= vn-stock-price-emailer 9c26cb016c68baba8d778a854298b3160881b50e
+= chinhphungam 513a59b92a858a2111663619f3cc921a86716ae4
+= truyenkieu 20006b8c38027f63e78fdd803eeda9cf1ce16827
+= emailer-dashboard 70a86937e87560758b3694467b9e4f1b1451d37a
+= house-price-emailer 39f18d8c7c1cbd55157cc0d364f2301d9b7c7607
+
+Bot Tỷ giá đổ. Cứ ba mươi phút dậy một lần, dậy lên lại đổ, một ngày một đêm đổ bốn mươi sáu lần. Xét ra chỉ vì mấy ô cài đặt để trống. Sửa xong thì yên.
+= currency-rate-emailer 1770f93ce0445da3ee61aa9f194ea8461902bf17
+= emailer-dashboard 3641bb9b232ba14a584d9abe5f8e480be454395d
+
+Reddit chặn cửa. Bot Reddit đến lần nào cũng bị đuổi về. Bèn cho nó về tay không mà không kể là đổ.
+= reddit-top-post-emailer c78c82b5dc4576510b381c0f6d651ebd8d8b9880
+
+Dựng kho Kindle, mở đầu bằng cờ vua, cờ tướng và 2048. Ngay hôm ấy có thêm dò mìn, ô ăn quan, cờ gánh, cờ hùm.
+= kindle 9b7efe7d1da940a2fc01779a71be5ddf620b3890
+= kindle e8a324d9afeb60e6e3f731b35a579aea4f51fb2c
+= kindle b6efdd7cb3d6eb6f3aa95d0f1dd1a617d8db1a2f
+= kindle 958263102f18cff6bb77a402036cf46f9feb1679
+
+Sổ giá của bot Chứng khoán phình mỗi ngày chừng mười hai nghìn dòng, phần lớn chép đi chép lại một giá. Gọt từ 25.351 dòng còn 3.741.
+= vn-stock-price-emailer db4df6530a0ffb748dd8485ececd23dd8337520a

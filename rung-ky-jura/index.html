@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Rừng đêm 165 triệu năm trước</title>
+<meta name="description" content="Trang nghe tiếng côn trùng kỷ Jura dựng lại từ cánh hóa thạch. Chạm vào từng cánh trên phiến đá để nghe, hoặc cho đêm xuống rồi di tay qua khu rừng, hoặc thử săn côn trùng bằng tai trong bóng tối. Phiến đá xám xanh, cánh côn trùng màu nâu sẫm. Tiếng côn trùng tiền sử, âm thanh hóa thạch.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,800;1,500&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#9c9f8a;color:#1d1a12;font:17px/1.4 "Alegreya Sans",Candara,sans-serif;overflow:hidden}
+#da{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none;display:block;cursor:pointer}
+header{position:absolute;left:0;top:0;width:100%;padding:18px 22px 0;pointer-events:none}
+h1{margin:0;font-size:36px;line-height:1.02;font-weight:800;max-width:560px}
+header p{margin:8px 0 0;max-width:470px}
+.toi header{color:#dfe6c8}
+#phieu{position:absolute;left:22px;bottom:18px;width:440px;max-width:calc(100% - 44px);background:#f3f1e6;color:#1d1a12;padding:12px 16px 13px;box-shadow:0 2px 0 rgba(29,26,18,.45)}
+#phieu h2{margin:0;font-size:21px;line-height:1.15;font-weight:500;font-style:italic}
+#phieu b{font-style:normal;font-weight:800}
+#song{display:block;width:100%;height:58px;margin:6px 0 4px}
+#loi{margin:0;min-height:48px}
+button{font:inherit;font-weight:800;color:#f3f1e6;background:#1d1a12;border:0;border-radius:3px;min-height:44px;padding:8px 16px;cursor:pointer}
+button:focus-visible{outline:3px solid #c98a16;outline-offset:2px}
+#ha{margin-top:8px;background:#8d3d12;display:none}
+#nhip{display:none;align-items:center;gap:10px;min-height:44px;margin-top:2px}#nhip span{white-space:nowrap}#nhip input{flex:1 1 auto;accent-color:#8d3d12;height:30px}
+#goc{position:absolute;right:22px;bottom:18px;display:flex;gap:8px}#goc button{font-size:18px;padding:10px 20px}#san{display:none}.toi #san{display:block}.toi #goc button{background:#dfe6c8;color:#12170f}.dangsan #phieu,.dangsan #nguon{display:none}
+#nguon{position:absolute;right:22px;top:20px;width:250px;font-size:14px;line-height:1.35;margin:0;text-align:right}
+#nguon a{color:inherit}
+.toi #nguon{color:#b4bf9c}
+@media(max-width:760px){
+ header{padding:14px 16px 0}h1{font-size:28px}header p{font-size:16px;margin-top:5px}
+ #phieu{left:10px;right:10px;bottom:64px;width:auto;max-width:none;padding:9px 12px 10px}
+ #phieu h2{font-size:18px}#song{height:40px;margin:3px 0}#loi{font-size:15.5px;line-height:1.3;min-height:60px}#nhip{font-size:15.5px;margin-top:0}
+ #goc{right:10px;bottom:10px;width:calc(100% - 20px)}#goc button{flex:1;font-size:17px;padding:8px 6px}
+ #nguon{display:none}
+}
+</style></head><body>
+<canvas id="da" aria-label="Phiến đá có chín cánh côn trùng hóa thạch"></canvas>
+<header><h1>Rừng đêm 165 triệu năm trước</h1><p id="dan">Chín cánh côn trùng hóa đá ở Nội Mông. Chạm vào một cánh để nghe con vật ấy kêu.</p></header>
+<p id="nguon">Cao độ và hình dạng từng tiếng theo <a href="https://pubmed.ncbi.nlm.nih.gov/42640818/">Gu và cộng sự, PNAS 2026</a>. Nhịp lặp lại chưa ai biết, trang đang đoán. Hình cánh vẽ minh họa.</p>
+<section id="phieu" aria-live="polite"><h2 id="ten">Chưa chọn cánh nào</h2><canvas id="song"></canvas><p id="loi">Cả chín con đều hát cao hơn phím cuối cùng của đàn piano.</p><div id="nhip"><span>Nhịp kêu</span><input id="keonhip" aria-label="Nhịp kêu" type="range" min="-1" max="1" step="0.05" value="0"><span>chưa ai biết</span></div><button id="ha">Hạ giọng xuống 8 lần để nghe</button></section>
+<div id="goc"><button id="san">Săn bằng tai</button><button id="dem">Cho đêm xuống</button></div>
+<script>
+{
+// e: đường bao một tiếng, đo từ hình 4 của bài báo; f: kHz; q: độ thuần; p: các đỉnh phụ [kHz, độ to]
+const E=[{"ms":101.2,"e":[16,16,31,31,25,26,25,20,19,16,26,25,27,32,31,37,26,19,33,32,23,42,39,47,47,44,57,54,55,52,37,55,60,63,60,36,27,24,47,69,78,61,63,85,99,73,74,54]},{"ms":38.2,"e":[24,35,36,48,43,42,47,50,53,54,99,99,64,62,62,63,37,40,39,42,50,57,45,58,59,40,23,10,43,66,66,54,52,63,28,27,25,24,39,39,28,34,41,23,23,23,23,23]},{"ms":163.0,"e":[26,0,0,0,0,0,26,0,0,0,0,0,0,26,0,0,0,0,0,26,26,0,0,0,26,26,0,0,0,26,27,0,0,0,0,27,27,0,0,0,38,73,98,99,90,91,52,53]},{"ms":10.8,"e":[9,9,14,16,25,30,37,44,46,47,47,57,57,52,48,48,48,52,53,61,61,62,61,55,50,52,66,81,84,84,88,98,99,98,93,89,88,76,62,62,56,50,48,39,37,33,22,6]},{"ms":64.2,"e":[9,9,8,9,9,9,12,12,13,12,12,13,11,9,13,16,16,15,15,12,13,13,13,13,24,24,24,25,30,26,11,7,18,50,58,58,66,83,95,96,98,99,99,95,95,95,69,38]},{"ms":38.2,"e":[24,26,15,14,14,14,14,22,41,51,63,78,84,89,95,99,99,99,94,93,93,93,91,82,69,67,63,40,33,32,26,17,9,10,12,14,14,19,23,23,23,23,24,22,21,19,19,19]},{"ms":28.8,"e":[18,21,26,24,23,26,35,42,51,53,31,32,43,42,57,65,65,71,72,72,51,48,73,99,87,97,98,78,66,56,42,35,34,51,51,42,42,54,60,48,46,43,46,38,38,35,32,32]},{"ms":16.2,"e":[14,27,33,33,44,70,69,61,58,57,60,76,77,75,76,99,99,61,58,48,57,67,67,56,56,70,69,77,77,71,51,53,67,69,46,44,48,50,48,50,34,34,41,38,37,37,24,23]},{"ms":42.5,"e":[4,7,12,19,26,34,34,43,54,66,72,79,84,84,91,98,99,99,99,98,99,98,99,99,99,99,98,99,99,99,99,99,98,99,99,99,99,99,98,88,90,80,64,49,37,24,24,16]}];
+const B=[
+ {t:'Aboilinae sp. 1',f:6.14,q:60,k:2,g:.42,l:1.1,r:.36,o:'Mỗi tiếng dài một phần mười giây, to dần lên rồi tắt hẳn.'},
+ {t:'Aboilus stratosus',f:10.5,q:63,k:4,g:.11,l:1.0,r:.4,o:'Tiếng rất cao và mảnh. Nhiều người ngoài 60 tuổi khó nghe được cao độ này.'},
+ {t:'Allaboilus gigantus',f:4.93,q:8.2,k:2,g:.34,l:1.35,r:.38,o:'Bảy tiếng lách tách rời nhau, rồi mới bật ra một tiếng rè.'},
+ {t:'Archaboilus polyneurus',f:10.2,q:36,k:6,g:.05,l:.8,r:.42,p:[[16.3,.28]],o:'Mỗi tiếng chỉ dài một phần trăm giây.'},
+ {t:'Bacharaboilus curvus',f:5.0,q:56.8,k:3,g:.17,l:1.2,r:.34,o:'Rì rầm một lúc rồi mới cất giọng, gần giống dế ngày nay.'},
+ {t:'Gurenia caii',f:5.1,q:18.3,k:4,g:.12,l:.95,r:.44,p:[[11,.08]],o:'Giọng gần bằng con dế mèn ngoài vườn bây giờ.'},
+ {t:'Novaboilus multifurcatus',f:8.3,q:25.6,k:5,g:.08,l:.9,r:.39,p:[[14.3,.3]],o:'Có hai giọng chồng lên nhau, một giọng ở tận 14 kHz.'},
+ {t:'Novaboilus ovatus',f:5.6,q:9,k:7,g:.05,l:.9,r:.5,p:[[6.9,.5],[12.6,.13]],o:'Cánh tròn, tiếng ngắn và rè.'},
+ {t:'Sigmaboilus peregrinus',f:22.5,q:18.9,k:5,g:.08,l:.7,r:.4,am:1000,o:'Nó đang kêu đấy, nhưng ở 22,5 kHz, cao hơn mức tai người nghe được. Loài này hát siêu âm từ rất lâu trước khi có dơi.'}
+];
+B.push({t:'Prophalangopsis obscura',f:4.7,q:45,k:2,g:.05,l:1.05,r:.36,kho:1,o:'Họ này từng có hơn 90 loài, nay còn 8. Con này ghim trong bảo tàng London hơn 150 năm, chưa ai thu được tiếng, nên cũng dựng lại từ cánh.'});
+E.push({ms:42,e:Array.from({length:48},(_,i)=>Math.round(99*Math.pow(Math.sin(Math.PI*(i+.5)/48),.7)))}); // hình tiếng: xấp xỉ, dài 42 ms theo Woodrow 2022
+B.forEach((s,i)=>{s.nh=0;s.e=E[i].e;s.ms=E[i].ms;s.i=i;s.sang=[];s.luc=0});
+const $=i=>document.getElementById(i),da=$('da'),c=da.getContext('2d'),sg=$('song'),sc=sg.getContext('2d');
+const tinh=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,D=1,hep=false,san=null,dem=false,n=0,chon=null,tai=null,nenDa=null,nenRung=null,ha=false;
+const rnd=s=>()=>((s=Math.imul(s^s>>>15,2246822519)+1013904223|0)>>>0)/4294967296;
+
+/* ---- hình ---- */
+function vien(L,r){const w=L*r;return[[0,0],[L*.12,-w*.62,L*.55,-w*.66,L*.86,-w*.42],[L*.99,-w*.3,L*1.02,w*.02,L*.93,w*.2],[L*.7,w*.52,L*.3,w*.5,L*.08,w*.3],[L*.02,w*.2,-L*.01,w*.08,0,0]]}
+function duong(x,v){x.beginPath();x.moveTo(...v[0]);for(let i=1;i<v.length;i++)x.bezierCurveTo(...v[i]);x.closePath()}
+function veCanh(s,L,muc,to){
+ const P=Math.ceil(L*1.2),cv=document.createElement('canvas');cv.width=P*D;cv.height=P*D;const x=cv.getContext('2d');x.scale(D,D);x.translate(P*.08,P*.5);
+ const R=rnd(77+s.i*131),w=L*s.r,v=vien(L,s.r);
+ x.save();duong(x,v);x.fillStyle=to;x.fill();x.clip();
+ if(s.i%3!=1){x.fillStyle=muc;for(let b=0;b<5;b++){x.globalAlpha=.16;x.beginPath();x.ellipse(L*(.25+b*.15),(R()-.5)*w*.4,L*.035,w*(.2+R()*.3),.3,0,7);x.fill()}}
+ x.strokeStyle=muc;x.lineCap='round';
+ const G=[];
+ for(let k=0;k<11;k++){const a=k/10,y0=-w*.05+w*.12*a,y1=-w*.56+w*1.0*a,y2=-w*.4+w*.62*a,ln=[];x.globalAlpha=.85;x.lineWidth=k%3?L*.0045:L*.008;x.beginPath();
+  for(let t=0;t<=1.001;t+=.04){const X=L*t*1.02,Y=(1-t)*(1-t)*y0+2*t*(1-t)*y1*1.25+t*t*y2+Math.sin(t*9+k)*w*.008;t?x.lineTo(X,Y):x.moveTo(X,Y);ln.push([X,Y])}x.stroke();G.push(ln)}
+ x.lineWidth=L*.0028;x.globalAlpha=.55;
+ for(let k=0;k<10;k++)for(let j=2;j<25;j++){if(R()<.12)continue;const p=G[k][j],q=G[k+1][Math.min(25,j+(R()<.5?0:1))];if(!q)continue;x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(q[0],q[1]);x.stroke()}
+ x.restore();
+ x.strokeStyle=muc;x.globalAlpha=.9;x.lineWidth=L*.009;duong(x,v);x.stroke();
+ // dãy răng: bộ phận phát ra tiếng
+ x.globalAlpha=1;x.lineWidth=L*.007;for(let t=0;t<22;t++){const X=L*(.1+t*.0085),Y=w*(.2-Math.sin(t/21*3.1)*.09);x.beginPath();x.moveTo(X,Y);x.lineTo(X+L*.004,Y+w*.07);x.stroke()}
+ // chỗ đá vỡ
+ x.globalCompositeOperation='destination-out';x.globalAlpha=1;for(let b=0;b<3;b++){const a=R()*6.3,X=L*(.5+.52*Math.cos(a)),Y=w*.62*Math.sin(a),z=L*(.03+R()*.05);x.beginPath();for(let k=0;k<7;k++){const u=k/7*6.3,m=z*(.6+R()*.7);x.lineTo(X+m*Math.cos(u),Y+m*Math.sin(u))}x.closePath();x.fill()}
+ return{cv,P}}
+function veDa(){
+ const cv=document.createElement('canvas');cv.width=W*D;cv.height=H*D;const x=cv.getContext('2d');x.scale(D,D);const R=rnd(9);
+ x.fillStyle='#9ea28d';x.fillRect(0,0,W,H);
+ for(let i=0;i<16;i++){const X=R()*W,Y=R()*H,r=80+R()*300,g=x.createRadialGradient(X,Y,0,X,Y,r),k=i%4==0?'176,128,48':i%2?'92,100,84':'196,196,172';g.addColorStop(0,`rgba(${k},.3)`);g.addColorStop(1,`rgba(${k},0)`);x.fillStyle=g;x.fillRect(X-r,Y-r,2*r,2*r)}
+ const N=Math.min(16000,W*H/70);for(let i=0;i<N;i++){x.fillStyle=R()<.5?'rgba(40,38,26,.16)':'rgba(236,234,212,.2)';const z=.6+R()*1.5;x.fillRect(R()*W,R()*H,z*(1+R()*2),z)}
+ for(let k=0;k<5;k++){let X=R()*W,Y=R()*H,a=R()*6.3;const m=[[X,Y]];for(let j=0;j<40;j++){a+=(R()-.5)*.8;X+=Math.cos(a)*18;Y+=Math.sin(a)*18;m.push([X,Y])}
+  for(const[mau,d,l]of[['rgba(240,238,220,.4)',1.6,1.2],['rgba(38,34,22,.5)',0,1.1]]){x.strokeStyle=mau;x.lineWidth=l;x.beginPath();m.forEach((p,i)=>i?x.lineTo(p[0]+d,p[1]+d):x.moveTo(p[0]+d,p[1]+d));x.stroke()}}
+ return cv}
+function duongxi(x,X,Y,L,a,cong,w){let px=X,py=Y;const N=22;for(let i=1;i<=N;i++){a+=cong/N;const qx=px+Math.cos(a)*L/N,qy=py+Math.sin(a)*L/N;x.lineWidth=w*(1-i/N)+.6;x.beginPath();x.moveTo(px,py);x.lineTo(qx,qy);x.stroke();
+  const l=L*.24*Math.sin(Math.PI*Math.min(1,(i+2)/(N+2)))+2;for(const s of[-1,1]){const b=a+s*1.05;x.beginPath();x.ellipse(qx+Math.cos(b)*l/2,qy+Math.sin(b)*l/2,l/2,L*.014+.6,b,0,7);x.fill()}px=qx;py=qy}}
+function veRung(){
+ const cv=document.createElement('canvas');cv.width=W*D;cv.height=H*D;const x=cv.getContext('2d');x.scale(D,D);const R=rnd(31);
+ const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1c2a20');g.addColorStop(.55,'#142018');g.addColorStop(1,'#0a100c');x.fillStyle=g;x.fillRect(0,0,W,H);
+ const mx=W*.72,my=H*.16,m=x.createRadialGradient(mx,my,0,mx,my,Math.max(W,H)*.5);m.addColorStop(0,'rgba(222,226,176,.34)');m.addColorStop(1,'rgba(222,226,176,0)');x.fillStyle=m;x.fillRect(0,0,W,H);
+ x.fillStyle='#e4e6c0';x.beginPath();x.arc(mx,my,Math.min(W,H)*.045,0,7);x.fill();
+ for(const[mau,k,y,z]of[['#1d2c21',9,1.02,.5],['#121c15',8,1.04,.62],['#070b08',7,1.06,.5]]){x.fillStyle=x.strokeStyle=mau;
+  for(let i=0;i<k;i++){const X=(i+R())*W/k;if(R()<.4){const h=H*z*(1+R()*.5),d=(R()-.5)*30;x.lineWidth=7+R()*9;x.beginPath();x.moveTo(X,H);x.lineTo(X+d,H*y-h);x.stroke();for(let f=0;f<9;f++)duongxi(x,X+d,H*y-h,H*.2,-Math.PI+f*Math.PI/8,f<4?-.9:.9,2)}
+   else for(let f=0;f<6;f++)duongxi(x,X,H*y,H*z*(.45+R()*.35),-Math.PI*(.25+.1*f)-.05,(f<3?.9:-.9)*(.5+R()*.6),3)}}
+ return cv}
+function xep(){
+ const r=da.getBoundingClientRect();W=Math.max(300,r.width||innerWidth);H=Math.max(400,r.height||innerHeight);D=Math.min(2,devicePixelRatio||1);da.width=W*D;da.height=H*D;
+ hep=W<=760;
+ // vị trí tương đối trên đá
+ const V=hep?[[.27,.0],[.74,.05],[.25,.24],[.76,.29],[.27,.49],[.75,.53],[.24,.74],[.56,.99],[.8,.77],[.17,1.0]]
+            :[[.11,.35],[.5,.12],[.71,.3],[.9,.36],[.32,.45],[.55,.56],[.76,.6],[.63,.88],[.44,.8],[.89,.7]];
+ const top=hep?150:20,bot=hep?H-(H<720?275:290):H-70,L0=hep?Math.min(W*.4,(bot-top)*.32):Math.min(W*.19,H*.3);
+ nenDa=veDa();nenRung=veRung();
+ B.forEach((s,i)=>{const R=rnd(500+i*17);s.x=V[i][0]*W;s.y=top+V[i][1]*(bot-top);s.L=L0*(.62+.38*s.l)*(s.kho?.62:1);s.a=s.kho?-.12:(R()-.5)*1.5+(i%2?Math.PI*.96:0);
+  s.nau=veCanh(s,s.L,'#2b1d0e','rgba(82,52,20,.42)');s.trang=veCanh(s,s.L,'#dfe3b2','rgba(150,166,104,.3)')});
+ veSong()}
+
+/* ---- tiếng ---- */
+let A=null,ra=null;
+function mo(){if(!A){A=new(window.AudioContext||window.webkitAudioContext)();const n=A.createDynamicsCompressor();n.threshold.value=-20;ra=A.createGain();ra.gain.value=.5;ra.connect(n);n.connect(A.destination);
+  const v=A.createConvolver(),b=A.createBuffer(2,A.sampleRate*.9,A.sampleRate);for(let k=0;k<2;k++){const d=b.getChannelData(k);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.exp(-i/A.sampleRate*7)*.05}v.buffer=b;ra.connect(v);v.connect(n)}
+ if(A.state=='suspended')A.resume()}
+function am(s,cham){const kh='b'+cham;if(s[kh])return s[kh];const sr=A.sampleRate,N=Math.ceil(s.ms/1000*cham*sr),b=A.createBuffer(1,N,sr),d=b.getChannelData(0),pk=[[s.f,1],...(s.p||[])].map(p=>[p[0]*1000/cham,p[1],0]).filter(p=>p[0]<sr*.46);
+ let z=0;const tron=Math.exp(-2*Math.PI*350/cham/sr);for(let i=0;i<N;i++){const u=i/N*(s.e.length-1),k=u|0,e=(s.e[k]+(s.e[Math.min(k+1,s.e.length-1)]-s.e[k])*(u-k))/99;z=z*tron+(Math.random()*2-1)*(1-tron)*6;let y=0;for(const p of pk){p[2]+=2*Math.PI*p[0]*(1+z*.5/s.q)/sr;y+=p[1]*Math.sin(p[2])}
+  if(s.am)y*=.55+.45*Math.cos(2*Math.PI*s.am/cham*i/sr);const mep=Math.min(1,i/40,(N-i)/40);d[i]=y*e*mep*.6}
+ return s[kh]=b}
+const nghe=s=>s.f<20||ha;                                   // con siêu âm chỉ phát khi đã hạ giọng
+function keu(s,t0,cham,vol,pan){                            // một tràng gồm k tiếng
+ const buoc=(s.ms/1000+s.g*Math.pow(4,-s.nh))*(cham>1?cham*.45:1);
+ for(let j=0;j<s.k;j++){const t=t0+j*buoc;s.sang.push([t,s.ms/1000*cham]);if(vol<=0)continue;const o=A.createBufferSource(),g=A.createGain();o.buffer=am(s,cham);g.gain.value=vol;o.connect(g);
+  if(A.createStereoPanner){const p=A.createStereoPanner();p.pan.value=pan;g.connect(p);p.connect(ra)}else g.connect(ra);o.start(t)}
+ return s.k*buoc}
+function chamVao(s){mo();chon=s;const cham=s.f>20&&ha?8:1;s.sang=[];let t=A.currentTime+.05;for(let i=0;i<3;i++)t+=keu(s,t,cham,nghe(s)?.55:0,0)+.45;hien()}
+function gio(){if(!dem||!A||san)return;const T=A.currentTime;for(const s of B){if(s.kho)continue;if(s.luc<T+.15){const p=tai||[W/2,H/2],dx=s.x-p[0],k=Math.hypot(dx,s.y-p[1])/Math.max(W,H),cham=s.f>20&&ha?8:1;
+   s.luc=Math.max(T+.05,s.luc)+keu(s,Math.max(T+.05,s.luc),cham,nghe(s)?.5/(1+k*k*70):0,Math.max(-1,Math.min(1,dx/W*2.4)))+.5+Math.random()*1.4}s.sang=s.sang.filter(q=>q[0]+q[1]>T-1.2)}}
+setInterval(gio,60);
+
+/* ---- phiếu ---- */
+function hien(){const s=chon;if(!s)return;$('ten').innerHTML=`${s.t}, <b>${String(s.f).replace('.',',')} kHz</b>`;$('ha').style.display=s.f>20?'inline-block':'none';$('ha').textContent=ha?'Trả về giọng thật':'Hạ giọng xuống 8 lần để nghe';
+ $('nhip').style.display=hep&&(H<720||s.f>20)?'none':'flex';$('keonhip').value=s.nh;$('loi').textContent=s.f>20&&ha?'Đây là tiếng của nó, kéo chậm 8 lần. Cách này giống máy nghe dơi.':s.o;veSong()}
+function veSong(){const w=sg.clientWidth||400,h=sg.clientHeight||58;sg.width=w*D;sg.height=h*D;sc.scale(D,D);sc.clearRect(0,0,w,h);sc.fillStyle='#1d1a12';sc.fillRect(0,h/2-.5,w,1);const s=chon;if(!s)return;
+ const pm=(w-10)/170,L=s.ms*pm,x0=2;sc.beginPath();s.e.forEach((v,i)=>sc.lineTo(x0+L*i/(s.e.length-1),h/2-Math.max(.8,v/99*h*.42)));for(let i=s.e.length-1;i>=0;i--)sc.lineTo(x0+L*i/(s.e.length-1),h/2+Math.max(.8,s.e[i]/99*h*.42));sc.closePath();sc.fill();
+ sc.fillStyle='#8d3d12';sc.fillRect(w-2-20*pm,h-4,20*pm,3);sc.font='14px "Alegreya Sans",sans-serif';sc.textAlign='right';sc.fillText('20 phần nghìn giây',w-2,h-9)}
+
+/* ---- vẽ mỗi khung ---- */
+function khung(){
+ n+=((dem?1:0)-n)*(tinh?1:.06);if(Math.abs(n-(dem?1:0))<.004)n=dem?1:0;
+ c.setTransform(D,0,0,D,0,0);c.globalAlpha=1;if(n<1)c.drawImage(nenDa,0,0,W,H);if(n>0){c.globalAlpha=n;c.drawImage(nenRung,0,0,W,H)}
+ const T=A?A.currentTime:0;
+ if(san){veSan(T);c.globalAlpha=1;return requestAnimationFrame(khung)}
+ for(const s of B){let to=0;
+  // vòng sóng: khoảng cách giữa hai vòng tỉ lệ đúng với bước sóng của từng con
+  const buoc=Math.max(5,230/s.f);
+  for(const[t,l]of s.sang){const u=T-t;if(u<0||u>1.1)continue;if(u<l+.05)to=1;const r=s.L*.25+u*s.L*2.1,mo=Math.pow(1-u/1.1,1.6)*.55;c.lineWidth=s.f>20?1:1.6;c.strokeStyle=n>.5?'#e3e8b4':'#2b1d0e';for(let k=0;k<(s.f>20?7:4);k++){const q=r-k*buoc;if(q<s.L*.2)break;c.globalAlpha=mo*(1-k*.12);c.beginPath();c.arc(s.x,s.y,q,0,7);c.stroke()}}
+  if(s.kho){if(n>=1)continue;c.globalAlpha=1-n;const w=s.L*1.35,h=s.L*.98;c.fillStyle='rgba(29,26,18,.4)';c.fillRect(s.x-w/2+3,s.y-h*.42+4,w,h);c.fillStyle='#f6f5ee';c.fillRect(s.x-w/2,s.y-h*.42,w,h);c.fillStyle='#1d1a12';c.textAlign='center';c.font=`500 ${hep?11.5:14}px "Alegreya Sans",sans-serif`;c.fillText('Ấn Độ, trước 1869',s.x,s.y+h*.5)}
+  c.save();c.translate(s.x,s.y);c.rotate(s.a+(to&&!tinh?Math.sin(performance.now()/9)*.012:0));
+  for(const[h,a]of[[s.nau,1-n],[s.trang,n*(dem&&to?1:.62)]]){if(a<=.01)continue;c.globalAlpha=a;c.drawImage(h.cv,-h.P*.08-s.L*.5,-h.P*.5,h.P,h.P)}
+  c.restore();if(s.kho){c.globalAlpha=1-n;c.fillStyle='#c0261a';c.beginPath();c.arc(s.x,s.y-2,Math.max(3,s.L*.03),0,7);c.fill()}
+  if(s==chon&&n<.5){c.globalAlpha=1-n;c.strokeStyle='#8d3d12';c.lineWidth=2;c.beginPath();c.ellipse(s.x,s.y,s.L*.57,s.L*(s.r*.56+.04),s.a,0,7);c.stroke()}}
+ if(n>.3&&tai){c.globalAlpha=n;c.strokeStyle='#f0f3cf';c.lineWidth=2;c.beginPath();c.arc(tai[0],tai[1],15,0,7);c.stroke()}
+ c.globalAlpha=1;requestAnimationFrame(khung)}
+
+/* ---- săn bằng tai: con vật ở một góc bất kỳ trước mặt, nghe bằng hai tai (HRTF) rồi chỉ ---- */
+const THUAN=[4,0],RE=[2,7],GOC=75;
+function moiSan(){mo();const l=[];for(let i=0;i<4;i++)l.push([THUAN[i%2],1],[RE[i%2],0]);l.sort(()=>Math.random()-.5);san={l,i:0,kq:[],goc:0,doan:null,luc:0,xong:false};san.goc=(Math.random()*2-1)*GOC;document.body.classList.add('dangsan');noiSan()}
+function noiSan(){const s=san;$('san').textContent=s.xong?'Săn lại':s.doan==null?'Bỏ cuộc':s.i==7?'Xem kết quả':'Con tiếp theo';
+ if(s.xong){const tb=t=>{const a=s.kq.filter(k=>k[0]==t);return Math.round(a.reduce((x,k)=>x+k[1],0)/a.length)},a=tb(1),b=tb(0);s.a=a;s.b=b;
+  $('dan').textContent=`Tiếng trong như sáo: bạn chỉ lệch ${a}°. Tiếng rè: lệch ${b}°. `+(a>b+4?'Các nhà nghiên cứu cũng nghĩ vậy: kêu thật trong là để thú săn mồi khó lần ra.':a<b-4?'Tai bạn lại dò tiếng trong giỏi hơn. Các nhà nghiên cứu thì nghĩ tiếng trong khó lần hơn, và đó là cách nó trốn thú săn.':'Hai loại ngang nhau. Các nhà nghiên cứu nghĩ tiếng trong khó lần ra hơn, thử thêm vài lượt xem.')+' Tám con thì chưa đủ để kết luận.'}
+ else if(s.doan==null)$('dan').textContent=`Con thứ ${s.i+1} trong 8. Đeo tai nghe, nhắm mắt nghe, rồi chạm vào hướng bạn nghĩ nó đang kêu.`;
+ else{const k=s.kq[s.kq.length-1];$('dan').textContent=`${B[s.l[s.i][0]].t}, tiếng ${k[0]?'trong':'rè'}. Bạn chỉ lệch ${Math.round(k[1])}°.`}}
+function keuSan(){if(!san||san.xong||!A)return;const T=A.currentTime,s=B[san.l[san.i][0]];if(san.luc>T+.1)return;const t0=Math.max(T+.08,san.luc),b=s.ms/1000+s.g;for(let j=0;j<4;j++){const o=A.createBufferSource(),g=A.createGain();o.buffer=am(s,1);g.gain.value=.75;o.connect(g);
+  if(A.createPanner){const p=A.createPanner();p.panningModel='HRTF';p.distanceModel='linear';p.rolloffFactor=0;const x=Math.sin(san.goc*Math.PI/180),z=-Math.cos(san.goc*Math.PI/180);if(p.positionX){p.positionX.value=x;p.positionZ.value=z}else p.setPosition(x,0,z);g.connect(p);p.connect(ra)}
+  else{const p=A.createStereoPanner();p.pan.value=Math.sin(san.goc*Math.PI/180);g.connect(p);p.connect(ra)}o.start(t0+j*b)}san.luc=t0+4*b+.7}
+setInterval(keuSan,60);
+const xSan=g=>W/2+g/90*W/2,gSan=x=>Math.max(-90,Math.min(90,(x-W/2)/(W/2)*90));
+function veSan(T){c.globalAlpha=san.doan==null?.72:.35;c.fillStyle='#000';c.fillRect(0,0,W,H);c.globalAlpha=1;const y=H*.55;c.fillStyle='#8d9a70';c.font=`500 ${hep?15:17}px "Alegreya Sans",sans-serif`;c.textAlign='center';
+ for(const[g,t]of[[hep?-70:-78,'bên trái'],[0,'trước mặt'],[hep?70:78,'bên phải']])c.fillText(t,xSan(g),H-(hep?78:92));
+ const cot=(x,m,w)=>{c.fillStyle=m;c.fillRect(x-w/2,H*.28,w,H*.5)};
+ if(san.xong){const m=Math.max(20,san.a,san.b)*1.15,bx=Math.min(W*.8,520),x0=(W-bx)/2;[['Tiếng trong',san.a,'#dfe6c8'],['Tiếng rè',san.b,'#c98a16']].forEach(([t,v,mau],i)=>{const Y=H*.42+i*74;c.textAlign='left';c.fillStyle='#dfe6c8';c.font=`800 20px "Alegreya Sans",sans-serif`;c.fillText(`${t}: lệch ${v}°`,x0,Y);c.fillStyle=mau;c.fillRect(x0,Y+10,Math.max(3,bx*v/m),20)});return}
+ if(tai&&san.doan==null){cot(tai[0],'rgba(223,230,200,.55)',2)}
+ if(san.doan!=null){cot(xSan(san.doan),'#dfe6c8',3);const s=B[san.l[san.i][0]],x=xSan(san.goc);cot(x,'#c98a16',3);c.save();c.translate(Math.max(s.L*.5,Math.min(W-s.L*.5,x)),y);c.rotate(-.2);c.drawImage(s.trang.cv,-s.trang.P*.08-s.L*.5,-s.trang.P*.5,s.trang.P,s.trang.P);c.restore();c.fillStyle='#dfe6c8';c.fillText('bạn chỉ',Math.max(30,Math.min(W-30,xSan(san.doan))),H*.28-10);c.fillStyle='#e0a83a';c.fillText('nó ở đây',Math.max(34,Math.min(W-34,x)),H*.78+22)}}
+function chiSan(x){if(san.xong||san.doan!=null)return;san.doan=gSan(x);san.kq.push([san.l[san.i][1],Math.abs(san.doan-san.goc)]);noiSan()}
+function thoiSan(){san=null;document.body.classList.remove('dangsan');$('san').textContent='Săn bằng tai';$('dan').textContent='Cả chín con cùng kêu. Di tay qua khu rừng: vòng tròn là chỗ bạn đứng nghe.';B.forEach(s=>s.luc=A.currentTime+.3+Math.random()*1.5)}
+$('san').addEventListener('click',()=>{if(!san||san.xong)moiSan();else if(san.doan==null)thoiSan();else{san.i++;san.doan=null;san.goc=(Math.random()*2-1)*GOC;san.luc=0;if(san.i>7){san.i=7;san.xong=true}noiSan()}});
+$('keonhip').addEventListener('input',e=>{chon.nh=+e.target.value});$('keonhip').addEventListener('change',()=>{if(!dem)chamVao(chon)});
+
+const toado=e=>{const r=da.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+const trung=p=>{let m=null,d0=1e9;for(const s of B){const d=Math.hypot(s.x-p[0],s.y-p[1]);if(!(s.kho&&dem)&&d<s.L*(s.kho?.7:.55)&&d<d0){d0=d;m=s}}return m};
+da.addEventListener('pointerdown',e=>{const p=toado(e),s=trung(p);if(san){mo();tai=p;return chiSan(p[0])}if(dem){mo();tai=p;if(s){chon=s;hien()}}else if(s)chamVao(s)});
+da.addEventListener('pointermove',e=>{if(dem)tai=toado(e)});
+$('ha').addEventListener('click',()=>{ha=!ha;if(!dem)chamVao(chon);else hien()});
+$('dem').addEventListener('click',()=>{mo();if(san)thoiSan();dem=!dem;document.body.classList.toggle('toi',dem);B.forEach(s=>{s.sang=[];s.luc=A.currentTime+.3+Math.random()*1.8});tai=dem?[W*.5,H*.5]:null;
+ $('dem').textContent=dem?'Trời sáng':'Cho đêm xuống';$('dan').textContent=dem?'Cả chín con cùng kêu. Di tay qua khu rừng: vòng tròn là chỗ bạn đứng nghe.':'Chín cánh côn trùng hóa đá ở Nội Mông. Chạm vào một cánh để nghe con vật ấy kêu.'});
+document.addEventListener('visibilitychange',()=>{if(A)document.hidden?A.suspend():A.resume()});
+let cho;addEventListener('resize',()=>{clearTimeout(cho);cho=setTimeout(xep,120)});
+xep();requestAnimationFrame(khung);
+window.__B=B;window.__san=()=>san;
+}
+</script></body></html>

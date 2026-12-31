@@ -23,6 +23,11 @@
           "repo": "study-lab",
           "title": "Study Lab",
           "description": "Bài học có theo dõi tiến độ và trắc nghiệm."
+        },
+        {
+          "repo": "vi-sao-nuoc-nay",
+          "title": "Vì sao nước này",
+          "description": "Bày thế cờ vua hoặc cờ tướng, xem nước nên đi, vì sao, và ván cờ sẽ đi tới đâu."
         }
       ]
     },
@@ -143,6 +148,11 @@
           "repo": "que-tung-ten-gi",
           "title": "Quê mình từng tên gì",
           "description": "Gõ tên xã, huyện cũ để biết nơi đó đã đổi tên, chia tách, sáp nhập ra sao."
+        },
+        {
+          "repo": "chinh-su-kho-ma",
+          "title": "Chính sử của kho mã",
+          "description": "Việc ở các kho mã chép theo lối sách sử xưa, mỗi ngày thêm một đoạn, cuối tháng có lời bàn."
         }
       ]
     },
@@ -270,6 +280,26 @@
           "repo": "fuel-price-emailer",
           "title": "Giá xăng dầu",
           "description": "Trạng thái các lần Petrolimex điều chỉnh giá xăng dầu."
+        }
+      ]
+    },
+    {
+      "title": "Nghe, nhìn, chơi",
+      "sites": [
+        {
+          "repo": "rung-ky-jura",
+          "title": "Rừng đêm 165 triệu năm trước",
+          "description": "Nghe côn trùng kỷ Jura kêu, dựng lại từ cánh hóa thạch, rồi thử săn chúng bằng tai trong bóng tối."
+        },
+        {
+          "repo": "mat-dat-nhac-nha",
+          "title": "Mặt đất đang nhấc nhà bạn",
+          "description": "Mặt Trăng và Mặt Trời đang nâng hay hạ nhà bạn mấy xăng ti mét, xem lúc này, cả tháng và cả năm."
+        },
+        {
+          "repo": "da-cau-hanh-tinh",
+          "title": "Đá cầu trên hành tinh khác",
+          "description": "Đá cầu một mình, với máy hoặc hai người, với trọng lực và không khí thật của năm nơi."
         }
       ]
     }

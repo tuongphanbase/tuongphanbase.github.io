@@ -1,0 +1,13 @@
+ai: tay
+~ dung quan-xa
+~ dung law-news-emailer
+
+Dựng Bản đồ quán xá và bot Bản tin luật mới.
+= quan-xa 56a42235fa6c0fba3cbcfc66bdd0a760ed0c7762
+= law-news-emailer 87c3cb985bee754446c26c264d05a760267865e7
+
+Trang Nhận diện nhạc cụ nghe ra đàn tranh.
+= instrument-visualizer 515f0037c53262cd2e86c207c4ae8a666d3be14e
+
+Petrolimex tăng giá. Xăng E10 RON 95-III từ 18.040 lên 18.630 đồng một lít.
+= fuel-price-emailer c5b3dec4a000d87201f05e6a2a40625a4c8444a6

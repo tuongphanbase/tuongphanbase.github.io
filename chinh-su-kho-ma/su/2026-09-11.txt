@@ -1,0 +1,6 @@
+ai: tay
+~ dung gold-price-emailer
+
+Dựng bot Giá vàng. Vua lại tự tay chuyển tệp lên, tự viết lệnh hẹn giờ.
+= gold-price-emailer 1ecd71d31ed7caf8f89e5da149808dc2642e0ff3
+= gold-price-emailer 3b4659dc6deffa309488a6837715823cf7b72ab5

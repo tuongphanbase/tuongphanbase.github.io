@@ -1,0 +1,24 @@
+ai: tay
+~ dung air-quality-emailer
+~ dung fuel-price-emailer
+
+Dựng bot Không khí và bot Giá xăng.
+= air-quality-emailer ef2466f7b7fdead26bf898a9fdf09986e9deb3c4
+= fuel-price-emailer 3564a867e755ece5f716a17ecb46747baa59ac7e
+
+Làm một bộ đồ nghề chung rồi phát cho mười bot, để khỏi con nào sắm riêng con nấy.
+= emailer-dashboard f88543388e293c44860609dc75773e52e4682996
+= 9gag-meme-emailer 7bbafe779ebffa7be974d8dfd948e6a72cc6b363
+= apps-gone-free-emailer d1338dd2f09f1d2e0a5f50ba734e060b370a7a6c
+= currency-rate-emailer 00050343e91a8b8fa1e9315dea551fdb4213b7a9
+= gold-price-emailer 6f9b26f7ea7b8a6cc7a7b08e33b6dd323f802785
+= house-price-emailer de51886068856ca8e1e998703abd163b82fe54d6
+= interest-rate-emailer 343c30a08e94325e3e23928118c745b97b39f9ad
+= phone-tablet-price-emailer 7a8012c6c46055be65c2adf662a715c1a0bc8a6b
+= reddit-top-post-emailer 7b2729a5396bd8cc83d8503afcd45b33d6a2f3de
+= tech-price-mailer 4266afda45f05d8393350ee2ed19d7430ee51088
+= vn-stock-price-emailer 916e1c4f79bfdbc5c94693baaea225c7fd4ab6f7
+
+Kho Kindle đủ bảy mươi lăm trò, mất mạng vẫn chơi được.
+= kindle 3a2d4bdd3b110a26151ee0b8069f469d9b313b29
+= kindle ee0b53097829062e799bf4b8df3425a4d59f0238

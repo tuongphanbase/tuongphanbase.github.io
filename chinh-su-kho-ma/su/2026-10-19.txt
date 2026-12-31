@@ -1,0 +1,5 @@
+ai: tay
+~ do tech-price-mailer
+
+Bot Giá RAM lại đổ. Kể từ mùng năm đến nay nó đã đổ ở bốn ngày, lần nào cũng tự đứng dậy.
+= emailer-dashboard 0f7725268ae65c541153595d1fa314fa4b73d111

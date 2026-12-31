@@ -1,0 +1,10 @@
+ai: tay
+
+Ra lệnh cho các bot giá: giá không động thì đừng gửi thư. Vàng phải động ba phần trăm, chỉ số chứng khoán hai phần trăm, tỷ giá một phần trăm. Lãi suất có đổi mới báo.
+= gold-price-emailer 89e4c2bfcb4e5e1f92852657473919755e16aaaf
+= vn-stock-price-emailer 241bf21aff36fb110e65bbf5d6b55102c47d45d9
+= currency-rate-emailer 8424ebd5f467fbae4299ccdf400ada38f22a4145
+= interest-rate-emailer 66b53cff8c1e9b8046ffa1f1836afbf90b4eb474
+
+Từ nay bot nào đổ hai lần liền thì có thư báo.
+= emailer-dashboard d2bfc73a6e51a58580a8707da46c8377950b2927

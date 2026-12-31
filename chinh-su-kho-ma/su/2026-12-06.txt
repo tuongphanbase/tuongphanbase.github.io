@@ -1,0 +1,5 @@
+ai: tay
+~ do tech-price-mailer
+
+Bot Giá RAM đổ. Ba ngày trước cũng đổ một lần.
+= emailer-dashboard d2e607c9b360b570a5f0c604cc26600b473a9d62

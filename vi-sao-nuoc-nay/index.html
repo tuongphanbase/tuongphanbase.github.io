@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Vì sao nước này</title>
+<meta name="claude:search" content="Bàn cờ vua và cờ tướng để đi thử, bày thế hoặc dán ván. Trang chỉ nước nên đi, nói vì sao bằng tiếng Việt và cho chạy trước diễn biến. Nhìn như bàn cờ trên mặt bàn đá mài ở công viên. Chess and xiangqi analysis board.">
+<meta name="description" content="Bày một thế cờ vua hoặc cờ tướng, trang chỉ nước nên đi, vì sao, và ván cờ sẽ đi tới đâu.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="trang.css">
+</head>
+<body>
+<main>
+  <section id="da" aria-label="Bàn cờ">
+    <header>
+      <h1 class="an">Vì sao nước này: chỉ nước đi cờ vua và cờ tướng</h1>
+      <div id="chon" role="tablist" aria-label="Chọn loại cờ">
+        <button role="tab" id="tab-vua" data-g="vua">Cờ vua</button>
+        <button role="tab" id="tab-tuong" data-g="tuong">Cờ tướng</button>
+      </div>
+      <label class="mau"><span class="an">Mở một thế mẫu</span><select id="mau"></select></label>
+    </header>
+    <div id="khung"><canvas id="mat" aria-hidden="true"></canvas><div id="ban"><div id="quan" aria-hidden="true"></div><svg id="ve" aria-hidden="true"></svg><div id="o" role="grid" aria-label="Các ô trên bàn"></div></div><div id="phong" hidden></div></div>
+    <div id="nut">
+      <button id="lui" aria-label="Lùi một nước">Lùi</button><button id="toi" aria-label="Tới một nước">Tới</button>
+      <button id="xoay">Xoay<i> bàn</i></button><button id="bay">Bày<i> thế</i></button><button id="dan">Dán<i> ván</i></button><button id="moi"><i>Ván </i>mới</button>
+    </div>
+  </section>
+  <section id="loi" aria-live="polite">
+    <div id="chinh"></div>
+    <div id="bien"></div>
+    <footer>
+      <label class="cong"><input type="checkbox" id="dap"> Máy tự đi bên kia</label>
+      <label class="cong" id="nhan-chu"><input type="checkbox" id="chu"> Quân cờ ghi chữ Việt</label>
+      <p>Máy cờ chạy ngay trong trình duyệt của bạn, nước cờ không gửi đi đâu. <a href="https://github.com/nmrugg/stockfish.js">Stockfish 19</a> tính cờ vua, <a href="https://github.com/fairy-stockfish/Fairy-Stockfish">Fairy-Stockfish</a> tính cờ tướng, cả hai dùng giấy phép GPLv3. Hình quân cờ vua của Colin M.L. Burnett. Chữ trên quân cờ tướng từ phông LXGW WenKai.</p>
+    </footer>
+  </section>
+</main>
+<script src="luat.js"></script>
+<script src="quan.js"></script>
+<script src="giai-thich.js"></script>
+<script src="may.js"></script>
+<script src="mat-ban.js"></script>
+<script src="trang.js"></script>
+</body>
+</html>

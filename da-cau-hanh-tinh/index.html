@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Đá cầu trên hành tinh khác</title>
+<meta name="description" content="Trò chơi đá cầu với trọng lực và không khí thật của Trái Đất, Mặt Trăng, Sao Hỏa, Sao Kim và Titan. Xem năm quả cầu bay cùng một cú đá, rồi chọn một nơi để tâng một mình, đá với máy hoặc hai người chung một màn hình. Quần xanh, giày ba ta trắng, năm nền trời màu phẳng.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#111;color:#111;font:400 17px/1.3 "Paytone One","Arial Black",sans-serif;overflow:hidden}
+#da{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none;display:block;cursor:pointer}
+#tren{position:absolute;left:0;top:0;width:100%;padding:14px 20px;pointer-events:none;color:#111;background:#fff}
+h1{margin:0;font-size:29px;line-height:1.05;font-weight:400}
+#cau{margin:5px 0 0;font-size:17px;max-width:900px}
+#duoi{position:absolute;left:0;bottom:16px;width:100%;padding:0 10px;display:flex;justify-content:center;gap:10px;pointer-events:none}
+#do{position:absolute;left:0;top:0;width:100%;height:100%;background:#fff;overflow:auto;padding:18px 20px}#do[hidden]{display:none}
+#do div{max-width:620px;margin:0 auto}#do h2{margin:0 0 8px;font-size:25px;font-weight:400;line-height:1.1}#do p{margin:0 0 12px;font-size:16px;line-height:1.45}
+#do label{display:block;margin:0 0 10px;font-size:17px}#do input{font:inherit;width:96px;min-height:46px;margin:0 6px;padding:4px 8px;border:3px solid #111;border-radius:0;background:#fff;color:#111}
+#do button{background:#ffd400;margin:6px 10px 6px 0}
+button{pointer-events:auto;font:inherit;font-size:20px;min-height:50px;padding:8px 24px;border:0;border-radius:0;background:#fff;color:#111;cursor:pointer;box-shadow:0 4px 0 #111}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 #111}button:focus-visible{outline:3px solid #ffd400;outline-offset:3px}
+@media(max-width:760px){#tren{padding:10px 12px}h1{font-size:21px}#cau{font-size:14.5px;min-height:38px}button{font-size:14px;padding:8px 8px;white-space:nowrap}#duoi{gap:6px;padding:0 6px}}
+</style></head><body>
+<canvas id="da" aria-label="Sân đá cầu ở năm nơi"></canvas>
+<div id="tren"><h1>Đá cầu trên hành tinh khác</h1><p id="cau" aria-live="polite"></p></div>
+<div id="duoi"><button id="da5">Đá cả năm</button><button id="kieu">Kiểu: một mình</button><button id="mocau">Đo cầu thật</button><button id="ve" hidden>Về năm sân</button><button id="tieng" hidden>Tắt tiếng</button></div>
+<section id="do" hidden aria-label="Đo quả cầu của bạn"><div><h2>Đo quả cầu của bạn</h2>
+<p>Trọng lực và không khí của năm nơi là số đo thật. Riêng sức cản của quả cầu đá thì mình chưa tìm thấy ai công bố, nên trang ước chừng ở Trái Đất cầu rơi nhanh nhất 7 mét mỗi giây.</p>
+<p>Muốn đúng với quả cầu nhà bạn, thả nó từ ban công xuống sân, không ném, rồi bấm giờ. Càng cao càng chuẩn, từ 6 mét trở lên. Nhớ ngó xem bên dưới có ai không.</p>
+<label>Thả từ độ cao <input id="hcao" inputmode="decimal" value="9"> mét</label><label>Chạm đất sau <input id="hgiay" inputmode="decimal" value="1,8"> giây</label>
+<p id="kq" aria-live="polite"></p><button id="tinh">Tính</button><button id="lai">Dùng số ước chừng</button><button id="dongdo">Xong</button></div></section>
+<script>
+{
+/* g: m/s²; rho: kg/m³ (bảng số liệu hành tinh của NASA; Titan tính từ 1,5 atm và 94 K) */
+const N=[
+ {t:'Trái Đất',g:9.82,rho:1.2,troi:'#7cc7e8',dat:'#c96b3b',vien:'#a9522a',mo:'Sân trường nhà mình.'},
+ {t:'Mặt Trăng',g:1.62,rho:0,troi:'#17171c',dat:'#a9a9a4',vien:'#83837e',toi:1,mo:'Không có không khí nên cầu cứ lộn vòng, không chịu quay đế xuống. Chờ lâu lắm đấy.'},
+ {t:'Sao Hỏa',g:3.73,rho:.016,troi:'#e3b07c',dat:'#a63d1c',vien:'#822b11',mo:'Khí loãng quá, lông vũ gần như vô dụng.'},
+ {t:'Sao Kim',g:8.87,rho:65,troi:'#f2a50c',dat:'#6b3a16',vien:'#4f290d',mo:'Khí đặc gấp hơn 50 lần ở nhà. Đá hết sức mà cầu chỉ nảy lên một gang tay, phải tâng thật nhanh.'},
+ {t:'Titan',g:1.35,rho:5.3,troi:'#c9771a',dat:'#40331f',vien:'#2c2314',mo:'Vệ tinh của Sao Thổ. Cầu rơi chậm như lông chim.'}];
+let VT=7;const V0=7;                                          // vận tốc rơi tối đa ở Trái Đất là số ước lượng, m/s
+const can=()=>N.forEach(n=>n.k=9.82/VT/VT*n.rho/1.2);can();                          // lực cản / khối lượng = k·v²
+const $=i=>document.getElementById(i),da=$('da'),c=da.getContext('2d'),tinh=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let kieu=0,tran=null,W,H,D,hep,M,yD,oy,choi=-1,diem=0,ky={},xc=0,dau=true,rung=0;
+const so=(x,k=1)=>x.toFixed(k).replace('.',',');
+const moi=i=>({n:N[i],x:0,y:.55,vx:0,vy:0,goc:0,w:0,bay:false,cao:0,lau:0,chan:0,xong:null,kl:0});
+let S=N.map((_,i)=>moi(i)),P=null;
+function buoc(q,dt){const n=q.n,v=Math.hypot(q.vx,q.vy),f=n.k*v;                // tích phân nửa ẩn cho lực cản
+ q.vy-=n.g*dt;const m=1/(1+f*dt);q.vx*=m;q.vy*=m;q.x+=q.vx*dt;q.y+=q.vy*dt;
+ // đế cầu quay về phía đang bay; khí càng đặc quay càng nhanh
+ const dich=Math.atan2(q.vx,-q.vy);let e=(dich-q.goc)%(2*Math.PI);if(e>Math.PI)e-=2*Math.PI;if(e<-Math.PI)e+=2*Math.PI;
+ const a=22*n.rho/1.2*Math.min(v*v,60)/6,b=6*Math.sqrt(n.rho/1.2)*Math.sqrt(Math.max(v,.2));q.w=(q.w+a*Math.sin(e)*dt)/(1+b*dt+Math.min(30,a*dt*dt));q.w=Math.max(-40,Math.min(40,q.w));q.goc+=q.w*dt;
+ q.cao=Math.max(q.cao,q.y);q.lau+=dt}
+function xaBay(n,vx,y0,y1){const q={n,x:0,y:y0,vx,vy:V0,goc:0,w:0,cao:0,lau:0};for(let i=0;i<9000&&!(q.vy<0&&q.y<y1);i++)buoc(q,.004);return q}
+window.__thu=()=>N.map(n=>{const q=xaBay(n,0,.55,.02);return[n.t,q.cao,q.lau]});
+function xep(){const b=da.getBoundingClientRect();W=Math.max(300,b.width);H=Math.max(420,b.height);D=Math.min(2,devicePixelRatio||1);da.width=W*D;da.height=H*D;hep=W<=760;yD=H-(hep?124:134);oy=(hep?92:86);M0=(yD-oy)/3.1;co()}
+let M0=200;const co=()=>{M=choi>=0&&kieu?Math.min(M0,W/4.1):M0};
+/* ---- vẽ ---- */
+const dag=(m,p)=>{c.fillStyle=m;c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));c.closePath();c.fill()};
+function san(n,x,w,i){c.fillStyle=n.troi;c.fillRect(x,0,w,H);c.save();c.beginPath();c.rect(x,0,w,H);c.clip();const u=Math.min(w,520),X=x+w/2;
+ if(i==0){c.fillStyle='#fff';for(const[a,b,z]of[[-.3,.2,.1],[-.2,.18,.13],[-.08,.2,.1]]){c.beginPath();c.arc(X+u*a,oy+(yD-oy)*b,u*z*.6,0,7);c.fill()}
+  c.strokeStyle='#5b3a24';c.lineWidth=u*.045;c.beginPath();c.moveTo(X+u*.44,yD);c.quadraticCurveTo(X+u*.38,yD-M*.9,X+u*.45,yD-M*1.7);c.stroke();c.fillStyle='#3f8f3a';for(const[a,b,z]of[[.3,1.72,.16],[.5,1.9,.2]]){c.beginPath();c.ellipse(X+u*a,yD-M*b,u*z,u*z*.6,0,0,7);c.fill()}c.fillStyle='#d8261c';for(const[a,b,z]of[[.24,1.82,.1],[.4,1.98,.14],[.53,1.8,.12]]){c.beginPath();c.ellipse(X+u*a,yD-M*b,u*z,u*z*.55,0,0,7);c.fill()}}
+ if(i==1){c.fillStyle='#fff';for(let k=0;k<46;k++){const a=(k*7919%997)/997,b=(k*5413%991)/991;c.fillRect(x+w*a,oy+(yD-oy)*b*.95,k%5?1.5:3,k%5?1.5:3)}c.fillStyle='#2f7fc1';c.beginPath();c.arc(X+u*.24,oy+(yD-oy)*.2,u*.1,0,7);c.fill();c.fillStyle='#fff';c.beginPath();c.ellipse(X+u*.21,oy+(yD-oy)*.18,u*.05,u*.018,-.5,0,7);c.ellipse(X+u*.27,oy+(yD-oy)*.225,u*.045,u*.015,-.4,0,7);c.fill()}
+ if(i==2){dag('#c9683a',[[x,yD],[x,yD-M*.5],[X-u*.2,yD-M*.62],[X-u*.05,yD-M*.35],[X+u*.25,yD-M*.45],[x+w,yD-M*.75],[x+w,yD]]);c.fillStyle='#fdf0dc';c.beginPath();c.arc(X-u*.2,oy+(yD-oy)*.22,u*.045,0,7);c.fill()}
+ if(i==3){for(let k=0;k<4;k++){c.fillStyle=['#e4910a','#f7b935','#e08306','#f3ac1c'][k];const Y=oy+(yD-oy)*(.08+k*.17);c.beginPath();c.moveTo(x,Y);c.bezierCurveTo(x+w*.3,Y-30,x+w*.6,Y+40,x+w,Y);c.lineTo(x+w,Y+36);c.bezierCurveTo(x+w*.6,Y+76,x+w*.3,Y+6,x,Y+36);c.fill()}dag('#8a4a1a',[[x,yD],[X-u*.4,yD-M*.12],[X,yD-M*.62],[X+u*.08,yD-M*.6],[x+w,yD-M*.05],[x+w,yD]])}
+ if(i==4){c.fillStyle='#d98d33';c.beginPath();c.arc(X-u*.18,oy+(yD-oy)*.24,u*.17,0,7);c.fill();c.strokeStyle='#e8ad62';c.lineWidth=u*.022;c.beginPath();c.ellipse(X-u*.18,oy+(yD-oy)*.24,u*.31,u*.05,-.3,0,7);c.stroke();c.fillStyle='#d98d33';c.beginPath();c.arc(X-u*.18,oy+(yD-oy)*.24,u*.17,Math.PI*.95,Math.PI*1.9);c.fill();c.fillStyle='#241b0e';c.fillRect(x,yD-M*.1,w,M*.1)}
+ c.fillStyle=n.dat;c.fillRect(x,yD,w,H);c.fillStyle=n.vien;c.fillRect(x,yD,w,6);
+ if(choi>=0&&(i==1||i==2)){c.fillStyle=n.vien;for(let k=0;k<5;k++){c.beginPath();c.ellipse(x+w*((k*.37+.1)%1),yD+30+(k*23)%60,u*(.04+.02*(k%3)),6,0,0,7);c.fill()}}
+ c.restore()}
+function chan(X,q,k,w){ // k: 0 đứng, 1 đang đá; quần đồng phục xanh, giày ba ta
+ const h=[X-M*.13,yD-M*.86],dui=M*.42,ong=M*.4,g1=.55*k+.12,goi=[h[0]+Math.sin(g1+k*.75)*dui,h[1]+Math.cos(g1+k*.75)*dui],g2=k*.35-.1,co=[goi[0]+Math.sin(g2)*ong,goi[1]+Math.cos(g2)*ong];
+ c.lineCap='round';c.lineJoin='round';const ve=(m,a,b,z)=>{c.strokeStyle=m;c.lineWidth=z;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke()};
+ ve('#142f63',[h[0]-M*.05,h[1]],[h[0]-M*.09,yD-M*.1],M*.13);giay(h[0]-M*.09,yD-M*.045,0);
+ c.strokeStyle='#1d4690';c.lineWidth=M*.145;c.beginPath();c.moveTo(...h);c.lineTo(...goi);c.lineTo(...co);c.stroke();
+ const vx=h[0]-M*.02,vy=yD-M*1.24;ve('#dfe3e6',[vx-M*.05,vy+M*.05],[vx-M*(.13+.05*k),vy+M*(.28-.1*k)],M*.075);ve('#e0a878',[vx-M*(.13+.05*k),vy+M*(.29-.1*k)],[vx-M*(.1+.12*k),vy+M*(.42-.16*k)],M*.055); // tay sau
+ c.fillStyle='#1d4690';c.fillRect(h[0]-M*.1,h[1]-M*.08,M*.18,M*.1);c.fillStyle='#fff';c.beginPath();c.moveTo(vx-M*.1,vy+M*.02);c.quadraticCurveTo(vx,vy-M*.03,vx+M*.09,vy+M*.02);c.lineTo(h[0]+M*.085,h[1]-M*.05);c.lineTo(h[0]-M*.105,h[1]-M*.05);c.closePath();c.fill();
+ c.fillStyle='#e0a878';c.fillRect(vx-M*.03,vy-M*.07,M*.07,M*.08);c.beginPath();c.ellipse(vx+M*.02,vy-M*.13,M*.085,M*.1,.1,0,7);c.fill();                          // đầu, tóc đen
+ c.fillStyle='#17130f';c.beginPath();c.ellipse(vx,vy-M*.165,M*.1,M*.088,-.25,Math.PI*.78,Math.PI*2.02);c.quadraticCurveTo(vx+M*.03,vy-M*.15,vx-M*.03,vy-M*.12);c.lineTo(vx-M*.05,vy-M*.07);c.closePath();c.fill();
+ dag('#d8261c',[[vx-M*.06,vy-M*.015],[vx+M*.065,vy-M*.015],[vx+M*.09,vy+M*.15],[vx+M*.035,vy+M*.05],[vx+M*.02,vy+M*.16],[vx-M*.01,vy+M*.045]]); // khăn quàng đỏ
+ ve('#fff',[vx+M*.03,vy+M*.05],[vx+M*(.1+.06*k),vy+M*(.24-.1*k)],M*.075);ve('#e0a878',[vx+M*(.1+.06*k),vy+M*(.25-.1*k)],[vx+M*(.19+.1*k),vy+M*(.35-.2*k)],M*.055);
+ giay(co[0]+M*.01,co[1]+M*.055,-k*.38)}
+function giay(x,y,a){c.save();c.translate(x,y);c.rotate(a);c.fillStyle='#fff';c.strokeStyle='#111';c.lineWidth=Math.max(1,M*.008);c.beginPath();c.moveTo(-M*.075,-M*.075);c.lineTo(M*.05,-M*.075);c.quadraticCurveTo(M*.1,-M*.03,M*.19,-M*.02);c.quadraticCurveTo(M*.215,M*.015,M*.2,M*.03);c.lineTo(-M*.075,M*.03);c.closePath();c.fill();c.stroke();c.fillStyle='#1f7a3d';c.fillRect(-M*.08,M*.018,M*.285,M*.03);c.fillStyle='#d8261c';c.fillRect(-M*.02,-M*.045,M*.06,M*.012);c.restore()}
+function cau(x,y,a,z){c.save();c.translate(x,y);c.rotate(-a);const s=M*.17*z;                 // đế cao su, lông gà
+ const L=['#d8261c','#ffd400','#1f7a3d','#fff'];for(let i=0;i<4;i++){const g=[-.42,.42,-.15,.15][i];c.fillStyle=L[i];c.strokeStyle='#111';c.lineWidth=Math.max(.8,s*.03);c.beginPath();c.moveTo(0,-s*.1);c.quadraticCurveTo(Math.sin(g)*s*.6-s*.13,-s*.62,Math.sin(g)*s*1.12,-Math.cos(g)*s*1.08);c.quadraticCurveTo(Math.sin(g)*s*.7+s*.15,-s*.6,0,-s*.1);c.fill();c.stroke()}
+ c.fillStyle='#111';c.fillRect(-s*.2,-s*.12,s*.4,s*.07);c.fillStyle='#d8261c';c.fillRect(-s*.23,-s*.05,s*.46,s*.07);c.fillStyle='#111';c.fillRect(-s*.2,s*.02,s*.4,s*.06);c.restore()}
+function qua(q,X,w,cx){const x=X+q.x*M,Y=yD-q.y*M,to=q.n.toi,mau=to?'#fff':'#111',z=hep&&choi<0?1.15:1.35;
+ c.fillStyle='rgba(0,0,0,.35)';if(q.bay||q.y>.1){c.beginPath();c.ellipse(x,yD+10,M*.06,M*.016,0,0,7);c.fill()}
+ if(Y<oy+M*.12){dag(mau,[[x,oy+14],[x-11,oy+32],[x+11,oy+32]]);c.fillStyle=mau;c.textAlign='center';c.font=`${hep?16:22}px "Paytone One",sans-serif`;c.fillText(so(q.y)+' m',Math.max(cx+34,Math.min(cx+w-34,x)),oy+(hep?52:58))}
+ else cau(x,Y,q.goc,z)}
+function khung(t){const dt=Math.min(.05,(t-(khung.t||t))/1000);khung.t=t;
+ c.setTransform(D,0,0,D,0,0);
+ if(choi<0){const w=W/5;S.forEach((q,i)=>{
+   if(q.bay){for(let k=0;k<8;k++)if(q.bay){buoc(q,dt/8);if(q.y<=.05&&q.vy<0){q.y=.05;q.bay=false;q.xong=[q.cao,q.lau];q.goc=1.3;hienChu()}}}
+   q.chan=Math.max(0,q.chan-dt*3);const X=i*w;san(q.n,X,w,i);const m=X+w*.5;c.save();c.beginPath();c.rect(X,0,w,H);c.clip();chan(hep?X+M*.27:m-M*.1,q,q.chan,w);c.restore();
+   if(q.xong){const y=yD-q.xong[0]*M;c.strokeStyle=q.n.toi?'#fff':'#111';c.lineWidth=2;if(y>oy+66){c.beginPath();c.moveTo(X+w*.2,y);c.lineTo(X+w*.8,y);c.stroke()}}
+   qua(q,hep?X+w*.74:m+M*.16,w,X);
+   const mau=q.n.toi?'#111':'#fff';c.fillStyle=mau;c.textAlign='center';c.font=`${hep?13.5:23}px "Paytone One",sans-serif`;c.fillText(q.n.t,X+w/2,yD+(hep?25:32));
+   if(q.bay||q.xong){c.font=`${hep?12:16}px "Paytone One",sans-serif`;const s=q.xong?q.xong[1]:q.lau;c.fillText(hep?so(s)+' giây':'bay '+so(s)+' giây',X+w/2,yD+(hep?42:54))}
+   if(i){c.fillStyle='#fff';c.fillRect(X-2,0,4,H)}})}
+ else if(kieu)khungDoi(dt);
+ else{san(N[choi],0,W,choi);const q=P;
+   if(q.bay)for(let k=0;k<10&&q.bay;k++){buoc(q,dt/10);if(q.y<=.05&&q.vy<0){q.y=.05;q.bay=false;q.goc=1.3;rot()}}
+   q.chan=Math.max(0,q.chan-dt*(choi==3?7:3.6));chan(W/2+xc*M-M*.24,q,q.chan,W);
+   c.strokeStyle=q.n.toi?'#fff':'#111';
+   qua(q,W/2,W,0);c.fillStyle=q.n.toi?'#fff':'#111';c.textAlign='right';c.font=`${hep?72:130}px "Paytone One",sans-serif`;c.fillText(diem,W-(hep?14:28),oy+(hep?74:128))}
+ requestAnimationFrame(khung)}
+/* ---- chơi ---- */
+function hienChu(){hienChu2();oy=Math.max(oy,$('tren').offsetHeight||0)}
+function hienChu2(){const x=$('cau');if(choi>=0&&kieu)return chuDoi();if(choi<0){const dem=S.filter(q=>q.xong).length;x.textContent=!dem?(S.some(q=>q.bay)?'Cùng một cú đá, 7 mét mỗi giây. Xem quả nào về trước.':'Trọng lực và không khí thật của từng nơi. Sức cản của cầu là ước chừng.'):dem<5?`Còn ${5-dem} quả đang bay.`:`Trên Mặt Trăng cầu lên tới ${so(S[1].xong[0],0)} mét, trên Sao Kim chỉ nhích lên ${Math.round((S[3].xong[0]-.55)*100)} cm. Chạm vào một sân để chơi.`}
+ else x.textContent=N[choi].mo+(ky[choi]?` Kỷ lục: ${ky[choi]}.`:'')+(diem==0&&!P.bay?' Chạm vào chỗ cầu để đá.':'')}
+function da5(){tieng(N[0]);S=N.map((_,i)=>{const q=moi(i);q.bay=true;q.vy=V0;q.w=9;q.chan=1;q.goc=0;return q});hienChu()}
+function vao(i){if(kieu&&i==3){$('cau').textContent='Khí Sao Kim đặc quá, đá hết sức cầu cũng không sang nổi bên kia. Nơi này chỉ tâng một mình được.';return}
+ choi=i;co();diem=0;P=moi(i);xc=0;for(const b of['ve','tieng'])$(b).hidden=false;for(const b of['da5','kieu','mocau'])$(b).hidden=true;if(kieu)tranMoi();hienChu()}
+/* ---- hai bên đá qua lại: bên 0 đứng trái, bên 1 đứng phải; rơi bên nào bên đó mất điểm, ai được 5 trước thì thắng ---- */
+const KC=()=>W/2/M,TAM=.36;
+function tranMoi(){tran={d:[0,0],giao:0,phe:0,ch:[0,0],x:[-KC()*.55,KC()*.55],het:null,nghi:0,lan:0};datCau()}
+function datCau(){P=moi(choi);P.x=tran.x[tran.giao];P.y=.5;tran.phe=tran.giao;tran.nghi=performance.now();tran.lan=0}
+const tenBen=b=>kieu==1?(b?'máy':'bạn'):(b?'bên phải':'bên trái');
+function chuDoi(){const t=tran;$('cau').textContent=t.het!=null?(kieu==1?(t.het?'Máy thắng.':'Bạn thắng!'):`${t.het?'Bên phải':'Bên trái'} thắng.`)+' Chạm để đá ván nữa.':!P.bay?`${t.rot!=null?`Cầu rơi bên ${tenBen(t.rot).replace('bên ','')}. `:''}${t.giao==1&&kieu==1?'Máy giao cầu.':'Lượt giao của '+tenBen(t.giao)+': chạm vào cầu để đá.'}`:kieu==1?'Cầu sang thì chạm vào chỗ nó rơi để đá trả.':'Mỗi người chạm ở nửa sân của mình, đúng chỗ cầu rơi.'}
+function khungDoi(dt){const t=tran,q=P,K=KC();san(N[choi],0,W,choi);c.fillStyle=q.n.toi?'rgba(255,255,255,.5)':'rgba(17,17,17,.45)';c.fillRect(W/2-1.5,yD-M*.25,3,M*.25+8);
+ if(q.bay)for(let k=0;k<10&&q.bay;k++){buoc(q,dt/10);if(q.y<=.05&&q.vy<0){q.y=.05;q.bay=false;q.goc=1.3;const b=q.x<0?0:1;t.rot=b;t.d[1-b]++;t.giao=b;t.nghi=performance.now();if(t.d[1-b]>=5)t.het=1-b;chuDoi();P.roi=true}}
+ if(!q.bay&&q.roi&&t.het==null&&performance.now()-t.nghi>1100){datCau();chuDoi()}
+ if(kieu==1&&t.het==null){ // máy: chạy tới chỗ cầu sắp rơi, thỉnh thoảng đá hụt
+  if(q.bay&&t.phe==1){const di=t.dich==null?q.x:t.dich,b=2.6*dt;t.x[1]+=Math.max(-b,Math.min(b,di-t.x[1]));if(q.vy<0&&q.y<.55&&q.y>.12&&!t.hut&&Math.abs(q.x-t.x[1])<TAM)daSang(1)}
+  if(!q.bay&&!q.roi&&t.giao==1&&performance.now()-t.nghi>900)daSang(1)}
+ for(const b of[0,1]){t.ch[b]=Math.max(0,t.ch[b]-dt*3.6);const X=W/2+t.x[b]*M;c.save();if(b){c.translate(X,0);c.scale(-1,1);chan(-M*.24,q,t.ch[b],W)}else chan(X-M*.24,q,t.ch[b],W);c.restore()}
+ qua(q,W/2,W,0);c.fillStyle=q.n.toi?'#fff':'#111';c.font=`${hep?58:110}px "Paytone One",sans-serif`;c.textAlign='left';c.fillText(t.d[0],hep?14:28,oy+(hep?62:112));c.textAlign='right';c.fillText(t.d[1],W-(hep?14:28),oy+(hep?62:112))}
+function daSang(b){const q=P,t=tran,n=q.n,K=KC(),dau=b?-1:1;t.ch[b]=1;tieng(n);q.bay=true;q.vy=V0;q.y=Math.max(.3,Math.min(.8,q.y));q.lau=0;q.w=dau*(7+Math.random()*6);
+ const dich=dau*(.45+Math.random()*(K-.45-.4)),can=dich-q.x;let a=-13.5,z=13.5;for(let i=0;i<14;i++){const m=(a+z)/2;xaBay2(n,m,q.y)<can?a=m:z=m}q.vx=(a+z)/2;t.phe=1-b;t.lan++;t.rot=null;
+ t.dich=q.x+xaBay2(n,q.vx,q.y);t.hut=Math.random()<Math.min(.3,.08+t.lan*.012);if(t.hut)t.dich+=(Math.random()<.5?-1:1)*.7;chuDoi()}
+function chamDoi(x){const t=tran,q=P,b=kieu==1?0:x<0?0:1;if(t.het!=null){if(performance.now()-t.nghi>700){tranMoi();chuDoi()}return}
+ if(kieu==1&&x>0)x=-.15;t.x[b]=b?Math.max(.2,Math.min(KC()-.25,x)):Math.min(-.2,Math.max(-KC()+.25,x));t.ch[b]=1;
+ if(!q.bay){if(q.roi||t.giao!=b)return;q.x=t.x[b];return daSang(b)}
+ if(t.phe!=b||Math.abs(q.x-t.x[b])>TAM||q.y>1.05)return;daSang(b)}
+/* ---- tiếng đá: to hay nhỏ theo khí quyển, không có khí thì không có tiếng ---- */
+let A=null,cam=false;function tieng(n){if(cam||!n.rho)return;try{if(!A)A=new(window.AudioContext||window.webkitAudioContext)();if(A.state=='suspended')A.resume();const sr=A.sampleRate,L=Math.round(sr*.07),b=A.createBuffer(1,L,sr),d=b.getChannelData(0);let z=0;for(let i=0;i<L;i++){z=z*.72+(Math.random()*2-1)*.28;const t=i/sr;d[i]=(z*1.6*Math.exp(-t*110)+Math.sin(2*Math.PI*210*t)*.7*Math.exp(-t*60))*Math.min(1,i/12)}
+ const o=A.createBufferSource(),g=A.createGain();o.buffer=b;g.gain.value=Math.max(.04,Math.min(1,.6*Math.sqrt(n.rho/1.2)));o.connect(g);g.connect(A.destination);o.start()}catch(e){}}
+function rot(){ky[choi]=Math.max(ky[choi]||0,diem);$('cau').textContent=(diem?`Rơi rồi, được ${diem} quả.`:'Rơi rồi.')+` Kỷ lục: ${ky[choi]}. Chạm để đá lại.`;P.het=performance.now()}
+function cuDa(x){const q=P,n=q.n;xc=Math.max(-W/2/M+.25,Math.min(W/2/M-.25,x));q.chan=1;
+ if(!q.bay){if(q.het&&performance.now()-q.het<450)return;if(q.het){diem=0;P=moi(choi);P.x=xc;P.chan=1}else P.x=xc}
+ else if(Math.abs(q.x-xc)>.34||q.y>1.05||(q.vy>0&&q.lau<.12))return;
+ const p=P;tieng(n);p.bay=true;p.vy=V0;p.lau=0;p.cao=0;p.w=(Math.random()<.5?-1:1)*(7+Math.random()*6);p.y=Math.max(.3,Math.min(.8,p.y));diem++;
+ // chọn chỗ rơi ngẫu nhiên trong sân, rồi dò vận tốc ngang để cầu rơi đúng chỗ đó
+ const rong=Math.min(W/2/M-.35,1.5+diem*.05),dich=(Math.random()*2-1)*rong*(n.rho>20?.45:1),can=dich-p.x;let a=-9,b=9;if(Math.abs(can)<.02)p.vx=0;else{for(let i=0;i<14;i++){const m=(a+b)/2;xaBay2(n,m,p.y)<can?a=m:b=m}p.vx=(a+b)/2}
+ hienChu()}
+function xaBay2(n,vx,y){const q={n,x:0,y,vx,vy:V0,goc:0,w:0,cao:0,lau:0};const h=n.rho>20?.004:.012;for(let i=0;i<2000&&!(q.vy<0&&q.y<.5);i++)buoc(q,h);return q.x}
+const xm=e=>(e.clientX-da.getBoundingClientRect().left-W/2)/M;
+da.addEventListener('pointerdown',e=>{if(choi<0){const i=Math.max(0,Math.min(4,Math.floor((e.clientX-da.getBoundingClientRect().left)/(W/5))));if(!S.some(q=>q.bay||q.xong)){da5()}else vao(i)}else kieu?chamDoi(xm(e)):cuDa(xm(e))});
+da.addEventListener('pointermove',e=>{if(choi>=0&&kieu==1&&tran&&e.pointerType!='touch')tran.x[0]=Math.min(-.2,Math.max(-W/2/M+.25,xm(e)));else if(choi>=0&&!kieu&&e.pointerType!='touch')xc=Math.max(-W/2/M+.25,Math.min(W/2/M-.25,xm(e)))});
+addEventListener('keydown',e=>{if(kieu&&choi>=0){if(e.key=='Escape')$('ve').click();return}if(choi>=0&&(e.key==' '||e.key=='ArrowUp')&&e.target.tagName!='BUTTON'){e.preventDefault();cuDa(xc)}if(choi>=0&&e.key=='ArrowLeft')xc-=.18;if(choi>=0&&e.key=='ArrowRight')xc+=.18;if(e.key=='Escape'&&choi>=0)$('ve').click()});
+$('da5').onclick=da5;$('ve').onclick=()=>{choi=-1;co();S=N.map((_,i)=>moi(i));for(const b of['ve','tieng'])$(b).hidden=true;for(const b of['da5','kieu','mocau'])$(b).hidden=false;hienChu()};
+$('kieu').onclick=()=>{kieu=(kieu+1)%3;$('kieu').textContent='Kiểu: '+['một mình','với máy','hai người'][kieu];$('cau').textContent=['Tâng cầu một mình, chọn một sân để vào.','Đá qua lại với máy, ai được 5 điểm trước thì thắng. Chọn một sân.','Hai người chung một màn hình, mỗi người một nửa sân. Chọn một sân.'][kieu]};
+$('tieng').onclick=()=>{cam=!cam;$('tieng').textContent=cam?'Bật tiếng':'Tắt tiếng'};
+const docSo=i=>parseFloat($(i).value.replace(',','.')),thoiRoi=(h,v)=>v/9.82*Math.acosh(Math.exp(9.82*h/v/v));
+const kq=()=>$('kq').textContent=`Đang dùng: cầu rơi nhanh nhất ${so(VT)} mét mỗi giây ở Trái Đất, khoảng ${so(VT*Math.sqrt(1.35/9.82*1.2/5.3))} trên Titan và ${so(VT*Math.sqrt(3.73/9.82*1.2/.016),0)} trên Sao Hỏa.`;
+$('mocau').onclick=()=>{$('do').hidden=false;kq()};$('dongdo').onclick=()=>{$('do').hidden=true;S=N.map((_,i)=>moi(i));hienChu()};$('lai').onclick=()=>{VT=7;can();kq()};
+$('tinh').onclick=()=>{const h=docSo('hcao'),t=docSo('hgiay'),t0=Math.sqrt(2*h/9.82);if(!(h>=1&&h<=100&&t>0))return $('kq').textContent='Bạn xem lại hai số nhé: độ cao từ 1 đến 100 mét.';if(t<=t0*1.02)return $('kq').textContent=`Từ ${so(h)} mét, không có không khí cũng phải mất ${so(t0,2)} giây. Bạn bấm giờ lại nhé.`;let a=1,b=60;for(let i=0;i<50;i++){const m=(a+b)/2;thoiRoi(h,m)>t?a=m:b=m}const v=(a+b)/2;if(v<2)return $('kq').textContent='Lâu quá so với một quả cầu đá. Bạn đo lại nhé.';VT=v;can();kq()};
+let cho;addEventListener('resize',()=>{clearTimeout(cho);cho=setTimeout(xep,120)});
+window.__g={tran:()=>tran,VT:()=>VT,P:()=>P,diem:()=>diem,xm:x=>W/2+x*M,yD:()=>yD,M:()=>M};
+xep();hienChu();requestAnimationFrame(khung);
+}
+</script></body></html>

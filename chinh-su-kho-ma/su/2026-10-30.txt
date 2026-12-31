@@ -1,0 +1,21 @@
+ai: tay
+~ day tech-price-mailer
+~ day 9gag-meme-emailer
+~ day gold-price-emailer
+
+Các bot và bốn trang cùng thay áo theo một kiểu.
+= house-price-emailer 69ccef71d8de7f8e44f0b0e2500828834350a077
+= gold-price-emailer c36845bc8dead71f99386933a3f8618b9723019f
+= vn-stock-price-emailer ae9e660b6d813ec3906250235d66402adb7672a2
+= su-viet 4f0357b2df7f88e23a5277fa4ba22534da9d8633
+= chinhphungam 081e7ab8b14bf9e6d88140dc836e9f4878aa478c
+= truyenkieu 91fc484ccc0886485796d447a47762686ac28fd1
+= study-lab d9d629223b2440f79885df0e3a49275754942b4b
+
+Vẽ lại bản đồ nước Văn Lang. Thoạt đầu theo lời sử cũ, cõi bờ lên đến hồ Động Đình. Xét lại thấy là truyền thuyết, bèn bỏ, vẽ mười lăm bộ.
+= su-viet a2641e1e0524c96482fad1ce07cb11052150a7bd
+= su-viet 615e4fee421c3dfdb681d734091ff69774531b41
+
+Bảng điều khiển nay chép rõ bot nào chạy mà không gửi được thư. Nhờ thế mới lộ ra bot Reddit vẫn về tay không.
+= emailer-dashboard 17a7d40ac61fb7a26ddaf48b4a8d5d4d09fc06b2
+= emailer-dashboard ba84d07cdb810fc105928c2dd337f6bd7b4c5dd1

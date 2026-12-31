@@ -1,0 +1,6 @@
+ai: tay
+~ dung tech-price-mailer
+
+Vua mở một kho, tự tay chuyển tệp lên. Đây là kho xưa nhất còn giữ được sổ gốc. Trong kho có một con bot, việc của nó là đi dò giá RAM, ổ SSD và máy tính xách tay. Dựng xong liền viết lệnh hẹn giờ cho nó chạy, rồi sửa lệnh hai lần.
+= tech-price-mailer 1ff7cda5fb3ec466417bd0aa076165226d7fbaae
+= tech-price-mailer 5d635b70361570edeb424f047c97c0afabf37866

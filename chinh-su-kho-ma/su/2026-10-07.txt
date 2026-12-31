@@ -1,0 +1,40 @@
+ai: tay
+~ dung apps-gone-free-emailer
+~ dung house-price-emailer
+~ dung interest-rate-emailer
+~ dung vn-stock-price-emailer
+~ dung currency-rate-emailer
+~ dung emailer-dashboard
+~ dung study-lab
+~ dung su-viet
+~ dung truyenkieu
+~ dung chinhphungam
+~ dung phone-tablet-price-emailer
+~ dung reddit-top-post-emailer
+~ dung win7
+~ dung 9gag-meme-emailer
+
+Trước đó tài khoản cũ mất, mã gốc mất theo. Hôm ấy đem bản sao lưu ra, một ngày dựng lại mười bốn kho. Kho 9GAG chỉ còn mảnh, phải chắp lại. Kho Windows 7 không còn mã, phải lấy bản gốc của người làm đầu tiên rồi dựng lại từng phần.
+= apps-gone-free-emailer 39ce770a1aca220940f5bdca592df4fc9af9f732
+= house-price-emailer 148fcd3468e75d5ac97d7e41bef054af360497f0
+= interest-rate-emailer 93472fddacf5d9c7af8a8fc52dbd51012b6e97bd
+= vn-stock-price-emailer 01d44fcd907d20974220fef6288d591143175768
+= currency-rate-emailer 1d4059470609a20ead09f13d6de35a6cf0ddf2b3
+= emailer-dashboard 32959c0ccc4a2a42e78f34925b378f2dbf446423
+= study-lab 8b4e901d6787576c743b215370d41616445fc491
+= su-viet a0cdfe2dd40d11fdbd5d9ddd82d3918a44727ff9
+= truyenkieu f3b2b0f81c387bccb88d085efb455c82f7e4dc84
+= chinhphungam d033e88ddb6621ceb448b02392bb42d9f000ce44
+= phone-tablet-price-emailer e466feca93363d36bf0dec2f8e0e5930586de691
+= reddit-top-post-emailer eb64c0bff771154241d089bdcadd5399f4fb236f
+= 9gag-meme-emailer 2f649cd4b33550d38aca54d6baf57c8c6df9a988
+= win7 13268f95858cb51e5b1f9ca4a661d4a57d3b1548
+
+Dựng lại rồi thì mở mang luôn. Trang Sử Việt có phần đố. Truyện Kiều với Chinh phụ ngâm mặc cùng một áo, trỏ đường sang nhau. Bot Giá điện thoại được sai đi hỏi mười tám tiệm.
+= su-viet af850292ac963a841315c047a5a7dd0b7344eced
+= truyenkieu 75f9bded673d319c3d72fd4dea5202ac20839bb2
+= chinhphungam b09c423bbdc31387649a7e4852103a9a80dfe3f3
+= phone-tablet-price-emailer 8f3e4bd34c97241110b76d8b8998ae3183434481
+
+Bot Giá RAM im từ mùng tám tháng bảy, nay lại ghi sổ.
+= tech-price-mailer 36206e453cfb1c4d4448e983804c7b057ed63c68

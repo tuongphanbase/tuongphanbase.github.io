@@ -1,0 +1,4 @@
+ai: tay
+
+Vẽ xong bảng giá có biểu đồ cho bot Giá RAM. Sổ chép rõ là mới để ở nhà, chưa đưa lên kho.
+= tech-price-mailer a0ab20fea4909805a7308a7f9115df5e6e5a6a3d

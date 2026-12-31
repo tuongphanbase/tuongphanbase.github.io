@@ -1,0 +1,203 @@
+diff -ruN goc/src/main.cpp fsf/src/main.cpp
+--- goc/src/main.cpp	2026-12-30 06:54:21.975547929 +0000
++++ fsf/src/main.cpp	2026-12-30 06:54:22.083676757 +0000
+@@ -35,29 +35,26 @@
+ 
+ using namespace Stockfish;
+ 
+-int main(int argc, char* argv[]) {
++namespace Stockfish { void wasm_command(const std::string& cmd); }
+ 
+-  std::cout << engine_info() << std::endl;
++extern "C" void khoi_dong() {
++  static char name[] = "fairy-stockfish";
++  static char* argv[] = { name, nullptr };
+ 
+   pieceMap.init();
+   variants.init();
+-  CommandLine::init(argc, argv);
++  CommandLine::init(1, argv);
+   UCI::init(Options);
+   Tune::init();
++  Options["UCI_Variant"].set_default("xiangqi");
+   PSQT::init(variants.find(Options["UCI_Variant"])->second);
+   Bitboards::init();
+   Position::init();
+   Bitbases::init();
+   Endgames::init();
+-  Threads.set(size_t(Options["Threads"]));
+-  Search::clear(); // After threads are up
++  Threads.set(1);
++  Search::clear();
+   Eval::NNUE::init();
+-
+-  UCI::loop(argc, argv);
+-
+-  Threads.set(0);
+-  variants.clear_all();
+-  pieceMap.clear_all();
+-  delete XBoard::stateMachine;
+-  return 0;
+ }
++
++extern "C" void lenh(const char* cmd) { wasm_command(cmd); }
+diff -ruN goc/src/thread.cpp fsf/src/thread.cpp
+--- goc/src/thread.cpp	2026-12-30 06:54:21.976045766 +0000
++++ fsf/src/thread.cpp	2026-12-30 06:54:22.083514484 +0000
+@@ -36,9 +36,9 @@
+ /// Thread constructor launches the thread and waits until it goes to sleep
+ /// in idle_loop(). Note that 'searching' and 'exit' should be already set.
+ 
+-Thread::Thread(size_t n) : idx(n), stdThread(&Thread::idle_loop, this) {
++Thread::Thread(size_t n) : idx(n) {
+ 
+-  wait_for_search_finished();
++  searching = false; // single-threaded build: no worker thread is launched
+ }
+ 
+ 
+@@ -50,8 +50,6 @@
+   assert(!searching);
+ 
+   exit = true;
+-  start_searching();
+-  stdThread.join();
+ }
+ 
+ 
+@@ -80,9 +78,10 @@
+ 
+ void Thread::start_searching() {
+ 
+-  std::lock_guard<std::mutex> lk(mutex);
++  // single-threaded build: search on the calling thread
+   searching = true;
+-  cv.notify_one(); // Wake up the thread in idle_loop()
++  search();
++  searching = false;
+ }
+ 
+ 
+@@ -91,45 +90,14 @@
+ 
+ void Thread::wait_for_search_finished() {
+ 
+-  std::unique_lock<std::mutex> lk(mutex);
+-  cv.wait(lk, [&]{ return !searching; });
++  // single-threaded build: start_searching() returns when the search is over
+ }
+ 
+ 
+ /// Thread::idle_loop() is where the thread is parked, blocked on the
+ /// condition variable, when it has no work to do.
+ 
+-void Thread::idle_loop() {
+-
+-  // If OS already scheduled us on a different group than 0 then don't overwrite
+-  // the choice, eventually we are one of many one-threaded processes running on
+-  // some Windows NUMA hardware, for instance in fishtest. To make it simple,
+-  // just check if running threads are below a threshold, in this case all this
+-  // NUMA machinery is not needed.
+-  if (Options["Threads"] > 8)
+-      WinProcGroup::bindThisThread(idx);
+-
+-  while (true)
+-  {
+-      std::unique_lock<std::mutex> lk(mutex);
+-      searching = false;
+-      cv.notify_one(); // Wake up anyone waiting for search finished
+-      // Start ponder search from separate thread to prevent deadlock
+-      if (Threads.size() && this == Threads.main() && XBoard::stateMachine && XBoard::stateMachine->ponderMove)
+-      {
+-          NativeThread t(&XBoard::StateMachine::ponder, XBoard::stateMachine);
+-          t.detach();
+-      }
+-      cv.wait(lk, [&]{ return searching; });
+-
+-      if (exit)
+-          return;
+-
+-      lk.unlock();
+-
+-      search();
+-  }
+-}
++void Thread::idle_loop() {}
+ 
+ /// ThreadPool::set() creates/destroys threads to match the requested number.
+ /// Created and launched threads will immediately go to sleep in idle_loop.
+diff -ruN goc/src/thread.h fsf/src/thread.h
+--- goc/src/thread.h	2026-12-30 06:54:21.976055416 +0000
++++ fsf/src/thread.h	2026-12-30 06:54:22.083222975 +0000
+@@ -45,7 +45,6 @@
+   std::condition_variable cv;
+   size_t idx;
+   bool exit = false, searching = true; // Set before starting std::thread
+-  NativeThread stdThread;
+ 
+ public:
+   explicit Thread(size_t);
+diff -ruN goc/src/tt.cpp fsf/src/tt.cpp
+--- goc/src/tt.cpp	2026-12-30 06:54:21.976084302 +0000
++++ fsf/src/tt.cpp	2026-12-30 06:54:22.083569070 +0000
+@@ -85,28 +85,7 @@
+ 
+ void TranspositionTable::clear() {
+ 
+-  std::vector<std::thread> threads;
+-
+-  for (size_t idx = 0; idx < Options["Threads"]; ++idx)
+-  {
+-      threads.emplace_back([this, idx]() {
+-
+-          // Thread binding gives faster search on systems with a first-touch policy
+-          if (Options["Threads"] > 8)
+-              WinProcGroup::bindThisThread(idx);
+-
+-          // Each thread will zero its part of the hash table
+-          const size_t stride = size_t(clusterCount / Options["Threads"]),
+-                       start  = size_t(stride * idx),
+-                       len    = idx != Options["Threads"] - 1 ?
+-                                stride : clusterCount - start;
+-
+-          std::memset(&table[start], 0, len * sizeof(Cluster));
+-      });
+-  }
+-
+-  for (std::thread& th : threads)
+-      th.join();
++  std::memset(&table[0], 0, clusterCount * sizeof(Cluster));
+ }
+ 
+ 
+diff -ruN goc/src/uci.cpp fsf/src/uci.cpp
+--- goc/src/uci.cpp	2026-12-30 06:54:21.976128086 +0000
++++ fsf/src/uci.cpp	2026-12-30 06:54:22.083624796 +0000
+@@ -612,3 +612,27 @@
+ Protocol CurrentProtocol = UCI_GENERAL; // Global object
+ 
+ } // namespace Stockfish
++
++
++/// Entry point for the browser: runs one UCI command at a time and returns
++/// when it is done (there is no stdin loop and no second thread).
++
++namespace Stockfish {
++void wasm_command(const string& cmd) {
++
++  static Position pos;
++  static StateListPtr states(new std::deque<StateInfo>(1));
++
++  istringstream is(cmd);
++  string token;
++  is >> skipws >> token;
++
++  if (token == "uci")             sync_cout << "id name " << engine_info(true) << "\n" << Options << "\nuciok" << sync_endl;
++  else if (token == "isready")    sync_cout << "readyok" << sync_endl;
++  else if (token == "setoption")  setoption(is);
++  else if (token == "ucinewgame") Search::clear();
++  else if (token == "position")   position(pos, is, states);
++  else if (token == "go")         go(pos, is, states);
++  else if (token == "d")          sync_cout << pos << sync_endl;
++}
++}

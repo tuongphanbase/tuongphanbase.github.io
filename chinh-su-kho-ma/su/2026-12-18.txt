@@ -1,0 +1,12 @@
+ai: tay
+~ dung sudoku-solver
+~ dung claude-release-watch
+
+Dựng hai kho: Giải Sudoku và Theo dõi bản phát hành Claude.
+= sudoku-solver 1635ccde7d29e969b68320fe785d55675f06b829
+= claude-release-watch 750c21a107fd6f2abeba87ebf6450b79b565aae7
+
+Vẽ lại bàn ô ăn quan trên Kindle. Trước bỏ bàn tay rải sỏi, sau lại đem về. Bàn tay mới trông như tay máy, phải vẽ lần nữa cho ra tay người.
+= kindle a7edef5ed89c12966e6054a34f3113fde9d04049
+= kindle 998b111627f470a8db0f7912215b450efdc81cf2
+= kindle db1322259ec5ac38e7c00f099494b3fd5cdce0c6

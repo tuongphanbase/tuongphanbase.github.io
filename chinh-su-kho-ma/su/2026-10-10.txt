@@ -1,0 +1,13 @@
+ai: tay
+~ day currency-rate-emailer
+
+Bot Lãi suất báo chừng 276 mức lãi vừa đổi, mà không ngân hàng nào đổi lãi. Nó đọc nhiều bảng chồng làm một nên so lẫn dòng nọ với dòng kia. Dạy lại.
+= interest-rate-emailer 9d2b56d581606d051a0a9b5d7cc8778753e49a06
+
+Bot Giá điện thoại tưởng biển quảng cáo của tiệm là điện thoại, chép cả vào sổ giá. Cũng phải dạy lại.
+= phone-tablet-price-emailer 5b77a1aa77f480dada7ec4c6b1cd31b93784e312
+
+Kho Kindle thêm ba mươi bốn trò.
+= kindle bdbe7fa4f1d50c025d2ff6fa0cb5122defa018d0
+= kindle 168a032efd852a357370e86d0a90d3361447f2c6
+= kindle 52dc6c14ed669de575b1c55eb00dfd732a8b67e2

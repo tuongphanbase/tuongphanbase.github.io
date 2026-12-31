@@ -1,0 +1,4 @@
+ai: tay
+
+Bot Giá RAM ghi sổ xong thì im. Không ai chép vì sao.
+= tech-price-mailer 64055bce7c0a39a0abb12d6f121a338e056a42bc

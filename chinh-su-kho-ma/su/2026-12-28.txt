@@ -1,0 +1,42 @@
+ai: tay
+~ dung ban-do-chu-nom
+~ dung di-tich
+~ dung ca-dao
+~ dung am-lich
+~ dung han-viet
+~ dung nong-lich-emailer
+~ dung dac-san
+~ dung tap-dan
+~ dung tu-truyen-viet
+~ dung tuongphanbase.github.io
+~ dung cho-phien
+~ dung mo-xe-dinh
+~ dung ve-cac-lai
+~ dung que-tung-ten-gi
+~ dung dai-nam-thuc-luc
+
+Một ngày dựng mười lăm kho, từ khi có sổ chưa hôm nào nhiều thế. Về bản đồ có Chữ Nôm, Di tích, Đặc sản, Vè các lái. Về chữ nghĩa có Ca dao, Hán Việt, Tủ truyện, Đại Nam thực lục. Lại có Lịch âm, Nông lịch, Chợ phiên, Tập đàn, Mổ xẻ ngôi đình, Quê mình từng tên gì, và một trang chung dẫn tới tất cả.
+= ban-do-chu-nom 5da268eb6fcc7d399eca582df6cfca9759c7f23e
+= di-tich e5e930d29a062060e500a8cbc048ddf6d1fcd626
+= dac-san 72c66ec33e88024c640f5247a2bdbbf3434af28a
+= ve-cac-lai 5e64105361a6ddc5d997b9c5322293eb9d29f675
+= ca-dao 55c1ff6c5f2beb629d9d432fb66cd1c1146b4523
+= han-viet b4c4bf15f2e1a399b24df3c2183e888a4fc83fa4
+= tu-truyen-viet bdd0127cce45fe975b4ebf40b06aa4cde669f8df
+= dai-nam-thuc-luc 4001c50494f20f7ef28d24f6cc8dfb18d9609b18
+= am-lich 4b98935d35d3c637edb08501abf2b6b907ad57ec
+= nong-lich-emailer a867b18708d2cba0041645c974299c7996b1af4d
+= cho-phien 73ca68edb824330254dd8b9c0c57ea2ab69c3768
+= tap-dan 84b384ccf927d152a55a99135f9c1fb5ac2f59bd
+= mo-xe-dinh 0e8a2b3daa7b5b1055480d70f0c023a7d9ce8b55
+= que-tung-ten-gi 22fe29d17c150fbeaf2e3b376e0d121093cae31c
+= tuongphanbase.github.io b87b04aa8ccfd9d37cbb4450adda7b865ddab807
+
+Bản đồ di tích chép nhầm một người vào sổ di tích. Xóa tên người ấy.
+= di-tich b2d6fd40e9521161158297cf3537785bd0f9fea4
+
+Trang Tên đường ghép đường Điện Biên Phủ với một bộ truyện tranh. Bỏ.
+= ten-duong 0f42ef9aa6627618df6d7f3aa03ea941ad585408
+
+Truyện Kiều mất câu 852. Câu ấy mở đầu bằng chữ “Phần”, máy tưởng là đầu đề nên bỏ qua, các câu sau lệch đi một số. Tìm ra, trả về chỗ cũ.
+= truyenkieu 8fde197516565e53a639e30b52e95d509ea02bbf

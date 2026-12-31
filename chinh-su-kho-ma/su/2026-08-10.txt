@@ -1,0 +1,4 @@
+ai: tay
+
+Bot Giá RAM tự ghi sổ giá lần đầu.
+= tech-price-mailer 3df9c70e43d6a7f0b212547c79c1834882ae2a4a
