@@ -1,0 +1,36 @@
+ai: may
+~ dung ma-bam
+~ dung phong-chu
+~ dung chinh-su-kho-ma
+~ dung da-cau-hanh-tinh
+~ dung mat-dat-nhac-nha
+~ dung rung-ky-jura
+~ dung vi-sao-nuoc-nay
+~ dung dung-hinh-3d
+~ dung bay-to-roi
+~ dung khac-ten-silic
+~ dung khung-hoang-2008
+~ dung lot-ray
+~ dung nuoc-thai
+~ dung purdue-pharma
+~ dung thoi-trang-nhanh
+~ sua 3
+
+Dựng mười lăm trang: Mã băm MD5 và kiểm tra mật khẩu, Phông chữ Việt xưa, Chính sử của kho mã, Đá cầu trên hành tinh khác, Mặt đất đang nhấc nhà bạn và mười kho nữa, đặt tạm trong kho trang chung.
+= tuongphanbase.github.io 45ae8c781b9297a443fe33706272ebd21906e134
+= tuongphanbase.github.io 0ab0e583cca52ffb0cf5b1631f72c5e77a08091c
+= tuongphanbase.github.io c3abefe7d392dfb17494525c62dce1052809f666
+= tuongphanbase.github.io 8e875eb15be4f403886fd28fc5cd946b01729986
+= tuongphanbase.github.io 816fac0dfd6c0560c0c058e1899706c775c39d53
+
+Petrolimex tăng giá. Xăng E10 RON 95-III từ 18.630 lên 18.900 đồng một lít.
+= fuel-price-emailer ee2051968cb429cb0f485b258dd51a23fc145f03
+
+Ở trang chung, phần doc-chu-nom: ẩn khung kết quả khi chưa có ảnh.
+= tuongphanbase.github.io c71c0b5246066caa7a3d1d917abce1c5a5e78574
+
+Ở trang Nhận diện nhạc cụ, phần trang nhạc cụ: tự nhận sáo trúc, bản thử.
+= instrument-visualizer 5e7cc94cd23c1b1270836045a75216a490dbfe1a
+
+Thêm phần mới cho trang Study Lab.
+= study-lab 4b87afdbde717b5ebf42284fb74184fd12e93463
