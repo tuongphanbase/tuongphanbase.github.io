@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thử trang ở khổ điện thoại</title>
+<style>
+body{margin:0;padding:12px;background:#3a6ea5;font:13px Verdana,Tahoma,sans-serif;color:#fff}
+form{margin-bottom:10px}
+input{width:260px;padding:3px}
+iframe{width:390px;height:1800px;border:2px inset #ccc;background:#fff;display:block}
+</style>
+</head>
+<body>
+<p>Trang để tự xem một trang khác ở khổ 390 px. Gõ đường dẫn trên cùng tên miền, ví dụ /lot-ray/.</p>
+<form id="f"><input id="u" value="/lot-ray/" aria-label="Đường dẫn"> <button>Mở</button></form>
+<iframe id="k" title="Trang đang thử"></iframe>
+<script>
+const k=document.getElementById('k'),u=document.getElementById('u');
+const mo=v=>{if(!/^\/(?!\/)[\w\-\/.#?=&%]*$/.test(v))return;k.src=v;history.replaceState(null,'','?u='+encodeURIComponent(v))};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();mo(u.value.trim())};
+const q=new URLSearchParams(location.search).get('u');if(q){u.value=q}mo(u.value);
+</script>
+</body>
+</html>

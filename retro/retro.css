@@ -1,0 +1,166 @@
+/* Giao diện kiểu web những năm 2000 cho các trang của tuongphanbase.
+   Cách dùng: đặt hai dòng này ngay trước </head>, SAU mọi <style> và <link> của trang:
+     <link rel="stylesheet" href="/retro/retro.css?v=1">
+     <script src="/retro/retro.js?v=1" defer></script>
+   Trang có nền tối thì thêm data-rt-toi vào thẻ <html> để khung retro cũng tối theo.
+   Phần tử nào không muốn bị đổi kiểu nút thì thêm class="rt-giu".
+   Không đổi chữ nào của trang: chỉ đổi phông, nút, viền, và thêm thanh tiêu đề, chân trang, tuyết. */
+
+:root {
+  --rt-chu: Verdana, Tahoma, Geneva, "DejaVu Sans", "Noto Sans", sans-serif;
+  --rt-tieude: "Trebuchet MS", Verdana, Tahoma, "DejaVu Sans", "Noto Sans", sans-serif;
+  --rt-nut-chu: Tahoma, Verdana, Geneva, "DejaVu Sans", "Noto Sans", sans-serif;
+  --rt-mat: #ece9d8;
+  --rt-sang: #ffffff;
+  --rt-toi: #aca899;
+  --rt-vien: #003c74;
+  --rt-chu-nut: #000;
+  --rt-xanh1: #0058e6;
+  --rt-xanh2: #3a93ff;
+  --rt-xanh3: #0046d5;
+  --rt-cam: #f8b636;
+  --rt-nen-o: #fffbe6;
+  --rt-chu-o: #222;
+  --rt-ke: #7f9db9;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-rt-toi]:not([data-theme=light]) {
+    --rt-mat: #3a3a40; --rt-sang: #5a5a64; --rt-toi: #1c1c20; --rt-vien: #7aa2e8; --rt-chu-nut: #f1f1ee;
+    --rt-xanh1: #1d2f6b; --rt-xanh2: #33509e; --rt-xanh3: #16245a; --rt-nen-o: #202024; --rt-chu-o: #e8e8e2; --rt-ke: #4b5d80;
+  }
+}
+:root[data-rt-toi][data-theme=dark] {
+  --rt-mat: #3a3a40; --rt-sang: #5a5a64; --rt-toi: #1c1c20; --rt-vien: #7aa2e8; --rt-chu-nut: #f1f1ee;
+  --rt-xanh1: #1d2f6b; --rt-xanh2: #33509e; --rt-xanh3: #16245a; --rt-nen-o: #202024; --rt-chu-o: #e8e8e2; --rt-ke: #4b5d80;
+}
+
+/* Thanh cuộn kiểu Windows XP */
+html { scrollbar-color: #c1d3fb #eef3fa; }
+::selection { background: #316ac5; color: #fff; }
+
+/* Phông chữ thời đó. Không đụng chữ trong hình vẽ SVG và canvas. */
+body,
+body :where(p, li, dd, dt, td, th, label, input, select, textarea, button, figcaption, caption, blockquote,
+  small, span, a, em, strong, b, i, u, s, sup, sub, cite, q, summary, legend, div, section, article,
+  aside, header, footer, main, nav, figure, time, output, mark, abbr, ol, ul, dl, table):not(svg *) {
+  font-family: var(--rt-chu) !important;
+}
+body :where(h1, h2, h3, h4, h5, h6):not(svg *),
+body :where(h1, h2, h3, h4, h5, h6) :where(*):not(svg *) {
+  font-family: var(--rt-tieude) !important;
+  letter-spacing: 0 !important;
+}
+body :where(h1, h2):not(svg *) { text-shadow: 2px 2px 0 rgba(0, 0, 0, .16); }
+body :where(code, pre, kbd, samp):not(svg *) { font-family: "Courier New", Courier, monospace !important; }
+body :where(h1, h2, h3, h4, h5, h6):not(svg *) { overflow-wrap: break-word; }
+
+/* Nút bấm kiểu Windows XP. Giữ nguyên cỡ, chỉ đổi mặt nút. */
+body button:not(svg *):not(.rt-giu):not(.rt-giu *),
+body input:is([type=button], [type=submit], [type=reset]):not(.rt-giu) {
+  font-family: var(--rt-nut-chu) !important;
+  color: var(--rt-chu-nut) !important;
+  background: linear-gradient(180deg, var(--rt-sang) 0%, var(--rt-mat) 70%, color-mix(in srgb, var(--rt-mat) 82%, #000) 100%) !important;
+  border: 1px solid var(--rt-vien) !important;
+  border-radius: 3px !important;
+  box-shadow: inset -1px -1px 0 rgba(0, 0, 0, .12), inset 1px 1px 0 rgba(255, 255, 255, .7) !important;
+  text-shadow: none !important;
+  opacity: 1 !important;
+}
+body button:not(svg *):not(.rt-giu):not(.rt-giu *):hover:not(:disabled) {
+  box-shadow: inset 0 0 0 2px var(--rt-cam), inset -1px -1px 0 rgba(0, 0, 0, .12) !important;
+}
+body button:not(svg *):not(.rt-giu):not(.rt-giu *):active:not(:disabled),
+body button:not(svg *):not(.rt-giu):not(.rt-giu *):is([aria-pressed=true], [aria-checked=true], [aria-selected=true], [aria-current=true]) {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--rt-mat) 80%, #000) 0%, var(--rt-mat) 100%) !important;
+  box-shadow: inset 2px 2px 3px rgba(0, 0, 0, .35) !important;
+  font-weight: 700 !important;
+}
+body button:not(svg *):not(.rt-giu):not(.rt-giu *):is([aria-pressed=true], [aria-checked=true], [aria-selected=true], [aria-current=true])::before {
+  content: "✓ " / "";
+}
+body button:not(svg *):not(.rt-giu):not(.rt-giu *):disabled {
+  color: color-mix(in srgb, var(--rt-chu-nut) 40%, var(--rt-mat)) !important;
+  border-color: var(--rt-toi) !important;
+  background: var(--rt-mat) !important;
+  box-shadow: none !important;
+}
+body button:not(svg *):not(.rt-giu):not(.rt-giu *):focus-visible {
+  outline: 1px dotted var(--rt-chu-nut) !important;
+  outline-offset: -5px !important;
+}
+/* Nút chính của trang: viền đậm như nút mặc định của hộp thoại */
+body button:is(.chinh, .primary):not(.rt-giu) { box-shadow: inset 0 0 0 1px #2c63d6, inset -1px -1px 0 rgba(0,0,0,.15) !important; font-weight: 700 !important; }
+
+/* Ô nhập chữ: viền xanh nhạt, nền trắng */
+body :is(input:not([type]), input[type=text], input[type=search], input[type=number], textarea, select):not(.rt-giu) {
+  border: 1px solid var(--rt-ke) !important;
+  border-radius: 0 !important;
+  box-shadow: inset 1px 1px 0 rgba(0, 0, 0, .08) !important;
+}
+
+/* Đường kẻ kiểu ảnh động chấm bi */
+body hr:not(.rt-giu) {
+  border: 0 !important; height: 6px !important;
+  background: repeating-linear-gradient(90deg, #ff4d4d 0 6px, #ffb300 6px 12px, #36c24a 12px 18px, #2f7cf6 18px 24px, #a64dff 24px 30px) !important;
+  image-rendering: pixelated;
+}
+
+/* ---------- Thanh tiêu đề, chân trang, tuyết (retro.js thêm vào) ---------- */
+.rt-thanh {
+  position: relative; z-index: 5;
+  display: flex; align-items: center; gap: 8px;
+  min-height: 30px; padding: 3px 8px;
+  background: linear-gradient(180deg, var(--rt-xanh2) 0%, var(--rt-xanh1) 18%, var(--rt-xanh1) 70%, var(--rt-xanh3) 100%);
+  color: #fff; font: 700 13px/1.3 var(--rt-tieude) !important;
+  text-shadow: 1px 1px 0 #0a1a4a;
+  border-bottom: 1px solid #001f6b;
+}
+.rt-thanh .rt-bieu {
+  flex: none; width: 16px; height: 16px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff 0 12%, #6fd0ff 13% 40%, #1b6fd8 41% 100%);
+  box-shadow: 0 0 0 1px #0a2d7a;
+}
+.rt-thanh .rt-ten { flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.rt-chay {
+  position: relative; z-index: 5; overflow: hidden;
+  background: var(--rt-nen-o); color: var(--rt-chu-o);
+  border-bottom: 1px solid var(--rt-ke);
+  font: 12px/22px var(--rt-chu) !important; white-space: nowrap;
+}
+.rt-chay span { display: inline-block; padding-left: 100%; animation: rt-chay 28s linear infinite; }
+@keyframes rt-chay { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .rt-chay span { animation: none; padding-left: 10px; }
+}
+.rt-chan {
+  position: relative; z-index: 5;
+  margin: 0; padding: 14px 12px 18px;
+  background-color: var(--rt-mat);
+  background-image: radial-gradient(color-mix(in srgb, var(--rt-mat) 80%, #000) 1px, transparent 1.5px);
+  background-size: 8px 8px;
+  color: var(--rt-chu-nut);
+  border-top: 6px solid transparent;
+  border-image: repeating-linear-gradient(90deg, #ff4d4d 0 6px, #ffb300 6px 12px, #36c24a 12px 18px, #2f7cf6 18px 24px, #a64dff 24px 30px) 6;
+  text-align: center; font: 12px/1.6 var(--rt-chu) !important;
+}
+.rt-chan a { color: inherit; }
+.rt-chan .rt-hang { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 14px; max-width: 900px; margin: 0 auto; }
+.rt-dem { display: inline-flex; gap: 2px; padding: 2px; background: #000; border: 2px inset #888; vertical-align: middle; }
+.rt-dem b {
+  display: inline-block; min-width: 14px; padding: 0 2px;
+  background: linear-gradient(180deg, #222 0 50%, #000 50% 100%);
+  color: #3cff3c; font: 700 15px/20px "Courier New", Courier, monospace !important; text-align: center;
+  text-shadow: 0 0 4px #3cff3c;
+}
+.rt-nhan {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 88px; height: 31px; box-sizing: border-box; padding: 0 4px;
+  border: 1px solid #000; background: linear-gradient(180deg, #fff 0 45%, #d8e6ff 46% 100%);
+  color: #003399; font: 700 9px/1.1 var(--rt-nut-chu) !important; text-align: center; text-decoration: none;
+  box-shadow: inset -1px -1px 0 #7a8fb8, inset 1px 1px 0 #fff;
+}
+.rt-nhan.vang { background: linear-gradient(180deg, #fff6b0 0 45%, #ffd24a 46% 100%); color: #6b3a00; }
+.rt-nhan.xanhla { background: linear-gradient(180deg, #e8ffe0 0 45%, #8fdc6f 46% 100%); color: #0e4d00; }
+body button.rt-tuyet { min-height: 31px; padding: 0 10px; font-size: 12px; cursor: pointer; }
+.rt-tuyet-hinh { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; }
+@media print { .rt-thanh, .rt-chay, .rt-chan, .rt-tuyet-hinh { display: none !important; } }
