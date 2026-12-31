@@ -5,12 +5,12 @@
 @font-face{font-family:"PC Old Standard";src:url("phong/old-standard/OldStandard-Regular.ttf?v=42717a12") format("truetype");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"PC Old Standard";src:url("phong/old-standard/OldStandard-Italic.ttf?v=4b9522f4") format("truetype");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"PC Old Standard";src:url("phong/old-standard/OldStandard-Bold.ttf?v=7d831e9d") format("truetype");font-weight:700;font-style:normal;font-display:swap}
-.f-old-standard .mau{font-family:"PC Old Standard",serif}
+.f-old-standard .mau{font-family:"PC Old Standard","PC Nôm Na Tống Mau","PC Nôm Na Tống",serif}
 @font-face{font-family:"PC Playfair Display";src:url("phong/playfair-display/PlayfairDisplay-Variable.ttf?v=c40f2293") format("truetype");font-weight:400 900;font-style:normal;font-display:swap}
 @font-face{font-family:"PC Playfair Display";src:url("phong/playfair-display/PlayfairDisplay-Italic-Variable.ttf?v=a5e26dc5") format("truetype");font-weight:400 900;font-style:italic;font-display:swap}
-.f-playfair-display .mau{font-family:"PC Playfair Display",serif}
+.f-playfair-display .mau{font-family:"PC Playfair Display","PC Nôm Na Tống Mau","PC Nôm Na Tống",serif}
 @font-face{font-family:"PC EB Garamond";src:url("phong/eb-garamond/EBGaramond-Variable.ttf?v=ef9512f9") format("truetype");font-weight:400 800;font-style:normal;font-display:swap}
 @font-face{font-family:"PC EB Garamond";src:url("phong/eb-garamond/EBGaramond-Italic-Variable.ttf?v=bba2c449") format("truetype");font-weight:400 800;font-style:italic;font-display:swap}
-.f-eb-garamond .mau{font-family:"PC EB Garamond",serif}
+.f-eb-garamond .mau{font-family:"PC EB Garamond","PC Nôm Na Tống Mau","PC Nôm Na Tống",serif}
 @font-face{font-family:"PC Alfa Slab One";src:url("phong/alfa-slab-one/AlfaSlabOne-Regular.ttf?v=28664afa") format("truetype");font-weight:400;font-style:normal;font-display:swap}
-.f-alfa-slab-one .mau{font-family:"PC Alfa Slab One",serif}
+.f-alfa-slab-one .mau{font-family:"PC Alfa Slab One","PC Nôm Na Tống Mau","PC Nôm Na Tống",serif}

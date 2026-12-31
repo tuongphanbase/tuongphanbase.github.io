@@ -22,6 +22,9 @@ export const previewFamily = (font) => `PC ${font.name} Mau`;
 
 export function fontCss(data) {
   const rules = [];
+  // Chữ Hán Nôm gõ vào phông La-tinh thì mượn phông Nôm (chỉ tải khi gặp chữ đó), khỏi hiện ô trống.
+  const nom = data.groups.flatMap((g) => g.fonts).filter((f) => f.preview);
+  const borrow = nom.map((f) => `"${previewFamily(f)}","${family(f)}"`).join(',');
   for (const g of data.groups) {
     for (const f of g.fonts) {
       for (const face of f.faces) {
@@ -32,7 +35,7 @@ export function fontCss(data) {
         rules.push(`@font-face{font-family:"${previewFamily(f)}";src:url("${f.preview}?v=${ver(f.preview)}") format("woff2");font-display:block}`);
       }
       // Phông có bản rút gọn thì lúc đầu chỉ dùng bản rút gọn; app.js thêm lớp "du" khi cần cả phông.
-      const stack = f.preview ? `"${previewFamily(f)}",serif` : `"${family(f)}",serif`;
+      const stack = f.preview ? `"${previewFamily(f)}",serif` : `"${family(f)}",${borrow ? borrow + ',' : ''}serif`;
       rules.push(`.f-${f.id} .mau{font-family:${stack}}`);
       if (f.preview) rules.push(`.f-${f.id}.du .mau{font-family:"${family(f)}","${previewFamily(f)}",serif}`);
     }
