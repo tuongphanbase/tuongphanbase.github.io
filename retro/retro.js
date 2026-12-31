@@ -28,8 +28,7 @@
     b.prepend(thanh, chay);
 
     // Chân trang: bộ đếm lượt mở trang trong máy này, nút tuyết, vài nhãn 88×31
-    var chan = tao('footer', 'rt-chan');
-    chan.setAttribute('role', 'contentinfo');
+    var chan = tao('div', 'rt-chan');
     var hang = tao('div', 'rt-hang');
     var khoa = 'rt-dem:' + location.pathname;
     var so = (parseInt(nho.lay(khoa), 10) || 0) + 1;
@@ -78,7 +77,7 @@
   function coHinh() {
     var r = window.devicePixelRatio || 1, w = innerWidth, h = innerHeight;
     hinh.width = Math.round(w * r); hinh.height = Math.round(h * r);
-    hinh.style.width = w + 'px'; hinh.style.height = h + 'px';
+    hinh.style.setProperty('width', w + 'px', 'important'); hinh.style.setProperty('height', h + 'px', 'important');
     ve.setTransform(r, 0, 0, r, 0, 0);
     var n = Math.round(Math.min(70, Math.max(18, w / 22)));
     while (bong.length < n) bong.push(moiBong(true));
@@ -119,7 +118,7 @@
       document.body.append(hinh);
       addEventListener('resize', function () { if (hinh) coHinh(); });
     }
-    hinh.style.display = '';
+    hinh.hidden = false;
     coHinh();
     chayTuyet = true;
     khung_hinh = requestAnimationFrame(buoc);
@@ -127,11 +126,11 @@
   function dungTuyet() {
     chayTuyet = false;
     cancelAnimationFrame(khung_hinh);
-    if (hinh) { ve.clearRect(0, 0, hinh.width, hinh.height); hinh.style.display = 'none'; }
+    if (hinh) { ve.clearRect(0, 0, hinh.width, hinh.height); hinh.hidden = true; }
   }
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) { if (chayTuyet) { chayTuyet = false; cancelAnimationFrame(khung_hinh); } }
-    else if (batTuyet() && hinh && hinh.style.display !== 'none') { chayTuyet = true; khung_hinh = requestAnimationFrame(buoc); }
+    else if (batTuyet() && hinh && !hinh.hidden) { chayTuyet = true; khung_hinh = requestAnimationFrame(buoc); }
   });
   var doiIt = function () { batTuyet() ? moTuyet() : dungTuyet(); capNhatNut(); };
   if (it.addEventListener) it.addEventListener('change', doiIt);
