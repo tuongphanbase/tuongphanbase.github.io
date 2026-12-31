@@ -1,0 +1,108 @@
+{
+  "samples": [
+    {
+      "id": "kieu",
+      "label": "Truyện Kiều",
+      "nom": "𤾓𢆥𥪞𡎝𠊛些\n𡨸才𡨸命窖𱺵恄𠑬",
+      "qn": "Trăm năm trong cõi người ta,\nChữ tài chữ mệnh khéo là ghét nhau."
+    },
+    {
+      "id": "nam-quoc",
+      "label": "Nam quốc sơn hà",
+      "nom": "南國山河南帝居\n截然定分在天書",
+      "qn": "Nam quốc sơn hà Nam đế cư,\nTiệt nhiên định phận tại thiên thư."
+    },
+    {
+      "id": "chu-cai",
+      "label": "Bảng chữ cái",
+      "nom": "𡨸喃 𡨸漢\nAĂÂBCDĐEÊ aăâbcdđeê",
+      "qn": "AĂÂBCDĐEÊGHIKLMNOÔƠPQRSTUƯVXY\naăâbcdđeêghiklmnoôơpqrstuưvxy\nà á ả ã ạ · ề ế ể ễ ệ · ờ ớ ở ỡ ợ · ừ ứ ử ữ ự"
+    }
+  ],
+  "groups": [
+    {
+      "id": "han-nom",
+      "title": "Chữ Hán Nôm",
+      "intro": "Phông có cả chữ Hán và chữ Nôm, kiểu chữ Tống như chữ khắc ván in sách xưa.",
+      "fonts": [
+        {
+          "id": "nom-na-tong",
+          "name": "Nôm Na Tống",
+          "script": "nom",
+          "author": "Quỹ Bảo tồn Chữ Nôm (Vietnamese Nôm Preservation Foundation), nhóm Nôm Na",
+          "about": "Do Quỹ Bảo tồn Chữ Nôm (lập năm 1999) làm ra để đề xuất đưa chữ Hán Nôm vào Unicode, đến nay vẫn là phông tham chiếu cho việc đó. Có hơn 34.000 ký tự: chữ Hán, chữ Nôm và chữ quốc ngữ.",
+          "license": { "name": "MIT", "file": "phong/nom-na-tong/LICENSE" },
+          "source": { "label": "github.com/nomfoundation/font", "url": "https://github.com/nomfoundation/font" },
+          "faces": [
+            { "label": "Thường", "file": "phong/nom-na-tong/NomNaTong-Regular.woff2", "weight": "400", "style": "normal" }
+          ],
+          "preview": "phong/nom-na-tong/NomNaTong-mau.woff2",
+          "download": {
+            "url": "https://github.com/nomfoundation/font/releases/latest",
+            "label": "Tải TTF ở trang gốc (16,7 MB)",
+            "note": "Tệp TTF nặng 16,7 MB nên mình để bạn tải ở trang phát hành gốc. Trang này chỉ giữ bản WOFF2 để gõ thử, chỉ tải khi bạn gõ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "quoc-ngu",
+      "title": "Chữ quốc ngữ kiểu in xưa",
+      "intro": "Không có phông nào của các nhà in Việt Nam ngày trước được phát hành tự do. Đây là những kiểu chữ La-tinh gần với chữ in trên sách báo quốc ngữ xưa, đều đủ dấu tiếng Việt.",
+      "fonts": [
+        {
+          "id": "old-standard",
+          "name": "Old Standard",
+          "script": "qn",
+          "author": "Alexey Kryukov",
+          "about": "Kiểu chữ có chân, nét thanh nét đậm rõ, rất hay gặp trong sách in cuối thế kỷ 19 đầu thế kỷ 20, những năm báo quốc ngữ ra đời (Gia Định báo 1865, Nam Phong 1917).",
+          "license": { "name": "SIL Open Font License 1.1", "file": "phong/old-standard/OFL.txt" },
+          "source": { "label": "Google Fonts", "url": "https://fonts.google.com/specimen/Old+Standard+TT" },
+          "faces": [
+            { "label": "Thường", "file": "phong/old-standard/OldStandard-Regular.ttf", "weight": "400", "style": "normal" },
+            { "label": "Nghiêng", "file": "phong/old-standard/OldStandard-Italic.ttf", "weight": "400", "style": "italic" },
+            { "label": "Đậm", "file": "phong/old-standard/OldStandard-Bold.ttf", "weight": "700", "style": "normal" }
+          ]
+        },
+        {
+          "id": "playfair-display",
+          "name": "Playfair Display",
+          "script": "qn",
+          "author": "Claus Eggers Sørensen",
+          "about": "Chữ tương phản mạnh, nét thanh rất mảnh, theo lối chữ in châu Âu cuối thế kỷ 18. Hợp làm tên báo, tiêu đề kiểu xưa.",
+          "license": { "name": "SIL Open Font License 1.1", "file": "phong/playfair-display/OFL.txt" },
+          "source": { "label": "Google Fonts", "url": "https://fonts.google.com/specimen/Playfair+Display" },
+          "faces": [
+            { "label": "Thường (đổi độ đậm 400–900)", "file": "phong/playfair-display/PlayfairDisplay-Variable.ttf", "weight": "400 900", "style": "normal" },
+            { "label": "Nghiêng (đổi độ đậm 400–900)", "file": "phong/playfair-display/PlayfairDisplay-Italic-Variable.ttf", "weight": "400 900", "style": "italic" }
+          ]
+        },
+        {
+          "id": "eb-garamond",
+          "name": "EB Garamond",
+          "script": "qn",
+          "author": "Georg Duffner, Octavio Pardo",
+          "about": "Bản dựng lại chữ Garamond thế kỷ 16 theo bảng mẫu Berner năm 1592. Đây là lối chữ in châu Âu cổ điển, thời các giáo sĩ bắt đầu ghi tiếng Việt bằng chữ La-tinh.",
+          "license": { "name": "SIL Open Font License 1.1", "file": "phong/eb-garamond/OFL.txt" },
+          "source": { "label": "Google Fonts", "url": "https://fonts.google.com/specimen/EB+Garamond" },
+          "faces": [
+            { "label": "Thường (đổi độ đậm 400–800)", "file": "phong/eb-garamond/EBGaramond-Variable.ttf", "weight": "400 800", "style": "normal" },
+            { "label": "Nghiêng (đổi độ đậm 400–800)", "file": "phong/eb-garamond/EBGaramond-Italic-Variable.ttf", "weight": "400 800", "style": "italic" }
+          ]
+        },
+        {
+          "id": "alfa-slab-one",
+          "name": "Alfa Slab One",
+          "script": "qn",
+          "author": "JM Solé",
+          "about": "Chữ chân vuông nét rất đậm, dựa trên mẫu chữ quảng cáo kiểu “Egyptian” của xưởng đúc chữ Thorowgood ở Anh. Hợp với biển hiệu, áp phích kiểu cũ.",
+          "license": { "name": "SIL Open Font License 1.1", "file": "phong/alfa-slab-one/OFL.txt" },
+          "source": { "label": "Google Fonts", "url": "https://fonts.google.com/specimen/Alfa+Slab+One" },
+          "faces": [
+            { "label": "Thường", "file": "phong/alfa-slab-one/AlfaSlabOne-Regular.ttf", "weight": "400", "style": "normal" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -65,6 +65,11 @@
           "description": "Tra chữ và lối viết cũ trong sách báo xưa (nhơn, giời, đặng...), kèm nghĩa nay và câu trích từ tác phẩm; dò cả một đoạn văn."
         },
         {
+          "repo": "phong-chu",
+          "title": "Phông chữ Việt xưa",
+          "description": "Gõ thử và tải phông chữ Nôm, Hán Nôm và chữ quốc ngữ kiểu in xưa, đều có giấy phép tự do."
+        },
+        {
           "repo": "dai-nam-thuc-luc",
           "title": "Đại Nam thực lục: tự phán 16 việc",
           "description": "Đọc tờ tấu trình vua Nguyễn, chọn cách phán, rồi xem vua đã phán gì, kèm chữ Hán."

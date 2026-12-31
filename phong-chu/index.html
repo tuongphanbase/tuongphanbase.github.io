@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phông chữ Việt xưa</title>
+<meta name="description" content="Gõ thử và tải phông chữ Nôm, Hán Nôm và chữ quốc ngữ kiểu in xưa, đều có giấy phép tự do.">
+<link rel="stylesheet" href="phong.css?v=4e576928">
+<link rel="stylesheet" href="style.css?v=c181227e">
+</head>
+<body>
+<main>
+<p class="ve"><a href="../">← Tất cả trang</a></p>
+<h1>Phông chữ Việt xưa</h1>
+<p class="sub">5 phông chữ Nôm và chữ quốc ngữ kiểu in xưa. Phông nào cũng có giấy phép cho dùng và chia sẻ tự do, ghi rõ ở từng phông.</p>
+<div id="go" class="go" hidden>
+<label for="chu">Gõ thử chữ của bạn</label>
+<textarea id="chu" rows="2" placeholder="Gõ hoặc dán chữ vào đây, mọi phông sẽ hiện chữ này"></textarea>
+<div class="mau-nut" role="group" aria-label="Câu mẫu"><button type="button" data-mau="kieu" aria-pressed="true">Truyện Kiều</button><button type="button" data-mau="nam-quoc" aria-pressed="false">Nam quốc sơn hà</button><button type="button" data-mau="chu-cai" aria-pressed="false">Bảng chữ cái</button></div>
+<label class="co">Cỡ chữ <input id="co" type="range" min="16" max="96" value="36"> <output id="co-so">36</output></label>
+</div>
+<section class="nhom" id="han-nom">
+<h2>Chữ Hán Nôm</h2>
+<p class="gioi-thieu">Phông có cả chữ Hán và chữ Nôm, kiểu chữ Tống như chữ khắc ván in sách xưa.</p>
+<article class="phong f-nom-na-tong" id="nom-na-tong" data-script="nom">
+<h3>Nôm Na Tống</h3>
+<p class="tac-gia">Quỹ Bảo tồn Chữ Nôm (Vietnamese Nôm Preservation Foundation), nhóm Nôm Na</p>
+<div class="mau" lang="vi-Hani">𤾓𢆥𥪞𡎝𠊛些<br>𡨸才𡨸命窖𱺵恄𠑬</div>
+<div class="chinh"><button type="button" class="tai-du" hidden>Tải phông đầy đủ để gõ thử (6,6 MB)</button><span class="trang-thai" aria-live="polite"></span></div>
+<p>Do Quỹ Bảo tồn Chữ Nôm (lập năm 1999) làm ra để đề xuất đưa chữ Hán Nôm vào Unicode, đến nay vẫn là phông tham chiếu cho việc đó. Có hơn 34.000 ký tự: chữ Hán, chữ Nôm và chữ quốc ngữ.</p>
+<div class="tai"><a class="nut" href="https://github.com/nomfoundation/font/releases/latest" rel="noopener">Tải TTF ở trang gốc (16,7 MB)</a><p class="ghi">Tệp TTF nặng 16,7 MB nên mình để bạn tải ở trang phát hành gốc. Trang này chỉ giữ bản WOFF2 để gõ thử, chỉ tải khi bạn gõ.</p></div>
+<p class="phep">Giấy phép: <a href="phong/nom-na-tong/LICENSE">MIT</a> · Nguồn: <a href="https://github.com/nomfoundation/font" rel="noopener">github.com/nomfoundation/font</a></p>
+</article>
+</section>
+<section class="nhom" id="quoc-ngu">
+<h2>Chữ quốc ngữ kiểu in xưa</h2>
+<p class="gioi-thieu">Không có phông nào của các nhà in Việt Nam ngày trước được phát hành tự do. Đây là những kiểu chữ La-tinh gần với chữ in trên sách báo quốc ngữ xưa, đều đủ dấu tiếng Việt.</p>
+<article class="phong f-old-standard" id="old-standard" data-script="qn">
+<h3>Old Standard</h3>
+<p class="tac-gia">Alexey Kryukov</p>
+<div class="mau" lang="vi">Trăm năm trong cõi người ta,<br>Chữ tài chữ mệnh khéo là ghét nhau.</div>
+<div class="chinh"><label class="kieu">Kiểu <select><option value="0" data-w="400" data-s="normal">Thường</option><option value="1" data-w="400" data-s="italic">Nghiêng</option><option value="2" data-w="700" data-s="normal">Đậm</option></select></label></div>
+<p>Kiểu chữ có chân, nét thanh nét đậm rõ, rất hay gặp trong sách in cuối thế kỷ 19 đầu thế kỷ 20, những năm báo quốc ngữ ra đời (Gia Định báo 1865, Nam Phong 1917).</p>
+<div class="tai"><a class="nut" href="phong/old-standard/OldStandard-Regular.ttf" download>Tải thường (244 KB)</a><a class="nut" href="phong/old-standard/OldStandard-Italic.ttf" download>Tải nghiêng (266 KB)</a><a class="nut" href="phong/old-standard/OldStandard-Bold.ttf" download>Tải đậm (261 KB)</a></div>
+<p class="phep">Giấy phép: <a href="phong/old-standard/OFL.txt">SIL Open Font License 1.1</a> · Nguồn: <a href="https://fonts.google.com/specimen/Old+Standard+TT" rel="noopener">Google Fonts</a></p>
+</article>
+<article class="phong f-playfair-display" id="playfair-display" data-script="qn">
+<h3>Playfair Display</h3>
+<p class="tac-gia">Claus Eggers Sørensen</p>
+<div class="mau" lang="vi">Trăm năm trong cõi người ta,<br>Chữ tài chữ mệnh khéo là ghét nhau.</div>
+<div class="chinh"><label class="kieu">Kiểu <select><option value="0" data-w="400" data-s="normal">Thường (đổi độ đậm 400–900)</option><option value="1" data-w="400" data-s="italic">Nghiêng (đổi độ đậm 400–900)</option></select></label><label class="dam">Độ đậm <input type="range" min="400" max="900" step="100" value="400"></label></div>
+<p>Chữ tương phản mạnh, nét thanh rất mảnh, theo lối chữ in châu Âu cuối thế kỷ 18. Hợp làm tên báo, tiêu đề kiểu xưa.</p>
+<div class="tai"><a class="nut" href="phong/playfair-display/PlayfairDisplay-Variable.ttf" download>Tải thường (294 KB)</a><a class="nut" href="phong/playfair-display/PlayfairDisplay-Italic-Variable.ttf" download>Tải nghiêng (272 KB)</a></div>
+<p class="phep">Giấy phép: <a href="phong/playfair-display/OFL.txt">SIL Open Font License 1.1</a> · Nguồn: <a href="https://fonts.google.com/specimen/Playfair+Display" rel="noopener">Google Fonts</a></p>
+</article>
+<article class="phong f-eb-garamond" id="eb-garamond" data-script="qn">
+<h3>EB Garamond</h3>
+<p class="tac-gia">Georg Duffner, Octavio Pardo</p>
+<div class="mau" lang="vi">Trăm năm trong cõi người ta,<br>Chữ tài chữ mệnh khéo là ghét nhau.</div>
+<div class="chinh"><label class="kieu">Kiểu <select><option value="0" data-w="400" data-s="normal">Thường (đổi độ đậm 400–800)</option><option value="1" data-w="400" data-s="italic">Nghiêng (đổi độ đậm 400–800)</option></select></label><label class="dam">Độ đậm <input type="range" min="400" max="800" step="100" value="400"></label></div>
+<p>Bản dựng lại chữ Garamond thế kỷ 16 theo bảng mẫu Berner năm 1592. Đây là lối chữ in châu Âu cổ điển, thời các giáo sĩ bắt đầu ghi tiếng Việt bằng chữ La-tinh.</p>
+<div class="tai"><a class="nut" href="phong/eb-garamond/EBGaramond-Variable.ttf" download>Tải thường (831 KB)</a><a class="nut" href="phong/eb-garamond/EBGaramond-Italic-Variable.ttf" download>Tải nghiêng (737 KB)</a></div>
+<p class="phep">Giấy phép: <a href="phong/eb-garamond/OFL.txt">SIL Open Font License 1.1</a> · Nguồn: <a href="https://fonts.google.com/specimen/EB+Garamond" rel="noopener">Google Fonts</a></p>
+</article>
+<article class="phong f-alfa-slab-one" id="alfa-slab-one" data-script="qn">
+<h3>Alfa Slab One</h3>
+<p class="tac-gia">JM Solé</p>
+<div class="mau" lang="vi">Trăm năm trong cõi người ta,<br>Chữ tài chữ mệnh khéo là ghét nhau.</div>
+<div class="chinh"></div>
+<p>Chữ chân vuông nét rất đậm, dựa trên mẫu chữ quảng cáo kiểu “Egyptian” của xưởng đúc chữ Thorowgood ở Anh. Hợp với biển hiệu, áp phích kiểu cũ.</p>
+<div class="tai"><a class="nut" href="phong/alfa-slab-one/AlfaSlabOne-Regular.ttf" download>Tải thường (95 KB)</a></div>
+<p class="phep">Giấy phép: <a href="phong/alfa-slab-one/OFL.txt">SIL Open Font License 1.1</a> · Nguồn: <a href="https://fonts.google.com/specimen/Alfa+Slab+One" rel="noopener">Google Fonts</a></p>
+</article>
+</section>
+<footer>
+<p>Mỗi phông giữ nguyên tên và tệp giấy phép của tác giả. Khi dùng lại, bạn chỉ cần giữ kèm tệp giấy phép đó.</p>
+<p>Mã nguồn: <a href="https://github.com/tuongphanbase/tuongphanbase.github.io/tree/main/phong-chu">github.com/tuongphanbase/tuongphanbase.github.io</a></p>
+</footer>
+</main>
+<script>window.MAU=[{"id":"kieu","label":"Truyện Kiều","nom":"𤾓𢆥𥪞𡎝𠊛些\n𡨸才𡨸命窖𱺵恄𠑬","qn":"Trăm năm trong cõi người ta,\nChữ tài chữ mệnh khéo là ghét nhau."},{"id":"nam-quoc","label":"Nam quốc sơn hà","nom":"南國山河南帝居\n截然定分在天書","qn":"Nam quốc sơn hà Nam đế cư,\nTiệt nhiên định phận tại thiên thư."},{"id":"chu-cai","label":"Bảng chữ cái","nom":"𡨸喃 𡨸漢\nAĂÂBCDĐEÊ aăâbcdđeê","qn":"AĂÂBCDĐEÊGHIKLMNOÔƠPQRSTUƯVXY\naăâbcdđeêghiklmnoôơpqrstuưvxy\nà á ả ã ạ · ề ế ể ễ ệ · ờ ớ ở ỡ ợ · ừ ứ ử ữ ự"}];</script>
+<script src="app.js?v=fae119d7"></script>
+</body>
+</html>

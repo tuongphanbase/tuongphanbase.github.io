@@ -1,0 +1,23 @@
+# Phông chữ Việt xưa
+
+Trang gõ thử và tải phông chữ Nôm, Hán Nôm và chữ quốc ngữ kiểu in xưa: https://tuongphanbase.github.io/phong-chu/
+
+Phông nào cũng có giấy phép cho dùng và chia sẻ tự do. Tệp giấy phép của tác giả nằm cạnh tệp phông trong `phong/<tên>/`.
+
+| Phông | Giấy phép | Nguồn |
+|---|---|---|
+| Nôm Na Tống | MIT | https://github.com/nomfoundation/font (bản 5.210) |
+| Old Standard | SIL OFL 1.1 | Google Fonts (google/fonts, thư mục ofl/oldstandardtt) |
+| Playfair Display | SIL OFL 1.1 (tên giữ riêng "Playfair Display") | Google Fonts (ofl/playfairdisplay) |
+| EB Garamond | SIL OFL 1.1 | Google Fonts (ofl/ebgaramond) |
+| Alfa Slab One | SIL OFL 1.1 (tên giữ riêng "Alfa Slab") | Google Fonts (ofl/alfaslabone) |
+
+Các tệp OFL giữ nguyên, không sửa, chỉ đổi tên tệp phông biến đổi (`[wght]` thành `-Variable`).
+Nôm Na Tống: tệp TTF gốc nặng 16,7 MB nên trang dẫn về trang phát hành gốc để tải; trong repo chỉ có bản WOFF2 (chuyển từ TTF, 6,6 MB) để gõ thử, và bản rút gọn `NomNaTong-mau.woff2` chỉ gồm chữ trong câu mẫu để trang hiện chữ Nôm ngay.
+
+## Sửa trang
+
+1. Sửa `fonts.json` (phông, câu mẫu).
+2. Nếu đổi câu mẫu: `python3 tools/mau-nom.py` (cần `pip install fonttools brotli`).
+3. `node tools/build.mjs` để tạo lại `index.html` và `phong.css`.
+4. `npm test`, rồi đẩy lên `main`.

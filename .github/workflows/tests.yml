@@ -17,3 +17,5 @@ jobs:
         working-directory: ha-noi-xua
       - run: npm test
         working-directory: ma-bam
+      - run: npm test
+        working-directory: phong-chu
