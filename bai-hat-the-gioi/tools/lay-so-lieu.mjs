@@ -43,12 +43,24 @@ async function main() {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const { country, songs: s } = docBang(code, await res.json());
       if (country.songs.length < 10) throw new Error('chỉ có ' + country.songs.length + ' bài');
-      countries.push(country);
+      countries.push({ ...country, fetched: new Date().toISOString() });
       Object.assign(songs, s);
     } catch (e) {
       loi.push(code + ': ' + e.message);
     }
-    await new Promise((r) => setTimeout(r, 400));
+    await new Promise((r) => setTimeout(r, 2000)); // đi chậm: Apple trả 503 khi gọi dồn
+  }
+  // Nước nào hôm nay không lấy được thì giữ bảng cũ nếu bảng đó chưa quá 3 ngày, có ghi ngày lấy.
+  const cp = join(root, 'data/charts.json');
+  if (existsSync(cp)) {
+    const cu = JSON.parse(readFileSync(cp, 'utf8'));
+    for (const c of cu.countries || []) {
+      if (countries.some((x) => x.code === c.code)) continue;
+      const ngay = c.fetched || cu.updated;
+      if (Date.now() - Date.parse(ngay) > 3 * 86400e3) continue;
+      countries.push({ ...c, fetched: ngay, cu: true });
+      for (const id of c.songs) if (!songs[id] && cu.songs[id]) songs[id] = cu.songs[id];
+    }
   }
   console.log(`Lấy được ${countries.length}/${codes.length} nước, ${Object.keys(songs).length} bài.`);
   if (loi.length) console.log('Không lấy được: ' + loi.join('; '));
