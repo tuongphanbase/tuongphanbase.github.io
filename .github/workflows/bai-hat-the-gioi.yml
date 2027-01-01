@@ -1,0 +1,40 @@
+name: Bài hát thế giới
+# Mỗi sáng lấy bảng 100 bài được nghe nhiều nhất của Apple Music ở từng nước cho trang bai-hat-the-gioi/.
+# Mỗi nước một lần gọi, không gọi lại khi lỗi. Chỉ commit trong bai-hat-the-gioi/data/.
+on:
+  schedule:
+    - cron: "10 0 * * *"   # 07:10 giờ Việt Nam
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: bai-hat-the-gioi
+  cancel-in-progress: false
+jobs:
+  lay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Lấy số liệu
+        working-directory: bai-hat-the-gioi
+        run: |
+          npm test
+          node tools/lay-so-lieu.mjs
+          npm test
+      - name: Đưa lên main
+        run: |
+          git add bai-hat-the-gioi/data
+          if git diff --cached --quiet; then echo "Không có gì mới"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Bài hát thế giới: số liệu $(date -u -d '+7 hours' +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Không gọi được Pages dựng lại"

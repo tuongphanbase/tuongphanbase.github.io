@@ -19,3 +19,5 @@ jobs:
         working-directory: ma-bam
       - run: npm test
         working-directory: phong-chu
+      - run: npm test
+        working-directory: bai-hat-the-gioi

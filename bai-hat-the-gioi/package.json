@@ -1,0 +1,8 @@
+{
+  "name": "bai-hat-the-gioi",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "lay": "node tools/lay-so-lieu.mjs"
+  }
+}

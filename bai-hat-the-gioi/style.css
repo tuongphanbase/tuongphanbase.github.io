@@ -1,0 +1,57 @@
+:root { color-scheme: light dark; --nen: #fffdf6; --chu: #1d1d1f; --nhat: #666; --vien: #d8d2c0; --mau: #0b5cad; --o: #fff; --vach: #3a93ff; }
+@media (prefers-color-scheme: dark) { :root { --nen: #17171a; --chu: #eee; --nhat: #aaa; --vien: #3a3a40; --mau: #7ab4ff; --o: #222227; --vach: #5a8fe0; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--nen); color: var(--chu); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+a { color: var(--mau); }
+h1 { margin: .2em 0; }
+h2 { margin-top: 1.6em; border-bottom: 2px solid var(--vien); padding-bottom: .2em; }
+.sub, .ghi { color: var(--nhat); }
+.ghi { font-size: .9em; }
+.loi { color: #b3261e; }
+.ve { margin: 0; }
+.tim-o { display: flex; gap: 8px; flex-wrap: wrap; margin: .5em 0; }
+.tim-o input { flex: 1 1 220px; padding: 10px; font-size: 1rem; border: 1px solid var(--vien); border-radius: 6px; background: var(--o); color: var(--chu); }
+button { padding: 8px 14px; font-size: 1rem; cursor: pointer; }
+.the { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin: .8em 0; }
+.o-so { background: var(--o); border: 1px solid var(--vien); border-radius: 8px; padding: 10px; }
+.o-so b { display: block; font-size: 1.35em; word-break: break-word; }
+.o-so span, .o-so small { display: block; color: var(--nhat); font-size: .88em; }
+.cuon { overflow-x: auto; }
+.bang { width: 100%; border-collapse: collapse; }
+.bang th, .bang td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--vien); vertical-align: middle; }
+.bang td.so { text-align: right; white-space: nowrap; }
+.bai-o { display: flex; align-items: center; gap: 10px; }
+img.bia { width: 48px; height: 48px; border-radius: 4px; flex: none; background: var(--vien); object-fit: cover; }
+img.bia:not([src]) { visibility: hidden; }
+button.ten-bai { background: none; border: 0; padding: 0; text-align: left; color: var(--chu); font: inherit; cursor: pointer; }
+button.ten-bai b { display: block; color: var(--mau); }
+button.ten-bai span { display: block; color: var(--nhat); font-size: .9em; }
+button.ten-bai:hover b, button.ten-bai:focus b { text-decoration: underline; }
+.ket-qua { list-style: none; padding: 0; }
+.ket-qua li { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--vien); }
+.luoi { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.luoi li { background: var(--o); border: 1px solid var(--vien); border-radius: 8px; padding: 8px 10px; }
+.luoi .nuoc { display: block; font-size: .85em; color: var(--nhat); }
+.luoi.nho { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.luoi.nho li { display: flex; justify-content: space-between; }
+.luoi.nho .nuoc { display: inline; color: var(--chu); font-size: 1em; }
+.hai-cot { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 640px) { .hai-cot { grid-template-columns: 1fr; } }
+.vach { padding-left: 1.4em; }
+.vach li { margin: 4px 0; }
+.vach .nhan { display: block; }
+.vach .thanh { display: inline-block; width: 70%; height: 10px; background: var(--vien); border-radius: 5px; vertical-align: middle; }
+.vach .day { display: block; height: 100%; background: var(--vach); border-radius: 5px; }
+.vach .dem { margin-left: 8px; color: var(--nhat); font-size: .88em; }
+#bai { background: var(--o); border: 2px solid var(--vach); border-radius: 10px; padding: 14px; margin-top: 1em; }
+.bai-dau { display: flex; gap: 14px; align-items: center; }
+.bai-dau img.bia { width: 96px; height: 96px; }
+.bai-dau h3 { margin: 0; font-size: 1.4em; }
+.bai-dau p { margin: .2em 0; }
+.duong-hop { margin: 0; }
+svg.duong { width: 100%; max-width: 480px; height: 90px; background: var(--nen); border: 1px solid var(--vien); border-radius: 6px; }
+svg.duong polyline { fill: none; stroke: var(--vach); stroke-width: 2; }
+svg.duong circle { fill: var(--vach); }
+audio { width: 100%; max-width: 420px; }
+.nguon li { margin: .6em 0; }

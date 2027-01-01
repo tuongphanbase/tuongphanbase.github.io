@@ -160,6 +160,11 @@
       "title": "Âm nhạc",
       "sites": [
         {
+          "repo": "bai-hat-the-gioi",
+          "title": "Bài hát thế giới đang nghe",
+          "description": "Bài nào đang được nghe ở nhiều nước nhất, số 1 ở từng nước, và tra một bài để xem số liệu của bài đó."
+        },
+        {
           "repo": "tap-dan",
           "title": "Tập đàn bầu, đàn tranh",
           "description": "Bài tập theo hò xự xang xê cống, nghe nốt mẫu và chấm từng nốt qua micro."

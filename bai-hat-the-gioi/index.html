@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://api.deezer.com https://itunes.apple.com; style-src 'self'; img-src 'self' data: https://*.mzstatic.com https://*.dzcdn.net; media-src https://*.dzcdn.net https://*.mzstatic.com https://*.itunes.apple.com; connect-src 'self' https://ws.audioscrobbler.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Bài hát thế giới đang nghe</title>
+<meta name="description" content="Bài hát nào đang được nghe nhiều ở nhiều nước nhất, số 1 ở từng nước, và tra một bài để xem số liệu của bài đó.">
+<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="/retro/retro.css?v=1">
+<script src="/retro/retro.js?v=1" defer></script>
+</head>
+<body>
+<main>
+<p class="ve"><a href="../">← Tất cả trang</a></p>
+<h1>Bài hát thế giới đang nghe</h1>
+<p class="sub" id="cap-nhat">Đang tải số liệu…</p>
+
+<section class="tim" aria-labelledby="tim-tieu-de">
+<h2 id="tim-tieu-de">Tra một bài hát</h2>
+<form id="tim-form" class="tim-o" role="search">
+<input id="tim-chu" type="search" placeholder="Tên bài, có thể thêm tên ca sĩ" autocomplete="off" aria-label="Tên bài hát">
+<button type="submit">Tìm</button>
+</form>
+<div id="tim-ket-qua" aria-live="polite"></div>
+<div id="bai" hidden></div>
+</section>
+
+<section aria-labelledby="tq-tieu-de">
+<h2 id="tq-tieu-de">Hôm nay trên thế giới</h2>
+<div id="tong-quan" class="the"></div>
+</section>
+
+<section aria-labelledby="top-tieu-de">
+<h2 id="top-tieu-de">Bài có mặt ở nhiều nước nhất</h2>
+<p class="ghi">Xếp theo số nước có bài trong 100 bài được nghe nhiều nhất trên Apple Music, rồi theo hạng. Bấm tên bài để xem số liệu.</p>
+<div class="cuon"><table id="top" class="bang"><thead><tr><th>#</th><th>Bài hát</th><th>Số nước</th><th>Hạng cao nhất</th></tr></thead><tbody></tbody></table></div>
+<p><button type="button" id="top-them" hidden>Xem thêm</button></p>
+</section>
+
+<section aria-labelledby="the-loai-tieu-de">
+<h2 id="the-loai-tieu-de">Thể loại và nghệ sĩ</h2>
+<div class="hai-cot">
+<div><h3>Thể loại</h3><ol id="the-loai" class="vach"></ol></div>
+<div><h3>Nghệ sĩ có nhiều lượt vào bảng nhất</h3><ol id="nghe-si" class="vach"></ol></div>
+</div>
+</section>
+
+<section aria-labelledby="so1-tieu-de">
+<h2 id="so1-tieu-de">Số 1 ở từng nước</h2>
+<ul id="so-1" class="luoi"></ul>
+</section>
+
+<section aria-labelledby="nuoc-tieu-de">
+<h2 id="nuoc-tieu-de">Bảng của một nước</h2>
+<label>Nước <select id="chon-nuoc"></select></label>
+<div class="cuon"><table id="bang-nuoc" class="bang"><thead><tr><th>#</th><th>Bài hát</th><th>Có ở mấy nước</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section aria-labelledby="nguon-tieu-de" class="nguon">
+<h2 id="nguon-tieu-de">Số liệu lấy từ đâu</h2>
+<ul>
+<li><b>Bảng các nước:</b> danh sách 100 bài được nghe nhiều nhất trên Apple Music ở từng nước, lấy mỗi sáng. Đây là lượt nghe trên Apple Music, không phải mọi nền tảng.</li>
+<li><b>Khi tra một bài:</b> trang hỏi thẳng Deezer (điểm phổ biến, nhịp, số nước có bài, số người theo dõi ca sĩ) và iTunes (thể loại, ngày phát hành, giá). Hai bên không công bố số lượt nghe.</li>
+<li><b>Lượt nghe Last.fm (tùy chọn):</b> Last.fm cần khóa API riêng. Nếu bạn có khóa, dán vào đây. Khóa chỉ lưu trong trình duyệt của bạn.
+<form id="lfm-form" class="tim-o"><input id="lfm-khoa" type="password" autocomplete="off" placeholder="Khóa API Last.fm" aria-label="Khóa API Last.fm"><button type="submit">Lưu</button><button type="button" id="lfm-xoa">Xóa</button></form><span id="lfm-tt" class="ghi"></span></li>
+</ul>
+</section>
+</main>
+<script src="lib.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
