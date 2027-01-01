@@ -1,43 +1,41 @@
 /* Giao diện kiểu web những năm 2000 cho các trang của tuongphanbase.
    Cách dùng: đặt hai dòng này ngay trước </head>, SAU mọi <style> và <link> của trang:
-     <link rel="stylesheet" href="/retro/retro.css?v=1">
-     <script src="/retro/retro.js?v=1" defer></script>
+     <link rel="stylesheet" href="/retro/retro.css?v=3">
+     <script src="/retro/retro.js?v=3" defer></script>
    Trang có nền tối thì thêm data-rt-toi vào thẻ <html> để khung retro cũng tối theo.
    Phần tử nào không muốn bị đổi kiểu nút thì thêm class="rt-giu".
    Trang có chữ Nôm, chữ Hán hay phông riêng cần giữ thì thêm data-rt-giu-chu vào thẻ <html>.
    Trang có nút mang màu riêng (bàn cờ, ô màu, bản đồ) thì thêm data-rt-giu-nut vào thẻ <html> để giữ nút như cũ.
-   Không đổi chữ nào của trang: chỉ đổi phông, nút, viền, và thêm thanh tiêu đề, chân trang, tuyết. */
+   Kiểu trang web cá nhân đầu những năm 2000 (không phải giao diện cửa sổ Windows): nút xám nổi khối,
+   dòng chữ chạy, bộ đếm lượt xem, nhãn 88×31, vạch cầu vồng, tuyết rơi.
+   Không đổi chữ nào của trang: chỉ đổi phông, nút, viền, và thêm dòng chữ chạy, chân trang, tuyết. */
 
 :root {
   --rt-chu: Verdana, Tahoma, Geneva, "DejaVu Sans", "Noto Sans", sans-serif;
   --rt-tieude: "Trebuchet MS", Verdana, Tahoma, "DejaVu Sans", "Noto Sans", sans-serif;
-  --rt-nut-chu: Tahoma, Verdana, Geneva, "DejaVu Sans", "Noto Sans", sans-serif;
-  --rt-mat: #ece9d8;
+  --rt-nut-chu: Verdana, Tahoma, Geneva, "DejaVu Sans", "Noto Sans", sans-serif;
+  --rt-mat: #c0c0c0;
   --rt-sang: #ffffff;
-  --rt-toi: #aca899;
-  --rt-vien: #003c74;
+  --rt-bong: #808080;
+  --rt-toi: #404040;
   --rt-chu-nut: #000;
-  --rt-xanh1: #0058e6;
-  --rt-xanh2: #3a93ff;
-  --rt-xanh3: #0046d5;
-  --rt-cam: #f8b636;
-  --rt-nen-o: #fffbe6;
-  --rt-chu-o: #222;
-  --rt-ke: #7f9db9;
+  --rt-nen-o: #000080;
+  --rt-chu-o: #ffff00;
+  --rt-ke: #808080;
 }
 @media (prefers-color-scheme: dark) {
   :root[data-rt-toi]:not([data-theme=light]) {
-    --rt-mat: #3a3a40; --rt-sang: #5a5a64; --rt-toi: #1c1c20; --rt-vien: #7aa2e8; --rt-chu-nut: #f1f1ee;
-    --rt-xanh1: #1d2f6b; --rt-xanh2: #33509e; --rt-xanh3: #16245a; --rt-nen-o: #202024; --rt-chu-o: #e8e8e2; --rt-ke: #4b5d80;
+    --rt-mat: #4a4a4a; --rt-sang: #7a7a7a; --rt-bong: #1e1e1e; --rt-toi: #101010; --rt-chu-nut: #f1f1ee;
+    --rt-nen-o: #000040; --rt-chu-o: #ffe14d; --rt-ke: #6a6a6a;
   }
 }
 :root[data-rt-toi][data-theme=dark] {
-  --rt-mat: #3a3a40; --rt-sang: #5a5a64; --rt-toi: #1c1c20; --rt-vien: #7aa2e8; --rt-chu-nut: #f1f1ee;
-  --rt-xanh1: #1d2f6b; --rt-xanh2: #33509e; --rt-xanh3: #16245a; --rt-nen-o: #202024; --rt-chu-o: #e8e8e2; --rt-ke: #4b5d80;
+  --rt-mat: #4a4a4a; --rt-sang: #7a7a7a; --rt-bong: #1e1e1e; --rt-toi: #101010; --rt-chu-nut: #f1f1ee;
+  --rt-nen-o: #000040; --rt-chu-o: #ffe14d; --rt-ke: #6a6a6a;
 }
 
-/* Thanh cuộn kiểu Windows XP */
-html { scrollbar-color: #c1d3fb #eef3fa; }
+/* Thanh cuộn xám như trình duyệt thời đó */
+html { scrollbar-color: #c0c0c0 #e8e8e8; }
 ::selection { background: #316ac5; color: #fff; }
 
 /* Phông chữ thời đó. Không đụng chữ trong hình vẽ SVG và canvas. */
@@ -56,48 +54,48 @@ body :where(h1, h2):not(svg *) { text-shadow: 2px 2px 0 rgba(0, 0, 0, .16); }
 :root:not([data-rt-giu-chu]) body :where(code, pre, kbd, samp):not(svg *) { font-family: "Courier New", Courier, monospace !important; }
 body :where(h1, h2, h3, h4, h5, h6):not(svg *) { overflow-wrap: break-word; }
 
-/* Nút bấm kiểu Windows XP. Giữ nguyên cỡ, chỉ đổi mặt nút. */
+/* Nút bấm xám nổi khối như nút của trang web thời đó. Giữ nguyên cỡ, chỉ đổi mặt nút. */
 :root:not([data-rt-giu-nut]) body button:not(svg *):not(.rt-giu):not(.rt-giu *),
 :root:not([data-rt-giu-nut]) body input:is([type=button], [type=submit], [type=reset]):not(.rt-giu) {
   font-family: var(--rt-nut-chu) !important;
   color: var(--rt-chu-nut) !important;
-  background: linear-gradient(180deg, var(--rt-sang) 0%, var(--rt-mat) 70%, color-mix(in srgb, var(--rt-mat) 82%, #000) 100%) !important;
-  border: 1px solid var(--rt-vien) !important;
-  border-radius: 3px !important;
-  box-shadow: inset -1px -1px 0 rgba(0, 0, 0, .12), inset 1px 1px 0 rgba(255, 255, 255, .7) !important;
+  background: var(--rt-mat) !important;
+  border: 2px solid !important;
+  border-color: var(--rt-sang) var(--rt-toi) var(--rt-toi) var(--rt-sang) !important;
+  border-radius: 0 !important;
+  box-shadow: inset -1px -1px 0 var(--rt-bong), inset 1px 1px 0 color-mix(in srgb, var(--rt-mat) 60%, #fff) !important;
   text-shadow: none !important;
   opacity: 1 !important;
 }
-:root:not([data-rt-giu-nut]) body button:not(svg *):not(.rt-giu):not(.rt-giu *):hover:not(:disabled) {
-  box-shadow: inset 0 0 0 2px var(--rt-cam), inset -1px -1px 0 rgba(0, 0, 0, .12) !important;
-}
+:root:not([data-rt-giu-nut]) body button:not(svg *):not(.rt-giu):not(.rt-giu *):hover:not(:disabled) { text-decoration: underline !important; }
 :root:not([data-rt-giu-nut]) body button:not(svg *):not(.rt-giu):not(.rt-giu *):active:not(:disabled),
 :root:not([data-rt-giu-nut]) body button:not(svg *):not(.rt-giu):not(.rt-giu *):is([aria-pressed=true], [aria-checked=true], [aria-selected=true], [aria-current=true]) {
-  background: linear-gradient(180deg, color-mix(in srgb, var(--rt-mat) 80%, #000) 0%, var(--rt-mat) 100%) !important;
-  box-shadow: inset 2px 2px 3px rgba(0, 0, 0, .35) !important;
+  border-color: var(--rt-toi) var(--rt-sang) var(--rt-sang) var(--rt-toi) !important;
+  box-shadow: inset 1px 1px 0 var(--rt-bong) !important;
+  background: color-mix(in srgb, var(--rt-mat) 85%, #000) !important;
   font-weight: 700 !important;
 }
 :root:not([data-rt-giu-nut]) body button:not(svg *):not(.rt-giu):not(.rt-giu *):is([aria-pressed=true], [aria-checked=true], [aria-selected=true], [aria-current=true])::before {
   content: "✓ " / "";
 }
 :root:not([data-rt-giu-nut]) body button:not(svg *):not(.rt-giu):not(.rt-giu *):disabled {
-  color: color-mix(in srgb, var(--rt-chu-nut) 40%, var(--rt-mat)) !important;
-  border-color: var(--rt-toi) !important;
+  color: var(--rt-bong) !important;
+  text-shadow: 1px 1px 0 var(--rt-sang) !important;
   background: var(--rt-mat) !important;
-  box-shadow: none !important;
 }
 :root:not([data-rt-giu-nut]) body button:not(svg *):not(.rt-giu):not(.rt-giu *):focus-visible {
   outline: 1px dotted var(--rt-chu-nut) !important;
   outline-offset: -5px !important;
 }
-/* Nút chính của trang: viền đậm như nút mặc định của hộp thoại */
-:root:not([data-rt-giu-nut]) body button:is(.chinh, .primary):not(.rt-giu) { box-shadow: inset 0 0 0 1px #2c63d6, inset -1px -1px 0 rgba(0,0,0,.15) !important; font-weight: 700 !important; }
+/* Nút chính của trang: thêm viền đen như nút mặc định */
+:root:not([data-rt-giu-nut]) body button:is(.chinh, .primary):not(.rt-giu) { outline: 1px solid var(--rt-chu-nut) !important; font-weight: 700 !important; }
 
-/* Ô nhập chữ: viền xanh nhạt, nền trắng */
+/* Ô nhập chữ: viền lõm */
 :root:not([data-rt-giu-nut]) body :is(input:not([type]), input[type=text], input[type=search], input[type=number], textarea, select):not(.rt-giu) {
-  border: 1px solid var(--rt-ke) !important;
+  border: 2px solid !important;
+  border-color: var(--rt-bong) var(--rt-sang) var(--rt-sang) var(--rt-bong) !important;
   border-radius: 0 !important;
-  box-shadow: inset 1px 1px 0 rgba(0, 0, 0, .08) !important;
+  box-shadow: inset 1px 1px 0 var(--rt-toi) !important;
 }
 
 /* Đường kẻ kiểu ảnh động chấm bi */
@@ -107,27 +105,13 @@ body hr:not(.rt-giu) {
   image-rendering: pixelated;
 }
 
-/* ---------- Thanh tiêu đề, chân trang, tuyết (retro.js thêm vào) ---------- */
-.rt-thanh {
-  position: relative; z-index: 5;
-  display: flex; align-items: center; gap: 8px;
-  min-height: 30px; padding: 3px 8px;
-  background: linear-gradient(180deg, var(--rt-xanh2) 0%, var(--rt-xanh1) 18%, var(--rt-xanh1) 70%, var(--rt-xanh3) 100%);
-  color: #fff; font: 700 13px/1.3 var(--rt-tieude) !important;
-  text-shadow: 1px 1px 0 #0a1a4a;
-  border-bottom: 1px solid #001f6b;
-}
-.rt-thanh .rt-bieu {
-  flex: none; width: 16px; height: 16px; border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #fff 0 12%, #6fd0ff 13% 40%, #1b6fd8 41% 100%);
-  box-shadow: 0 0 0 1px #0a2d7a;
-}
-.rt-thanh .rt-ten { flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+/* ---------- Dòng chữ chạy, chân trang, tuyết (retro.js thêm vào) ---------- */
 .rt-chay {
   position: relative; z-index: 5; overflow: hidden;
   background: var(--rt-nen-o); color: var(--rt-chu-o);
   border-bottom: 1px solid var(--rt-ke);
-  font: 12px/22px var(--rt-chu) !important; white-space: nowrap;
+  font: 700 12px/24px var(--rt-chu) !important; white-space: nowrap;
+  border-top: 1px solid var(--rt-ke);
 }
 .rt-chay span { display: inline-block; padding-left: 100%; animation: rt-chay 28s linear infinite; }
 @keyframes rt-chay { to { transform: translateX(-100%); } }
@@ -170,4 +154,4 @@ body button.rt-tuyet { min-height: 31px; padding: 0 10px; font-size: 12px; curso
   pointer-events: none !important; display: block !important; background: transparent !important;
 }
 .rt-tuyet-hinh[hidden] { display: none !important; }
-@media print { .rt-thanh, .rt-chay, .rt-chan, .rt-tuyet-hinh { display: none !important; } }
+@media print { .rt-chay, .rt-chan, .rt-tuyet-hinh { display: none !important; } }

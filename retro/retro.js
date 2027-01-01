@@ -1,13 +1,13 @@
-/* Khung kiểu web những năm 2000: thanh tiêu đề, dòng chữ chạy, chân trang có bộ đếm, và tuyết rơi.
+/* Khung kiểu web những năm 2000: dòng chữ chạy, chân trang có bộ đếm, và tuyết rơi.
    Dùng cùng /retro/retro.css. Tùy chọn trên thẻ <script>:
-     data-khung="0"   không thêm thanh tiêu đề và chân trang
+     data-khung="0"   không thêm dòng chữ chạy và chân trang
      data-tuyet="0"   không có tuyết
      data-chao="..."  đổi dòng chữ chạy
    Người xem tắt hoặc bật tuyết bằng nút ở chân trang; lựa chọn được nhớ trong máy họ.
    Tuyết tự tắt khi máy đặt chế độ giảm chuyển động. */
 (function () {
   'use strict';
-  // Kindle và máy đọc sách e-ink giữ giao diện cũ: không thanh tiêu đề, không tuyết.
+  // Kindle và máy đọc sách e-ink giữ giao diện cũ: không khung, không tuyết.
   if (/Kindle|Silk\/|PocketBook|Kobo|Tolino|E-?ink|Boox/i.test(navigator.userAgent || '')) return;
   var the = document.currentScript || {};
   var tuy = function (k, md) { var v = the.getAttribute ? the.getAttribute('data-' + k) : null; return v == null ? md : v; };
@@ -20,14 +20,11 @@
 
   function khung() {
     var b = document.body;
-    // Thanh tiêu đề như cửa sổ trình duyệt thời đó
-    var thanh = tao('div', 'rt-thanh');
-    thanh.setAttribute('aria-hidden', 'true');
-    thanh.append(tao('span', 'rt-bieu'), tao('span', 'rt-ten', document.title || location.hostname));
+    // Dòng chữ chạy đầu trang
     var chay = tao('div', 'rt-chay');
     chay.setAttribute('aria-hidden', 'true');
     chay.append(tao('span', null, tuy('chao', '✦ Chào mừng bạn ghé thăm trang nhà của tuongphanbase ✦ Chúc bạn một ngày vui ✦')));
-    b.prepend(thanh, chay);
+    b.prepend(chay);
 
     // Chân trang: bộ đếm lượt mở trang trong máy này, nút tuyết, vài nhãn 88×31
     var chan = tao('div', 'rt-chan');

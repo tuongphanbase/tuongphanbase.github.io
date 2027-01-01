@@ -43,8 +43,8 @@ export function render(data) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css?v=${ver('style.css')}">
-<link rel="stylesheet" href="/retro/retro.css?v=1">
-<script src="/retro/retro.js?v=1" defer></script>
+<link rel="stylesheet" href="/retro/retro.css?v=3">
+<script src="/retro/retro.js?v=3" defer></script>
 </head>
 <body>
 <main>
