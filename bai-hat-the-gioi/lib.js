@@ -16,6 +16,17 @@
     ae: 'UAE', sa: 'Ả Rập Xê Út', il: 'Israel', eg: 'Ai Cập', za: 'Nam Phi', ng: 'Nigeria', ke: 'Kenya'
   };
 
+  // Tên thể loại theo mã của Apple, vì mỗi nước Apple ghi tên thể loại bằng tiếng nước đó.
+  var THE_LOAI = {
+    '2': 'Blues', '4': 'Thiếu nhi', '5': 'Cổ điển', '6': 'Country', '7': 'Nhạc điện tử', '10': 'Ca sĩ kiêm sáng tác',
+    '11': 'Jazz', '12': 'Latin', '14': 'Pop', '15': 'R&B/Soul', '16': 'Nhạc phim', '17': 'Dance', '18': 'Hip-Hop/Rap',
+    '19': 'Nhạc thế giới', '20': 'Alternative', '21': 'Rock', '22': 'Nhạc đạo', '24': 'Reggae', '27': 'J-Pop',
+    '29': 'Anime', '51': 'K-Pop', '1153': 'Metal', '1122': 'Nhạc Brazil', '1123': 'Nhạc Ả Rập', '1262': 'Nhạc Ấn Độ'
+  };
+
+  // "Music" chung mà Apple ghi bằng tiếng từng nước (số liệu cũ trước khi lọc theo mã).
+  var CHUNG = { music: 1, musica: 1, musique: 1, musik: 1, muziek: 1, musiikki: 1, hudba: 1, muzyka: 1, muzik: 1, musikk: 1, zene: 1 };
+
   // Bỏ dấu, chữ thường, bỏ phần "(feat. ...)", "[...]", "- Remastered"... để so tên bài giữa các nguồn.
   function norm(s) {
     return String(s || '')
@@ -66,7 +77,7 @@
       (c.songs || []).forEach(function (id) {
         var s = charts.songs[id];
         var v = s && s[truong];
-        if (!v) return;
+        if (!v || truong === 'genre' && CHUNG[norm(v)]) return;
         dem[v] = (dem[v] || 0) + 1;
       });
     });
@@ -150,7 +161,7 @@
   }
 
   return {
-    NUOC: NUOC, norm: norm, nghesiChinh: nghesiChinh, khoa: khoa, gop: gop, demTheo: demTheo,
+    NUOC: NUOC, THE_LOAI: THE_LOAI, norm: norm, nghesiChinh: nghesiChinh, khoa: khoa, gop: gop, demTheo: demTheo,
     timTrongBang: timTrongBang, locBang: locBang, themNgay: themNgay, lichSu: lichSu,
     chonItunes: chonItunes, thoiLuong: thoiLuong, so: so, ngay: ngay
   };

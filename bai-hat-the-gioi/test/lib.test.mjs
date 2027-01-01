@@ -6,7 +6,7 @@ const BH = createRequire(import.meta.url)('../lib.js');
 
 const feed = (code, rows) => ({ feed: { country: code, updated: '2027-01-01T00:00:00Z', results: rows.map(([id, name, artist, genre]) => ({
   id, name, artistName: artist, releaseDate: '2026-05-01', kind: 'songs',
-  genres: genre ? [{ genreId: '14', name: genre }, { genreId: '34', name: 'Music' }] : [],
+  genres: genre ? [{ genreId: { Pop: '14', 'Hip-Hop/Rap': '18', Country: '6' }[genre] || '999', name: genre }, { genreId: '34', name: 'Music' }] : [],
   artworkUrl100: 'https://is1-ssl.mzstatic.com/image/thumb/a/100x100bb.jpg',
   url: 'https://music.apple.com/us/album/x/1?i=' + id
 })) } });
@@ -29,6 +29,7 @@ test('docBang đọc bảng Apple, bỏ "Music" khỏi thể loại, giữ đún
   const { country, songs } = docBang('us', feed('us', [['9', 'X', 'Y', 'Pop'], ['8', 'Z', 'W', '']]));
   assert.deepEqual(country.songs, ['9', '8']);
   assert.equal(songs['9'].genre, 'Pop');
+  assert.equal(docBang('es', { feed: { results: [{ id: '1', name: 'a', genres: [{ genreId: '34', name: 'Música' }, { genreId: '18', name: 'Hip-Hop/Rap' }] }] } }).songs['1'].genre, 'Hip-Hop/Rap');
   assert.equal(songs['8'].genre, '');
   assert.match(songs['9'].url, /^https:\/\/music\.apple\.com\//);
   const bad = docBang('us', { feed: { results: [{ id: '7', name: 'Q', artworkUrl100: 'javascript:x', url: 'http://evil' }] } });

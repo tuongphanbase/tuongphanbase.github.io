@@ -17,7 +17,9 @@ export function docBang(code, feed) {
   for (const r of results) {
     if (!r || !r.id || !r.name) continue;
     const id = String(r.id);
-    const genre = (r.genres || []).map((g) => g && g.name).find((n) => n && n !== 'Music') || '';
+    // Mã 34 là "Music" chung. Thể loại khác đổi sang tên trong lib.js, không có thì giữ tên Apple ghi.
+    const g = (r.genres || []).find((x) => x && x.name && String(x.genreId) !== '34' && x.name !== 'Music');
+    const genre = g ? BH.THE_LOAI[String(g.genreId)] || g.name : '';
     songs[id] = {
       name: r.name,
       artist: r.artistName || '',
