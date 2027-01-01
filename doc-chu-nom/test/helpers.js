@@ -11,6 +11,7 @@ export async function getReader() {
   if (reader) return reader;
   ort.env.wasm.numThreads = 1;
   const chars = loadKeys(readFileSync(new URL('models/bang-chu.txt', root), 'utf8'));
-  reader = await Reader.create(ort, readFileSync(new URL('models/tim-chu.onnx', root)), readFileSync(new URL('models/nhan-chu.onnx', root)), chars);
+  const nomClasses = JSON.parse(readFileSync(new URL('models/chu-nom.json', root), 'utf8'));
+  reader = await Reader.create(ort, readFileSync(new URL('models/tim-chu.onnx', root)), readFileSync(new URL('models/nhan-chu.onnx', root)), chars, {}, readFileSync(new URL('models/chu-nom.onnx', root)), nomClasses);
   return reader;
 }

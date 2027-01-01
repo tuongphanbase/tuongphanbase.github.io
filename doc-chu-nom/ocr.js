@@ -1,7 +1,7 @@
 // Ghép mô hình với các hàm trong lib.js. Không đụng DOM, nên chạy được trong Node.
 import {
   detInput, dbBoxes, readingOrder, isVertical, crop, splitColumn, columnToLine,
-  recInput, ctcDecode, assignCells, inkMask, REC_H,
+  recInput, ctcDecode, assignCells, inkMask, REC_H, splitRow, nomInput, softmaxTopk, mergeCell, NOM_S, mergeColumnBoxes,
 } from './lib.js';
 
 function invertIfLightInk(img) {
@@ -12,13 +12,28 @@ function invertIfLightInk(img) {
 }
 
 export class Reader {
-  constructor(ort, det, rec, chars) { this.ort = ort; this.det = det; this.rec = rec; this.chars = chars; }
+  constructor(ort, det, rec, chars, nom = null, nomClasses = null) {
+    this.ort = ort; this.det = det; this.rec = rec; this.chars = chars; this.nom = nom; this.nomClasses = nomClasses;
+  }
 
-  static async create(ort, detModel, recModel, chars, options = {}) {
+  // nomModel, nomClasses: mô hình chữ Nôm (tuỳ chọn). Thiếu thì chỉ dùng mô hình chữ Hán.
+  static async create(ort, detModel, recModel, chars, options = {}, nomModel = null, nomClasses = null) {
     const opt = { executionProviders: ['wasm'], graphOptimizationLevel: 'all', ...options };
     const det = await ort.InferenceSession.create(detModel, opt);
     const rec = await ort.InferenceSession.create(recModel, opt);
-    return new Reader(ort, det, rec, chars);
+    const nom = nomModel ? await ort.InferenceSession.create(nomModel, opt) : null;
+    return new Reader(ort, det, rec, chars, nom, nomClasses);
+  }
+
+  // Đoán từng ô bằng mô hình chữ Nôm, chạy một lượt cho cả hàng.
+  async classifyCells(cells) {
+    if (!this.nom || !cells.length) return cells.map(() => null);
+    const n = cells.length, t = new Float32Array(n * NOM_S * NOM_S);
+    cells.forEach((c, i) => t.set(nomInput(c), i * NOM_S * NOM_S));
+    const x = new this.ort.Tensor('float32', t, [n, 1, NOM_S, NOM_S]);
+    const r = await this.nom.run({ [this.nom.inputNames[0]]: x });
+    const o = r[this.nom.outputNames[0]].data, C = this.nomClasses.length;
+    return cells.map((_, i) => softmaxTopk(o.subarray(i * C, (i + 1) * C), this.nomClasses, 5));
   }
 
   async findBoxes(img, maxSide = 1280) {
@@ -41,32 +56,38 @@ export class Reader {
   // Đọc cả ảnh. Trả về các dòng/cột theo thứ tự đọc, mỗi chữ có khung trên ảnh gốc.
   async read(img, { rtlRows = false, onProgress = () => {} } = {}) {
     onProgress('Đang tìm chữ trên ảnh');
-    const raw = await this.findBoxes(img);
+    const raw = mergeColumnBoxes(await this.findBoxes(img));
     const { vertical, boxes } = readingOrder(raw, { rtlRows });
     const lines = [];
     for (let i = 0; i < boxes.length; i++) {
       onProgress(`Đang đọc ${vertical ? 'cột' : 'dòng'} ${i + 1}/${boxes.length}`);
       const b = boxes[i];
       const part = invertIfLightInk(crop(img, b.x0, b.y0, b.x1, b.y1));
-      if (isVertical(b)) {
-        const segs = splitColumn(part);
-        if (!segs.length) continue;
-        const { decoded, T } = await this.recognizeLine(columnToLine(part, segs));
-        const chars = assignCells(decoded, T, segs).map((d) => {
-          const [a, z] = segs[d.cell];
-          return { ...d, box: { x0: b.x0, x1: b.x1, y0: b.y0 + a, y1: b.y0 + z } };
-        });
-        lines.push({ box: b, vertical: true, chars });
-      } else {
-        const { decoded, T } = await this.recognizeLine(part);
-        let chars = decoded.map((d) => {
-          const x0 = b.x0 + (b.x1 - b.x0) * d.t / T;
-          const cw = Math.min(b.y1 - b.y0, b.x1 - b.x0);
-          return { ...d, box: { x0: Math.max(b.x0, x0 - cw / 2), x1: Math.min(b.x1, x0 + cw / 2), y0: b.y0, y1: b.y1 } };
-        });
-        if (rtlRows) chars = chars.reverse();
-        lines.push({ box: b, vertical: false, chars });
+      const isV = isVertical(b);
+      const segs = isV ? splitColumn(part) : splitRow(part);
+      if (!segs.length) continue;
+      const cellBox = ([a, z]) => (isV ? { x0: b.x0, x1: b.x1, y0: b.y0 + a, y1: b.y0 + z } : { x0: b.x0 + a, x1: b.x0 + z, y0: b.y0, y1: b.y1 });
+      // Mô hình chữ Hán đọc cả hàng; gắn mỗi chữ đọc ra vào một ô.
+      const { decoded, T } = await this.recognizeLine(isV ? columnToLine(part, segs) : part);
+      const perCell = segs.map(() => null);
+      for (const d of decoded) {
+        let k;
+        if (isV) k = assignCells([d], T, segs)[0].cell;
+        else {
+          const x = (d.t + 0.5) * part.w / T; k = 0; let best = Infinity;
+          segs.forEach(([a, z], j) => { const dist = x < a ? a - x : x > z ? x - z : 0; if (dist < best) { best = dist; k = j; } });
+        }
+        if (!perCell[k] || d.p > perCell[k].p) perCell[k] = d;
       }
+      const cells = segs.map(([a, z]) => (isV ? crop(part, 0, a, part.w, z) : crop(part, a, 0, z, part.h)));
+      const noms = await this.classifyCells(cells);
+      let chars = [];
+      segs.forEach((sg, k) => {
+        const m = mergeCell(perCell[k], noms[k]);
+        if (m) chars.push({ ...m, box: cellBox(sg) });
+      });
+      if (!isV && rtlRows) chars = chars.reverse();
+      lines.push({ box: b, vertical: isV, chars });
     }
     return { vertical, lines };
   }

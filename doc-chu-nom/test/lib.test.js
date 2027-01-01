@@ -83,7 +83,8 @@ test('giải mã CTC bỏ trống và chữ lặp, giữ ứng viên', () => {
 test('tra chữ, cả chữ giản thể, và liên kết', () => {
   const r = lookup('國', data); assert.equal(r.known, true); assert.ok(r.hv.includes('quốc'));
   const g = lookup('国', data); assert.equal(g.key, '國'); assert.equal(g.via, '国');
-  assert.equal(lookup('𠊛', data).known, false);
+  assert.equal(lookup('暑', data).known, false);
+  const n = lookup('𠊛', data); assert.equal(n.known, true); assert.ok(n.doc.includes('người'));
   assert.equal(hanVietLink('國'), 'https://tuongphanbase.github.io/han-viet/#c=%E5%9C%8B');
   assert.ok(chuNomLink('thap-but').endsWith('/ban-do-chu-nom/#thap-but'));
   assert.ok(lookup('天', data).nom.length > 0);
@@ -91,4 +92,51 @@ test('tra chữ, cả chữ giản thể, và liên kết', () => {
 
 test('tìm từ Hán Việt trong chuỗi', () => {
   const w = findWords('南國家獨立', data); assert.ok(w.some((x) => x.han === '國家'));
+});
+
+import { nomInput, softmaxTopk, splitRow, mergeCell, resizeGrayAA, NOM_S } from '../lib.js';
+
+test('nomInput: nét đen nền trắng, cắt sát nét, 48x48, chữ sáng cũng được đảo', () => {
+  const a = makeImage(60, 80); rect(a, 20, 30, 40, 50, 0);
+  const x = nomInput(a); assert.equal(x.length, NOM_S * NOM_S);
+  assert.ok(x[0] > 0.99); // góc là giấy
+  assert.ok(x[24 * NOM_S + 24] < 0.01); // giữa là mực (đã cắt sát nét nên phủ gần hết ô)
+  const b = makeImage(60, 80, 0); for (let i = 3; i < b.data.length; i += 4) b.data[i] = 255; rect(b, 20, 30, 40, 50, 250);
+  const y = nomInput(b); assert.ok(y[0] > 0.99 && y[24 * NOM_S + 24] < 0.01);
+});
+
+test('resizeGrayAA giữ trung bình khi thu nhỏ', () => {
+  const s = new Float32Array(100 * 100).fill(100); const r = resizeGrayAA(s, 100, 100, 10, 10);
+  for (const v of r) assert.ok(Math.abs(v - 100) < 1e-3);
+});
+
+test('softmaxTopk xếp đúng thứ tự', () => {
+  const t = softmaxTopk(new Float32Array([0, 3, 1, 2]), ['a', 'b', 'c', 'd'], 2);
+  assert.deepEqual(t.map((x) => x.ch), ['b', 'd']); assert.ok(t[0].p > 0.6);
+});
+
+test('cắt hàng ngang thành ô chữ', () => {
+  const a = makeImage(200, 40); rect(a, 5, 8, 35, 32); rect(a, 60, 8, 90, 32); rect(a, 120, 8, 150, 32);
+  assert.equal(splitRow(a).length, 3);
+});
+
+test('gộp hai mô hình cho một ô', () => {
+  const han = { ch: '天', p: 0.4, alts: [{ ch: '夫', p: 0.1 }] };
+  const nom = [{ ch: '𤾓', p: 0.9 }, { ch: '天', p: 0.05 }];
+  const m = mergeCell(han, nom, { min: 0.5, margin: 0 });
+  assert.equal(m.ch, '𤾓'); assert.equal(m.src, 'nom'); assert.ok(m.alts.some((a) => a.ch === '天'));
+  assert.equal(mergeCell({ ch: '天', p: 0.95, alts: [] }, nom, { min: 0.5, margin: 0 }).ch, '天'); // chữ Hán chắc hơn thì giữ
+  assert.equal(mergeCell(null, [{ ch: '𠊛', p: 0.2 }]).ch, '𠊛'); // không có gì khác thì vẫn lấy
+  assert.equal(mergeCell(han, null).ch, '天');
+  assert.equal(mergeCell(null, null), null);
+});
+
+import { mergeColumnBoxes } from '../lib.js';
+test('gộp các hộp chữ rời trong cùng cột, không gộp hàng ngang hay cột khác', () => {
+  const col = [0, 1, 2].map((k) => ({ x0: 100, x1: 140, y0: k * 50, y1: k * 50 + 40 }));
+  const other = { x0: 20, x1: 60, y0: 0, y1: 40 };
+  const m = mergeColumnBoxes([...col, other]);
+  assert.equal(m.length, 2); assert.ok(m.some((b) => b.y0 === 0 && b.y1 === 140 && b.x0 === 100));
+  const rows = [{ x0: 0, x1: 300, y0: 0, y1: 40 }, { x0: 0, x1: 300, y0: 50, y1: 90 }];
+  assert.equal(mergeColumnBoxes(rows).length, 2);
 });

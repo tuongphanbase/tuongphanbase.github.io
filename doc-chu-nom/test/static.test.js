@@ -4,8 +4,8 @@ import { readFileSync, statSync } from 'node:fs';
 const root = new URL('..', import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), 'utf8');
 test('trang có đủ tệp và mô hình dưới giới hạn 100 MB của GitHub', () => {
-  for (const f of ['index.html', 'app.js', 'worker.js', 'lib.js', 'ocr.js', 'view.js', 'style.css', 'data/tra-cuu.json', 'models/bang-chu.txt']) assert.ok(statSync(new URL(f, root)).size > 0, f);
-  for (const f of ['models/tim-chu.onnx', 'models/nhan-chu.onnx']) { const s = statSync(new URL(f, root)).size; assert.ok(s > 1e6 && s < 50e6, f); }
+  for (const f of ['index.html', 'app.js', 'worker.js', 'lib.js', 'ocr.js', 'view.js', 'style.css', 'data/tra-cuu.json', 'models/bang-chu.txt', 'models/chu-nom.json']) assert.ok(statSync(new URL(f, root)).size > 0, f);
+  for (const f of ['models/tim-chu.onnx', 'models/nhan-chu.onnx', 'models/chu-nom.onnx']) { const s = statSync(new URL(f, root)).size; assert.ok(s > 1e6 && s < 50e6, f); }
 });
 test('phiên bản onnxruntime-web trên CDN khớp với bản dùng kiểm thử', () => {
   const v = JSON.parse(read('node_modules/onnxruntime-web/package.json')).version;

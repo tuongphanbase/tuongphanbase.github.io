@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Đọc chữ Hán Nôm từ ảnh</title>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="stylesheet" href="/retro/retro.css?v=3">
 <script src="/retro/retro.js?v=3" defer></script>
 </head>
@@ -12,7 +12,7 @@
 <header>
   <h1>Đọc chữ Hán Nôm từ ảnh</h1>
   <p class="phu">Chụp bức hoành phi, câu đối hay trang sách, trang đọc ra chữ, âm Hán Việt và nghĩa. Ảnh không rời máy của bạn: mô hình chạy ngay trong trình duyệt.</p>
-  <p class="canh-bao" id="canh-bao"><b>Máy đọc, cần người biết chữ soát lại.</b> Chữ Hán in rõ thường đọc đúng. Chữ Nôm riêng (không có trong chữ Hán) và ảnh mờ, chữ viết tay thì máy hay đọc sai. Ô màu vàng là chữ máy không chắc. Âm in nghiêng lấy từ Unihan, chưa soát, có khi là âm Nôm chứ không phải âm Hán Việt.</p>
+  <p class="canh-bao" id="canh-bao"><b>Máy đọc, cần người biết chữ soát lại.</b> Chữ Hán in rõ thường đọc đúng. Chữ Nôm chỉ nhận được khoảng 2.400 chữ hay gặp trong sách mộc bản, ảnh mờ và chữ viết tay thì máy hay đọc sai. Ô màu vàng là chữ máy không chắc. Âm in nghiêng lấy từ Unihan, chưa soát, có khi là âm Nôm chứ không phải âm Hán Việt.</p>
 </header>
 
 <main>
@@ -49,8 +49,8 @@
 </main>
 
 <footer>
-  <p>Mô hình: PaddleOCR PP-OCRv6 (Apache 2.0, qua RapidOCR). Âm đọc và nghĩa: <a href="https://tuongphanbase.github.io/han-viet/">Từ điển Hán Việt nhỏ</a> (Unihan của Unicode). Liên kết bức chữ: <a href="https://tuongphanbase.github.io/ban-do-chu-nom/">Bản đồ chữ Nôm</a>. Lần đầu trang tải khoảng 16 MB mô hình, các lần sau dùng bản đã lưu trong trình duyệt.</p>
+  <p>Mô hình: PaddleOCR PP-OCRv6 (Apache 2.0, qua RapidOCR) và một mô hình chữ Nôm nhỏ dạy trên bộ Nôm OCR Training Corpus (CC BY 4.0; ảnh của VNPF và Thư viện Đại học Columbia). Âm đọc và nghĩa: <a href="https://tuongphanbase.github.io/han-viet/">Từ điển Hán Việt nhỏ</a> (Unihan của Unicode, gồm cả âm Nôm). Liên kết bức chữ: <a href="https://tuongphanbase.github.io/ban-do-chu-nom/">Bản đồ chữ Nôm</a>. Lần đầu trang tải khoảng 20 MB mô hình, các lần sau dùng bản đã lưu trong trình duyệt.</p>
 </footer>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=3"></script>
 </body>
 </html>

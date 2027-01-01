@@ -6,7 +6,7 @@ import { loadKeys } from './lib.js';
 ort.env.wasm.wasmPaths = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/';
 ort.env.wasm.numThreads = self.crossOriginIsolated ? Math.min(4, navigator.hardwareConcurrency || 1) : 1;
 
-const MODELS = { det: 'models/tim-chu.onnx', rec: 'models/nhan-chu.onnx', keys: 'models/bang-chu.txt' };
+const MODELS = { det: 'models/tim-chu.onnx', rec: 'models/nhan-chu.onnx', keys: 'models/bang-chu.txt', nom: 'models/chu-nom.onnx', nomClasses: 'models/chu-nom.json' };
 let readerPromise = null;
 
 async function fetchBytes(url, label, part) {
@@ -27,13 +27,15 @@ async function fetchBytes(url, label, part) {
 function getReader() {
   if (!readerPromise) {
     readerPromise = (async () => {
-      const [keys, det, rec] = await Promise.all([
+      const [keys, det, rec, nom, nomClasses] = await Promise.all([
         fetch(MODELS.keys).then((r) => r.text()),
         fetchBytes(MODELS.det, 'mô hình tìm chữ', 'det'),
         fetchBytes(MODELS.rec, 'mô hình nhận chữ', 'rec'),
+        fetchBytes(MODELS.nom, 'mô hình chữ Nôm', 'nom'),
+        fetch(MODELS.nomClasses).then((r) => r.json()),
       ]);
       self.postMessage({ type: 'progress', text: 'Đang khởi động mô hình' });
-      return Reader.create(ort, det, rec, loadKeys(keys));
+      return Reader.create(ort, det, rec, loadKeys(keys), {}, nom, nomClasses);
     })();
     readerPromise.catch(() => { readerPromise = null; });
   }

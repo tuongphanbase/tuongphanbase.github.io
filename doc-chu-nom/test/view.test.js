@@ -13,7 +13,8 @@ test('dựng ô chữ, đánh dấu chữ không chắc, thoát HTML', () => {
 test('bảng chi tiết có âm, nghĩa, liên kết và ứng viên', () => {
   const h = detailHtml(lines[0].chars[0], data);
   assert.match(h, /thiên/); assert.match(h, /han-viet\/#c=/); assert.match(h, /Bản đồ chữ Nôm/); assert.match(h, /data-ch="夫"/);
-  assert.match(detailHtml({ ch: '𠊛', p: 0.5 }, data), /chưa có trong từ điển/);
+  assert.match(detailHtml({ ch: '暑', p: 0.5 }, data), /chưa có trong từ điển/);
+  const nh = detailHtml({ ch: '𠊛', p: 0.7, src: 'nom' }, data); assert.match(nh, /người/); assert.match(nh, /theo mô hình chữ Nôm/); assert.doesNotMatch(nh, /han-viet\/#c=/);
 });
 test('chép chữ kèm âm', () => {
   assert.equal(plainText(lines), '天<');

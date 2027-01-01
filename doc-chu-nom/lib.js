@@ -293,3 +293,127 @@ export function findWords(text, data) {
 export function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+
+// ---- Mô hình chữ Nôm (phân loại từng ô chữ) ----
+export const NOM_S = 48;
+
+// Thu nhỏ ảnh xám kiểu PIL (lọc tam giác, có chống răng cưa), tách hai chiều.
+export function resizeGrayAA(src, w, h, nw, nh) {
+  const pass = (inp, iw, ih, ow, horizontal) => {
+    const n = horizontal ? iw : ih, on = ow, other = horizontal ? ih : iw;
+    const scale = n / on, ss = Math.max(1, scale), support = ss;
+    const out = new Float32Array(horizontal ? on * ih : iw * on);
+    for (let i = 0; i < on; i++) {
+      const center = (i + 0.5) * scale;
+      const x0 = Math.max(0, Math.floor(center - support + 0.5)), x1 = Math.min(n, Math.floor(center + support + 0.5));
+      const ws = []; let tot = 0;
+      for (let x = x0; x < x1; x++) { const wv = Math.max(0, 1 - Math.abs((x - center + 0.5) / ss)); ws.push(wv); tot += wv; }
+      for (let k = 0; k < ws.length; k++) ws[k] /= tot || 1;
+      for (let o = 0; o < other; o++) {
+        let s = 0;
+        for (let k = 0; k < ws.length; k++) s += ws[k] * (horizontal ? inp[o * iw + x0 + k] : inp[(x0 + k) * iw + o]);
+        if (horizontal) out[o * on + i] = s; else out[i * iw + o] = s;
+      }
+    }
+    return out;
+  };
+  const a = pass(src, w, h, nw, true);
+  return pass(a, nw, h, nh, false);
+}
+
+// Giống hàm norm trong tools/nom/prep.py: xám, nét đen nền trắng, giãn tương phản,
+// cắt sát nét, đệm vuông, 48x48. Trả về Float32Array giá trị 0..1 (1 = giấy).
+export function nomInput(img) {
+  const n = img.w * img.h;
+  const g = new Float32Array(n), gi = new Uint8Array(n);
+  for (let i = 0; i < n; i++) {
+    g[i] = (img.data[i * 4] * 299 + img.data[i * 4 + 1] * 587 + img.data[i * 4 + 2] * 114) / 1000;
+    gi[i] = g[i];
+  }
+  let th = otsu(gi), dark = 0;
+  for (let i = 0; i < n; i++) if (gi[i] <= th) dark++;
+  if (dark > n / 2) { for (let i = 0; i < n; i++) { g[i] = 255 - g[i]; gi[i] = 255 - gi[i]; } th = 255 - th; }
+  let fs = 0, fc = 0, bs = 0, bc = 0, x0 = img.w, y0 = img.h, x1 = -1, y1 = -1;
+  for (let y = 0; y < img.h; y++) for (let x = 0; x < img.w; x++) {
+    const i = y * img.w + x;
+    if (gi[i] <= th) { fs += g[i]; fc++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } else { bs += g[i]; bc++; }
+  }
+  const fg = fc ? fs / fc : 0, bg = bc ? bs / bc : 255, den = Math.max(1, bg - fg);
+  if (x1 < 0) { x0 = 0; y0 = 0; x1 = img.w - 1; y1 = img.h - 1; }
+  const w = x1 - x0 + 1, h = y1 - y0 + 1, side = Math.max(w, h) + 4;
+  const sq = new Float32Array(side * side).fill(255);
+  const ox = Math.floor((side - w) / 2), oy = Math.floor((side - h) / 2);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const v = Math.min(1, Math.max(0, (g[(y0 + y) * img.w + x0 + x] - fg) / den)) * 255;
+    sq[(oy + y) * side + ox + x] = v;
+  }
+  const r = resizeGrayAA(sq, side, side, NOM_S, NOM_S);
+  const out = new Float32Array(NOM_S * NOM_S);
+  for (let i = 0; i < out.length; i++) out[i] = Math.round(Math.min(255, Math.max(0, r[i]))) / 255;
+  return out;
+}
+
+export function softmaxTopk(logits, classes, k = 5) {
+  let m = -Infinity; for (const v of logits) if (v > m) m = v;
+  let s = 0; const e = new Float32Array(logits.length);
+  for (let i = 0; i < logits.length; i++) { e[i] = Math.exp(logits[i] - m); s += e[i]; }
+  const top = [];
+  for (let i = 0; i < e.length; i++) {
+    const p = e[i] / s;
+    if (top.length < k || p > top[top.length - 1].p) { top.push({ ch: classes[i], p }); top.sort((a, b) => b.p - a.p); if (top.length > k) top.pop(); }
+  }
+  return top;
+}
+
+// Cắt một hàng ngang thành ô chữ: xoay vai trò hai chiều rồi dùng splitColumn.
+export function transpose(img) {
+  const out = makeImage(img.h, img.w);
+  for (let y = 0; y < img.h; y++) for (let x = 0; x < img.w; x++) {
+    const s = (y * img.w + x) * 4, d = (x * img.h + y) * 4;
+    out.data[d] = img.data[s]; out.data[d + 1] = img.data[s + 1]; out.data[d + 2] = img.data[s + 2]; out.data[d + 3] = 255;
+  }
+  return out;
+}
+export const splitRow = (img) => splitColumn(transpose(img));
+
+// Gộp kết quả hai mô hình cho một ô chữ.
+// paddle: { ch, p, alts } hoặc null; nom: [{ ch, p }, ...] (top-k) hoặc null.
+// Ngưỡng chọn lấy từ tools/nom/danh-gia.py: trên các trang để riêng, gộp đúng 93,3% (chữ Hán một mình 67,9%, chữ Nôm một mình 91,9%).
+export const NOM_RULE = { min: 0.2, margin: -0.3 };
+export function mergeCell(paddle, nom, rule = NOM_RULE) {
+  const cands = new Map();
+  const add = (ch, p, src) => { if (!ch) return; const c = cands.get(ch); if (!c || c.p < p) cands.set(ch, { ch, p, src }); };
+  if (paddle) { add(paddle.ch, paddle.p, 'han'); for (const a of paddle.alts || []) add(a.ch, a.p, 'han'); }
+  if (nom) for (const a of nom) add(a.ch, a.p, 'nom');
+  let best = null;
+  const nt = nom && nom[0];
+  if (nt && nt.p >= rule.min && (!paddle || nt.p > paddle.p + rule.margin)) best = { ch: nt.ch, p: nt.p, src: 'nom' };
+  else if (paddle) best = { ch: paddle.ch, p: paddle.p, src: 'han' };
+  else if (nt) best = { ch: nt.ch, p: nt.p, src: 'nom' };
+  if (!best) return null;
+  const alts = [...cands.values()].filter((c) => c.ch !== best.ch).sort((a, b) => b.p - a.p).slice(0, 6);
+  return { ...best, alts };
+}
+
+// Gộp các hộp chữ rời nằm chồng lên nhau trong cùng một cột (chữ viết thưa, mỗi chữ một hộp).
+export function mergeColumnBoxes(boxes) {
+  const wide = (b) => (b.x1 - b.x0) > 1.5 * (b.y1 - b.y0);
+  let list = boxes.map((b) => ({ ...b }));
+  let changed = true;
+  while (changed) {
+    changed = false;
+    outer: for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
+      const a = list[i], b = list[j];
+      if (wide(a) || wide(b)) continue;
+      const wa = a.x1 - a.x0, wb = b.x1 - b.x0;
+      if (Math.max(wa, wb) / Math.max(1, Math.min(wa, wb)) > 1.6) continue;
+      const ov = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0);
+      if (ov < 0.6 * Math.min(wa, wb)) continue;
+      const gap = Math.max(a.y0, b.y0) - Math.min(a.y1, b.y1);
+      if (gap > 0.8 * Math.max(wa, wb)) continue;
+      list[i] = { x0: Math.min(a.x0, b.x0), y0: Math.min(a.y0, b.y0), x1: Math.max(a.x1, b.x1), y1: Math.max(a.y1, b.y1), score: Math.max(a.score || 0, b.score || 0) };
+      list.splice(j, 1); changed = true; break outer;
+    }
+  }
+  return list;
+}

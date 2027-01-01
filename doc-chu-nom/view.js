@@ -37,17 +37,17 @@ export function detailHtml(c, data) {
   const body = r.known
     ? `${r.via ? `<p class="goi-y">Máy đọc ra chữ giản thể ${h(r.via)}, tra theo chữ ${h(r.key)}.</p>` : ''}
        ${r.hv.length ? `<p><b>Âm Hán Việt:</b> ${h(r.hv.join(', '))}</p>` : ''}
-       ${r.doc.length ? `<p><b>Unihan ghi:</b> ${h(r.doc.join(', '))}</p>` : ''}
+       ${r.doc.length ? `<p><b>${r.hv.length ? 'Unihan ghi' : 'Cách đọc (Unihan, gồm cả âm Nôm)'}:</b> ${h(r.doc.join(', '))}</p>` : ''}
        ${r.nghia ? `<p><b>Nghĩa:</b> ${h(r.nghia)}</p>` : ''}
        ${r.en ? `<p><b>Tiếng Anh:</b> ${h(r.en)}</p>` : ''}
-       <p><a href="${h(hanVietLink(r.key))}" target="_blank" rel="noopener">Xem chữ ${h(r.key)} trong Từ điển Hán Việt</a></p>`
+       ${(r.hv.length || r.nghia) ? `<p><a href="${h(hanVietLink(r.key))}" target="_blank" rel="noopener">Xem chữ ${h(r.key)} trong Từ điển Hán Việt</a></p>` : ''}`
     : '<p>Chữ này chưa có trong từ điển nhỏ của trang.</p>';
   const nom = r.nom.length
     ? `<p><b>Có trên Bản đồ chữ Nôm:</b></p><ul>${r.nom.map(([id, noi, loai, chu, doc]) => `<li><a href="${h(chuNomLink(id))}" target="_blank" rel="noopener">${h(loai)} ở ${h(noi)}</a>: <span class="han">${h(chu)}</span> <i>${h(doc)}</i></li>`).join('')}</ul>`
     : '';
   return `<button class="dong-lai" aria-label="Đóng">×</button>
 <div class="han lon">${h(c.ch)}</div>
-<p class="goi-y">Máy chắc ${Math.round(c.p * 100)}%.</p>
+<p class="goi-y">Máy chắc ${Math.round(c.p * 100)}%${c.src === 'nom' ? ', theo mô hình chữ Nôm' : c.src === 'han' ? ', theo mô hình chữ Hán' : ''}.</p>
 ${body}${nom}
 ${alts ? `<p><b>Máy còn đoán:</b></p><div class="ung-vien">${alts}</div>` : ''}
 <p><label>Sửa thành <input id="sua" maxlength="2" size="3" lang="zh-Hant"></label> <button class="nut" id="sua-ok">Đổi</button></p>`;
