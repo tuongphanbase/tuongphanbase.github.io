@@ -368,7 +368,7 @@ const lan=$('lan'),chia=()=>{const n=+lan.value;$('lanso').textContent=n;$('kqn'
 lan.oninput=chia;
 $('ds').innerHTML=Object.values(NG).map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('');
 
-const h=window.claude?.hot,bd=d=>{(d?.p||[1]).forEach((p,i)=>{if(p)dat(SO[i],SO[i].max)});if(d?.l)lan.value=d.l;mo(d?.c||0);tong();chia()};
+const h=window.claude?.hot,bd=d=>{(d?.p||[]).forEach((p,i)=>{if(p)dat(SO[i],SO[i].max)});if(d?.l)lan.value=d.l;mo(d?.c||0);tong();chia()};
 h?.snapshot?.(()=>({p:SO.map(o=>+(o.p>=o.max)),c:chon,l:lan.value}));
 h?.ready?h.ready(bd):bd(h?.data);
 }

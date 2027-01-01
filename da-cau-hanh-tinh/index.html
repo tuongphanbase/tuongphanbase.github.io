@@ -2,6 +2,16 @@
 <html lang="vi"><head><meta charset="utf-8">
 <title>Đá cầu trên hành tinh khác</title>
 <meta name="description" content="Trò chơi đá cầu với trọng lực và không khí thật của Trái Đất, Mặt Trăng, Sao Hỏa, Sao Kim và Titan. Xem năm quả cầu bay cùng một cú đá, rồi chọn một nơi để tâng một mình, đá với máy hoặc hai người chung một màn hình. Quần xanh, giày ba ta trắng, năm nền trời màu phẳng.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Đá cầu trên hành tinh khác">
+<meta property="og:description" content="Cùng một cú đá, cầu bay cao tới đâu trên Mặt Trăng, Sao Hỏa, Sao Kim và Titan? Đá thử rồi chọn một sân để chơi.">
+<meta property="og:url" content="https://tuongphanbase.github.io/da-cau-hanh-tinh/">
+<meta property="og:image" content="https://tuongphanbase.github.io/da-cau-hanh-tinh/anh-chia-se.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Năm sân đá cầu ở Trái Đất, Mặt Trăng, Sao Hỏa, Sao Kim và Titan">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap">
 <style>
@@ -10,7 +20,8 @@
 body{margin:0;background:#111;color:#111;font:400 17px/1.3 "Paytone One","Arial Black",sans-serif;overflow:hidden}
 #da{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none;display:block;cursor:pointer}
 #tren{position:absolute;left:0;top:0;width:100%;padding:14px 20px;pointer-events:none;color:#111;background:#fff}
-h1{margin:0;font-size:29px;line-height:1.05;font-weight:400}
+h1{margin:0;font-size:29px;line-height:1.05;font-weight:700}
+#khac{float:right;margin-left:12px;pointer-events:auto;color:inherit;font-size:15px;line-height:30px}
 #cau{margin:5px 0 0;font-size:17px;max-width:900px}
 #duoi{position:absolute;left:0;bottom:16px;width:100%;padding:0 10px;display:flex;justify-content:center;gap:10px;pointer-events:none}
 #do{position:absolute;left:0;top:0;width:100%;height:100%;background:#fff;overflow:auto;padding:18px 20px}#do[hidden]{display:none}
@@ -19,13 +30,13 @@ h1{margin:0;font-size:29px;line-height:1.05;font-weight:400}
 #do button{background:#ffd400;margin:6px 10px 6px 0}
 button{pointer-events:auto;font:inherit;font-size:20px;min-height:50px;padding:8px 24px;border:0;border-radius:0;background:#fff;color:#111;cursor:pointer;box-shadow:0 4px 0 #111}
 button:active{transform:translateY(3px);box-shadow:0 1px 0 #111}button:focus-visible{outline:3px solid #ffd400;outline-offset:3px}
-@media(max-width:760px){#tren{padding:10px 12px}h1{font-size:21px}#cau{font-size:14.5px;min-height:38px}button{font-size:14px;padding:8px 8px;white-space:nowrap}#duoi{gap:6px;padding:0 6px}}
+@media(max-width:760px){#tren{padding:10px 12px}h1{font-size:17px}#khac{font-size:12px;line-height:18px}#cau{font-size:14.5px;min-height:38px}button{font-size:14px;padding:8px 8px;white-space:nowrap}#duoi{gap:6px;padding:0 6px}}
 </style>
 <link rel="stylesheet" href="/retro/retro.css?v=3">
 <script src="/retro/retro.js?v=3" data-khung="0" defer></script>
 </head><body>
 <canvas id="da" aria-label="Sân đá cầu ở năm nơi"></canvas>
-<div id="tren"><h1>Đá cầu trên hành tinh khác</h1><p id="cau" aria-live="polite"></p></div>
+<div id="tren"><a id="khac" href="https://tuongphanbase.github.io/">Trang khác</a><h1>Đá cầu trên hành tinh khác</h1><p id="cau" aria-live="polite"></p></div>
 <div id="duoi"><button id="da5">Đá cả năm</button><button id="kieu">Kiểu: một mình</button><button id="mocau">Đo cầu thật</button><button id="ve" hidden>Về năm sân</button><button id="tieng" hidden>Tắt tiếng</button></div>
 <section id="do" hidden aria-label="Đo quả cầu của bạn"><div><h2>Đo quả cầu của bạn</h2>
 <p>Trọng lực và không khí của năm nơi là số đo thật. Riêng sức cản của quả cầu đá thì mình chưa tìm thấy ai công bố, nên trang ước chừng ở Trái Đất cầu rơi nhanh nhất 7 mét mỗi giây.</p>
@@ -72,12 +83,12 @@ function san(n,x,w,i){c.fillStyle=n.troi;c.fillRect(x,0,w,H);c.save();c.beginPat
  c.restore()}
 function chan(X,q,k,w){ // k: 0 đứng, 1 đang đá; quần đồng phục xanh, giày ba ta
  const h=[X-M*.13,yD-M*.86],dui=M*.42,ong=M*.4,g1=.55*k+.12,goi=[h[0]+Math.sin(g1+k*.75)*dui,h[1]+Math.cos(g1+k*.75)*dui],g2=k*.35-.1,co=[goi[0]+Math.sin(g2)*ong,goi[1]+Math.cos(g2)*ong];
- c.lineCap='round';c.lineJoin='round';const ve=(m,a,b,z)=>{c.strokeStyle=m;c.lineWidth=z;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke()};
+ c.lineCap='round';c.lineJoin='round';const ve=(m,a,b,z)=>{if(m=='#e0a878'){c.strokeStyle='#17130f';c.lineWidth=z+Math.max(2.4,M*.024);c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke()}c.strokeStyle=m;c.lineWidth=z;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke()};
  ve('#142f63',[h[0]-M*.05,h[1]],[h[0]-M*.09,yD-M*.1],M*.13);giay(h[0]-M*.09,yD-M*.045,0);
  c.strokeStyle='#1d4690';c.lineWidth=M*.145;c.beginPath();c.moveTo(...h);c.lineTo(...goi);c.lineTo(...co);c.stroke();
  const vx=h[0]-M*.02,vy=yD-M*1.24;ve('#dfe3e6',[vx-M*.05,vy+M*.05],[vx-M*(.13+.05*k),vy+M*(.28-.1*k)],M*.075);ve('#e0a878',[vx-M*(.13+.05*k),vy+M*(.29-.1*k)],[vx-M*(.1+.12*k),vy+M*(.42-.16*k)],M*.055); // tay sau
  c.fillStyle='#1d4690';c.fillRect(h[0]-M*.1,h[1]-M*.08,M*.18,M*.1);c.fillStyle='#fff';c.beginPath();c.moveTo(vx-M*.1,vy+M*.02);c.quadraticCurveTo(vx,vy-M*.03,vx+M*.09,vy+M*.02);c.lineTo(h[0]+M*.085,h[1]-M*.05);c.lineTo(h[0]-M*.105,h[1]-M*.05);c.closePath();c.fill();
- c.fillStyle='#e0a878';c.fillRect(vx-M*.03,vy-M*.07,M*.07,M*.08);c.beginPath();c.ellipse(vx+M*.02,vy-M*.13,M*.085,M*.1,.1,0,7);c.fill();                          // đầu, tóc đen
+ c.fillStyle='#e0a878';c.fillRect(vx-M*.03,vy-M*.07,M*.07,M*.08);c.beginPath();c.ellipse(vx+M*.02,vy-M*.13,M*.085,M*.1,.1,0,7);c.fill();c.strokeStyle='#17130f';c.lineWidth=Math.max(1.2,M*.012);c.stroke();                          // đầu, tóc đen
  c.fillStyle='#17130f';c.beginPath();c.ellipse(vx,vy-M*.165,M*.1,M*.088,-.25,Math.PI*.78,Math.PI*2.02);c.quadraticCurveTo(vx+M*.03,vy-M*.15,vx-M*.03,vy-M*.12);c.lineTo(vx-M*.05,vy-M*.07);c.closePath();c.fill();
  dag('#d8261c',[[vx-M*.06,vy-M*.015],[vx+M*.065,vy-M*.015],[vx+M*.09,vy+M*.15],[vx+M*.035,vy+M*.05],[vx+M*.02,vy+M*.16],[vx-M*.01,vy+M*.045]]); // khăn quàng đỏ
  ve('#fff',[vx+M*.03,vy+M*.05],[vx+M*(.1+.06*k),vy+M*(.24-.1*k)],M*.075);ve('#e0a878',[vx+M*(.1+.06*k),vy+M*(.25-.1*k)],[vx+M*(.19+.1*k),vy+M*(.35-.2*k)],M*.055);
@@ -109,7 +120,7 @@ function khung(t){const dt=Math.min(.05,(t-(khung.t||t))/1000);khung.t=t;
  requestAnimationFrame(khung)}
 /* ---- chơi ---- */
 function hienChu(){hienChu2();oy=Math.max(oy,$('tren').offsetHeight||0)}
-function hienChu2(){const x=$('cau');if(choi>=0&&kieu)return chuDoi();if(choi<0){const dem=S.filter(q=>q.xong).length;x.textContent=!dem?(S.some(q=>q.bay)?'Cùng một cú đá, 7 mét mỗi giây. Xem quả nào về trước.':'Trọng lực và không khí thật của từng nơi. Sức cản của cầu là ước chừng.'):dem<5?`Còn ${5-dem} quả đang bay.`:`Trên Mặt Trăng cầu lên tới ${so(S[1].xong[0],0)} mét, trên Sao Kim chỉ nhích lên ${Math.round((S[3].xong[0]-.55)*100)} cm. Chạm vào một sân để chơi.`}
+function hienChu2(){const x=$('cau');if(choi>=0&&kieu)return chuDoi();if(choi<0){const dem=S.filter(q=>q.xong).length;x.textContent=!dem?(S.some(q=>q.bay)?'Cùng một cú đá, 7 mét mỗi giây. Xem quả nào về trước.':'Cùng một cú đá, ở đâu cầu bay cao nhất? Bấm Đá cả năm để xem, rồi chạm vào một sân để chơi.'):dem<5?`Còn ${5-dem} quả đang bay.`:`Trên Mặt Trăng cầu lên tới ${so(S[1].xong[0],0)} mét, trên Sao Kim chỉ nhích lên ${Math.round((S[3].xong[0]-.55)*100)} cm. Chạm vào một sân để chơi.`}
  else x.textContent=N[choi].mo+(ky[choi]?` Kỷ lục: ${ky[choi]}.`:'')+(diem==0&&!P.bay?' Chạm vào chỗ cầu để đá.':'')}
 function da5(){tieng(N[0]);S=N.map((_,i)=>{const q=moi(i);q.bay=true;q.vy=V0;q.w=9;q.chan=1;q.goc=0;return q});hienChu()}
 function vao(i){if(kieu&&i==3){$('cau').textContent='Khí Sao Kim đặc quá, đá hết sức cầu cũng không sang nổi bên kia. Nơi này chỉ tâng một mình được.';return}

@@ -5,7 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dựng hình 3D</title>
 <meta name="claude:search" content="Công cụ dựng và xem mô hình 3D trong trình duyệt: mở mô hình ngôi nhà dựng từ video, dựng khối nổi từ một tấm ảnh, xoay, đo, cắt bớt rồi lưu GLB, OBJ, STL, PLY. Màn hình là khung nhìn 3D lớn với bảng thông số bên phải, như một phần mềm dựng hình.">
-<link rel="stylesheet" href="kieu.css">
+<meta name="description" content="Dựng khối nổi từ một tấm ảnh, xoay, đo, cắt bớt rồi lưu ngay trong trình duyệt. Cả ngôi nhà thì dựng từ video.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Dựng hình 3D">
+<meta property="og:description" content="Chọn một tấm ảnh, trang dựng thành khối 3D để xoay, đo và lưu lại.">
+<meta property="og:url" content="https://tuongphanbase.github.io/dung-hinh-3d/">
+<meta property="og:image" content="https://tuongphanbase.github.io/dung-hinh-3d/anh-chia-se.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ngôi nhà mẫu trong khung nhìn 3D">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="kieu.css?v=2">
 <link rel="stylesheet" href="/retro/retro.css?v=3">
 <script src="/retro/retro.js?v=3" data-khung="0" defer></script>
 </head>
@@ -48,28 +59,13 @@
 </main>
 <aside>
   <div class="the" role="tablist" aria-label="Cách dựng">
-    <button role="tab" id="t-nha" aria-controls="p-nha" aria-selected="true">Ngôi nhà</button>
-    <button role="tab" id="t-anh" aria-controls="p-anh" aria-selected="false">Một ảnh</button>
+    <button role="tab" id="t-anh" aria-controls="p-anh" aria-selected="true">Một ảnh</button>
+    <button role="tab" id="t-nha" aria-controls="p-nha" aria-selected="false">Ngôi nhà</button>
     <button role="tab" id="t-vat" aria-controls="p-vat" aria-selected="false">Đồ vật</button>
   </div>
-  <section role="tabpanel" id="p-nha" aria-labelledby="t-nha">
-    <h2>Dựng cả ngôi nhà từ video</h2>
-    <ol>
-      <li><b>Quay.</b> Đi chậm trọn một vòng, máy luôn hướng vào nhà. Đi thêm một vòng cao hơn mái bằng flycam, vì chỗ nào máy không thấy sẽ bị trống. Quay ngang, 1 đến 3 phút.</li>
-      <li><b>Chạy trên Google Colab.</b> Mở <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Colab</a>, tạo sổ mới, chọn <b>Runtime</b>, <b>Change runtime type</b>, <b>T4 GPU</b>. Dán ô mã rồi chạy, chọn video khi được hỏi.
-        <button id="chep">Chép ô mã</button></li>
-      <li><b>Mở kết quả.</b> Colab tải về tệp <code>mo-hinh.glb</code>.
-        <button id="mo2">Mở tệp GLB</button></li>
-    </ol>
-    <p class="nho">Chỉ quay từ mặt đất thì tường vẫn ra đẹp nhưng mái sẽ trống. Cây sát nhà, kính và lan can mảnh hay bị lỗi.</p>
-    <p class="nho">Video được đưa lên máy Colab trong tài khoản Google của bạn, không qua trang này.</p>
-    <h3>Nhà mẫu đang mở</h3>
-    <video src="mau/nha.mp4" poster="mau/nha.jpg" controls muted playsinline preload="none"></video>
-    <p class="nho" id="mau-chu"></p>
-    <button id="mau">Mở lại nhà mẫu</button>
-  </section>
-  <section role="tabpanel" id="p-anh" aria-labelledby="t-anh" hidden>
+  <section role="tabpanel" id="p-anh" aria-labelledby="t-anh">
     <h2>Dựng khối nổi từ một ảnh</h2>
+    <p class="nho dau">Làm ngay trên trang này, không cần tài khoản. Ngôi nhà đang mở là mẫu dựng từ video, cách làm ở mục Ngôi nhà.</p>
     <div class="hang"><button id="chon-anh">Chọn ảnh</button><button id="anh-mau">Dùng ảnh nhà mẫu</button></div>
     <img id="xem-anh" alt="Ảnh đang dùng" hidden>
     <fieldset><legend>Trong ảnh là</legend>
@@ -88,8 +84,26 @@
     <p id="a-bao" role="status"></p>
     <p class="nho">Ảnh ở lại trên máy bạn. Lần đầu, trang tải khoảng 45 đến 59 MB mô hình đo chiều sâu từ chính trang này. Khối chỉ có mặt trước, lưng phẳng, và chiều sâu là ước đoán nên không dùng để đo.</p>
   </section>
+  <section role="tabpanel" id="p-nha" aria-labelledby="t-nha" hidden>
+    <h2>Dựng cả ngôi nhà từ video</h2>
+    <p class="nho dau">Trang này không tự dựng được từ video. Bạn cần tài khoản Google và chạy một ô mã trên Google Colab.</p>
+    <ol>
+      <li><b>Quay.</b> Đi chậm trọn một vòng, máy luôn hướng vào nhà. Đi thêm một vòng cao hơn mái bằng flycam, vì chỗ nào máy không thấy sẽ bị trống. Quay ngang, 1 đến 3 phút.</li>
+      <li><b>Chạy trên Google Colab.</b> Mở <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Colab</a>, tạo sổ mới, chọn <b>Runtime</b>, <b>Change runtime type</b>, <b>T4 GPU</b>. Dán ô mã rồi chạy, chọn video khi được hỏi.
+        <button id="chep">Chép ô mã</button></li>
+      <li><b>Mở kết quả.</b> Colab tải về tệp <code>mo-hinh.glb</code>.
+        <button id="mo2">Mở tệp GLB</button></li>
+    </ol>
+    <p class="nho">Chỉ quay từ mặt đất thì tường vẫn ra đẹp nhưng mái sẽ trống. Cây sát nhà, kính và lan can mảnh hay bị lỗi.</p>
+    <p class="nho">Video được đưa lên máy Colab trong tài khoản Google của bạn, không qua trang này.</p>
+    <h3>Nhà mẫu</h3>
+    <video src="mau/nha.mp4" poster="mau/nha.jpg" controls muted playsinline preload="none"></video>
+    <p class="nho" id="mau-chu"></p>
+    <button id="mau">Mở lại nhà mẫu</button>
+  </section>
   <section role="tabpanel" id="p-vat" aria-labelledby="t-vat" hidden>
     <h2>Dựng đồ vật từ video</h2>
+    <p class="nho dau">Cũng cần tài khoản Google và chạy trên Google Colab, như mục Ngôi nhà.</p>
     <ol>
       <li><b>Đặt vật</b> trên bàn có hoa văn hoặc tờ báo, nơi sáng đều. Vật đứng yên, bạn đi quanh.</li>
       <li><b>Quay</b> hai vòng, một vòng ngang và một vòng chếch từ trên xuống, khoảng 1 phút.</li>
@@ -103,10 +117,11 @@
   </section>
   <details><summary>Phần mềm dùng ở đây</summary>
     <p class="nho">Trong trang: three.js (MIT), onnxruntime-web (MIT), Depth Anything V2 Small đã nén lại (Apache 2.0), U²-Net (Apache 2.0). Trên Colab: COLMAP (BSD), OpenMVS (AGPL 3.0), FFmpeg (GPL). Mọi tệp trang cần đều nằm ngay trên trang.</p></details>
+  <p class="nho ve-chung"><a href="https://tuongphanbase.github.io/">Các trang khác</a></p>
 </aside>
 <footer><span id="tt">Chưa mở mô hình</span><span class="meo">Kéo để xoay, lăn để phóng, chuột phải hoặc hai ngón để dời</span></footer>
 <input type="file" id="f-mo" accept=".glb,.ply,.stl,.obj" hidden><input type="file" id="f-anh" accept="image/*" hidden>
 <div id="bao" role="alert" hidden></div>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?v=2"></script>
 </body>
 </html>

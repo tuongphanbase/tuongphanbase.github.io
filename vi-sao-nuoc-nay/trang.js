@@ -100,7 +100,7 @@ function veO() {
 function datBan(lamLai) {
   const P = nay.P, k = $('khung'), le = v.g === 'vua' ? [0.3, 0.3] : [0.12, 0.34];
   if (lamLai) {
-    const W = P.w + 2 * le[0], H = P.h + 2 * le[1], cao = innerWidth >= 900 ? innerHeight - 170 : 1e9, rong = Math.min(cao * W / H, 760);
+    const W = P.w + 2 * le[0], H = P.h + 2 * le[1], cao = innerWidth >= 900 ? innerHeight - 217 - $('dau').offsetHeight : 1e9, rong = Math.min(cao * W / H, 760);
     document.documentElement.style.setProperty('--rong', rong + 'px');
     k.style.setProperty('--ti', W / H); k.style.setProperty('--le-x', le[0] / W * 100 + '%'); k.style.setProperty('--le-y', le[1] / H * 100 + '%');
     k.style.setProperty('--w', P.w); k.style.setProperty('--h', P.h);
@@ -180,7 +180,7 @@ async function phanThe() {
       kq.xong = true;
     }
     await giai(con); await cham(con);
-    if (con() && dap && v.vt === v.ds.length && v.vt && v.may !== v.vt) { v.may = v.vt + 1; const m = L.tuUci(P, kq.d[0].pv[0]); setTimeout(() => con() && !xt && !bay && !hop && diNuoc(m), 500); }
+    if (con() && dap && v.vt === v.ds.length && v.vt && v.may !== v.vt) { v.may = v.vt + 1; v.mayDi = v.may + kq.d[0].pv[0]; const m = L.tuUci(P, kq.d[0].pv[0]); setTimeout(() => con() && !xt && !bay && !hop && diNuoc(m), 500); }
   } catch (e) { if (e !== self.May.BO && con()) { loiMay = 'Không mở được máy cờ trên trình duyệt này. Bạn vẫn đi quân và bày thế được, nhưng không có gợi ý.'; console.error(e); veLoi(); } }
 }
 async function giai(con) {
@@ -217,8 +217,11 @@ function veLoi() {
   if (xt) return veXem();
   const het = L.ketThuc(P), kq = nho.get(khoa(P, nay.truoc)), di = `${L.tenBen(P, P.s)} đi`; let t = '';
   if (v.vt) {
-    const { P: T, truoc } = theO(v.vt - 1), m = L.tuUci(T, v.ds[v.vt - 1]), k = nho.get('cham' + khoa(T, truoc) + v.ds[v.vt - 1]);
-    if (k && !(het && k.k === 'hay')) t += `<p class="cham ${k.k}"><b>${L.tenBen(T, T.s)} vừa đi ${chuoi(L.kyHieu(T, m, 1))}.</b> ${chuoi(k.t)}</p>`;
+    // máy vừa đáp thì vẫn giữ lời chấm nước của người, thêm nước máy đáp ở cuối
+    const dapLai = v.mayDi === v.vt + v.ds[v.vt - 1] && v.vt > 1, n = v.vt - (dapLai ? 2 : 1);
+    const { P: T, truoc } = theO(n), m = L.tuUci(T, v.ds[n]), k = nho.get('cham' + khoa(T, truoc) + v.ds[n]);
+    let mayDi = ''; if (dapLai) { const Q = theO(n + 1).P; mayDi = ` ${L.tenBen(Q, Q.s)} đáp ${chuoi(L.kyHieu(Q, L.tuUci(Q, v.ds[n + 1]), 1))}.`; }
+    if (k && !(het && k.k === 'hay')) t += `<p class="cham ${k.k}"><b>${dapLai ? 'Bạn' : L.tenBen(T, T.s)} vừa đi ${chuoi(L.kyHieu(T, m, 1))}.</b> ${chuoi(k.t)}${mayDi}</p>`;
   }
   if (het) { t += `<p class="the">Hết ván</p><h2>${het.loai === 'hoa' ? 'Hòa cờ' : L.tenBen(P, het.thang) + ' thắng'}</h2><p class="doc">${het.loai === 'het' ? L.tenBen(P, P.s) + ' bị chiếu hết.' : het.loai === 'bi' ? L.tenBen(P, P.s) + ' hết nước đi, theo luật cờ tướng là thua.' : het.vi + '.'}</p>`; c.innerHTML = t; return; }
   const lap = lapLai(); if (lap) t += `<p class="cham lo">${lap}</p>`;

@@ -164,9 +164,9 @@ for (const x of document.querySelectorAll('[name=loai]')) x.addEventListener('ch
 /* ---------- nút ---------- */
 function bao(t, ms = 6000) { const b = $('bao'); b.textContent = t; b.hidden = false; clearTimeout(bao.h); bao.h = setTimeout(() => { b.hidden = true; }, ms); }
 function cho(t, p) { $('cho').hidden = !t; if (!t) return; $('cho-chu').textContent = t; const g = $('cho-so'); if (p === undefined) g.removeAttribute('value'); else g.value = p; }
-function the(t) { for (const k of ['nha', 'anh', 'vat']) { $('t-' + k).setAttribute('aria-selected', k === t); $('p-' + k).hidden = k !== t; } }
-for (const k of ['nha', 'anh', 'vat']) $('t-' + k).onclick = () => the(k);
-document.querySelector('.the').addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const a = ['nha', 'anh', 'vat'], i = a.findIndex(k => $('t-' + k).getAttribute('aria-selected') === 'true'), k = a[(i + d + 3) % 3]; the(k); $('t-' + k).focus(); });
+function the(t) { for (const k of ['anh', 'nha', 'vat']) { $('t-' + k).setAttribute('aria-selected', k === t); $('p-' + k).hidden = k !== t; } }
+for (const k of ['anh', 'nha', 'vat']) $('t-' + k).onclick = () => the(k);
+document.querySelector('.the').addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const a = ['anh', 'nha', 'vat'], i = a.findIndex(k => $('t-' + k).getAttribute('aria-selected') === 'true'), k = a[(i + d + 3) % 3]; the(k); $('t-' + k).focus(); });
 $('mo').onclick = $('mo2').onclick = () => $('f-mo').click(); $('f-mo').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) moTep(f); };
 $('chon-anh').onclick = () => $('f-anh').click(); $('f-anh').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) nhanAnh(f); };
 $('anh-mau').onclick = async () => { try { await nhanAnh(await (await fetch('mau/mat-tien.jpg')).blob(), 'Mặt tiền mẫu'); } catch { bao('Không tải được ảnh mẫu.'); } }; $('dung').onclick = dungAnh; $('mau').onclick = () => moMau(); $('mau2').onclick = () => moMau('tuong');

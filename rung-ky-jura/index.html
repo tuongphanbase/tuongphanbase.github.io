@@ -2,6 +2,16 @@
 <html lang="vi"><head><meta charset="utf-8">
 <title>Rừng đêm 165 triệu năm trước</title>
 <meta name="description" content="Trang nghe tiếng côn trùng kỷ Jura dựng lại từ cánh hóa thạch. Chạm vào từng cánh trên phiến đá để nghe, hoặc cho đêm xuống rồi di tay qua khu rừng, hoặc thử săn côn trùng bằng tai trong bóng tối. Phiến đá xám xanh, cánh côn trùng màu nâu sẫm. Tiếng côn trùng tiền sử, âm thanh hóa thạch.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Rừng đêm 165 triệu năm trước">
+<meta property="og:description" content="Nghe tiếng côn trùng kỷ Jura dựng lại từ cánh hóa thạch, rồi thử săn chúng bằng tai trong bóng tối.">
+<meta property="og:url" content="https://tuongphanbase.github.io/rung-ky-jura/">
+<meta property="og:image" content="https://tuongphanbase.github.io/rung-ky-jura/anh-chia-se.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Phiến đá có chín cánh côn trùng hóa thạch">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,800;1,500&display=swap">
 <style>
@@ -11,7 +21,7 @@ html,body{height:100%}
 body{margin:0;background:#9c9f8a;color:#1d1a12;font:17px/1.4 "Alegreya Sans",Candara,sans-serif;overflow:hidden}
 #da{position:absolute;left:0;top:0;width:100%;height:100%;touch-action:none;display:block;cursor:pointer}
 header{position:absolute;left:0;top:0;width:100%;padding:18px 22px 0;pointer-events:none}
-h1{margin:0;font-size:36px;line-height:1.02;font-weight:800;max-width:560px}
+h1{margin:0;font-size:32px;line-height:1.02;font-weight:800;max-width:560px}
 header p{margin:8px 0 0;max-width:470px}
 .toi header{color:#dfe6c8}
 #phieu{position:absolute;left:22px;bottom:18px;width:440px;max-width:calc(100% - 44px);background:#f3f1e6;color:#1d1a12;padding:12px 16px 13px;box-shadow:0 2px 0 rgba(29,26,18,.45)}
@@ -29,7 +39,7 @@ button:focus-visible{outline:3px solid #c98a16;outline-offset:2px}
 #nguon-hep{display:none;margin:4px 0 0;font-size:13px;line-height:1.3;color:#5b5747}
 .toi #nguon{color:#b4bf9c}
 @media(max-width:760px){
- header{padding:14px 16px 0}h1{font-size:28px}header p{font-size:16px;margin-top:5px}
+ header{padding:14px 16px 0}h1{font-size:20px}header p{font-size:14.5px;margin-top:5px}
  #phieu{left:10px;right:10px;bottom:64px;width:auto;max-width:none;padding:9px 12px 10px}
  #phieu h2{font-size:18px}#song{height:40px;margin:3px 0}#loi{font-size:15.5px;line-height:1.3;min-height:60px}#nhip{font-size:15.5px;margin-top:0}
  #goc{right:10px;bottom:10px;width:calc(100% - 20px)}#goc button{flex:1;font-size:17px;padding:8px 6px}
@@ -42,8 +52,8 @@ button:focus-visible{outline:3px solid #c98a16;outline-offset:2px}
 </head><body>
 <canvas id="da" aria-label="Phiến đá có chín cánh côn trùng hóa thạch"></canvas>
 <header><h1>Rừng đêm 165 triệu năm trước</h1><p id="dan">Chín cánh côn trùng hóa đá ở Nội Mông. Chạm vào một cánh để nghe con vật ấy kêu.</p></header>
-<p id="nguon">Cao độ và hình dạng từng tiếng theo <a href="https://pubmed.ncbi.nlm.nih.gov/42640818/">Gu và cộng sự, PNAS 2026</a>. Nhịp lặp lại chưa ai biết, trang đang đoán. Hình cánh vẽ minh họa.</p>
-<section id="phieu" aria-live="polite"><h2 id="ten">Chưa chọn cánh nào</h2><canvas id="song"></canvas><p id="loi">Cả chín con đều hát cao hơn phím cuối cùng của đàn piano.</p><div id="nhip"><span>Nhịp kêu</span><input id="keonhip" aria-label="Nhịp kêu" type="range" min="-1" max="1" step="0.05" value="0"><span>chưa ai biết</span></div><button id="ha">Hạ giọng xuống 8 lần để nghe</button><p id="nguon-hep">Theo <a href="https://pubmed.ncbi.nlm.nih.gov/42640818/">Gu và cộng sự, PNAS 2026</a>. Nhịp kêu là đoán.</p></section>
+<p id="nguon">Cao độ và hình dạng từng tiếng theo <a href="https://pubmed.ncbi.nlm.nih.gov/42640818/">Gu và cộng sự, PNAS 2026</a>. Nhịp lặp lại chưa ai biết, trang đang đoán. Hình cánh vẽ minh họa. <a href="https://tuongphanbase.github.io/">Các trang khác</a></p>
+<section id="phieu" aria-live="polite"><h2 id="ten">Chưa chọn cánh nào</h2><canvas id="song"></canvas><p id="loi">Cả chín con đều hát cao hơn phím cuối cùng của đàn piano.</p><div id="nhip"><span>Nhịp kêu</span><input id="keonhip" aria-label="Nhịp kêu" type="range" min="-1" max="1" step="0.05" value="0"><span>chưa ai biết</span></div><button id="ha">Hạ giọng xuống 8 lần để nghe</button><p id="nguon-hep">Theo <a href="https://pubmed.ncbi.nlm.nih.gov/42640818/">Gu và cộng sự, PNAS 2026</a>. Nhịp kêu là đoán, hình cánh vẽ minh họa. <a href="https://tuongphanbase.github.io/">Các trang khác</a></p></section>
 <div id="goc"><button id="san">Săn bằng tai</button><button id="dem">Cho đêm xuống</button></div>
 <script>
 {
@@ -114,7 +124,7 @@ function xep(){
  // vị trí tương đối trên đá
  const V=hep?[[.27,.0],[.74,.05],[.25,.24],[.76,.29],[.27,.49],[.75,.53],[.24,.74],[.56,.99],[.8,.77],[.17,1.0]]
             :[[.11,.35],[.5,.12],[.71,.3],[.9,.36],[.32,.45],[.55,.56],[.76,.6],[.63,.88],[.44,.8],[.89,.7]];
- const top=hep?150:20,bot=hep?H-(H<720?295:310):H-70,L0=hep?Math.min(W*.4,(bot-top)*.32):Math.min(W*.19,H*.3);
+ const top=hep?150:20,bot=hep?H-(H<720?312:327):H-70,L0=hep?Math.min(W*.4,(bot-top)*.32):Math.min(W*.19,H*.3);
  nenDa=veDa();nenRung=veRung();
  B.forEach((s,i)=>{const R=rnd(500+i*17);s.x=V[i][0]*W;s.y=top+V[i][1]*(bot-top);s.L=L0*(.62+.38*s.l)*(s.kho?.62:1);s.a=s.kho?-.12:(R()-.5)*1.5+(i%2?Math.PI*.96:0);
   s.nau=veCanh(s,s.L,'#2b1d0e','rgba(82,52,20,.42)');s.trang=veCanh(s,s.L,'#dfe3b2','rgba(150,166,104,.3)')});
@@ -157,7 +167,7 @@ function khung(){
   // vòng sóng: khoảng cách giữa hai vòng tỉ lệ đúng với bước sóng của từng con
   const buoc=Math.max(5,230/s.f);
   for(const[t,l]of s.sang){const u=T-t;if(u<0||u>1.1)continue;if(u<l+.05)to=1;const r=s.L*.25+u*s.L*2.1,mo=Math.pow(1-u/1.1,1.6)*.55;c.lineWidth=s.f>20?1:1.6;c.strokeStyle=n>.5?'#e3e8b4':'#2b1d0e';for(let k=0;k<(s.f>20?7:4);k++){const q=r-k*buoc;if(q<s.L*.2)break;c.globalAlpha=mo*(1-k*.12);c.beginPath();c.arc(s.x,s.y,q,0,7);c.stroke()}}
-  if(s.kho){if(n>=1)continue;c.globalAlpha=1-n;const w=s.L*1.35,h=s.L*.98;c.fillStyle='rgba(29,26,18,.4)';c.fillRect(s.x-w/2+3,s.y-h*.42+4,w,h);c.fillStyle='#f6f5ee';c.fillRect(s.x-w/2,s.y-h*.42,w,h);c.fillStyle='#1d1a12';c.textAlign='center';c.font=`500 ${hep?11.5:14}px "Alegreya Sans",sans-serif`;c.fillText('Ấn Độ, trước 1869',s.x,s.y+h*.5)}
+  if(s.kho){if(n>=1)continue;c.globalAlpha=1-n;const w=s.L*1.35,h=s.L*.98;c.fillStyle='rgba(29,26,18,.4)';c.fillRect(s.x-w/2+3,s.y-h*.42+4,w,h);c.fillStyle='#f6f5ee';c.fillRect(s.x-w/2,s.y-h*.42,w,h);c.fillStyle='#1d1a12';c.textAlign='center';c.font=`500 ${hep?11.5:14}px "Alegreya Sans",sans-serif`;c.fillText('Họ hàng ngày nay',s.x,s.y+h*.5)}
   c.save();c.translate(s.x,s.y);c.rotate(s.a+(to&&!tinh?Math.sin(performance.now()/9)*.012:0));
   for(const[h,a]of[[s.nau,1-n],[s.trang,n*(dem&&to?1:.62)]]){if(a<=.01)continue;c.globalAlpha=a;c.drawImage(h.cv,-h.P*.08-s.L*.5,-h.P*.5,h.P,h.P)}
   c.restore();if(s.kho){c.globalAlpha=1-n;c.fillStyle='#c0261a';c.beginPath();c.arc(s.x,s.y-2,Math.max(3,s.L*.03),0,7);c.fill()}
@@ -170,9 +180,9 @@ const THUAN=[4,0],RE=[2,7],GOC=75;
 function moiSan(){mo();const l=[];for(let i=0;i<4;i++)l.push([THUAN[i%2],1],[RE[i%2],0]);l.sort(()=>Math.random()-.5);san={l,i:0,kq:[],goc:0,doan:null,luc:0,xong:false};san.goc=(Math.random()*2-1)*GOC;document.body.classList.add('dangsan');noiSan()}
 function noiSan(){const s=san;$('san').textContent=s.xong?'Săn lại':s.doan==null?'Bỏ cuộc':s.i==7?'Xem kết quả':'Con tiếp theo';
  if(s.xong){const tb=t=>{const a=s.kq.filter(k=>k[0]==t);return Math.round(a.reduce((x,k)=>x+k[1],0)/a.length)},a=tb(1),b=tb(0);s.a=a;s.b=b;
-  $('dan').textContent=`Tiếng trong như sáo: bạn chỉ lệch ${a}°. Tiếng rè: lệch ${b}°. `+(a>b+4?'Các nhà nghiên cứu cũng nghĩ vậy: kêu thật trong là để thú săn mồi khó lần ra.':a<b-4?'Tai bạn lại dò tiếng trong giỏi hơn. Các nhà nghiên cứu thì nghĩ tiếng trong khó lần hơn, và đó là cách nó trốn thú săn.':'Hai loại ngang nhau. Các nhà nghiên cứu nghĩ tiếng trong khó lần ra hơn, thử thêm vài lượt xem.')+' Tám con thì chưa đủ để kết luận.'}
+  $('dan').textContent=`Tiếng trong như sáo: bạn đoán lệch ${a}°. Tiếng rè: lệch ${b}°. `+(a>b+4?'Các nhà nghiên cứu cũng nghĩ vậy: kêu thật trong là để thú săn mồi khó lần ra.':a<b-4?'Tai bạn lại dò tiếng trong giỏi hơn. Các nhà nghiên cứu thì nghĩ tiếng trong khó lần hơn, và đó là cách nó trốn thú săn.':'Hai loại ngang nhau. Các nhà nghiên cứu nghĩ tiếng trong khó lần ra hơn, thử thêm vài lượt xem.')+' Tám con thì chưa đủ để kết luận.'}
  else if(s.doan==null)$('dan').textContent=`Con thứ ${s.i+1} trong 8. Đeo tai nghe, nhắm mắt nghe, rồi chạm vào hướng bạn nghĩ nó đang kêu.`;
- else{const k=s.kq[s.kq.length-1];$('dan').textContent=`${B[s.l[s.i][0]].t}, tiếng ${k[0]?'trong':'rè'}. Bạn chỉ lệch ${Math.round(k[1])}°.`}}
+ else{const k=s.kq[s.kq.length-1];$('dan').textContent=`${B[s.l[s.i][0]].t}, tiếng ${k[0]?'trong':'rè'}. Bạn đoán lệch ${Math.round(k[1])}°.`}}
 function keuSan(){if(!san||san.xong||!A)return;const T=A.currentTime,s=B[san.l[san.i][0]];if(san.luc>T+.1)return;const t0=Math.max(T+.08,san.luc),b=s.ms/1000+s.g;for(let j=0;j<4;j++){const o=A.createBufferSource(),g=A.createGain();o.buffer=am(s,1);g.gain.value=.75;o.connect(g);
   if(A.createPanner){const p=A.createPanner();p.panningModel='HRTF';p.distanceModel='linear';p.rolloffFactor=0;const x=Math.sin(san.goc*Math.PI/180),z=-Math.cos(san.goc*Math.PI/180);if(p.positionX){p.positionX.value=x;p.positionZ.value=z}else p.setPosition(x,0,z);g.connect(p);p.connect(ra)}
   else{const p=A.createStereoPanner();p.pan.value=Math.sin(san.goc*Math.PI/180);g.connect(p);p.connect(ra)}o.start(t0+j*b)}san.luc=t0+4*b+.7}
