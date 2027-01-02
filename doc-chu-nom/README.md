@@ -69,6 +69,7 @@ Kiểm thử chạy chính hai mô hình bằng onnxruntime-web trong Node trên
 
 - **Mã nguồn:** MIT, xem `LICENSE`.
 - **Mô hình** PP-OCRv6 det/rec small: PaddleOCR (PaddlePaddle), bản ONNX lấy từ gói RapidOCR, Apache 2.0. Xem `giay-phep/paddleocr-rapidocr-APACHE-2.0.txt`. Chỉ đổi cách lưu trọng số sang float16.
+- **Phông `phong/nom-na-tong-tap-con.woff2`:** tập con 568 chữ (vùng Extension A và B trở đi) của phông Nôm Na Tống của Nom Foundation, MIT, xem `phong/nom-na-tong-LICENSE.txt`; cắt từ bản WOFF2 đã sửa trong thư mục phong-chu của trang tổng. Dùng để hiện chữ Nôm trên máy không có phông Nôm.
 - **onnxruntime-web:** Microsoft, MIT, nạp từ jsDelivr khi mở trang.
 - **Âm đọc, nghĩa tiếng Anh, chữ giản thể:** Unihan 17.0.0 của Unicode, Inc., giấy phép Unicode v3, qua repo han-viet. Xem `giay-phep/unihan-UNICODE-LICENSE-V3.txt`.
 - **Nghĩa tiếng Việt và 300 từ Hán Việt:** repo han-viet (MIT), do Claude soạn, chưa có chuyên gia Hán Nôm duyệt.

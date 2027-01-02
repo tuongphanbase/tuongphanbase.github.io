@@ -1,5 +1,7 @@
 :root { --nen: #fbf8f1; --chu: #222; --phu: #666; --vien: #ddd3bf; --nhan: #8a1c1c; --thap: #fff1b8; }
 [hidden] { display: none !important; }
+/* Tập con phông Nôm Na Tống (MIT) cho chữ ở vùng Extension A và B trở đi, nạp khi cần. */
+@font-face { font-family: "DCN Nom"; src: url("phong/nom-na-tong-tap-con.woff2") format("woff2"); unicode-range: U+3400-4DBF, U+20000-323AF; font-display: swap; }
 * { box-sizing: border-box; }
 body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: var(--nen); color: var(--chu); }
 header, main, footer { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
@@ -7,7 +9,7 @@ h1 { color: var(--nhan); margin: 20px 0 4px; font-size: 1.6rem; }
 .phu, .goi-y { color: var(--phu); }
 .goi-y { font-size: .9rem; }
 .canh-bao { background: #fff4e0; border-left: 4px solid #d98a00; padding: 8px 12px; border-radius: 4px; }
-.han { font-family: "Noto Serif TC", "Noto Serif CJK TC", "Source Han Serif", "Nom Na Tong", "Han-Nom Kai", serif; }
+.han { font-family: "DCN Nom", "Noto Serif TC", "Noto Serif CJK TC", "Source Han Serif", "Nom Na Tong", "Han-Nom Kai", serif; }
 .nap { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; }
 .nut { display: inline-block; padding: 8px 14px; border: 1px solid var(--vien); background: #fff; border-radius: 6px; cursor: pointer; font: inherit; }
 .nut.chinh { background: var(--nhan); color: #fff; border-color: var(--nhan); }
