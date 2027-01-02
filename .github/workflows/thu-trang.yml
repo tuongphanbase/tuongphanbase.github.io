@@ -1,0 +1,33 @@
+name: thu-trang
+# Thử các trang bằng Chromium thật (Playwright): kéo thả quân cờ, dựng khối 3D, ảnh chụp ở 390 và 1440 px.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: thu-trang-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  thu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Cài Playwright và Chromium
+        run: |
+          npm install --no-save --no-package-lock @playwright/test@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Chạy bài thử
+        run: npx playwright test -c test/trinh-duyet
+      - name: Lưu ảnh chụp và báo cáo
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: anh-chup-trang
+          path: |
+            anh-chup/
+            bao-cao-trinh-duyet/
+          retention-days: 14
