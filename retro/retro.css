@@ -8,7 +8,10 @@
    Trang có nút mang màu riêng (bàn cờ, ô màu, bản đồ) thì thêm data-rt-giu-nut vào thẻ <html> để giữ nút như cũ.
    Kiểu trang web cá nhân đầu những năm 2000 (không phải giao diện cửa sổ Windows): nút xám nổi khối,
    dòng chữ chạy, bộ đếm lượt xem, nhãn 88×31, vạch cầu vồng, tuyết rơi.
-   Không đổi chữ nào của trang: chỉ đổi phông, nút, viền, và thêm dòng chữ chạy, chân trang, tuyết. */
+   Không đổi chữ nào của trang: chỉ đổi phông, nút, viền, và thêm dòng chữ chạy, chân trang, tuyết.
+   Chế độ tối (retro.js đặt data-rt-che="toi" và data-theme="dark" lên <html>): trang có kiểu tối riêng
+   thì dùng kiểu đó; trang chưa có thì retro.js thêm data-rt-dao để đảo màu cả trang, ảnh và canvas giữ màu thật.
+   Trang không muốn bị đảo màu thì thêm data-rt-khong-dao vào <html>; phần tử cần giữ màu thật thì thêm class rt-giu-mau. */
 
 :root {
   --rt-chu: Verdana, Tahoma, Geneva, "DejaVu Sans", "Noto Sans", sans-serif;
@@ -29,7 +32,8 @@
     --rt-nen-o: #000040; --rt-chu-o: #ffe14d; --rt-ke: #6a6a6a;
   }
 }
-:root[data-rt-toi][data-theme=dark] {
+:root[data-rt-toi][data-theme=dark],
+:root[data-rt-che=toi]:not([data-rt-dao]) {
   --rt-mat: #4a4a4a; --rt-sang: #7a7a7a; --rt-bong: #1e1e1e; --rt-toi: #101010; --rt-chu-nut: #f1f1ee;
   --rt-nen-o: #000040; --rt-chu-o: #ffe14d; --rt-ke: #6a6a6a;
 }
@@ -154,4 +158,58 @@ body button.rt-tuyet { min-height: 31px; padding: 0 10px; font-size: 12px; curso
   pointer-events: none !important; display: block !important; background: transparent !important;
 }
 .rt-tuyet-hinh[hidden] { display: none !important; }
-@media print { .rt-chay, .rt-chan, .rt-tuyet-hinh { display: none !important; } }
+
+/* ---------- Góc trên bên phải: nút Sáng/Tối và nút ngôn ngữ ---------- */
+.rt-dau { position: relative; z-index: 6; display: flex; align-items: stretch; background: var(--rt-nen-o); }
+.rt-dau .rt-chay { flex: 1 1 auto; min-width: 0; }
+.rt-bar {
+  display: flex; gap: 4px; align-items: center; padding: 2px 4px;
+  font: 11px/1 var(--rt-nut-chu) !important; color: var(--rt-chu-nut);
+  background: var(--rt-nen-o); border-top: 1px solid var(--rt-ke); border-bottom: 1px solid var(--rt-ke);
+}
+.rt-bar.rt-bar-noi { position: fixed; top: 6px; right: 6px; z-index: 2147483001; background: transparent; border: 0; padding: 0; }
+body .rt-bar button.rt-bar-nut {
+  all: unset; box-sizing: border-box; cursor: pointer; white-space: nowrap;
+  min-height: 20px; padding: 2px 7px; font: 11px/14px var(--rt-nut-chu) !important;
+  color: var(--rt-chu-nut); background: var(--rt-mat);
+  border: 2px solid; border-color: var(--rt-sang) var(--rt-toi) var(--rt-toi) var(--rt-sang);
+  box-shadow: inset -1px -1px 0 var(--rt-bong);
+}
+body .rt-bar button.rt-bar-nut:hover { text-decoration: underline; }
+body .rt-bar button.rt-bar-nut:active, body .rt-bar button.rt-bar-nut[aria-expanded=true] {
+  border-color: var(--rt-toi) var(--rt-sang) var(--rt-sang) var(--rt-toi); box-shadow: inset 1px 1px 0 var(--rt-bong);
+}
+body .rt-bar button.rt-bar-nut:focus-visible { outline: 1px dotted var(--rt-chu-nut); outline-offset: -4px; }
+.rt-ngu { position: relative; }
+.rt-ngu-ds {
+  position: absolute; right: 0; top: calc(100% + 2px); z-index: 2147483002; margin: 0; padding: 2px; list-style: none;
+  min-width: 120px; background: var(--rt-mat); color: var(--rt-chu-nut);
+  border: 2px solid; border-color: var(--rt-sang) var(--rt-toi) var(--rt-toi) var(--rt-sang);
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, .35);
+}
+.rt-ngu-ds[hidden] { display: none; }
+.rt-ngu-ds li { padding: 4px 8px; cursor: pointer; font: 12px/1.3 var(--rt-chu) !important; white-space: nowrap; }
+.rt-ngu-ds li:hover, .rt-ngu-ds li:focus { background: #000080; color: #fff; outline: none; }
+.rt-ngu-ds li[aria-selected=true]::after { content: " ✓"; font-weight: 700; }
+@media (max-width: 420px) { .rt-dau .rt-chay { display: none; } .rt-dau { justify-content: flex-end; } }
+
+/* ---------- Đảo màu cho trang chưa có kiểu tối (retro.js thêm data-rt-dao) ---------- */
+:root[data-rt-dao] { filter: invert(1) hue-rotate(180deg); }
+:root[data-rt-dao][data-rt-dao-nen] { background-color: var(--rt-nen-dao, #fff) !important; }
+:root[data-rt-dao] :is(img, video, canvas, iframe, object, embed, svg image, .rt-giu-mau, [style*="background-image"]):not(.rt-giu-mau *) {
+  filter: invert(1) hue-rotate(180deg);
+}
+/* Khung retro được đảo lại và tô màu riêng để luôn đúng kiểu sáng hay tối */
+:root[data-rt-dao] :is(.rt-dau, .rt-chan, .rt-bar-noi) { filter: invert(1) hue-rotate(180deg); }
+:root[data-rt-dao=toi] :is(.rt-dau, .rt-chan, .rt-bar-noi) {
+  --rt-mat: #4a4a4a; --rt-sang: #7a7a7a; --rt-bong: #1e1e1e; --rt-toi: #101010; --rt-chu-nut: #f1f1ee;
+  --rt-nen-o: #000040; --rt-chu-o: #ffe14d; --rt-ke: #6a6a6a;
+}
+:root[data-rt-dao=sang] :is(.rt-dau, .rt-chan, .rt-bar-noi) {
+  --rt-mat: #c0c0c0; --rt-sang: #fff; --rt-bong: #808080; --rt-toi: #404040; --rt-chu-nut: #000;
+  --rt-nen-o: #000080; --rt-chu-o: #ff0; --rt-ke: #808080;
+}
+:root[data-rt-dao] :is(.rt-dau, .rt-chan, .rt-bar-noi) :is(img, canvas) { filter: none; }
+:root[data-rt-dao] .rt-tuyet-hinh { filter: invert(1) hue-rotate(180deg) !important; }
+
+@media print { .rt-chay, .rt-dau, .rt-bar, .rt-chan, .rt-tuyet-hinh { display: none !important; } :root[data-rt-dao] { filter: none !important; } }
