@@ -1,0 +1,822 @@
+{
+ "t": {
+  "Mặt đất đang nhấc nhà bạn": "The Ground Is Lifting Your House",
+  "Căn nhà nhấp nhô theo thủy triều của đất": "A house bobbing up and down with the Earth tide",
+  "Vì sao đất động?": "Why does the ground move?",
+  "Tua nhanh": "Fast-forward",
+  "Dừng": "Pause",
+  "Bây giờ": "Now",
+  "Cả năm": "Whole year",
+  "30 ngày": "30 days",
+  "Cả một vùng rộng hàng nghìn cây số cùng nhấc lên nên không ai thấy. Số tính từ vị trí Mặt Trăng và Mặt Trời, sai chừng 1 cm; vạch 0 là mức đất nếu không có hai thứ ấy.": "A region thousands of kilometres wide rises all at once, so nobody notices. Figures are computed from the positions of the Moon and Sun, accurate to about 1 cm; the 0 mark is where the ground would be without them.",
+  "Các trang khác": "More sites",
+  "Chọn nơi": "Choose a place",
+  "Nhà bạn ở đâu?": "Where do you live?",
+  "Gõ tên, ví dụ Đà Lạt": "Type a name, e.g. Đà Lạt",
+  "Tìm nơi": "Search for a place",
+  "Chỗ tôi đứng": "Where I am",
+  "Đóng": "Close",
+  "Hoặc chạm thẳng lên bản đồ. Vùng càng đỏ là đất đang dâng cao, càng xanh là đang bị hạ xuống.": "Or tap right on the map. The redder the area, the more the ground is rising; the bluer, the more it is sinking.",
+  "Bản đồ thế giới": "World map",
+  "Mặt Trăng và Mặt Trời hút nước biển thành thủy triều. Chúng cũng kéo cả đất đá, nên nền nhà lên xuống theo, thường hai lần mỗi ngày.": "The Moon and Sun pull on the oceans to make tides. They pull on solid rock too, so your floor rises and falls with it, usually twice a day.",
+  "Cả vùng rộng hàng nghìn cây số cùng nhấc lên một lượt, nên không ai cảm thấy và nhà không nứt.": "A region thousands of kilometres across lifts all at once, so nobody feels it and houses don't crack.",
+  "Máy đo GPS chính xác và máy gia tốc hạt ở CERN đều phải trừ chuyển động này đi.": "Precision GPS stations and the particle accelerator at CERN both have to subtract this motion.",
+  "Số ở đây lệch chừng 1 cm so với phần mềm của các nhà trắc địa (PySolid). Chưa tính sức nặng của nước biển lên xuống, nên sát bờ biển có thể lệch thêm vài xăng ti mét.": "The figures here are within about 1 cm of the software geodesists use (PySolid). The weight of the rising and falling sea isn't included, so near the coast they may be off by a few more centimetres.",
+  "Vạch 0 trên thước là mức đất nếu không có Mặt Trăng và Mặt Trời.": "The 0 mark on the ruler is where the ground would be without the Moon and Sun.",
+  "Chưa có tên này. Bạn chạm lên bản đồ nhé.": "That name isn't in the list. Try tapping the map instead.",
+  "Trình duyệt không cho biết vị trí. Bạn gõ tên hoặc chạm lên bản đồ nhé.": "The browser didn't share your location. Type a name or tap the map instead.",
+  "Chỗ bạn đứng": "Where you are",
+  "Nam Cực, đúng điểm cực": "South Pole, right at the pole",
+  "Bắc Kinh": "Beijing",
+  "Thượng Hải": "Shanghai",
+  "Quảng Châu": "Guangzhou",
+  "Hồng Kông": "Hong Kong",
+  "Đài Bắc": "Taipei",
+  "Viêng Chăn": "Vientiane",
+  "Phnôm Pênh": "Phnom Penh",
+  "Mát-xcơ-va": "Moscow",
+  "Luân Đôn": "London",
+  "Praha": "Prague",
+  "Vác-sa-va": "Warsaw",
+  "Rô-ma": "Rome"
+ },
+ "re": [
+  [
+   "^Lúc này, đất ở chỗ bạn đứng đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground where you are is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở chỗ bạn đứng đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground where you are is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở chỗ bạn đứng đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground where you are is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở chỗ bạn đứng đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground where you are is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở chỗ bạn đứng đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground where you are is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở chỗ bạn đứng đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground where you are is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở chỗ bạn đứng đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground where you are is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở chỗ bạn đứng đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground where you are is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở chỗ bạn đứng đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground where you are is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở chỗ bạn đứng đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground where you are is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Nam Cực đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground at the South Pole is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Nam Cực đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at the South Pole is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Nam Cực đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at the South Pole is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Nam Cực đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at the South Pole is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Nam Cực đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at the South Pole is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Nam Cực đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground at the South Pole is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Nam Cực đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at the South Pole is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Nam Cực đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at the South Pole is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Nam Cực đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at the South Pole is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Nam Cực đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at the South Pole is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Bắc Kinh đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Beijing is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Bắc Kinh đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Beijing is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Bắc Kinh đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Beijing is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Bắc Kinh đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Beijing is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Bắc Kinh đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Beijing is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Bắc Kinh đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Beijing is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Bắc Kinh đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Beijing is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Bắc Kinh đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Beijing is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Bắc Kinh đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Beijing is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Bắc Kinh đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Beijing is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Thượng Hải đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Shanghai is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Thượng Hải đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Shanghai is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Thượng Hải đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Shanghai is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Thượng Hải đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Shanghai is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Thượng Hải đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Shanghai is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Thượng Hải đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Shanghai is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Thượng Hải đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Shanghai is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Thượng Hải đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Shanghai is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Thượng Hải đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Shanghai is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Thượng Hải đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Shanghai is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Quảng Châu đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Guangzhou is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Quảng Châu đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Guangzhou is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Quảng Châu đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Guangzhou is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Quảng Châu đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Guangzhou is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Quảng Châu đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Guangzhou is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Quảng Châu đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Guangzhou is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Quảng Châu đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Guangzhou is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Quảng Châu đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Guangzhou is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Quảng Châu đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Guangzhou is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Quảng Châu đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Guangzhou is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Hồng Kông đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Hong Kong is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Hồng Kông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Hong Kong is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Hồng Kông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Hong Kong is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Hồng Kông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Hong Kong is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Hồng Kông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Hong Kong is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Hồng Kông đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Hong Kong is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Hồng Kông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Hong Kong is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Hồng Kông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Hong Kong is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Hồng Kông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Hong Kong is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Hồng Kông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Hong Kong is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Đài Bắc đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Taipei is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Đài Bắc đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Taipei is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Đài Bắc đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Taipei is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Đài Bắc đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Taipei is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Đài Bắc đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Taipei is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Đài Bắc đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Taipei is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Đài Bắc đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Taipei is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Đài Bắc đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Taipei is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Đài Bắc đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Taipei is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Đài Bắc đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Taipei is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Viêng Chăn đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Vientiane is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Viêng Chăn đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Vientiane is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Viêng Chăn đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Vientiane is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Viêng Chăn đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Vientiane is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Viêng Chăn đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Vientiane is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Viêng Chăn đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Vientiane is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Viêng Chăn đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Vientiane is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Viêng Chăn đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Vientiane is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Viêng Chăn đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Vientiane is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Viêng Chăn đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Vientiane is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Phnôm Pênh đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Phnom Penh is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Phnôm Pênh đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Phnom Penh is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Phnôm Pênh đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Phnom Penh is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Phnôm Pênh đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Phnom Penh is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Phnôm Pênh đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Phnom Penh is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Phnôm Pênh đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Phnom Penh is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Phnôm Pênh đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Phnom Penh is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Phnôm Pênh đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Phnom Penh is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Phnôm Pênh đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Phnom Penh is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Phnôm Pênh đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Phnom Penh is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Mát\\-xcơ\\-va đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Moscow is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Mát\\-xcơ\\-va đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Moscow is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Mát\\-xcơ\\-va đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Moscow is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Mát\\-xcơ\\-va đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Moscow is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Mát\\-xcơ\\-va đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Moscow is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Mát\\-xcơ\\-va đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Moscow is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Mát\\-xcơ\\-va đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Moscow is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Mát\\-xcơ\\-va đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Moscow is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Mát\\-xcơ\\-va đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Moscow is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Mát\\-xcơ\\-va đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Moscow is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Luân Đôn đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in London is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Luân Đôn đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in London is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Luân Đôn đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in London is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Luân Đôn đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in London is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Luân Đôn đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in London is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Luân Đôn đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in London is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Luân Đôn đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in London is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Luân Đôn đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in London is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Luân Đôn đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in London is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Luân Đôn đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in London is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Praha đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Prague is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Praha đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Prague is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Praha đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Prague is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Praha đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Prague is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Praha đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Prague is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Praha đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Prague is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Praha đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Prague is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Praha đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Prague is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Praha đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Prague is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Praha đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Prague is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Vác\\-sa\\-va đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Warsaw is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Vác\\-sa\\-va đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Warsaw is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Vác\\-sa\\-va đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Warsaw is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Vác\\-sa\\-va đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Warsaw is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Vác\\-sa\\-va đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Warsaw is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Vác\\-sa\\-va đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Warsaw is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Vác\\-sa\\-va đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Warsaw is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Vác\\-sa\\-va đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Warsaw is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Vác\\-sa\\-va đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Warsaw is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Vác\\-sa\\-va đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Warsaw is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở Rô\\-ma đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in Rome is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở Rô\\-ma đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Rome is rising. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Rô\\-ma đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in Rome is sinking. Over the day it goes up and down $1 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở Rô\\-ma đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Rome is rising. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^Lúc này, đất ở Rô\\-ma đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in Rome is sinking. Over the day it goes up and down $1 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Rô\\-ma đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in Rome is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Rô\\-ma đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Rome is rising. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Rô\\-ma đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in Rome is sinking. Over the day it goes up and down $4 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Rô\\-ma đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Rome is rising. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở Rô\\-ma đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in Rome is sinking. Over the day it goes up and down $4 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° E is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° E is rising. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° E is sinking. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° E is rising. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° E is sinking. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° E is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° E is rising. Over the day it goes up and down $8 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° E is sinking. Over the day it goes up and down $8 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° E is rising. Over the day it goes up and down $8 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° E is sinking. Over the day it goes up and down $8 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° W is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° W is rising. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° W is sinking. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° W is rising. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at $1.$2° N, $3.$4° W is sinking. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° W is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° W is rising. Over the day it goes up and down $8 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° W is sinking. Over the day it goes up and down $8 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° W is rising. Over the day it goes up and down $8 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° N, $6.$7° W is sinking. Over the day it goes up and down $8 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° E is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° E is rising. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° E is sinking. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° E is rising. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° E is sinking. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° E is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° E is rising. Over the day it goes up and down $8 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° E is sinking. Over the day it goes up and down $8 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° E is rising. Over the day it goes up and down $8 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° E is sinking. Over the day it goes up and down $8 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° W is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° W is rising. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° W is sinking. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° W is rising. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^Lúc này, đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground at $1.$2° S, $3.$4° W is sinking. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° W is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° W is rising. Over the day it goes up and down $8 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° W is sinking. Over the day it goes up and down $8 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° W is rising. Over the day it goes up and down $8 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground at $4.$5° S, $6.$7° W is sinking. Over the day it goes up and down $8 cm."
+  ],
+  [
+   "^Lúc này, đất ở (.+?) đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "Right now, the ground in $1 is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^Lúc này, đất ở (.+?) đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in $1 is rising. Over the day it goes up and down $2 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (.+?) đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "Right now, the ground in $1 is sinking. Over the day it goes up and down $2 cm, the height of a plastic stool."
+  ],
+  [
+   "^Lúc này, đất ở (.+?) đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in $1 is rising. Over the day it goes up and down $2 cm."
+  ],
+  [
+   "^Lúc này, đất ở (.+?) đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "Right now, the ground in $1 is sinking. Over the day it goes up and down $2 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (.+?) đang gần như không động\\. Trong ngày nó đi chưa tới 3 cm\\.$",
+   "At $1:00 on $2/$3, the ground in $4 is barely moving. Over the day it moves less than 3 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (.+?) đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in $4 is rising. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (.+?) đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm, bằng chiều cao cái ghế nhựa\\.$",
+   "At $1:00 on $2/$3, the ground in $4 is sinking. Over the day it goes up and down $5 cm, the height of a plastic stool."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (.+?) đang dâng lên\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in $4 is rising. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^(\\d\\d) giờ ngày (\\d+)/(\\d+), đất ở (.+?) đang hạ xuống\\. Trong ngày nó đi lên xuống (\\d+) cm\\.$",
+   "At $1:00 on $2/$3, the ground in $4 is sinking. Over the day it goes up and down $5 cm."
+  ],
+  [
+   "^(\\d+),(\\d)° Bắc, (\\d+),(\\d)° Đông$",
+   "$1.$2° N, $3.$4° E"
+  ],
+  [
+   "^(\\d+),(\\d)° Bắc, (\\d+),(\\d)° Tây$",
+   "$1.$2° N, $3.$4° W"
+  ],
+  [
+   "^(\\d+),(\\d)° Nam, (\\d+),(\\d)° Đông$",
+   "$1.$2° S, $3.$4° E"
+  ],
+  [
+   "^(\\d+),(\\d)° Nam, (\\d+),(\\d)° Tây$",
+   "$1.$2° S, $3.$4° W"
+  ]
+ ],
+ "ghi-chu": "Tên địa danh Việt Nam và tên nước ngoài đã viết kiểu quốc tế giữ nguyên; 12 tên phiên âm tiếng Việt (Luân Đôn, Bắc Kinh...) đổi sang tên tiếng Anh, cả trong câu trạng thái. Chữ vẽ trên canvas (đường cong 30 ngày, trăng tròn/non, 'Trái Đất lúc này', 'Mạnh nhất ngày...') không dịch được bằng tệp này."
+}

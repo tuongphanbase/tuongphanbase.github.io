@@ -1,0 +1,830 @@
+{
+ "t": {
+  "Trang": "Pages",
+  "Bot": "Bots",
+  "Giá hôm nay": "Today's prices",
+  "Dự án": "Projects",
+  "Những ngày qua": "Recent days",
+  "vừa xong": "just now",
+  "Chưa chạy lần nào": "Never run",
+  "Đang chạy": "Running",
+  "Thành công": "Succeeded",
+  "Đã hủy": "Cancelled",
+  "Lỗi": "Failed",
+  "Theo lịch": "Scheduled",
+  "Chạy tay": "Manual run",
+  "Khi có mã mới": "On new code",
+  "Không tải được": "Could not load",
+  "Chưa có dữ liệu.": "No data yet.",
+  "Nhà & căn hộ Hà Nội": "Houses & apartments in Hà Nội",
+  "Tổng số tin": "Total listings",
+  "Căn hộ / Chung cư rẻ nhất": "Cheapest apartment",
+  "Nhà rẻ nhất": "Cheapest house",
+  "Có vị trí trên bản đồ": "On the map",
+  "Bản đồ": "Map",
+  "Căn hộ / Chung cư": "Apartments",
+  "Nhà": "Houses",
+  "Nguồn: từng tin đăng thực tế trên Mogi.vn (không phải giá trung bình) · Trang tự động, chỉ mang tính tham khảo, không phải lời khuyên đầu tư.": "Source: individual real listings on Mogi.vn (not average prices) · Automated page, for reference only, not investment advice.",
+  "Bản đồ giá nhà Hà Nội": "Hà Nội house price map",
+  "Giá rao của căn hộ và nhà từ 5 tỷ trở xuống trên mogi.vn. Đây không phải giá bán, cũng không phải mặt bằng giá của cả quận, vì căn trên 5 tỷ không có ở đây.": "Asking prices of apartments and houses up to 5 billion VND on mogi.vn. These are not sale prices, nor the price level of a whole district, because homes above 5 billion are not included.",
+  "Đang tải số liệu…": "Loading data…",
+  "Loại nhà": "Home type",
+  "Căn hộ": "Apartments",
+  "Khung bản đồ": "Map area",
+  "Khu có tin": "Areas with listings",
+  "Cả Hà Nội": "All of Hà Nội",
+  "Giá rao mỗi mét vuông theo quận, huyện": "Asking price per square metre by district",
+  "Xem ngày": "Date",
+  "Về ngày mới nhất": "Back to the latest day",
+  "Các tin": "Listings",
+  "Xem tất cả quận": "Show all districts",
+  "Quận, huyện": "District",
+  "Vì sao khác": "Why it changed",
+  "Đọc bản đồ này thế nào": "How to read this map",
+  "Màu:": "Colour:",
+  "giá ở giữa của các tin trong quận, tính bằng giá rao chia cho diện tích ghi trong tin. Quận có dưới 3 tin thì chỉ kẻ sọc, vì một hai căn chưa nói được gì về cả quận.": "the median of the district's listings, computed as asking price divided by the area given in the listing. Districts with fewer than 3 listings are only striped, because one or two homes say little about a whole district.",
+  "Vị trí:": "Location:",
+  "bot chỉ biết mỗi tin thuộc quận nào, nên trang không đặt từng căn lên bản đồ.": "the bot only knows which district each listing is in, so the page does not place individual homes on the map.",
+  "Nhà:": "Houses:",
+  "diện tích thường là diện tích đất, nên giá mỗi mét vuông của nhà cao hơn căn hộ và không so với căn hộ được.": "the area is usually the land area, so a house's price per square metre is higher than an apartment's and cannot be compared with it.",
+  "Tin để riêng:": "Set-aside listings:",
+  "tin có giá hoặc diện tích gõ nhầm và tin đăng lại không được tính. Căn hộ đăng nhầm ở mục Nhà được chuyển về Căn hộ.": "listings with a mistyped price or area, and reposted listings, are not counted. Apartments posted under Houses by mistake are moved to Apartments.",
+  "Ngày:": "Dates:",
+  "giữa hai lần bot thấy một tin, trang coi như tin vẫn còn.": "between two sightings of a listing by the bot, the page treats it as still listed.",
+  "Tin rao: mogi.vn, do bot giá nhà đọc. Ranh giới quận, huyện trước tháng 7/2025:": "Listings: mogi.vn, read by the house price bot. District boundaries before July 2025:",
+  "(GPL-3.0), lấy từ Hệ thống bản đồ hành chính của Cổng thông tin điện tử Chính phủ, đã giản lược.": "(GPL-3.0), from the administrative map system of the Government's web portal, simplified.",
+  "căn hộ": "apartments",
+  "nhà": "houses",
+  "Đây là ngày đầu bot có số liệu.": "This is the first day the bot has data.",
+  "Vẫn những tin cũ, giá không đổi.": "The same listings as before, prices unchanged.",
+  "Triệu đồng mỗi m²": "Million VND per m²",
+  "Chưa có tin": "No listings yet",
+  "chưa có tin": "no listings yet",
+  "Đăng ở mục Nhà, tiêu đề ghi là căn hộ": "Posted under Houses, but the title says apartment",
+  "Tất cả quận, huyện": "All districts",
+  "triệu/m², giá ở giữa": "million VND/m², median",
+  "triệu/m², của một tin": "million VND/m², one listing",
+  "thấp nhất và cao nhất": "lowest and highest",
+  "tin đang rao": "listings for sale",
+  "Tin không còn trước ngày này": "Listings gone before this day",
+  "Tin không tính vào giá": "Listings not counted in prices",
+  "Vì vậy giá giữa của một quận khác đi chủ yếu do có tin mới đăng hoặc tin cũ không còn.": "So a district's median price changes mostly because new listings appear or old ones are gone.",
+  "Không tải được số liệu, bạn thử tải lại trang.": "Could not load the data; please try reloading the page.",
+  "không đổi": "unchanged",
+  "Chưa đủ lịch sử để vẽ biểu đồ (cần ít nhất 2 ngày có số liệu).": "Not enough history for a chart yet (it needs values on at least 2 days).",
+  "Có vẻ là tin đăng lại của một căn đã tính": "Looks like a repost of a home already counted",
+  "Giá hoặc diện tích có vẻ gõ nhầm": "The price or area looks mistyped",
+  "Tin không ghi diện tích": "The listing gives no area",
+  "Bot bắt đầu tìm xa hơn, nên một số quận, huyện chỉ có tin từ ngày này.": "The bot started searching further out, so some districts only have listings from this date.",
+  "Giá rao căn hộ": "Apartment asking prices",
+  "Giá rao nhà": "House asking prices",
+  "Đăng hôm nay": "Posted today"
+ },
+ "re": [
+  [
+   "^Quận ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN\\ ·\\ (\\d+) WC$",
+   "$1 District · $2 m² · $3 bed · $4 bath"
+  ],
+  [
+   "^Huyện ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN\\ ·\\ (\\d+) WC$",
+   "$1 District · $2 m² · $3 bed · $4 bath"
+  ],
+  [
+   "^Thị xã ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN\\ ·\\ (\\d+) WC$",
+   "$1 Town · $2 m² · $3 bed · $4 bath"
+  ],
+  [
+   "^Không rõ quận/huyện\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN\\ ·\\ (\\d+) WC$",
+   "District unknown · $1 m² · $2 bed · $3 bath"
+  ],
+  [
+   "^Quận ([^·]+?)\\ ·\\ (\\d+) PN\\ ·\\ (\\d+) WC$",
+   "$1 District · $2 bed · $3 bath"
+  ],
+  [
+   "^Quận ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) WC$",
+   "$1 District · $2 m² · $3 bath"
+  ],
+  [
+   "^Quận ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN$",
+   "$1 District · $2 m² · $3 bed"
+  ],
+  [
+   "^Huyện ([^·]+?)\\ ·\\ (\\d+) PN\\ ·\\ (\\d+) WC$",
+   "$1 District · $2 bed · $3 bath"
+  ],
+  [
+   "^Huyện ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) WC$",
+   "$1 District · $2 m² · $3 bath"
+  ],
+  [
+   "^Huyện ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN$",
+   "$1 District · $2 m² · $3 bed"
+  ],
+  [
+   "^Thị xã ([^·]+?)\\ ·\\ (\\d+) PN\\ ·\\ (\\d+) WC$",
+   "$1 Town · $2 bed · $3 bath"
+  ],
+  [
+   "^Thị xã ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) WC$",
+   "$1 Town · $2 m² · $3 bath"
+  ],
+  [
+   "^Thị xã ([^·]+?)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN$",
+   "$1 Town · $2 m² · $3 bed"
+  ],
+  [
+   "^Không rõ quận/huyện\\ ·\\ (\\d+) PN\\ ·\\ (\\d+) WC$",
+   "District unknown · $1 bed · $2 bath"
+  ],
+  [
+   "^Không rõ quận/huyện\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) WC$",
+   "District unknown · $1 m² · $2 bath"
+  ],
+  [
+   "^Không rõ quận/huyện\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN$",
+   "District unknown · $1 m² · $2 bed"
+  ],
+  [
+   "^Quận ([^·]+?)\\ ·\\ (\\d+) WC$",
+   "$1 District · $2 bath"
+  ],
+  [
+   "^Quận ([^·]+?)\\ ·\\ (\\d+) PN$",
+   "$1 District · $2 bed"
+  ],
+  [
+   "^Quận ([^·]+?)\\ ·\\ ([\\d.,]+) m²$",
+   "$1 District · $2 m²"
+  ],
+  [
+   "^Huyện ([^·]+?)\\ ·\\ (\\d+) WC$",
+   "$1 District · $2 bath"
+  ],
+  [
+   "^Huyện ([^·]+?)\\ ·\\ (\\d+) PN$",
+   "$1 District · $2 bed"
+  ],
+  [
+   "^Huyện ([^·]+?)\\ ·\\ ([\\d.,]+) m²$",
+   "$1 District · $2 m²"
+  ],
+  [
+   "^Thị xã ([^·]+?)\\ ·\\ (\\d+) WC$",
+   "$1 Town · $2 bath"
+  ],
+  [
+   "^Thị xã ([^·]+?)\\ ·\\ (\\d+) PN$",
+   "$1 Town · $2 bed"
+  ],
+  [
+   "^Thị xã ([^·]+?)\\ ·\\ ([\\d.,]+) m²$",
+   "$1 Town · $2 m²"
+  ],
+  [
+   "^Không rõ quận/huyện\\ ·\\ (\\d+) WC$",
+   "District unknown · $1 bath"
+  ],
+  [
+   "^Không rõ quận/huyện\\ ·\\ (\\d+) PN$",
+   "District unknown · $1 bed"
+  ],
+  [
+   "^Không rõ quận/huyện\\ ·\\ ([\\d.,]+) m²$",
+   "District unknown · $1 m²"
+  ],
+  [
+   "^(Quận|Huyện|Thị xã) (.+?) · —$",
+   "$2 · —"
+  ],
+  [
+   "^Không rõ quận/huyện · —$",
+   "District unknown · —"
+  ],
+  [
+   "^đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "posted $1"
+  ],
+  [
+   "^đăng Hôm nay$",
+   "posted today"
+  ],
+  [
+   "^đăng Hôm qua$",
+   "posted yesterday"
+  ],
+  [
+   "^đăng 1 ngày trước$",
+   "posted 1 day ago"
+  ],
+  [
+   "^đăng (\\d+) ngày trước$",
+   "posted $1 days ago"
+  ],
+  [
+   "^đăng 1 tuần trước$",
+   "posted 1 week ago"
+  ],
+  [
+   "^đăng (\\d+) tuần trước$",
+   "posted $1 weeks ago"
+  ],
+  [
+   "^đăng 1 tháng trước$",
+   "posted 1 month ago"
+  ],
+  [
+   "^đăng (\\d+) tháng trước$",
+   "posted $1 months ago"
+  ],
+  [
+   "^đăng 1 năm trước$",
+   "posted 1 year ago"
+  ],
+  [
+   "^đăng (\\d+) năm trước$",
+   "posted $1 years ago"
+  ],
+  [
+   "^đăng \\?$",
+   "posted ?"
+  ],
+  [
+   "^Cần kiểm tra: giá/m² bất thường \\((\\d+) triệu/m²\\);\\ giá trong tiêu đề \\((.+?)\\) khác giá hiển thị;\\ có thể là chung cư mini \\(từ ngữ \\+ diện tích nhỏ\\)$",
+   "Check: unusual price per m² ($1 million VND/m²); the price in the title ($2) differs from the listed price; may be a mini apartment (wording + small area)"
+  ],
+  [
+   "^Cần kiểm tra: giá trong tiêu đề \\((.+?)\\) khác giá hiển thị;\\ có thể là chung cư mini \\(từ ngữ \\+ diện tích nhỏ\\)$",
+   "Check: the price in the title ($1) differs from the listed price; may be a mini apartment (wording + small area)"
+  ],
+  [
+   "^Cần kiểm tra: giá/m² bất thường \\((\\d+) triệu/m²\\);\\ có thể là chung cư mini \\(từ ngữ \\+ diện tích nhỏ\\)$",
+   "Check: unusual price per m² ($1 million VND/m²); may be a mini apartment (wording + small area)"
+  ],
+  [
+   "^Cần kiểm tra: giá/m² bất thường \\((\\d+) triệu/m²\\);\\ giá trong tiêu đề \\((.+?)\\) khác giá hiển thị$",
+   "Check: unusual price per m² ($1 million VND/m²); the price in the title ($2) differs from the listed price"
+  ],
+  [
+   "^Cần kiểm tra: có thể là chung cư mini \\(từ ngữ \\+ diện tích nhỏ\\)$",
+   "Check: may be a mini apartment (wording + small area)"
+  ],
+  [
+   "^Cần kiểm tra: giá trong tiêu đề \\((.+?)\\) khác giá hiển thị$",
+   "Check: the price in the title ($1) differs from the listed price"
+  ],
+  [
+   "^Cần kiểm tra: giá/m² bất thường \\((\\d+) triệu/m²\\)$",
+   "Check: unusual price per m² ($1 million VND/m²)"
+  ],
+  [
+   "^(\\d+) tỷ (\\d+) triệu$",
+   "$1 billion $2 million VND"
+  ],
+  [
+   "^([\\d.,]+) tỷ$",
+   "$1 billion VND"
+  ],
+  [
+   "^([\\d.,]+) triệu$",
+   "$1 million VND"
+  ],
+  [
+   "^([\\d.,]+) tr/m²$",
+   "$1 million VND/m²"
+  ],
+  [
+   "^Cập nhật (.+) · (\\d+) tin đăng$",
+   "Updated $1 · $2 listings"
+  ],
+  [
+   "^(\\d+)/(\\d+) tin có vị trí - số trên bản đồ khớp với số trên mỗi tin bên dưới$",
+   "$1/$2 listings have a location - the numbers on the map match the numbers on each listing below"
+  ],
+  [
+   "^(\\d+) tin · giá tăng dần$",
+   "$1 listings · price low to high"
+  ],
+  [
+   "^(Căn hộ / Chung cư|Nhà) rẻ nhất$",
+   "Cheapest $1"
+  ],
+  [
+   "^Số tin căn hộ dưới (.+)$",
+   "Apartment listings under $1"
+  ],
+  [
+   "^Số tin nhà dưới (.+)$",
+   "House listings under $1"
+  ],
+  [
+   "^Số tin căn hộ$",
+   "Apartment listings"
+  ],
+  [
+   "^Số tin nhà$",
+   "House listings"
+  ],
+  [
+   "^Giá rao: ngày đầu là 100, chỉ so giá của cùng một căn với chính nó, nên tin mới đăng hay hết hạn không làm số này đổi\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Asking prices: the first day is 100, and each home is only compared with itself, so new or expired listings do not move this number. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Giá rao: ngày đầu là 100, chỉ so giá của cùng một căn với chính nó, nên tin mới đăng hay hết hạn không làm số này đổi\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Asking prices: the first day is 100, and each home is only compared with itself, so new or expired listings do not move this number. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Giá rao: ngày đầu là 100, chỉ so giá của cùng một căn với chính nó, nên tin mới đăng hay hết hạn không làm số này đổi\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Asking prices: the first day is 100, and each home is only compared with itself, so new or expired listings do not move this number. The small numbers are the low and the high."
+  ],
+  [
+   "^Giá rao: ngày đầu là 100, chỉ so giá của cùng một căn với chính nó, nên tin mới đăng hay hết hạn không làm số này đổi\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "Asking prices: the first day is 100, and each home is only compared with itself, so new or expired listings do not move this number. Green is up, red is down."
+  ],
+  [
+   "^Giá rao: ngày đầu là 100, chỉ so giá của cùng một căn với chính nó, nên tin mới đăng hay hết hạn không làm số này đổi\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "Asking prices: the first day is 100, and each home is only compared with itself, so new or expired listings do not move this number. Green is down (good when buying), red is up."
+  ],
+  [
+   "^Giá rao: ngày đầu là 100, chỉ so giá của cùng một căn với chính nó, nên tin mới đăng hay hết hạn không làm số này đổi\\.$",
+   "Asking prices: the first day is 100, and each home is only compared with itself, so new or expired listings do not move this number."
+  ],
+  [
+   "^Bot chỉ tìm ở đây từ (.+)\\.$",
+   "The bot has only searched here since $1."
+  ],
+  [
+   "^(.+): ([\\d.,]+) triệu mỗi mét vuông, 1 tin$",
+   "$1: $2 million VND per square metre, 1 listing"
+  ],
+  [
+   "^(.+): ([\\d.,]+) triệu mỗi mét vuông, (\\d+) tin$",
+   "$1: $2 million VND per square metre, $3 listings"
+  ],
+  [
+   "^(.+): chưa có tin$",
+   "$1: no listings yet"
+  ],
+  [
+   "^dưới (\\d+)$",
+   "under $1"
+  ],
+  [
+   "^từ (\\d+)$",
+   "$1 and up"
+  ],
+  [
+   "^Dưới (\\d+) tin$",
+   "Under $1 listings"
+  ],
+  [
+   "^Bot thấy từ (.+) đến (.+)$",
+   "Seen by the bot from $1 to $2"
+  ],
+  [
+   "^Giảm từ (.+) ngày (.+)$",
+   "Down from $1 on $2"
+  ],
+  [
+   "^Tăng từ (.+) ngày (.+)$",
+   "Up from $1 on $2"
+  ],
+  [
+   "^Không có tin căn hộ nào vào ngày này\\.$",
+   "No apartment listings on this day."
+  ],
+  [
+   "^Không có tin nhà nào vào ngày này\\.$",
+   "No house listings on this day."
+  ],
+  [
+   "^Giá rao từ (.+) đến (.+)$",
+   "Asking prices from $1 to $2"
+  ],
+  [
+   "^Trong (\\d+) tin bot từng thấy, chưa tin nào đổi giá\\.$",
+   "Of the $1 listings the bot has seen, none has changed price."
+  ],
+  [
+   "^Trong (\\d+) tin bot từng thấy, chỉ (\\d+) tin đổi giá: (.+), ([\\d.,]+) m², từ (.+) thành (.+) ngày (.+)\\. Vì vậy giá giữa của một quận khác đi chủ yếu do có tin mới đăng hoặc tin cũ không còn\\.$",
+   "Of the $1 listings the bot has seen, only $2 changed price: $3, $4 m², from $5 to $6 on $7. So a district's median price changes mostly because new listings appear or old ones are gone."
+  ],
+  [
+   "^Trong (\\d+) tin bot từng thấy, chỉ (\\d+) tin đổi giá\\. Vì vậy giá giữa của một quận khác đi chủ yếu do có tin mới đăng hoặc tin cũ không còn\\.$",
+   "Of the $1 listings the bot has seen, only $2 changed price. So a district's median price changes mostly because new listings appear or old ones are gone."
+  ],
+  [
+   "^tr/m² · 1 tin$",
+   "million VND/m² · 1 listing"
+  ],
+  [
+   "^tr/m² · (\\d+) tin$",
+   "million VND/m² · $1 listings"
+  ],
+  [
+   "^Từ (\\d\\d/\\d\\d/\\d{4}): Bot bắt đầu tìm xa hơn, nên một số quận, huyện chỉ có tin từ ngày này\\.$",
+   "From $1: the bot started searching further out, so some districts only have listings from this date."
+  ],
+  [
+   "^Từ (\\d\\d/\\d\\d/\\d{4}): (.+)$",
+   "From $1: $2"
+  ],
+  [
+   "^([\\d.,]+) triệu/m², 1 tin$",
+   "$1 million VND/m², 1 listing"
+  ],
+  [
+   "^([\\d.,]+) triệu/m², (\\d+) tin, từ ([\\d.,]+) đến ([\\d.,]+)$",
+   "$1 million VND/m², $2 listings, from $3 to $4"
+  ],
+  [
+   "^Chưa có tin căn hộ$",
+   "No apartment listings yet"
+  ],
+  [
+   "^Chưa có tin nhà$",
+   "No house listings yet"
+  ],
+  [
+   "^Bot đọc Mogi gần nhất: (\\d\\d/\\d\\d/\\d{4})$",
+   "Bot last read Mogi: $1"
+  ],
+  [
+   "^Bot đọc Mogi gần nhất: (\\d\\d/\\d\\d/\\d{4}), đã (\\d+) ngày$",
+   "Bot last read Mogi: $1, $2 days ago"
+  ],
+  [
+   "^Tin không còn trước ngày này \\((\\d+)\\)$",
+   "Listings gone before this day ($1)"
+  ],
+  [
+   "^Tin không tính vào giá \\((\\d+)\\)$",
+   "Listings not counted in prices ($1)"
+  ],
+  [
+   "^Quận (.+), căn hộ$",
+   "$1 District, apartments"
+  ],
+  [
+   "^Quận (.+), nhà$",
+   "$1 District, houses"
+  ],
+  [
+   "^Huyện (.+), căn hộ$",
+   "$1 District, apartments"
+  ],
+  [
+   "^Huyện (.+), nhà$",
+   "$1 District, houses"
+  ],
+  [
+   "^Thị xã (.+), căn hộ$",
+   "$1 Town, apartments"
+  ],
+  [
+   "^Thị xã (.+), nhà$",
+   "$1 Town, houses"
+  ],
+  [
+   "^Tất cả quận, huyện, căn hộ$",
+   "All districts, apartments"
+  ],
+  [
+   "^Tất cả quận, huyện, nhà$",
+   "All districts, houses"
+  ],
+  [
+   "^(\\d+) tin mới,\\ (\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "$1 new, $2 gone, $3 changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới,\\ (\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "Compared with $1: $2 new, $3 gone, $4 changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới,\\ (\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 new, $3 gone, $4 changed price."
+  ],
+  [
+   "^(\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "$1 new ($2 in areas the bot only recently searched), $3 gone, $4 changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "Compared with $1: $2 new ($3 in areas the bot only recently searched), $4 gone, $5 changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 new ($3 in areas the bot only recently searched), $4 gone, $5 changed price."
+  ],
+  [
+   "^(\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "$1 gone, $2 changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "Compared with $1: $2 gone, $3 changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin không còn,\\ (\\d+) tin đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 gone, $3 changed price."
+  ],
+  [
+   "^(\\d+) tin mới,\\ (\\d+) tin đổi giá\\.$",
+   "$1 new, $2 changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới,\\ (\\d+) tin đổi giá\\.$",
+   "Compared with $1: $2 new, $3 changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới,\\ (\\d+) tin đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 new, $3 changed price."
+  ],
+  [
+   "^(\\d+) tin mới,\\ (\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "$1 new, $2 gone, none changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới,\\ (\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "Compared with $1: $2 new, $3 gone, none changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới,\\ (\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 new, $3 gone, none changed price."
+  ],
+  [
+   "^(\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin đổi giá\\.$",
+   "$1 new ($2 in areas the bot only recently searched), $3 changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin đổi giá\\.$",
+   "Compared with $1: $2 new ($3 in areas the bot only recently searched), $4 changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 new ($3 in areas the bot only recently searched), $4 changed price."
+  ],
+  [
+   "^(\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "$1 new ($2 in areas the bot only recently searched), $3 gone, none changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "Compared with $1: $2 new ($3 in areas the bot only recently searched), $4 gone, none changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\),\\ (\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 new ($3 in areas the bot only recently searched), $4 gone, none changed price."
+  ],
+  [
+   "^(\\d+) tin đổi giá\\.$",
+   "$1 changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin đổi giá\\.$",
+   "Compared with $1: $2 changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 changed price."
+  ],
+  [
+   "^(\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "$1 gone, none changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "Compared with $1: $2 gone, none changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin không còn, không tin nào đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 gone, none changed price."
+  ],
+  [
+   "^(\\d+) tin mới, không tin nào đổi giá\\.$",
+   "$1 new, none changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới, không tin nào đổi giá\\.$",
+   "Compared with $1: $2 new, none changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới, không tin nào đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 new, none changed price."
+  ],
+  [
+   "^(\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\), không tin nào đổi giá\\.$",
+   "$1 new ($2 in areas the bot only recently searched), none changed price."
+  ],
+  [
+   "^So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\), không tin nào đổi giá\\.$",
+   "Compared with $1: $2 new ($3 in areas the bot only recently searched), none changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. So với (\\d\\d/\\d\\d/\\d{4}): (\\d+) tin mới \\((\\d+) ở khu bot mới tìm\\), không tin nào đổi giá\\.$",
+   "Too few listings, for reference only. Compared with $1: $2 new ($3 in areas the bot only recently searched), none changed price."
+  ],
+  [
+   "^Ít tin quá nên chỉ để tham khảo\\. (.+)$",
+   "Too few listings, for reference only. $1"
+  ],
+  [
+   "^(\\d+) tin$",
+   "$1 listings"
+  ],
+  [
+   "^so với (\\d+/\\d+)$",
+   "vs $1"
+  ],
+  [
+   "^từ (\\d+/\\d+)$",
+   "since $1"
+  ],
+  [
+   "^([▲▼] [+-][\\d.,]+) điểm %$",
+   "$1 pts"
+  ],
+  [
+   "^(-?[\\d.,]+) đ$",
+   "$1 VND"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) đ · cao nhất (-?[\\d.,]+) đ$",
+   "low $1 VND · high $2 VND"
+  ],
+  [
+   "^(-?[\\d.,]+) ₫$",
+   "$1 ₫"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) ₫ · cao nhất (-?[\\d.,]+) ₫$",
+   "low $1 ₫ · high $2 ₫"
+  ],
+  [
+   "^(-?[\\d.,]+) triệu$",
+   "$1 million VND"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) triệu · cao nhất (-?[\\d.,]+) triệu$",
+   "low $1 million VND · high $2 million VND"
+  ],
+  [
+   "^(-?[\\d.,]+) tin$",
+   "$1 listings"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) tin · cao nhất (-?[\\d.,]+) tin$",
+   "low $1 listings · high $2 listings"
+  ],
+  [
+   "^thấp nhất (.+) · cao nhất (.+)$",
+   "low $1 · high $2"
+  ],
+  [
+   "^(.+): (.+), không đổi (?:so với|từ) (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, unchanged since $3 (low $4, high $5)"
+  ],
+  [
+   "^(.+): (.+), không đổi (?:so với|từ) (\\d+/\\d+)$",
+   "$1: $2, unchanged since $3"
+  ],
+  [
+   "^(.+): (.+), (.+) điểm % so với (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, $3 pts vs $4 (low $5, high $6)"
+  ],
+  [
+   "^(.+): (.+), (.+) điểm % so với (\\d+/\\d+)$",
+   "$1: $2, $3 pts vs $4"
+  ],
+  [
+   "^(.+): (.+), (.*)so với (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, $3vs $4 (low $5, high $6)"
+  ],
+  [
+   "^(.+): (.+), (.*)so với (\\d+/\\d+)$",
+   "$1: $2, $3vs $4"
+  ],
+  [
+   "^(.+): (.+), từ (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, since $3 (low $4, high $5)"
+  ],
+  [
+   "^(.+): (.+), từ (\\d+/\\d+)$",
+   "$1: $2, since $3"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · vừa xong$",
+   "$1 · just now"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 phút trước$",
+   "$1 · 1 minute ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) phút trước$",
+   "$1 · $2 minutes ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 giờ trước$",
+   "$1 · 1 hour ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) giờ trước$",
+   "$1 · $2 hours ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 ngày trước$",
+   "$1 · 1 day ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) ngày trước$",
+   "$1 · $2 days ago"
+  ],
+  [
+   "^1 phút trước$",
+   "1 minute ago"
+  ],
+  [
+   "^(\\d+) phút trước$",
+   "$1 minutes ago"
+  ],
+  [
+   "^1 giờ trước$",
+   "1 hour ago"
+  ],
+  [
+   "^(\\d+) giờ trước$",
+   "$1 hours ago"
+  ],
+  [
+   "^1 ngày trước$",
+   "1 day ago"
+  ],
+  [
+   "^(\\d+) ngày trước$",
+   "$1 days ago"
+  ],
+  [
+   "^Quận (.+)$",
+   "$1 District"
+  ],
+  [
+   "^Huyện (.+)$",
+   "$1 District"
+  ],
+  [
+   "^Thị xã (.+)$",
+   "$1 Town"
+  ],
+  [
+   "^([^·\\d][^·]*)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN\\ ·\\ đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 · $2 m² · $3 bed · posted $4"
+  ],
+  [
+   "^([\\d.,]+) m²\\ ·\\ (\\d+) PN\\ ·\\ đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 m² · $2 bed · posted $3"
+  ],
+  [
+   "^([^·\\d][^·]*)\\ ·\\ (\\d+) PN\\ ·\\ đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 · $2 bed · posted $3"
+  ],
+  [
+   "^([^·\\d][^·]*)\\ ·\\ ([\\d.,]+) m²\\ ·\\ đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 · $2 m² · posted $3"
+  ],
+  [
+   "^([^·\\d][^·]*)\\ ·\\ ([\\d.,]+) m²\\ ·\\ (\\d+) PN$",
+   "$1 · $2 m² · $3 bed"
+  ],
+  [
+   "^(\\d+) PN\\ ·\\ đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 bed · posted $2"
+  ],
+  [
+   "^([\\d.,]+) m²\\ ·\\ đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 m² · posted $2"
+  ],
+  [
+   "^([\\d.,]+) m²\\ ·\\ (\\d+) PN$",
+   "$1 m² · $2 bed"
+  ],
+  [
+   "^([^·\\d][^·]*)\\ ·\\ đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 · posted $2"
+  ],
+  [
+   "^([^·\\d][^·]*)\\ ·\\ (\\d+) PN$",
+   "$1 · $2 bed"
+  ],
+  [
+   "^đăng (\\d\\d/\\d\\d/\\d{4})$",
+   "posted $1"
+  ],
+  [
+   "^(\\d+) PN$",
+   "$1 bed"
+  ]
+ ],
+ "ghi-chu": "Tiêu đề tin đăng (từ mogi.vn) giữ nguyên. Giá kiểu \"1 tỷ 990 triệu\" dịch thành \"1 billion 990 million VND\" (không đổi dấu số)."
+}

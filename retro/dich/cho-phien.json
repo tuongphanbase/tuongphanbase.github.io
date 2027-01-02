@@ -1,0 +1,861 @@
+{
+"t": {
+"Chợ phiên hôm nay": "Market days today",
+"Hôm nay chợ phiên nào họp?": "Which market days are on today?",
+"Mỗi mũi thêu là một phiên. Bấm vào một ngày để xem ngày đó. Mũi rỗng là ngày mình suy ra từ nhịp chợ, nguồn không ghi thẳng.": "Each stitch is one market day. Tap a day to see it. A hollow stitch is a date I worked out from the market's rhythm; the source doesn't state it directly.",
+"Tất cả": "All",
+"chợ": "markets",
+"Tìm chợ, xã hoặc món hàng": "Search for a market, commune or goods",
+"Tỉnh, thành phố": "Province or city",
+"Chợ chưa tính được ngày": "Markets without known dates",
+"Nguồn mình đọc không đủ rõ để nói ngày nào họp, nên các chợ này không có trong phần tính ở trên.": "The sources I read aren't clear enough to say which days these markets are held, so they are left out of the calculations above.",
+"Trước khi lên đường": "Before you set off",
+"Trang này tính ngày từ lệ họp chợ mà báo hoặc Wikipedia ghi lại. Mình chưa gọi điện hỏi chợ nào. Chợ có thể nghỉ vì mưa lũ, dời chỗ hoặc đổi ngày, nên nếu đi xa, bạn hãy hỏi người ở đó trước.": "This page works out dates from the market customs recorded by newspapers or Wikipedia. I haven't phoned any of the markets. A market may close because of floods, move or change its days, so if you're travelling far, ask someone local first.",
+"Ngày bên cạnh Wikipedia là ngày sửa trang lần cuối. Nó không có nghĩa là có người vừa kiểm tra lại phiên chợ.": "The date next to Wikipedia is when the page was last edited. It doesn't mean anyone has just rechecked the market day.",
+"Chợ họp theo con giáp cứ 6 ngày một phiên, nên mỗi tuần lại sớm hơn một thứ. Tuần này họp Chủ nhật thì phiên kế là thứ Bảy.": "Markets that follow the zodiac day are held every 6 days, so each week they fall one weekday earlier. If it's on Sunday this week, the next one is on Saturday.",
+"Chợ họp theo ngày âm thường cách 5 ngày. Tháng âm thiếu chỉ có 29 ngày, nên phiên ngày 30 không có. Nguồn không nói chợ có họp bù hay không.": "Markets that follow the lunar date are usually held every 5 days. A short lunar month has only 29 days, so there is no market on the 30th. The sources don't say whether a make-up day is held.",
+"Các bài nguồn hầu như không nói riêng về Tết. Mấy ngày sát Tết và đầu năm, chợ có thể họp thêm hoặc nghỉ.": "The sources say almost nothing about Tết. In the days just before Tết and at the start of the year, markets may open extra days or close.",
+"Ngày âm và con giáp tính theo giờ Việt Nam, kể cả khi bạn mở trang ở nước khác.": "Lunar dates and zodiac days are calculated in Vietnam time, even if you open the page from another country.",
+"Nguồn ghi ở từng chợ, đọc ngày 28/12/2026. Tên tỉnh, xã theo tên mới khi nguồn có ghi.": "Sources are listed for each market, read on 28/12/2026. Province and commune names use the new names where the source gives them.",
+"Hôm nay": "Today",
+"Chọn ngày khác": "Pick another date",
+"Phiên này là ngày suy ra, chưa chắc.": "This date is worked out, not confirmed.",
+"Theo ngày âm": "By lunar date",
+"Theo con giáp": "By zodiac day",
+"Theo thứ": "By weekday",
+"Hôm nay và thứ Bảy tới": "Today and next Saturday",
+"Cuối tuần này": "This weekend",
+"Nguồn mình đọc không ghi chợ bán gì.": "The sources I read don't say what's sold here.",
+"Không có chợ nào khớp. Thử bỏ bớt chữ hoặc chọn lại tỉnh.": "No markets match. Try fewer words or another province.",
+"Nguồn:": "Source:",
+"CN": "Sun",
+"T2": "Mon",
+"T3": "Tue",
+"T4": "Wed",
+"T5": "Thu",
+"T6": "Fri",
+"T7": "Sat",
+"Tháng 1": "Jan",
+"Tháng 2": "Feb",
+"Tháng 3": "Mar",
+"Tháng 4": "Apr",
+"Tháng 5": "May",
+"Tháng 6": "Jun",
+"Tháng 7": "Jul",
+"Tháng 8": "Aug",
+"Tháng 9": "Sep",
+"Tháng 10": "Oct",
+"Tháng 11": "Nov",
+"Tháng 12": "Dec",
+"xã Bạch Hà, Nghệ An": "Bạch Hà commune, Nghệ An",
+"Ngày 1, 6, 11, 16, 21, 26 âm lịch": "Lunar days 1, 6, 11, 16, 21, 26",
+"Trâu bò, mỗi phiên tới hàng nghìn con.": "Buffalo and cattle, thousands of head each market day.",
+"Nghệ An": "Nghệ An",
+"Nghệ An, ngày suy ra": "Nghệ An, inferred date",
+", bản sửa 24/08/2026": ", revised 24/08/2026",
+"xã Vân Bán, Phú Thọ": "Vân Bán commune, Phú Thọ",
+"xã Vân Bán, Phú Thọ. Họp 2h đến 5h30 sáng": "Vân Bán commune, Phú Thọ. Open 2am to 5:30am",
+"Ngày 1, 6, 11, 16, 21, 26 âm lịch, 2h đến 5h30 sáng": "Lunar days 1, 6, 11, 16, 21, 26, 2am to 5:30am",
+"Thúng tre do người trong xã đan.": "Bamboo baskets woven by people in the commune.",
+"Phú Thọ": "Phú Thọ",
+"Phú Thọ, ngày suy ra": "Phú Thọ, inferred date",
+", bản sửa 17/12/2026": ", revised 17/12/2026",
+"xã Bình Gia, Lạng Sơn": "Bình Gia commune, Lạng Sơn",
+"Vùng này nổi tiếng lợn quay, vịt quay lá mắc mật và khâu nhục.": "The area is famous for roast pork, duck roasted with mắc mật leaves, and khâu nhục.",
+"Lạng Sơn": "Lạng Sơn",
+"Lạng Sơn, ngày suy ra": "Lạng Sơn, inferred date",
+", bản sửa 28/11/2026": ", revised 28/11/2026",
+"phường Kỳ Lừa, Lạng Sơn": "Kỳ Lừa ward, Lạng Sơn",
+"Ngày 2, 7, 12, 17, 22, 27 âm lịch": "Lunar days 2, 7, 12, 17, 22, 27",
+"Thổ cẩm và món ăn miền núi. Ngày trước người ta đến còn để hát sli, hát lượn.": "Brocade and mountain food. In the old days people also came to sing sli and lượn love songs.",
+"Nay chợ mở cả ngày, ngày nào cũng bán. Các ngày này là phiên chính theo lệ cũ.": "Today the market is open all day, every day. These are the main market days by old custom.",
+", bản sửa 01/11/2026": ", revised 01/11/2026",
+"thôn Đống Cao, xã Yên Cường, Ninh Bình": "Đống Cao hamlet, Yên Cường commune, Ninh Bình",
+"Ngày 2, 5, 8, 12, 15, 18, 22, 25, 28 âm lịch": "Lunar days 2, 5, 8, 12, 15, 18, 22, 25, 28",
+"Chuối, cau, gà vịt, gia súc và nông cụ.": "Bananas, areca nuts, poultry, livestock and farm tools.",
+"Nguồn ghi mồng 2, 5, 8 và phiên 28 Tết. Các ngày 12 đến 25 là mình suy ra.": "The source gives the 2nd, 5th and 8th and the market on the 28th before Tết. Days 12 to 25 are my own inference.",
+"Ninh Bình": "Ninh Bình",
+"Ninh Bình, ngày suy ra": "Ninh Bình, inferred date",
+", bản sửa 26/12/2026": ", revised 26/12/2026",
+"xã Hồng Sơn, Hà Nội": "Hồng Sơn commune, Hà Nội",
+"Ngày 2, 5, 7, 10, 12, 15, 17, 20, 22, 25, 27, 30 âm lịch": "Lunar days 2, 5, 7, 10, 12, 15, 17, 20, 22, 25, 27, 30",
+"Nguồn chỉ ghi 2, 5, 7, 10. Các ngày sau mồng 10 là mình suy ra.": "The source only gives 2, 5, 7 and 10. The days after the 10th are my own inference.",
+"Hà Nội": "Hà Nội",
+"Hà Nội, ngày suy ra": "Hà Nội, inferred date",
+", bản sửa 15/10/2026": ", revised 15/10/2026",
+"xã Hồng Phong, Lạng Sơn": "Hồng Phong commune, Lạng Sơn",
+"Ngày 3, 8, 13, 18, 23, 28 âm lịch": "Lunar days 3, 8, 13, 18, 23, 28",
+"xã Hòa Hội, Gia Lai (Bình Định cũ)": "Hòa Hội commune, Gia Lai (formerly Bình Định)",
+"Ngày 4, 9, 14, 19, 24, 29 âm lịch": "Lunar days 4, 9, 14, 19, 24, 29",
+"Bánh tráng, bánh ít lá gai, mắm cua, đặc sản vùng Phù Cát.": "Rice paper, bánh ít lá gai, crab paste and other Phù Cát specialities.",
+"Gia Lai (Bình Định cũ)": "Gia Lai (formerly Bình Định)",
+"Gia Lai (Bình Định cũ), ngày suy ra": "Gia Lai (formerly Bình Định), inferred date",
+"Nguồn: Wikipedia, trang xã Hòa Hội, Gia Lai, bản sửa 11/11/2026": "Source: Wikipedia, Hòa Hội commune page, Gia Lai, revised 11/11/2026",
+"xã Thiện Thuật, Lạng Sơn": "Thiện Thuật commune, Lạng Sơn",
+"Ngày 5, 10, 15, 20, 25, 30 âm lịch": "Lunar days 5, 10, 15, 20, 25, 30",
+"xã Phố Bảng, Tuyên Quang (Hà Giang cũ)": "Phố Bảng commune, Tuyên Quang (formerly Hà Giang)",
+"Ngày Tý và ngày Ngọ, 6 ngày một phiên": "Tý and Ngọ days, every 6 days",
+"Tuyên Quang (Hà Giang cũ)": "Tuyên Quang (formerly Hà Giang)",
+"Tuyên Quang (Hà Giang cũ), ngày suy ra": "Tuyên Quang (formerly Hà Giang), inferred date",
+", bản sửa 11/10/2026": ", revised 11/10/2026",
+"xã Sì Lở Lầu, Lai Châu": "Sì Lở Lầu commune, Lai Châu",
+"Ngày Sửu và ngày Mùi, 6 ngày một phiên": "Sửu and Mùi days, every 6 days",
+"Còn gọi là chợ Sừng, vì họp vào hai ngày của con vật có sừng.": "Also called the Horn Market, because it is held on the days of the two horned zodiac animals.",
+"Lai Châu": "Lai Châu",
+"Lai Châu, ngày suy ra": "Lai Châu, inferred date",
+"xã Lũng Phìn, Tuyên Quang (Hà Giang cũ)": "Lũng Phìn commune, Tuyên Quang (formerly Hà Giang)",
+"Ngày Dần và ngày Thân, 6 ngày một phiên": "Dần and Thân days, every 6 days",
+"xã Sính Lủng cũ, vùng Đồng Văn, Tuyên Quang (Hà Giang cũ)": "former Sính Lủng commune, Đồng Văn area, Tuyên Quang (formerly Hà Giang)",
+"Ngày Mão và ngày Dậu, 6 ngày một phiên": "Mão and Dậu days, every 6 days",
+"xã Xá Nhè cũ, vùng Tủa Chùa, Điện Biên": "former Xá Nhè commune, Tủa Chùa area, Điện Biên",
+"xã Xá Nhè cũ, vùng Tủa Chùa, Điện Biên. Họp sáng đến xế chiều": "former Xá Nhè commune, Tủa Chùa area, Điện Biên. Open morning to late afternoon",
+"Ngày Mão và ngày Dậu, 6 ngày một phiên, sáng đến xế chiều": "Mão and Dậu days, every 6 days, morning to late afternoon",
+"Nông sản, nông cụ, váy áo và vải thổ cẩm Mông, lợn cắp nách.": "Farm produce, farm tools, Hmong clothes and brocade, and small 'armpit' pigs.",
+"Điện Biên": "Điện Biên",
+"Điện Biên, ngày suy ra": "Điện Biên, inferred date",
+", 18/04/2022. Nguồn đã cũ, nên hỏi lại": ", 18/04/2022. This source is old, so check again",
+"xã Phố Cáo cũ, vùng Đồng Văn, Tuyên Quang (Hà Giang cũ)": "former Phố Cáo commune, Đồng Văn area, Tuyên Quang (formerly Hà Giang)",
+"Ngày Thìn và ngày Tuất, 6 ngày một phiên": "Thìn and Tuất days, every 6 days",
+"xã Sà Phìn, Tuyên Quang (Hà Giang cũ)": "Sà Phìn commune, Tuyên Quang (formerly Hà Giang)",
+"Ngày Tỵ và ngày Hợi, 6 ngày một phiên": "Tỵ and Hợi days, every 6 days",
+"xã Bảo Nhai, Lào Cai": "Bảo Nhai commune, Lào Cai",
+"Thứ Ba hằng tuần": "Tuesday every week",
+"Sản vật của người Mông Hoa, Dao và Nùng. Chợ nằm cạnh cầu treo sông Chảy, xem chợ xong có thể đi thuyền.": "Goods from the Flower Hmong, Dao and Nùng peoples. The market is next to the suspension bridge over the Chảy River; after the market you can take a boat trip.",
+"Lào Cai": "Lào Cai",
+"Lào Cai, ngày suy ra": "Lào Cai, inferred date",
+", bản sửa 12/10/2026": ", revised 12/10/2026",
+"xã Sín Chéng, Lào Cai": "Sín Chéng commune, Lào Cai",
+"Thứ Tư hằng tuần": "Wednesday every week",
+", bản sửa 05/10/2026": ", revised 05/10/2026",
+"xã Hồ Thầu, vùng Hoàng Su Phì, Tuyên Quang (Hà Giang cũ)": "Hồ Thầu commune, Hoàng Su Phì area, Tuyên Quang (formerly Hà Giang)",
+"Thứ Năm hằng tuần": "Thursday every week",
+", bản sửa 24/11/2026": ", revised 24/11/2026",
+"xã Minh Quang, Tuyên Quang": "Minh Quang commune, Tuyên Quang",
+"Trang nguồn dùng số liệu khoảng năm 2014.": "The source page uses figures from around 2014.",
+"Tuyên Quang": "Tuyên Quang",
+"Tuyên Quang, ngày suy ra": "Tuyên Quang, inferred date",
+", bản sửa 30/10/2026. Nguồn đã cũ, nên hỏi lại": ", revised 30/10/2026. This source is old, so check again",
+"phường Tân Phong, Lai Châu": "Tân Phong ward, Lai Châu",
+"phường Tân Phong, Lai Châu. Họp buổi sáng": "Tân Phong ward, Lai Châu. Open in the morning",
+"Thứ Năm và Chủ nhật hằng tuần": "Thursday and Sunday every week",
+"Thứ Năm và Chủ nhật hằng tuần, buổi sáng": "Thursday and Sunday every week, in the morning",
+"Nông sản, cây thuốc, đồ ăn của đồng bào, có cả lợn cắp nách.": "Farm produce, medicinal plants, local ethnic food, and even small 'armpit' pigs.",
+"xã Thượng Lâm, Tuyên Quang": "Thượng Lâm commune, Tuyên Quang",
+"Quần áo, giày dép, nông sản, đồ ăn.": "Clothes, shoes, farm produce and food.",
+"bản Sì Choang, xã Sì Lở Lầu, Lai Châu": "Sì Choang village, Sì Lở Lầu commune, Lai Châu",
+"Thứ Sáu hằng tuần": "Friday every week",
+"Váy áo Hà Nhì, Dao thêu tay và nông sản.": "Hand-embroidered Hà Nhì and Dao clothes, and farm produce.",
+"xã Lũng Cú, Tuyên Quang (Hà Giang cũ)": "Lũng Cú commune, Tuyên Quang (formerly Hà Giang)",
+"xã Si Ma Cai, Lào Cai": "Si Ma Cai commune, Lào Cai",
+"xã Si Ma Cai, Lào Cai. Họp sáng sớm đến quá trưa": "Si Ma Cai commune, Lào Cai. Open early morning to early afternoon",
+"Thứ Bảy hằng tuần": "Saturday every week",
+"Thứ Bảy hằng tuần, sáng sớm đến quá trưa": "Saturday every week, early morning to early afternoon",
+"Trâu. Đây là chợ trâu lớn của vùng Tây Bắc.": "Buffalo. This is a major buffalo market of the Northwest.",
+"Chợ cũng họp vào ngày lễ, ngày Tết.": "The market is also held on public holidays and at Tết.",
+", bản sửa 22/11/2026;": ", revised 22/11/2026;",
+"xã Sin Suối Hồ, Lai Châu": "Sin Suối Hồ commune, Lai Châu",
+"xã Sin Suối Hồ, Lai Châu. Họp sáng đến khoảng 11, 12h": "Sin Suối Hồ commune, Lai Châu. Open morning to around 11am or noon",
+"Thứ Bảy hằng tuần, sáng đến khoảng 11, 12h": "Saturday every week, morning to around 11am or noon",
+"Nông sản của người Mông.": "Hmong farm produce.",
+"xã Na Son, Điện Biên": "Na Son commune, Điện Biên",
+"Nguồn: TTXVN, 04/12/2025": "Source: TTXVN, 04/12/2025",
+"xã Má Lé cũ, vùng Đồng Văn, Tuyên Quang (Hà Giang cũ)": "former Má Lé commune, Đồng Văn area, Tuyên Quang (formerly Hà Giang)",
+"Lăng Can cũ, vùng Lâm Bình, Tuyên Quang": "former Lăng Can, Lâm Bình area, Tuyên Quang",
+"phường Lê Chân, Hải Phòng": "Lê Chân ward, Hải Phòng",
+"phường Lê Chân, Hải Phòng. Họp sáng sớm đến trưa": "Lê Chân ward, Hải Phòng. Open early morning to noon",
+"Thứ Bảy và Chủ nhật hằng tuần": "Saturday and Sunday every week",
+"Thứ Bảy và Chủ nhật hằng tuần, sáng sớm đến trưa": "Saturday and Sunday every week, early morning to noon",
+"Cây giống, rau giống, chó mèo, chim cá cảnh, đồ cũ, nồi niêu, bồ kết.": "Seedlings, vegetable seeds, dogs and cats, pet birds and fish, second-hand goods, pots and pans, soap berries.",
+"Đông nhất là sáng Chủ nhật.": "Busiest on Sunday morning.",
+"Hải Phòng": "Hải Phòng",
+"Hải Phòng, ngày suy ra": "Hải Phòng, inferred date",
+", bản sửa 20/07/2026": ", revised 20/07/2026",
+"xã Bắc Hà, Lào Cai": "Bắc Hà commune, Lào Cai",
+"Chủ nhật hằng tuần": "Sunday every week",
+"Thổ cẩm, ngựa, chim, gà vịt, đồ rèn, hàng ăn, mỗi thứ một khu.": "Brocade, horses, birds, poultry, ironware and food stalls, each in its own section.",
+", bản sửa 05/10/2026;": ", revised 05/10/2026;",
+"Sa Pa, Lào Cai": "Sa Pa, Lào Cai",
+"Đông từ tối thứ Bảy, người ở xa thường đến từ hôm trước.": "Busy from Saturday evening; people from far away often arrive the day before.",
+", bản sửa 25/12/2026": ", revised 25/12/2026",
+"Mèo Vạc, Tuyên Quang (Hà Giang cũ)": "Mèo Vạc, Tuyên Quang (formerly Hà Giang)",
+"Mèo Vạc, Tuyên Quang (Hà Giang cũ). Họp 5h sáng đến 3, 4h chiều": "Mèo Vạc, Tuyên Quang (formerly Hà Giang). Open 5am to 3 or 4pm",
+"Chủ nhật hằng tuần, 5h sáng đến 3, 4h chiều": "Sunday every week, 5am to 3 or 4pm",
+"Bò (có khu chợ bò vào loại lớn nhất cao nguyên đá), quẩy tấu, vải lanh, thổ cẩm.": "Cattle (its cattle section is one of the biggest on the stone plateau), carrying baskets, linen and brocade.",
+", 31/01/2023. Nguồn đã cũ, nên hỏi lại": ", 31/01/2023. This source is old, so check again",
+"xã Đồng Văn, Tuyên Quang (Hà Giang cũ)": "Đồng Văn commune, Tuyên Quang (formerly Hà Giang)",
+"xã Dào San, Lai Châu": "Dào San commune, Lai Châu",
+"xã Dào San, Lai Châu. Họp buổi sáng": "Dào San commune, Lai Châu. Open in the morning",
+"Chủ nhật hằng tuần, buổi sáng": "Sunday every week, in the morning",
+"Nơi người Dao, Mông, Hà Nhì xuống chợ.": "Where the Dao, Hmong and Hà Nhì people come down to market.",
+"vùng Nậm Pồ, Điện Biên": "Nậm Pồ area, Điện Biên",
+"Nguồn: TTXVN, 11/12/2022. Nguồn đã cũ, nên hỏi lại": "Source: TTXVN, 11/12/2022. This source is old, so check again",
+"xã Tà Đùng, Lâm Đồng (Đắk Nông cũ)": "Tà Đùng commune, Lâm Đồng (formerly Đắk Nông)",
+"xã Tà Đùng, Lâm Đồng (Đắk Nông cũ). Họp buổi sáng": "Tà Đùng commune, Lâm Đồng (formerly Đắk Nông). Open in the morning",
+"Thổ cẩm của đồng bào Mông.": "Hmong brocade.",
+"Lâm Đồng (Đắk Nông cũ)": "Lâm Đồng (formerly Đắk Nông)",
+"Lâm Đồng (Đắk Nông cũ), ngày suy ra": "Lâm Đồng (formerly Đắk Nông), inferred date",
+"Nguồn: TTXVN, 10/06/2026": "Source: TTXVN, 10/06/2026",
+"bản Tân Mai, xã Nhôn Mai, Nghệ An": "Tân Mai village, Nhôn Mai commune, Nghệ An",
+"Chủ nhật thứ 1 và thứ 3 trong tháng": "1st and 3rd Sunday of the month",
+"Nông sản và hàng vùng biên.": "Farm produce and border goods.",
+"Mình hiểu “Chủ nhật tuần thứ nhất và thứ ba” là hai Chủ nhật thứ 1 và thứ 3 trong tháng. Chợ từng nghỉ vì lũ từ cuối 7/2025, họp lại cuối 1/2026.": "I take “Sunday of the first and third week” to mean the 1st and 3rd Sundays of the month. The market closed because of floods from late 7/2025 and reopened in late 1/2026.",
+"Nghệ An. Bài báo chỉ ghi “ngày đầu tháng”, không rõ tháng âm hay dương. Nơi bán rau rừng, nếp nương và rượu.": "Nghệ An. The article only says “early in the month”, without saying lunar or solar month. It sells wild greens, upland sticky rice and rice wine.",
+"Sơn La, Phú Thọ. Các bến Nam Phong, Bắc Phong, Đá Đỏ, Vạn Yên cách nhau một ngày, mỗi bến 10 ngày một phiên. Bài không nói ngày âm hay dương.": "Sơn La, Phú Thọ. The landings at Nam Phong, Bắc Phong, Đá Đỏ and Vạn Yên take turns a day apart, each every 10 days. The article doesn't say whether lunar or solar dates.",
+"Nguồn: Nhân Dân, 02/01/2024": "Source: Nhân Dân, 02/01/2024",
+"Móng Cái, Quảng Ninh. Thứ Bảy và Chủ nhật đầu tháng, giữa tháng, không rõ là tuần nào.": "Móng Cái, Quảng Ninh. Saturday and Sunday at the start and middle of the month; which week is unclear.",
+"Nguồn: Nhân Dân, 30/01/2024": "Source: Nhân Dân, 30/01/2024",
+"Thái Nguyên (Bắc Kạn cũ). Mỗi tháng năm phiên, nguồn không ghi ngày.": "Thái Nguyên (formerly Bắc Kạn). Five market days a month; the source gives no dates.",
+", bản sửa 18/10/2026": ", revised 18/10/2026",
+"Hải Phòng. Năm ngày một phiên, nguồn mình đọc chưa ra ngày nào.": "Hải Phòng. Every five days; the sources I read don't give the dates.",
+", bản sửa 22/10/2026": ", revised 22/10/2026",
+"Sơn La. Họp cuối tuần, không rõ thứ Bảy hay Chủ nhật.": "Sơn La. Held at the weekend; unclear whether Saturday or Sunday.",
+"Nguồn: TTXVN, 06/11/2026": "Source: TTXVN, 06/11/2026"
+},
+"re": [
+[
+"^Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): (\\d+) chợ họp$",
+"Sunday $1: $2 markets open"
+],
+[
+"^Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): không có chợ nào$",
+"Sunday $1: no markets"
+],
+[
+"^Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Sunday $1"
+],
+[
+"^Ngày mai, Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Tomorrow, Sunday $1"
+],
+[
+"^Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?), (\\d+) chợ$",
+"Sunday $1, $2 markets"
+],
+[
+"^Phiên tới: Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: Sunday $1"
+],
+[
+"^Phiên tới: Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: Sunday $1 (inferred)"
+],
+[
+"^Phiên tới: ngày mai, Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: tomorrow, Sunday $1"
+],
+[
+"^Phiên tới: ngày mai, Chủ nhật (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: tomorrow, Sunday $1 (inferred)"
+],
+[
+"^Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): (\\d+) chợ họp$",
+"Monday $1: $2 markets open"
+],
+[
+"^Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): không có chợ nào$",
+"Monday $1: no markets"
+],
+[
+"^Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Monday $1"
+],
+[
+"^Ngày mai, Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Tomorrow, Monday $1"
+],
+[
+"^Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?), (\\d+) chợ$",
+"Monday $1, $2 markets"
+],
+[
+"^Phiên tới: Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: Monday $1"
+],
+[
+"^Phiên tới: Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: Monday $1 (inferred)"
+],
+[
+"^Phiên tới: ngày mai, Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: tomorrow, Monday $1"
+],
+[
+"^Phiên tới: ngày mai, Thứ Hai (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: tomorrow, Monday $1 (inferred)"
+],
+[
+"^Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): (\\d+) chợ họp$",
+"Tuesday $1: $2 markets open"
+],
+[
+"^Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): không có chợ nào$",
+"Tuesday $1: no markets"
+],
+[
+"^Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Tuesday $1"
+],
+[
+"^Ngày mai, Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Tomorrow, Tuesday $1"
+],
+[
+"^Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?), (\\d+) chợ$",
+"Tuesday $1, $2 markets"
+],
+[
+"^Phiên tới: Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: Tuesday $1"
+],
+[
+"^Phiên tới: Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: Tuesday $1 (inferred)"
+],
+[
+"^Phiên tới: ngày mai, Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: tomorrow, Tuesday $1"
+],
+[
+"^Phiên tới: ngày mai, Thứ Ba (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: tomorrow, Tuesday $1 (inferred)"
+],
+[
+"^Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): (\\d+) chợ họp$",
+"Wednesday $1: $2 markets open"
+],
+[
+"^Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): không có chợ nào$",
+"Wednesday $1: no markets"
+],
+[
+"^Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Wednesday $1"
+],
+[
+"^Ngày mai, Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Tomorrow, Wednesday $1"
+],
+[
+"^Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?), (\\d+) chợ$",
+"Wednesday $1, $2 markets"
+],
+[
+"^Phiên tới: Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: Wednesday $1"
+],
+[
+"^Phiên tới: Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: Wednesday $1 (inferred)"
+],
+[
+"^Phiên tới: ngày mai, Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: tomorrow, Wednesday $1"
+],
+[
+"^Phiên tới: ngày mai, Thứ Tư (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: tomorrow, Wednesday $1 (inferred)"
+],
+[
+"^Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): (\\d+) chợ họp$",
+"Thursday $1: $2 markets open"
+],
+[
+"^Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): không có chợ nào$",
+"Thursday $1: no markets"
+],
+[
+"^Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Thursday $1"
+],
+[
+"^Ngày mai, Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Tomorrow, Thursday $1"
+],
+[
+"^Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?), (\\d+) chợ$",
+"Thursday $1, $2 markets"
+],
+[
+"^Phiên tới: Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: Thursday $1"
+],
+[
+"^Phiên tới: Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: Thursday $1 (inferred)"
+],
+[
+"^Phiên tới: ngày mai, Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: tomorrow, Thursday $1"
+],
+[
+"^Phiên tới: ngày mai, Thứ Năm (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: tomorrow, Thursday $1 (inferred)"
+],
+[
+"^Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): (\\d+) chợ họp$",
+"Friday $1: $2 markets open"
+],
+[
+"^Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): không có chợ nào$",
+"Friday $1: no markets"
+],
+[
+"^Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Friday $1"
+],
+[
+"^Ngày mai, Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Tomorrow, Friday $1"
+],
+[
+"^Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?), (\\d+) chợ$",
+"Friday $1, $2 markets"
+],
+[
+"^Phiên tới: Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: Friday $1"
+],
+[
+"^Phiên tới: Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: Friday $1 (inferred)"
+],
+[
+"^Phiên tới: ngày mai, Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: tomorrow, Friday $1"
+],
+[
+"^Phiên tới: ngày mai, Thứ Sáu (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: tomorrow, Friday $1 (inferred)"
+],
+[
+"^Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): (\\d+) chợ họp$",
+"Saturday $1: $2 markets open"
+],
+[
+"^Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?): không có chợ nào$",
+"Saturday $1: no markets"
+],
+[
+"^Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Saturday $1"
+],
+[
+"^Ngày mai, Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Tomorrow, Saturday $1"
+],
+[
+"^Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?), (\\d+) chợ$",
+"Saturday $1, $2 markets"
+],
+[
+"^Phiên tới: Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: Saturday $1"
+],
+[
+"^Phiên tới: Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: Saturday $1 (inferred)"
+],
+[
+"^Phiên tới: ngày mai, Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?)$",
+"Next market: tomorrow, Saturday $1"
+],
+[
+"^Phiên tới: ngày mai, Thứ Bảy (\\d{1,2}/\\d{1,2}(?:/\\d{4})?) \\(suy ra\\)$",
+"Next market: tomorrow, Saturday $1 (inferred)"
+],
+[
+"^Phiên tới: hôm nay$",
+"Next market: today"
+],
+[
+"^Phiên tới: hôm nay \\(suy ra\\)$",
+"Next market: today (inferred)"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Giêng\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 1, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Giêng\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 1, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Giêng\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 1, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Giêng\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 1, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Giêng âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 1, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Giêng âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 1, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Giêng âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 1, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Giêng âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 1, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Hai\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 2, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Hai\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 2, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Hai\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 2, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Hai\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 2, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Hai âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 2, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Hai âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 2, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Hai âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 2, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Hai âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 2, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Ba\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 3, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Ba\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 3, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Ba\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 3, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Ba\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 3, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Ba âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 3, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Ba âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 3, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Ba âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 3, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Ba âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 3, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Tư\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 4, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Tư\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 4, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Tư\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 4, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Tư\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 4, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Tư âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 4, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Tư âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 4, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Tư âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 4, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Tư âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 4, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Năm\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 5, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Năm\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 5, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Năm\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 5, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Năm\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 5, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Năm âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 5, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Năm âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 5, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Năm âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 5, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Năm âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 5, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Sáu\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 6, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Sáu\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 6, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Sáu\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 6, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Sáu\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 6, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Sáu âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 6, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Sáu âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 6, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Sáu âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 6, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Sáu âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 6, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Bảy\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 7, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Bảy\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 7, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Bảy\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 7, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Bảy\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 7, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Bảy âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 7, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Bảy âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 7, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Bảy âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 7, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Bảy âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 7, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Tám\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 8, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Tám\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 8, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Tám\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 8, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Tám\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 8, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Tám âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 8, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Tám âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 8, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Tám âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 8, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Tám âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 8, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Chín\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 9, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Chín\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 9, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Chín\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 9, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Chín\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 9, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Chín âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 9, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Chín âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 9, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Chín âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 9, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Chín âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 9, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Mười\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 10, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Mười\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 10, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Mười\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 10, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Mười\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 10, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Mười âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 10, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Mười âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 10, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Mười âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 10, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Mười âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 10, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Mười\\ một\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 11, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Mười\\ một\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 11, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Mười\\ một\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 11, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Mười\\ một\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 11, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Mười\\ một âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 11, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Mười\\ một âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 11, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Mười\\ một âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 11, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Mười\\ một âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 11, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Chạp\\ nhuận âm lịch, ngày (\\S+)$",
+"Today, day $1 of leap lunar month 12, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Chạp\\ nhuận âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of leap lunar month 12, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Chạp\\ nhuận âm lịch, ngày (\\S+)$",
+"Day $1 of leap lunar month 12, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Chạp\\ nhuận âm lịch, (\\d+) chợ$",
+"Day $1 of leap lunar month 12, $2 markets"
+],
+[
+"^Hôm nay, (?:mồng )?(\\d+) tháng\\ Chạp âm lịch, ngày (\\S+)$",
+"Today, day $1 of lunar month 12, a $2 day"
+],
+[
+"^Ngày mai, (?:mồng )?(\\d+) tháng\\ Chạp âm lịch, ngày (\\S+)$",
+"Tomorrow, day $1 of lunar month 12, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Chạp âm lịch, ngày (\\S+)$",
+"Day $1 of lunar month 12, a $2 day"
+],
+[
+"^(?:mồng )?(\\d+) tháng\\ Chạp âm lịch, (\\d+) chợ$",
+"Day $1 of lunar month 12, $2 markets"
+]
+],
+"ghi-chu": "Tên chợ, tên xã, tỉnh và tên con giáp (Tý, Sửu...) giữ tiếng Việt; tên bài nguồn trong liên kết (Wikipedia, TTXVN...) giữ nguyên."
+}

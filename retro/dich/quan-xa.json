@@ -1,0 +1,201 @@
+{
+ "t": {
+  "Bản đồ quán xá": "Eatery Map",
+  "＋ Thêm quán": "＋ Add place",
+  "Sao lưu và chuyển máy": "Back up and move to another device",
+  "Sao lưu": "Backup",
+  "Xuất tệp JSON": "Export JSON file",
+  "Nhập tệp JSON": "Import JSON file",
+  "Danh sách quán": "List of places",
+  "Tìm tên quán, món, ghi chú…": "Search name, dish, notes…",
+  "Tìm quán": "Search places",
+  "Lọc theo trạng thái": "Filter by status",
+  "Tất cả": "All",
+  "Đã ăn": "Been there",
+  "Muốn thử": "Want to try",
+  "Lọc theo loại quán": "Filter by type",
+  "Mọi loại quán": "All types",
+  "Lọc theo điểm": "Filter by rating",
+  "Mọi điểm": "Any rating",
+  "Từ ★4": "★4 and up",
+  "Từ ★3": "★3 and up",
+  "Từ ★2": "★2 and up",
+  "Lọc theo mức giá": "Filter by price",
+  "Mọi giá": "Any price",
+  "₫ rẻ": "₫ cheap",
+  "₫₫ vừa": "₫₫ moderate",
+  "₫₫₫ hơi đắt": "₫₫₫ pricey",
+  "₫₫₫₫ đắt": "₫₫₫₫ expensive",
+  "Sắp xếp": "Sort",
+  "Điểm cao": "Top rated",
+  "Gần đây": "Recent",
+  "Theo tên": "By name",
+  "Gần tôi": "Near me",
+  "Lọc theo món": "Filter by dish",
+  "Bỏ lọc": "Clear filters",
+  "Chưa có quán nào.": "No places yet.",
+  "Bấm": "Tap",
+  "rồi chạm vào bản đồ (hoặc tìm địa chỉ) để ghi quán đầu tiên. Dữ liệu chỉ lưu trong trình duyệt này; dùng": "then tap the map (or search for an address) to add your first place. Data is stored only in this browser; use",
+  "để xuất tệp JSON khi muốn chuyển máy.": "to export a JSON file when you want to move to another device.",
+  "Bản đồ": "Map",
+  "Chạm vào bản đồ": "Tap the map",
+  "chỗ quán nằm, hoặc tìm địa chỉ:": "where the place is, or search for an address:",
+  "Ví dụ: 12 Lý Quốc Sư, Hà Nội": "E.g. 12 Lý Quốc Sư, Hà Nội",
+  "Tìm địa chỉ": "Search address",
+  "Tìm": "Search",
+  "📍 Dùng vị trí của tôi": "📍 Use my location",
+  "Huỷ": "Cancel",
+  "Xem tất cả quán đang lọc": "Show all filtered places",
+  "Về vị trí của tôi": "Go to my location",
+  "Thêm quán": "Add place",
+  "Tên quán": "Name",
+  "Trạng thái": "Status",
+  "Chấm điểm": "Rating",
+  "Chưa chấm": "Not rated",
+  "1 sao: không quay lại": "1 star: wouldn't go back",
+  "2 sao: tạm": "2 stars: so-so",
+  "3 sao: được": "3 stars: decent",
+  "4 sao: ngon": "4 stars: good",
+  "5 sao: rất ngon": "5 stars: excellent",
+  "Món (cách nhau bởi dấu phẩy)": "Dishes (comma-separated)",
+  "phở bò, quẩy": "phở bò, quẩy",
+  "Loại quán": "Type",
+  "Giá": "Price",
+  "Ngày ăn gần nhất": "Last visited",
+  "Địa chỉ": "Address",
+  "Ghi chú": "Notes",
+  "Nên gọi gì, giờ mở cửa, chỗ gửi xe…": "What to order, opening hours, where to park…",
+  "Chọn lại vị trí": "Pick location again",
+  "Xoá quán": "Delete place",
+  "Lưu": "Save",
+  "Nhập dữ liệu": "Import data",
+  "Thay toàn bộ": "Replace all",
+  "Gộp vào": "Merge",
+  "Dữ liệu chỉ nằm trong trình duyệt này, không gửi đi đâu. Bản đồ ©": "Data stays in this browser and is never sent anywhere. Map ©",
+  ", tìm địa chỉ bằng Nominatim. ·": ", address search by Nominatim. ·",
+  "Dự án khác": "Other projects",
+  "Không quay lại": "Wouldn't go back",
+  "Tạm": "So-so",
+  "Được": "Decent",
+  "Rất ngon": "Excellent",
+  "Không lưu được vào trình duyệt (bộ nhớ đầy hoặc đang ở chế độ ẩn danh). Hãy xuất tệp JSON để giữ dữ liệu.": "Couldn't save to the browser (storage is full or you're in private mode). Export a JSON file to keep your data.",
+  "Đã ăn hôm nay": "Ate here today",
+  "＋ Ăn hôm nay": "＋ Ate here today",
+  "Thu gọn": "Show less",
+  "Trình duyệt không cho lấy vị trí.": "This browser can't provide your location.",
+  "Không lấy được vị trí. Hãy cho phép trang dùng vị trí trong cài đặt trình duyệt.": "Couldn't get your location. Allow this page to use your location in your browser settings.",
+  "Chọn chỗ này": "Use this spot",
+  "Sửa quán": "Edit place",
+  "Chưa xuất lần nào. Nên xuất tệp và cất vào Drive để không mất dữ liệu.": "Not exported yet. Export a file and keep it in Drive so you don't lose your data.",
+  "Chưa có quán nào để xuất.": "No places to export yet.",
+  "Tệp quá lớn.": "File is too large.",
+  "Tệp không có quán nào dùng được.": "The file has no usable places.",
+  "Không phải một quán": "Not a place",
+  "Quán thiếu tên": "Place has no name",
+  "Tệp không phải JSON hợp lệ": "The file is not valid JSON",
+  "Tệp này không phải dữ liệu Bản đồ quán xá": "This file isn't Eatery Map data",
+  "Tệp được tạo bởi bản mới hơn của trang, hãy tải lại trang rồi thử lại": "This file was made by a newer version of the page; reload the page and try again",
+  "Tệp không có danh sách quán": "The file has no list of places",
+  "Ngon": "Good",
+  "Chưa chấm điểm": "Not rated yet",
+  "Không có quán nào khớp bộ lọc.": "No places match the filters.",
+  "Đang tìm…": "Searching…",
+  "Không tìm thấy. Thử ghi rõ hơn (số nhà, đường, quận, thành phố) hoặc chạm thẳng vào bản đồ.": "Nothing found. Try being more specific (house number, street, district, city) or tap the map directly.",
+  "Không tìm được lúc này (mất mạng hoặc dịch vụ bận). Chạm thẳng vào bản đồ để chọn chỗ.": "Can't search right now (offline or the service is busy). Tap the map directly to pick a spot.",
+  "Kéo ghim cho đúng chỗ nếu cần.": "Drag the pin to the right spot if needed.",
+  "Sửa": "Edit",
+  "Chỉ đường": "Directions",
+  "chưa chấm": "not rated"
+ },
+ "re": [
+  [
+   "^(\\d+) quán$",
+   "$1 places"
+  ],
+  [
+   "^(\\d+) / (\\d+) quán$",
+   "$1 / $2 places"
+  ],
+  [
+   "^Ăn lần gần nhất (\\S+) · (\\d+) lần$",
+   "Last visit $1 · $2 visits"
+  ],
+  [
+   "^Ăn lần gần nhất (\\S+)$",
+   "Last visit $1"
+  ],
+  [
+   "^\\+(\\d+) món$",
+   "+$1 dishes"
+  ],
+  [
+   "^Đã ghi lần ăn hôm nay ở (.+)$",
+   "Logged today's visit to $1"
+  ],
+  [
+   "^Đã thêm (.+)$",
+   "Added $1"
+  ],
+  [
+   "^Đã lưu (.+)$",
+   "Saved $1"
+  ],
+  [
+   "^Đã xoá (.+)$",
+   "Deleted $1"
+  ],
+  [
+   "^Đã xuất (\\d+) quán ra tệp (.+)$",
+   "Exported $1 places to $2"
+  ],
+  [
+   "^Đã gộp: thêm (\\d+), cập nhật (\\d+), giữ nguyên (\\d+) quán\\.$",
+   "Merged: $1 added, $2 updated, $3 unchanged."
+  ],
+  [
+   "^Đã thay bằng (\\d+) quán từ tệp\\.$",
+   "Replaced with $1 places from the file."
+  ],
+  [
+   "^Chưa có quán nào có “(.+)”\\. Bấm ＋ Thêm quán để ghi quán đầu tiên\\.$",
+   "No places with “$1” yet. Tap ＋ Add place to add the first one."
+  ],
+  [
+   "^Vị trí: (.+)$",
+   "Location: $1"
+  ],
+  [
+   "^Lần xuất gần nhất: (.+)$",
+   "Last export: $1"
+  ],
+  [
+   "^Tệp “(.+)” có (\\d+) quán\\. Trang hiện có (\\d+) quán\\. Gộp vào: thêm quán mới, quán trùng thì giữ bản sửa sau cùng\\. Thay toàn bộ: xoá dữ liệu hiện có rồi dùng tệp này\\.$",
+   "The file “$1” has $2 places. This page currently has $3. Merge: adds new places, and for duplicates keeps whichever was edited last. Replace all: deletes the current data and uses this file."
+  ],
+  [
+   "^Bỏ qua Mục (\\d+): Quán thiếu tên$",
+   "Skipped item $1: place has no name"
+  ],
+  [
+   "^Bỏ qua Mục (\\d+): Không phải một quán$",
+   "Skipped item $1: not a place"
+  ],
+  [
+   "^Bỏ qua Mục (\\d+): Toạ độ không hợp lệ: (.+)$",
+   "Skipped item $1: invalid coordinates: $2"
+  ],
+  [
+   "^Bỏ qua Mục (\\d+): (.+)$",
+   "Skipped item $1: $2"
+  ],
+  [
+   "^Toạ độ không hợp lệ: (.+)$",
+   "Invalid coordinates: $1"
+  ],
+  [
+   "^… và (\\d+) mục khác$",
+   "… and $1 more"
+  ]
+ ],
+ "ghi-chu": "Tên loại quán (Quán ăn, Nhà hàng, Cà phê...) cố ý không dịch: các <option> này không có value, trình duyệt lấy chữ làm giá trị, nên dịch sẽ làm hỏng bộ lọc và lưu sai loại quán. Hộp confirm() (xoá quán, thay toàn bộ) không phải chữ trong trang nên không dịch được. Ngày \"Lần xuất gần nhất\" vẫn theo định dạng vi-VN."
+}

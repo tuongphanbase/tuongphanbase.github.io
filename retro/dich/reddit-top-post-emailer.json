@@ -1,0 +1,93 @@
+{
+ "t": {
+  "Trang": "Pages",
+  "Bot": "Bots",
+  "Giá hôm nay": "Today's prices",
+  "Dự án": "Projects",
+  "Mã nguồn": "Source code",
+  "Lần chạy gần nhất": "Latest run",
+  "Đang tải…": "Loading…",
+  "Trạng thái": "Status",
+  "Cập nhật": "Updated",
+  "Lịch đặt": "Schedule",
+  "Chưa có dữ liệu": "No data yet",
+  "Không rõ": "Unknown",
+  "vừa xong": "just now",
+  "Hacker News nổi bật": "Hacker News highlights",
+  "Bài nhiều điểm nhất trên trang đầu Hacker News và repo đang lên nhanh trên GitHub Trending, vào email tổng hợp mỗi sáng.": "The top-scoring posts on Hacker News's front page and fast-rising repos on GitHub Trending, in the morning summary email.",
+  "Số bài trong lần gửi gần nhất": "Posts in the latest send",
+  "Repo GitHub nổi bật lần gần nhất": "Trending GitHub repos last time",
+  "Từ 05:00 hằng ngày (giờ Việt Nam) lưu tin, email tổng hợp gửi từ 07:00": "Daily from 05:00 (Vietnam time) it saves posts; the summary email goes out from 07:00",
+  "Gửi email bình thường": "Sending emails normally",
+  "Không có bài mới để gửi": "No new posts to send",
+  "Không đọc được Hacker News": "Could not read Hacker News",
+  "Bị Reddit chặn (nguồn cũ)": "Blocked by Reddit (old source)",
+  "Reddit từ chối (nguồn cũ)": "Refused by Reddit (old source)",
+  "Lần chạy này không đọc được Hacker News nên không gửi email. Bot sẽ thử lại ở lần chạy sau.": "This run could not read Hacker News, so it sent no email. The bot will try again next run.",
+  "Bot đã chuyển sang Hacker News; lần chạy kế tiếp sẽ ghi trạng thái mới.": "The bot has switched to Hacker News; the next run will record the new status.",
+  "không có repo mới": "no new repos",
+  "không đọc được GitHub": "could not read GitHub"
+ },
+ "re": [
+  [
+   "^(\\d+) repo mới$",
+   "$1 new repos"
+  ],
+  [
+   "^(\\d+) repo mới \\(tìm kiếm thay cho trang Trending\\)$",
+   "$1 new repos (via search instead of the Trending page)"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · vừa xong$",
+   "$1 · just now"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 phút trước$",
+   "$1 · 1 minute ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) phút trước$",
+   "$1 · $2 minutes ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 giờ trước$",
+   "$1 · 1 hour ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) giờ trước$",
+   "$1 · $2 hours ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 ngày trước$",
+   "$1 · 1 day ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) ngày trước$",
+   "$1 · $2 days ago"
+  ],
+  [
+   "^1 phút trước$",
+   "1 minute ago"
+  ],
+  [
+   "^(\\d+) phút trước$",
+   "$1 minutes ago"
+  ],
+  [
+   "^1 giờ trước$",
+   "1 hour ago"
+  ],
+  [
+   "^(\\d+) giờ trước$",
+   "$1 hours ago"
+  ],
+  [
+   "^1 ngày trước$",
+   "1 day ago"
+  ],
+  [
+   "^(\\d+) ngày trước$",
+   "$1 days ago"
+  ]
+ ]
+}

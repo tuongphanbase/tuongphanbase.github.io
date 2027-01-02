@@ -181,6 +181,10 @@ body .rt-bar button.rt-bar-nut:active, body .rt-bar button.rt-bar-nut[aria-expan
 }
 body .rt-bar button.rt-bar-nut:focus-visible { outline: 1px dotted var(--rt-chu-nut); outline-offset: -4px; }
 .rt-ngu { position: relative; }
+.rt-ten-ngan { display: none; }
+@media (max-width: 520px) { .rt-ten-dai { display: none; } .rt-ten-ngan { display: inline; } }
+.rt-bar-duoi .rt-ngu-ds { top: auto; bottom: calc(100% + 2px); }
+.rt-bar-trai .rt-ngu-ds { right: auto; left: 0; }
 .rt-ngu-ds {
   position: absolute; right: 0; top: calc(100% + 2px); z-index: 2147483002; margin: 0; padding: 2px; list-style: none;
   min-width: 120px; background: var(--rt-mat); color: var(--rt-chu-nut);

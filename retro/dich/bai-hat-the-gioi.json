@@ -1,0 +1,333 @@
+{
+ "t": {
+  "Bài hát thế giới đang nghe": "What the World Is Listening To",
+  "← Tất cả trang": "← All sites",
+  "Đang tải số liệu…": "Loading data…",
+  "Tra một bài hát": "Look up a song",
+  "Tên bài, có thể thêm tên ca sĩ": "Song title, optionally with the artist",
+  "Tên bài hát": "Song title",
+  "Tìm": "Search",
+  "Hôm nay trên thế giới": "Around the world today",
+  "Bài có mặt ở nhiều nước nhất": "Songs charting in the most countries",
+  "Xếp theo số nước có bài trong 100 bài được nghe nhiều nhất trên Apple Music, rồi theo hạng. Bấm tên bài để xem số liệu.": "Ranked by how many countries have the song in their Apple Music top 100, then by chart position. Click a song for its stats.",
+  "Bài hát": "Song",
+  "Số nước": "Countries",
+  "Hạng cao nhất": "Peak position",
+  "Xem thêm": "Show more",
+  "Thể loại và nghệ sĩ": "Genres and artists",
+  "Thể loại": "Genres",
+  "Nghệ sĩ có nhiều lượt vào bảng nhất": "Artists with the most chart entries",
+  "Số 1 ở từng nước": "Number one in each country",
+  "Bảng của một nước": "One country's chart",
+  "Nước": "Country",
+  "Có ở mấy nước": "Charting in",
+  "Số liệu lấy từ đâu": "Where the data comes from",
+  "Bảng các nước:": "Country charts:",
+  "danh sách 100 bài được nghe nhiều nhất trên Apple Music ở từng nước, lấy mỗi sáng. Đây là lượt nghe trên Apple Music, không phải mọi nền tảng.": "the 100 most-played songs on Apple Music in each country, fetched every morning. These are Apple Music plays only, not every platform.",
+  "Khi tra một bài:": "When you look up a song:",
+  "trang hỏi thẳng Deezer (điểm phổ biến, nhịp, số nước có bài, số người theo dõi ca sĩ) và iTunes (thể loại, ngày phát hành, giá). Hai bên không công bố số lượt nghe.": "the page asks Deezer directly (popularity score, tempo, number of countries where it's available, artist followers) and iTunes (genre, release date, price). Neither publishes play counts.",
+  "Lượt nghe Last.fm (tùy chọn):": "Last.fm plays (optional):",
+  "Last.fm cần khóa API riêng. Nếu bạn có khóa, dán vào đây. Khóa chỉ lưu trong trình duyệt của bạn.": "Last.fm needs its own API key. If you have one, paste it here. The key is only stored in your browser.",
+  "Khóa API Last.fm": "Last.fm API key",
+  "Lưu": "Save",
+  "Xóa": "Delete",
+  "nước có số liệu": "countries with data",
+  "bài khác nhau trong các bảng": "different songs across the charts",
+  "thể loại nhiều nhất": "top genre",
+  "nghệ sĩ nhiều lượt vào bảng nhất": "artist with the most chart entries",
+  "Đang tìm…": "Searching…",
+  "Không hỏi được Deezer lúc này, có thể mạng hoặc trình duyệt chặn.": "Couldn't reach Deezer right now; your network or browser may be blocking it.",
+  "Không hỏi được iTunes lúc này.": "Couldn't reach iTunes right now.",
+  "Không tìm thấy bài nào. Thử gõ khác đi, hoặc thêm tên ca sĩ.": "No songs found. Try different words, or add the artist's name.",
+  "Chọn đúng bài bạn muốn xem:": "Pick the song you want:",
+  "Đang lấy số liệu…": "Fetching stats…",
+  "nước có bài trong top 100 Apple Music hôm nay": "countries with it in the Apple Music top 100 today",
+  "hạng cao nhất hôm nay": "peak position today",
+  "lượt nghe trên Last.fm": "plays on Last.fm",
+  "người nghe trên Last.fm": "listeners on Last.fm",
+  "điểm phổ biến trên Deezer": "Deezer popularity score",
+  "Deezer tự tính, càng cao càng được nghe nhiều": "Calculated by Deezer; higher means more listened to",
+  "nước có bài này trên Deezer": "countries where it's on Deezer",
+  "người theo dõi ca sĩ trên Deezer": "artist followers on Deezer",
+  "nhịp (BPM)": "tempo (BPM)",
+  "thời lượng": "length",
+  "ngày phát hành": "release date",
+  "thể loại (iTunes)": "genre (iTunes)",
+  "giá trên iTunes Mỹ": "price on US iTunes",
+  "Không lấy được số liệu của bài này từ Deezer hay iTunes lúc này.": "Couldn't get stats for this song from Deezer or iTunes right now.",
+  "Hạng ở từng nước hôm nay": "Position in each country today",
+  "Nghe thử 30 giây.": "30-second preview.",
+  "Mở trên Deezer": "Open on Deezer",
+  "Mở trên Apple Music": "Open on Apple Music",
+  "Đã có khóa, lượt nghe Last.fm sẽ hiện khi tra bài.": "Key saved; Last.fm plays will show when you look up a song.",
+  "Chưa có số liệu bảng các nước. Ô tra bài hát vẫn dùng được.": "No country chart data yet. Song lookup still works.",
+  "Thiếu nhi": "Children's",
+  "Cổ điển": "Classical",
+  "Nhạc điện tử": "Electronic",
+  "Ca sĩ kiêm sáng tác": "Singer/Songwriter",
+  "Nhạc phim": "Soundtrack",
+  "Nhạc thế giới": "World",
+  "Nhạc đạo": "Christian & Gospel",
+  "Nhạc Brazil": "Brazilian",
+  "Nhạc Ả Rập": "Arabic",
+  "Nhạc Ấn Độ": "Indian",
+  "Mỹ": "United States",
+  "Anh": "United Kingdom",
+  "Úc": "Australia",
+  "Đức": "Germany",
+  "Pháp": "France",
+  "Tây Ban Nha": "Spain",
+  "Ý": "Italy",
+  "Hà Lan": "Netherlands",
+  "Bỉ": "Belgium",
+  "Áo": "Austria",
+  "Thụy Sĩ": "Switzerland",
+  "Thụy Điển": "Sweden",
+  "Na Uy": "Norway",
+  "Đan Mạch": "Denmark",
+  "Phần Lan": "Finland",
+  "Ba Lan": "Poland",
+  "Bồ Đào Nha": "Portugal",
+  "Séc": "Czechia",
+  "Hy Lạp": "Greece",
+  "Ukraina": "Ukraine",
+  "Thổ Nhĩ Kỳ": "Türkiye",
+  "Nhật Bản": "Japan",
+  "Hàn Quốc": "South Korea",
+  "Đài Loan": "Taiwan",
+  "Hồng Kông": "Hong Kong",
+  "Thái Lan": "Thailand",
+  "Việt Nam": "Vietnam",
+  "Ấn Độ": "India",
+  "Ả Rập Xê Út": "Saudi Arabia",
+  "Ai Cập": "Egypt",
+  "Nam Phi": "South Africa"
+ },
+ "re": [
+  [
+   "^(\\d+) lượt$",
+   "$1 entries"
+  ],
+  [
+   "^nước có bài (.+)$",
+   "countries charting $1"
+  ],
+  [
+   "^có ở (\\d+) nước hôm nay$",
+   "charting in $1 countries today"
+  ],
+  [
+   "^Số nước có bài, (\\d+) ngày gần đây$",
+   "Countries charting it, last $1 days"
+  ],
+  [
+   "^(\\d+/\\d+/\\d+) → (\\d+/\\d+/\\d+): (\\d+) → (\\d+) nước$",
+   "$1 → $2: $3 → $4 countries"
+  ],
+  [
+   "^Số liệu ngày (\\d+/\\d+/\\d+) \\(lấy lúc (.+?)\\), từ bảng 100 bài được nghe nhiều nhất trên Apple Music ở (\\d+) nước\\. Tự cập nhật mỗi sáng\\.$",
+   "Data for $1 (fetched at $2), from the 100 most-played songs on Apple Music in $3 countries. Updates automatically every morning."
+  ],
+  [
+   "^#(\\d+) ở Tây Ban Nha$",
+   "#$1 in Spain"
+  ],
+  [
+   "^#(\\d+) ở Ả Rập Xê Út$",
+   "#$1 in Saudi Arabia"
+  ],
+  [
+   "^#(\\d+) ở New Zealand$",
+   "#$1 in New Zealand"
+  ],
+  [
+   "^#(\\d+) ở Philippines$",
+   "#$1 in Philippines"
+  ],
+  [
+   "^#(\\d+) ở Bồ Đào Nha$",
+   "#$1 in Portugal"
+  ],
+  [
+   "^#(\\d+) ở Thổ Nhĩ Kỳ$",
+   "#$1 in Türkiye"
+  ],
+  [
+   "^#(\\d+) ở Thụy Điển$",
+   "#$1 in Sweden"
+  ],
+  [
+   "^#(\\d+) ở Hồng Kông$",
+   "#$1 in Hong Kong"
+  ],
+  [
+   "^#(\\d+) ở Argentina$",
+   "#$1 in Argentina"
+  ],
+  [
+   "^#(\\d+) ở Singapore$",
+   "#$1 in Singapore"
+  ],
+  [
+   "^#(\\d+) ở Indonesia$",
+   "#$1 in Indonesia"
+  ],
+  [
+   "^#(\\d+) ở Đan Mạch$",
+   "#$1 in Denmark"
+  ],
+  [
+   "^#(\\d+) ở Phần Lan$",
+   "#$1 in Finland"
+  ],
+  [
+   "^#(\\d+) ở Nhật Bản$",
+   "#$1 in Japan"
+  ],
+  [
+   "^#(\\d+) ở Hàn Quốc$",
+   "#$1 in South Korea"
+  ],
+  [
+   "^#(\\d+) ở Đài Loan$",
+   "#$1 in Taiwan"
+  ],
+  [
+   "^#(\\d+) ở Thái Lan$",
+   "#$1 in Thailand"
+  ],
+  [
+   "^#(\\d+) ở Việt Nam$",
+   "#$1 in Vietnam"
+  ],
+  [
+   "^#(\\d+) ở Colombia$",
+   "#$1 in Colombia"
+  ],
+  [
+   "^#(\\d+) ở Malaysia$",
+   "#$1 in Malaysia"
+  ],
+  [
+   "^#(\\d+) ở Thụy Sĩ$",
+   "#$1 in Switzerland"
+  ],
+  [
+   "^#(\\d+) ở Ukraina$",
+   "#$1 in Ukraine"
+  ],
+  [
+   "^#(\\d+) ở Nam Phi$",
+   "#$1 in South Africa"
+  ],
+  [
+   "^#(\\d+) ở Ireland$",
+   "#$1 in Ireland"
+  ],
+  [
+   "^#(\\d+) ở Hungary$",
+   "#$1 in Hungary"
+  ],
+  [
+   "^#(\\d+) ở Romania$",
+   "#$1 in Romania"
+  ],
+  [
+   "^#(\\d+) ở Nigeria$",
+   "#$1 in Nigeria"
+  ],
+  [
+   "^#(\\d+) ở Hà Lan$",
+   "#$1 in Netherlands"
+  ],
+  [
+   "^#(\\d+) ở Ba Lan$",
+   "#$1 in Poland"
+  ],
+  [
+   "^#(\\d+) ở Hy Lạp$",
+   "#$1 in Greece"
+  ],
+  [
+   "^#(\\d+) ở Ai Cập$",
+   "#$1 in Egypt"
+  ],
+  [
+   "^#(\\d+) ở Canada$",
+   "#$1 in Canada"
+  ],
+  [
+   "^#(\\d+) ở Brazil$",
+   "#$1 in Brazil"
+  ],
+  [
+   "^#(\\d+) ở Mexico$",
+   "#$1 in Mexico"
+  ],
+  [
+   "^#(\\d+) ở Israel$",
+   "#$1 in Israel"
+  ],
+  [
+   "^#(\\d+) ở Na Uy$",
+   "#$1 in Norway"
+  ],
+  [
+   "^#(\\d+) ở Ấn Độ$",
+   "#$1 in India"
+  ],
+  [
+   "^#(\\d+) ở Chile$",
+   "#$1 in Chile"
+  ],
+  [
+   "^#(\\d+) ở Kenya$",
+   "#$1 in Kenya"
+  ],
+  [
+   "^#(\\d+) ở Pháp$",
+   "#$1 in France"
+  ],
+  [
+   "^#(\\d+) ở Peru$",
+   "#$1 in Peru"
+  ],
+  [
+   "^#(\\d+) ở Anh$",
+   "#$1 in United Kingdom"
+  ],
+  [
+   "^#(\\d+) ở Đức$",
+   "#$1 in Germany"
+  ],
+  [
+   "^#(\\d+) ở Séc$",
+   "#$1 in Czechia"
+  ],
+  [
+   "^#(\\d+) ở UAE$",
+   "#$1 in UAE"
+  ],
+  [
+   "^#(\\d+) ở Mỹ$",
+   "#$1 in United States"
+  ],
+  [
+   "^#(\\d+) ở Úc$",
+   "#$1 in Australia"
+  ],
+  [
+   "^#(\\d+) ở Bỉ$",
+   "#$1 in Belgium"
+  ],
+  [
+   "^#(\\d+) ở Áo$",
+   "#$1 in Austria"
+  ],
+  [
+   "^#(\\d+) ở Ý$",
+   "#$1 in Italy"
+  ]
+ ],
+ "ghi-chu": "Không dịch: tên bài, ca sĩ, album, thể loại do Apple/Deezer/iTunes trả về (dữ liệu ngoài, đổi hằng ngày); không có lời bài hát trên trang. Ô 'Hạng cao nhất' ghép nhiều nước trong một đoạn ('#1 ở Mỹ, Anh, Úc') chỉ dịch được khi có một nước; nhiều nước thì giữ tiếng Việt. aria-label của biểu đồ SVG (danh sách ngày: số nước) không dịch."
+}

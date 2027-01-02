@@ -1,0 +1,272 @@
+{
+ "t": {
+  "Trang": "Pages",
+  "Bot": "Bots",
+  "Giá hôm nay": "Today's prices",
+  "Dự án": "Projects",
+  "Đang tải…": "Loading…",
+  "Những ngày qua": "Recent days",
+  "vừa xong": "just now",
+  "Chưa chạy lần nào": "Never run",
+  "Đang chạy": "Running",
+  "Thành công": "Succeeded",
+  "Đã hủy": "Cancelled",
+  "Lỗi": "Failed",
+  "Theo lịch": "Scheduled",
+  "Chạy tay": "Manual run",
+  "Khi có mã mới": "On new code",
+  "Không tải được": "Could not load",
+  "Chưa có dữ liệu.": "No data yet.",
+  "Giá điện thoại & máy tính bảng": "Phone & tablet prices",
+  "Tải CSV": "Download CSV",
+  "Tóm tắt": "Summary",
+  "Sản phẩm": "Products",
+  "Model so sánh được": "Comparable models",
+  "Cửa hàng hoạt động": "Shops online",
+  "Lọc": "Filter",
+  "Tìm model, ví dụ iPhone 16 Pro Max, Galaxy S25, iPad Air": "Search models, e.g. iPhone 16 Pro Max, Galaxy S25, iPad Air",
+  "Tìm model": "Search models",
+  "Loại máy": "Device type",
+  "Tất cả loại": "All types",
+  "Điện thoại": "Phones",
+  "Máy tính bảng": "Tablets",
+  "Sắp xếp": "Sort",
+  "Nhiều cửa hàng nhất": "Most shops",
+  "Chênh giá nhiều nhất": "Biggest price gap",
+  "Giá thấp đến cao": "Price: low to high",
+  "Giá cao đến thấp": "Price: high to low",
+  "Chỉ model có ở 2 cửa hàng trở lên": "Only models sold at 2 or more shops",
+  "Giá rẻ nhất": "Lowest price",
+  "Xem thêm": "Show more",
+  "Tình trạng các cửa hàng": "Shop status",
+  "Chưa có dữ liệu: workflow \"Send phone & tablet prices\" chưa chạy lần nào.": "No data yet: the \"Send phone & tablet prices\" workflow has never run.",
+  "không đổi": "unchanged",
+  "Chưa đủ lịch sử để vẽ biểu đồ (cần ít nhất 2 ngày có số liệu).": "Not enough history for a chart yet (it needs values on at least 2 days)."
+ },
+ "re": [
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày, sau các máy bạn theo dõi \\(giá rẻ nhất\\)\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The devices with the biggest price drops in $1 days, after the ones you watch (lowest price). Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày, sau các máy bạn theo dõi \\(giá rẻ nhất\\)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The devices with the biggest price drops in $1 days, after the ones you watch (lowest price). Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The devices with the biggest price drops in $1 days. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The devices with the biggest price drops in $1 days. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày, sau các máy bạn theo dõi \\(giá rẻ nhất\\)\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The devices with the biggest price drops in $1 days, after the ones you watch (lowest price). The small numbers are the low and the high."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày, sau các máy bạn theo dõi \\(giá rẻ nhất\\)\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "The devices with the biggest price drops in $1 days, after the ones you watch (lowest price). Green is up, red is down."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày, sau các máy bạn theo dõi \\(giá rẻ nhất\\)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "The devices with the biggest price drops in $1 days, after the ones you watch (lowest price). Green is down (good when buying), red is up."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The devices with the biggest price drops in $1 days. The small numbers are the low and the high."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "The devices with the biggest price drops in $1 days. Green is up, red is down."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "The devices with the biggest price drops in $1 days. Green is down (good when buying), red is up."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày, sau các máy bạn theo dõi \\(giá rẻ nhất\\)\\.$",
+   "The devices with the biggest price drops in $1 days, after the ones you watch (lowest price)."
+  ],
+  [
+   "^Các máy giảm giá nhiều nhất trong (\\d+) ngày\\.$",
+   "The devices with the biggest price drops in $1 days."
+  ],
+  [
+   "^Giá rẻ nhất theo ngày · thấp nhất (.+) · cao nhất (.+)$",
+   "Lowest price by day · low $1 · high $2"
+  ],
+  [
+   "^Điện thoại · 1 cửa hàng$",
+   "Phone · 1 shop"
+  ],
+  [
+   "^Điện thoại · (\\d+) cửa hàng$",
+   "Phone · $1 shops"
+  ],
+  [
+   "^Máy tính bảng · 1 cửa hàng$",
+   "Tablet · 1 shop"
+  ],
+  [
+   "^Máy tính bảng · (\\d+) cửa hàng$",
+   "Tablet · $1 shops"
+  ],
+  [
+   "^rẻ nhất ở (.+) · chênh (.+)$",
+   "cheapest at $1 · gap $2"
+  ],
+  [
+   "^1 model$",
+   "1 model"
+  ],
+  [
+   "^(\\d+) model$",
+   "$1 models"
+  ],
+  [
+   "^1 sản phẩm$",
+   "1 product"
+  ],
+  [
+   "^(\\d+) sản phẩm$",
+   "$1 products"
+  ],
+  [
+   "^So sánh giá giữa các cửa hàng · cập nhật (.+)$",
+   "Prices compared across shops · updated $1"
+  ],
+  [
+   "^so với (\\d+/\\d+)$",
+   "vs $1"
+  ],
+  [
+   "^từ (\\d+/\\d+)$",
+   "since $1"
+  ],
+  [
+   "^([▲▼] [+-][\\d.,]+) điểm %$",
+   "$1 pts"
+  ],
+  [
+   "^(-?[\\d.,]+) đ$",
+   "$1 VND"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) đ · cao nhất (-?[\\d.,]+) đ$",
+   "low $1 VND · high $2 VND"
+  ],
+  [
+   "^(-?[\\d.,]+) ₫$",
+   "$1 ₫"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) ₫ · cao nhất (-?[\\d.,]+) ₫$",
+   "low $1 ₫ · high $2 ₫"
+  ],
+  [
+   "^(-?[\\d.,]+) triệu$",
+   "$1 million VND"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) triệu · cao nhất (-?[\\d.,]+) triệu$",
+   "low $1 million VND · high $2 million VND"
+  ],
+  [
+   "^(-?[\\d.,]+) tin$",
+   "$1 listings"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) tin · cao nhất (-?[\\d.,]+) tin$",
+   "low $1 listings · high $2 listings"
+  ],
+  [
+   "^thấp nhất (.+) · cao nhất (.+)$",
+   "low $1 · high $2"
+  ],
+  [
+   "^(.+): (.+), không đổi (?:so với|từ) (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, unchanged since $3 (low $4, high $5)"
+  ],
+  [
+   "^(.+): (.+), không đổi (?:so với|từ) (\\d+/\\d+)$",
+   "$1: $2, unchanged since $3"
+  ],
+  [
+   "^(.+): (.+), (.+) điểm % so với (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, $3 pts vs $4 (low $5, high $6)"
+  ],
+  [
+   "^(.+): (.+), (.+) điểm % so với (\\d+/\\d+)$",
+   "$1: $2, $3 pts vs $4"
+  ],
+  [
+   "^(.+): (.+), (.*)so với (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, $3vs $4 (low $5, high $6)"
+  ],
+  [
+   "^(.+): (.+), (.*)so với (\\d+/\\d+)$",
+   "$1: $2, $3vs $4"
+  ],
+  [
+   "^(.+): (.+), từ (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, since $3 (low $4, high $5)"
+  ],
+  [
+   "^(.+): (.+), từ (\\d+/\\d+)$",
+   "$1: $2, since $3"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · vừa xong$",
+   "$1 · just now"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 phút trước$",
+   "$1 · 1 minute ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) phút trước$",
+   "$1 · $2 minutes ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 giờ trước$",
+   "$1 · 1 hour ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) giờ trước$",
+   "$1 · $2 hours ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 ngày trước$",
+   "$1 · 1 day ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) ngày trước$",
+   "$1 · $2 days ago"
+  ],
+  [
+   "^1 phút trước$",
+   "1 minute ago"
+  ],
+  [
+   "^(\\d+) phút trước$",
+   "$1 minutes ago"
+  ],
+  [
+   "^1 giờ trước$",
+   "1 hour ago"
+  ],
+  [
+   "^(\\d+) giờ trước$",
+   "$1 hours ago"
+  ],
+  [
+   "^1 ngày trước$",
+   "1 day ago"
+  ],
+  [
+   "^(\\d+) ngày trước$",
+   "$1 days ago"
+  ]
+ ]
+}

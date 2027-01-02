@@ -1,0 +1,225 @@
+{
+ "t": {
+  "Dựng hình 3D": "3D Reconstruction",
+  "Thanh lệnh": "Toolbar",
+  "Mở mô hình": "Open model",
+  "Lưu": "Save",
+  "GLB, có màu, một tệp": "GLB, with colour, single file",
+  "OBJ kèm ảnh, cho Blender, SketchUp": "OBJ with texture, for Blender or SketchUp",
+  "STL, để in 3D": "STL, for 3D printing",
+  "PLY, màu theo điểm": "PLY, per-vertex colour",
+  "Ảnh chụp khung nhìn": "Screenshot of the view",
+  "Trước": "Front",
+  "Phải": "Right",
+  "Sau": "Back",
+  "Trái": "Left",
+  "Trên": "Top",
+  "Vừa khung": "Fit",
+  "Ảnh màu": "Textured",
+  "Khối xám": "Grey solid",
+  "Khung lưới": "Wireframe",
+  "Đo": "Measure",
+  "Cắt bớt": "Trim",
+  "Tự xoay": "Auto-rotate",
+  "Khung nhìn 3D. Kéo để xoay, lăn để phóng, kéo chuột phải để dời.": "3D view. Drag to rotate, scroll to zoom, right-drag to pan.",
+  "Thả tệp vào đây": "Drop a file here",
+  "Bỏ phần dưới": "Trim bottom",
+  "Bỏ phần trên": "Trim top",
+  "Bỏ vòng ngoài": "Trim outer ring",
+  "Trả lại": "Reset",
+  "Tệp lưu ra cũng được cắt như đang thấy.": "Saved files are trimmed just as you see them.",
+  "Chạm hai điểm trên mô hình.": "Tap two points on the model.",
+  "Chiều dài thật của đoạn này (m)": "Real length of this segment (m)",
+  "Đặt tỉ lệ": "Set scale",
+  "Cách dựng": "How to build",
+  "Một ảnh": "One photo",
+  "Ngôi nhà": "House",
+  "Đồ vật": "Object",
+  "Dựng khối nổi từ một ảnh": "Build a relief from one photo",
+  "Làm ngay trên trang này, không cần tài khoản. Ngôi nhà đang mở là mẫu dựng từ video, cách làm ở mục Ngôi nhà.": "Works right on this page, no account needed. The house you see is a sample built from video; see the House tab for how.",
+  "Chọn ảnh": "Choose photo",
+  "Dùng ảnh nhà mẫu": "Use the sample house photo",
+  "Ảnh đang dùng": "Current photo",
+  "Trong ảnh là": "The photo shows",
+  "Mặt tiền nhà": "A house front",
+  "Đồ vật, tượng, người": "An object, statue or person",
+  "Độ nổi": "Depth",
+  "Độ dày đế": "Base thickness",
+  "Làm mịn": "Smoothing",
+  "Độ mau lưới": "Mesh density",
+  "Nắn tường cho phẳng": "Flatten walls",
+  "Bỏ trời và phần xa phía sau": "Remove the sky and distant background",
+  "Tách vật khỏi nền": "Cut the object out of the background",
+  "Dựng khối": "Build",
+  "Ảnh ở lại trên máy bạn. Lần đầu, trang tải khoảng 45 đến 59 MB mô hình đo chiều sâu từ chính trang này. Khối chỉ có mặt trước, lưng phẳng, và chiều sâu là ước đoán nên không dùng để đo.": "Your photo stays on your device. The first time, the page downloads a 45 to 59 MB depth-estimation model from this same site. The result only has a front with a flat back, and the depth is an estimate, so don't use it for measuring.",
+  "Dựng cả ngôi nhà từ video": "Build a whole house from video",
+  "Trang này không tự dựng được từ video. Bạn cần tài khoản Google và chạy một ô mã trên Google Colab.": "This page can't build from video on its own. You need a Google account to run a code cell on Google Colab.",
+  "Quay.": "Film.",
+  "Đi chậm trọn một vòng, máy luôn hướng vào nhà. Đi thêm một vòng cao hơn mái bằng flycam, vì chỗ nào máy không thấy sẽ bị trống. Quay ngang, 1 đến 3 phút.": "Walk slowly all the way around, keeping the camera pointed at the house. Then do another lap above the roof with a drone, because anything the camera doesn't see will be left empty. Shoot in landscape, 1 to 3 minutes.",
+  "Chạy trên Google Colab.": "Run it on Google Colab.",
+  "Mở": "Open",
+  ", tạo sổ mới, chọn": ", create a new notebook, choose",
+  ". Dán ô mã rồi chạy, chọn video khi được hỏi.": ". Paste the code cell, run it, and pick your video when asked.",
+  "Chép ô mã": "Copy code cell",
+  "Mở kết quả.": "Open the result.",
+  "Colab tải về tệp": "Colab downloads the file",
+  "Mở tệp GLB": "Open GLB file",
+  "Chỉ quay từ mặt đất thì tường vẫn ra đẹp nhưng mái sẽ trống. Cây sát nhà, kính và lan can mảnh hay bị lỗi.": "If you only film from the ground, the walls still come out well but the roof will be empty. Trees right next to the house, glass and thin railings often come out broken.",
+  "Video được đưa lên máy Colab trong tài khoản Google của bạn, không qua trang này.": "The video is uploaded to a Colab machine in your own Google account, never through this page.",
+  "Nhà mẫu": "Sample house",
+  "Mở lại nhà mẫu": "Reopen the sample house",
+  "Nhà này do máy vẽ, không phải nhà thật. Video đi hai vòng, vòng sau cao hơn mái, cố ý thêm rung, nhiễu và đổi sáng. Mô hình dựng ra lệch bản gốc khoảng 2,5 cm; lan can bị đứt và sàn ban công bị thủng.": "This house is computer-generated, not a real one. The video does two laps, the second above the roof, with shake, noise and lighting changes added on purpose. The rebuilt model is off from the original by about 2.5 cm; the railings are broken and the balcony floor has holes.",
+  "Dựng đồ vật từ video": "Build an object from video",
+  "Cũng cần tài khoản Google và chạy trên Google Colab, như mục Ngôi nhà.": "This also needs a Google account and runs on Google Colab, like the House tab.",
+  "Đặt vật": "Place the object",
+  "trên bàn có hoa văn hoặc tờ báo, nơi sáng đều. Vật đứng yên, bạn đi quanh.": "on a patterned table or a newspaper, in even light. The object stays still while you walk around it.",
+  "Quay": "Film",
+  "hai vòng, một vòng ngang và một vòng chếch từ trên xuống, khoảng 1 phút.": "two laps, one at eye level and one angled down from above, about 1 minute.",
+  "Chạy cùng ô mã Colab": "Run the same Colab code cell",
+  "như phần Ngôi nhà, đổi dòng": "as in the House tab, changing the line",
+  "thành": "to",
+  "Vật bóng, trong suốt hoặc một màu trơn thường bị thủng. Mặt úp xuống bàn không quay được nên sẽ hở.": "Shiny, transparent or plain single-colour objects often end up with holes. The side facing the table can't be filmed, so it will be open.",
+  "Tượng mẫu": "Sample statue",
+  "Dựng bằng đúng ô mã này từ 67 ảnh chụp thật, lưới 200.000 mặt.": "Built with this exact code cell from 67 real photos, a mesh of 200,000 faces.",
+  "Mở tượng mẫu": "Open the sample statue",
+  "Ảnh gốc:": "Source photos:",
+  ", S. Gasparini, F. Castan, Y. Lanthony, giấy phép CC BY 4.0. Mô hình ở đây do trang dựng lại từ các ảnh đó.": ", S. Gasparini, F. Castan, Y. Lanthony, licensed CC BY 4.0. The model here was rebuilt by this page from those photos.",
+  "Phần mềm dùng ở đây": "Software used here",
+  "Trong trang: three.js (MIT), onnxruntime-web (MIT), Depth Anything V2 Small đã nén lại (Apache 2.0), U²-Net (Apache 2.0). Trên Colab: COLMAP (BSD), OpenMVS (AGPL 3.0), FFmpeg (GPL). Mọi tệp trang cần đều nằm ngay trên trang.": "In the page: three.js (MIT), onnxruntime-web (MIT), a compressed Depth Anything V2 Small (Apache 2.0), U²-Net (Apache 2.0). On Colab: COLMAP (BSD), OpenMVS (AGPL 3.0), FFmpeg (GPL). Every file the page needs is hosted on the page itself.",
+  "Các trang khác": "More sites",
+  "Chưa mở mô hình": "No model open",
+  "Kéo để xoay, lăn để phóng, chuột phải hoặc hai ngón để dời": "Drag to rotate, scroll to zoom, right-click or two fingers to pan",
+  "Trình duyệt này không mở được khung 3D (cần WebGL 2). Bạn thử Chrome, Edge hoặc Safari bản mới.": "This browser can't open the 3D view (it needs WebGL 2). Try a recent Chrome, Edge or Safari.",
+  "Mô hình chưa có tỉ lệ thật.": "The model has no real-world scale yet.",
+  "Video cần dựng trên Colab trước. Làm theo ba bước ở thẻ Ngôi nhà rồi mở tệp GLB ở đây.": "Videos have to be processed on Colab first. Follow the three steps in the House tab, then open the GLB file here.",
+  "Trang mở được GLB, PLY, STL, OBJ.": "This page opens GLB, PLY, STL and OBJ files.",
+  "Tải nhà mẫu": "Downloading the sample house",
+  "Tải tượng mẫu": "Downloading the sample statue",
+  "Đang ghi tệp": "Writing file",
+  "Không đọc được ảnh này. Ảnh HEIC của iPhone thì đổi sang JPG trước.": "Couldn't read this image. If it's an iPhone HEIC photo, convert it to JPG first.",
+  "Không tìm thấy mặt tường nào để nắn phẳng.": "No wall surfaces found to flatten.",
+  "Không tách được nền nên giữ cả ảnh.": "Couldn't separate the background, so the whole photo was kept.",
+  "Không tìm thấy mặt tường nào để nắn phẳng. Không tách được nền nên giữ cả ảnh.": "No wall surfaces found to flatten. Couldn't separate the background, so the whole photo was kept.",
+  "Bắt đầu": "Starting",
+  "Không tải được ảnh mẫu.": "Couldn't load the sample photo.",
+  "Đã chép ô mã. Dán vào một ô trống trong Colab.": "Code cell copied. Paste it into an empty cell in Colab.",
+  "Trình duyệt không cho chép. Mở tệp colab/o-ma.txt để chép tay.": "The browser won't allow copying. Open colab/o-ma.txt and copy it by hand.",
+  "Đo chiều sâu của ảnh": "Estimating the photo's depth",
+  "Card đồ họa không chạy được, chuyển sang bộ xử lý": "The graphics card didn't work; switching to the CPU"
+ },
+ "re": [
+  [
+   "^Nhà mẫu: ([\\d.,]+) mặt, rộng ([\\d.]+),(\\d) m, sâu ([\\d.]+),(\\d) m, cao ([\\d.]+),(\\d) m$",
+   "Sample house: $1 faces, $2.$3 m wide, $4.$5 m deep, $6.$7 m tall"
+  ],
+  [
+   "^Nhà mẫu: ([\\d.,]+) mặt, chưa có tỉ lệ thật, dùng Đo để đặt$",
+   "Sample house: $1 faces, no real-world scale yet (use Measure to set it)"
+  ],
+  [
+   "^Tượng mẫu: ([\\d.,]+) mặt, rộng ([\\d.]+),(\\d) m, sâu ([\\d.]+),(\\d) m, cao ([\\d.]+),(\\d) m$",
+   "Sample statue: $1 faces, $2.$3 m wide, $4.$5 m deep, $6.$7 m tall"
+  ],
+  [
+   "^Tượng mẫu: ([\\d.,]+) mặt, chưa có tỉ lệ thật, dùng Đo để đặt$",
+   "Sample statue: $1 faces, no real-world scale yet (use Measure to set it)"
+  ],
+  [
+   "^Mặt tiền mẫu: ([\\d.,]+) mặt, rộng ([\\d.]+),(\\d) m, sâu ([\\d.]+),(\\d) m, cao ([\\d.]+),(\\d) m$",
+   "Sample house front: $1 faces, $2.$3 m wide, $4.$5 m deep, $6.$7 m tall"
+  ],
+  [
+   "^Mặt tiền mẫu: ([\\d.,]+) mặt, chưa có tỉ lệ thật, dùng Đo để đặt$",
+   "Sample house front: $1 faces, no real-world scale yet (use Measure to set it)"
+  ],
+  [
+   "^(.+): ([\\d.,]+) mặt, rộng ([\\d.]+),(\\d) m, sâu ([\\d.]+),(\\d) m, cao ([\\d.]+),(\\d) m$",
+   "$1: $2 faces, $3.$4 m wide, $5.$6 m deep, $7.$8 m tall"
+  ],
+  [
+   "^(.+): ([\\d.,]+) mặt, chưa có tỉ lệ thật, dùng Đo để đặt$",
+   "$1: $2 faces, no real-world scale yet (use Measure to set it)"
+  ],
+  [
+   "^Dài ([\\d.]+),(\\d+) m\\.$",
+   "Length $1.$2 m."
+  ],
+  [
+   "^Đang mở (.+)$",
+   "Opening $1"
+  ],
+  [
+   "^Không mở được tệp: Tệp GLB này dùng nhiều ảnh dán, trang chỉ mở được tệp có một ảnh\\.$",
+   "Couldn't open the file: this GLB file uses several textures; the page can only open files with one texture."
+  ],
+  [
+   "^Không mở được tệp: Tệp GLB này không có lưới nào\\.$",
+   "Couldn't open the file: this GLB file has no meshes."
+  ],
+  [
+   "^Không mở được tệp: Tệp OBJ này không có mặt nào\\.$",
+   "Couldn't open the file: this OBJ file has no faces."
+  ],
+  [
+   "^Không mở được tệp: Tệp PLY này chỉ có điểm, không có mặt\\.$",
+   "Couldn't open the file: this PLY file has only points, no faces."
+  ],
+  [
+   "^Không mở được tệp: (.*)$",
+   "Couldn't open the file: $1"
+  ],
+  [
+   "^Tải nhà mẫu ([\\d.,]+)/([\\d.,]+) MB$",
+   "Downloading the sample house $1/$2 MB"
+  ],
+  [
+   "^Tải tượng mẫu ([\\d.,]+)/([\\d.,]+) MB$",
+   "Downloading the sample statue $1/$2 MB"
+  ],
+  [
+   "^Không tải được nhà mẫu: (.*)$",
+   "Couldn't download the sample house: $1"
+  ],
+  [
+   "^Không tải được tượng mẫu: (.*)$",
+   "Couldn't download the sample statue: $1"
+  ],
+  [
+   "^Đã ghi (.+)\\. Tỉ lệ 1:100, đơn vị mm\\.$",
+   "Saved $1. Scale 1:100, units in mm."
+  ],
+  [
+   "^Đã ghi (.+)\\. Bề ngang 100 mm, chỉnh lại trong phần mềm in nếu cần\\.$",
+   "Saved $1. Width set to 100 mm; adjust it in your slicer if needed."
+  ],
+  [
+   "^Đã ghi (.+)$",
+   "Saved $1"
+  ],
+  [
+   "^Chưa lưu được: Đã cắt hết mô hình, không còn gì để lưu\\.$",
+   "Couldn't save: the whole model has been trimmed away, nothing left to save."
+  ],
+  [
+   "^Chưa lưu được: (.*)$",
+   "Couldn't save: $1"
+  ],
+  [
+   "^Trình duyệt không chạy được phần dựng: không rõ lý do$",
+   "The browser couldn't run the builder: unknown reason"
+  ],
+  [
+   "^Trình duyệt không chạy được phần dựng: (.*)$",
+   "The browser couldn't run the builder: $1"
+  ],
+  [
+   "^Chưa dựng được: (.*)$",
+   "Couldn't build: $1"
+  ],
+  [
+   "^Tải mô hình đo chiều sâu (\\d+)/(\\d+) MB$",
+   "Downloading the depth model $1/$2 MB"
+  ]
+ ],
+ "ghi-chu": "Không dịch: chữ trong <code> (LOAI, Đồ vật, mo-hinh.glb là tham số Colab phải giữ nguyên), tên mục Colab (Runtime, T4 GPU), tên phần mềm. Tên tệp người dùng mở giữ nguyên. Số do mã in theo kiểu vi-VN (200.000; 2,5) giữ nguyên."
+}

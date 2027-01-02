@@ -263,7 +263,11 @@
       nc.title = toi ? t.veSang : t.veToi;
       nc.setAttribute('aria-label', nc.title);
     }
-    nn.textContent = '🌐 ' + TEN_NGU[NGU] + ' ▾';
+    nn.textContent = '';
+    nn.appendChild(document.createTextNode('🌐 '));
+    nn.appendChild(tao('span', 'rt-ten-dai', TEN_NGU[NGU]));
+    nn.appendChild(tao('span', 'rt-ten-ngan', NGU.toUpperCase()));
+    nn.appendChild(document.createTextNode(' ▾'));
     nn.setAttribute('aria-label', t.ngu + ': ' + TEN_NGU[NGU]);
     var li = bar.querySelectorAll('.rt-ngu-ds li');
     for (var i = 0; i < li.length; i++) li[i].setAttribute('aria-selected', li[i].getAttribute('data-ngu') === NGU ? 'true' : 'false');
@@ -404,8 +408,41 @@
 
   function gocPhai() {
     var dau = document.querySelector('.rt-dau');
-    if (dau) dau.appendChild(taoBar(true));
-    else document.body.appendChild(taoBar(false));
+    if (dau) { dau.appendChild(taoBar(true)); return; }
+    document.body.appendChild(taoBar(false));
+    if (chiNgu || !bar.getBoundingClientRect) return;
+    datGoc();
+    var hen = 0;
+    addEventListener('resize', function () { clearTimeout(hen); hen = setTimeout(datGoc, 200); });
+    addEventListener('load', function () { setTimeout(datGoc, 300); });
+    setTimeout(datGoc, 1200);
+  }
+  // Thanh nút nổi (trang không có khung): chọn góc không đè lên nút, liên kết, ô nhập của trang.
+  var GOC = [['top', 'right'], ['bottom', 'right'], ['bottom', 'left'], ['top', 'left']];
+  function datGoc() {
+    var ds = document.querySelectorAll('a[href], button, input, select, textarea, summary, [role=button], [tabindex]:not([tabindex="-1"]), .leaflet-control');
+    var tot = null, it_nhat = 1e9;
+    for (var g = 0; g < GOC.length; g++) {
+      bar.style.top = bar.style.bottom = bar.style.left = bar.style.right = 'auto';
+      bar.style[GOC[g][0]] = '6px'; bar.style[GOC[g][1]] = '6px';
+      var r = bar.getBoundingClientRect(), dem = 0;
+      for (var i = 0; i < ds.length && dem < it_nhat; i++) {
+        var e = ds[i];
+        if (bar.contains(e) || (e.closest && e.closest('.rt-chan'))) continue;
+        var q = e.getBoundingClientRect();
+        if (!q.width || !q.height) continue;
+        if (q.left < r.right + 4 && q.right > r.left - 4 && q.top < r.bottom + 4 && q.bottom > r.top - 4) {
+          var cs = getComputedStyle(e);
+          if (cs.visibility !== 'hidden' && cs.display !== 'none') dem++;
+        }
+      }
+      if (dem < it_nhat) { it_nhat = dem; tot = GOC[g]; }
+      if (!dem) break;
+    }
+    bar.style.top = bar.style.bottom = bar.style.left = bar.style.right = 'auto';
+    bar.style[tot[0]] = '6px'; bar.style[tot[1]] = '6px';
+    bar.classList.toggle('rt-bar-duoi', tot[0] === 'bottom');
+    bar.classList.toggle('rt-bar-trai', tot[1] === 'left');
   }
 
   // Chế độ sáng/tối có hiệu lực sớm nhất có thể để trang đỡ nháy.

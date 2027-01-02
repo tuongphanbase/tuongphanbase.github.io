@@ -1,0 +1,81 @@
+{
+ "t": {
+  "Trang": "Pages",
+  "Bot": "Bots",
+  "Giá hôm nay": "Today's prices",
+  "Dự án": "Projects",
+  "Mã nguồn": "Source code",
+  "Lần chạy gần nhất": "Latest run",
+  "Đang tải…": "Loading…",
+  "Trạng thái": "Status",
+  "Cập nhật": "Updated",
+  "Lịch đặt": "Schedule",
+  "Chưa có dữ liệu": "No data yet",
+  "Không rõ": "Unknown",
+  "vừa xong": "just now",
+  "Meme 9GAG": "9GAG memes",
+  "Meme hot nhất trên 9GAG: ảnh, video và GIF.": "The hottest memes on 9GAG: images, videos and GIFs.",
+  "Số bài trong lần gửi gần nhất": "Posts in the latest send",
+  "Mỗi 6 giờ": "Every 6 hours",
+  "Gửi email bình thường": "Sending emails normally",
+  "Không có meme mới để gửi": "No new memes to send",
+  "Không có bài mới để gửi": "No new posts to send",
+  "Bị Reddit chặn": "Blocked by Reddit",
+  "Reddit chặn API ẩn danh từ máy chủ GitHub, nên lần chạy này không gửi email.": "Reddit blocks anonymous API calls from GitHub's servers, so this run sent no email.",
+  "Thêm hai secret REDDIT_CLIENT_ID và REDDIT_CLIENT_SECRET vào repo (Settings → Secrets and variables → Actions) để bot gửi lại.": "Add the two secrets REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to the repo (Settings → Secrets and variables → Actions) so the bot can send again."
+ },
+ "re": [
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · vừa xong$",
+   "$1 · just now"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 phút trước$",
+   "$1 · 1 minute ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) phút trước$",
+   "$1 · $2 minutes ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 giờ trước$",
+   "$1 · 1 hour ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) giờ trước$",
+   "$1 · $2 hours ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 ngày trước$",
+   "$1 · 1 day ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) ngày trước$",
+   "$1 · $2 days ago"
+  ],
+  [
+   "^1 phút trước$",
+   "1 minute ago"
+  ],
+  [
+   "^(\\d+) phút trước$",
+   "$1 minutes ago"
+  ],
+  [
+   "^1 giờ trước$",
+   "1 hour ago"
+  ],
+  [
+   "^(\\d+) giờ trước$",
+   "$1 hours ago"
+  ],
+  [
+   "^1 ngày trước$",
+   "1 day ago"
+  ],
+  [
+   "^(\\d+) ngày trước$",
+   "$1 days ago"
+  ]
+ ]
+}

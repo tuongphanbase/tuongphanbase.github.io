@@ -1,0 +1,176 @@
+{
+ "t": {
+  "Gói nợ 4.499 căn nhà": "A Mortgage Pool of 4,499 Homes",
+  "Nhà ở Mỹ bị siết nợ, sao ngân hàng ở Đức lại gục?": "Homes in America were foreclosed. Why did banks in Germany collapse?",
+  "Đây là một gói nợ có thật. Năm 2006, Citigroup gom 4.499 khoản vay mua nhà ở Mỹ, trị giá 947 triệu đô la, rồi cắt ra bán khắp thế giới. Mỗi căn nhà nhỏ bên dưới là một khoản vay. Kéo thanh để siết nợ và xem ai mất tiền.": "This is a real mortgage pool. In 2006, Citigroup bundled 4,499 US home loans worth 947 million dollars, then sliced the bundle up and sold it around the world. Each little house below is one loan. Drag the slider to foreclose and see who loses money.",
+  "bị siết nợ, tức": "foreclosed, that's",
+  "Bán nhà xong vẫn mất": "After the house is sold, the lender still loses",
+  "khoản vay": "of the loan",
+  "gói nợ mất": "lost by the pool",
+  "4.499 căn nhà, nhà bị siết nợ tối đi": "4,499 houses; foreclosed houses go dark",
+  "Gói nợ được cắt thành tầng, tầng dưới ngập trước": "The pool is cut into tranches, and the bottom floods first",
+  "Hằng tháng, tiền trả nợ của 4.499 nhà chảy vào gói này. Người mua tầng trên cùng được trả trước, lãi thấp. Người mua tầng dưới được trả sau, lãi cao hơn, đổi lại mất tiền trước. Căn nhà vẽ đúng tỷ lệ tiền: mười hai tầng dưới cộng lại mới hơn một phần năm.": "Every month, the mortgage payments of 4,499 homes flow into this pool. Buyers of the top tranche get paid first, at a low interest rate. Buyers of the lower tranches get paid later, at higher rates, but lose money first in exchange. The house is drawn to scale by money: the twelve lower tranches together make up just over a fifth.",
+  "Căn nhà cắt ngang, chiều cao mỗi tầng theo số tiền": "Cross-section of the house; each floor's height reflects its dollar amount",
+  "Số tiền tính bằng triệu đô la. Vạch xanh bên trái cho biết tầng đó đã ngập bao nhiêu. Hạng do S&P chấm lúc bán, AAA là an toàn nhất, dưới BBB- bị coi là rác. CDO là gì thì xem phần ngay dưới. Tháng 4/2008 có thêm năm tầng bị hạ hạng, báo cáo không nói rõ tầng nào. Ba tầng nhỏ P, R, Rx không vẽ ở đây vì chỉ nhận vài khoản riêng.": "Amounts in millions of dollars. The blue bar on the left shows how much of each tranche is underwater. Ratings were given by S&P at the time of sale: AAA is the safest, anything below BBB- counts as junk. For what a CDO is, see the section just below. In April 2008 five more tranches were downgraded; the report doesn't say which. Three small tranches, P, R and Rx, aren't drawn here because they only receive a few specific payments.",
+  "Tầng ẩm khó bán, nên người ta xây nhà mới từ chính nó": "The damp floors were hard to sell, so they built new houses out of them",
+  "Các tầng hạng thấp ít người mua. Phố Wall gom tầng BBB của nhiều gói nợ khác nhau thành một gói mới, gọi là CDO, rồi lại cắt tầng. Khoảng 80% gói mới lại được chấm AAA. Lý lẽ là nhiều gói nợ sẽ không cùng ngập một lúc.": "Few people wanted the low-rated tranches. Wall Street gathered the BBB tranches of many different pools into a new pool, called a CDO, and sliced it into tranches again. About 80% of the new pool was rated AAA once more. The argument was that many pools wouldn't all flood at the same time.",
+  "Nơi ngập": "Where the flooding is",
+  "Chỉ một gói nợ gặp chuyện": "Only one pool gets into trouble",
+  "Giá nhà giảm khắp nước": "Home prices fall nationwide",
+  "Phần chân của sáu gói nợ, phóng to. Dải hồng là tầng BBB được lấy đi làm gói mới.": "The bottom of six mortgage pools, enlarged. The pink band is the BBB tranche taken to build the new pool.",
+  "Hạng AAA, 80%": "AAA rated, 80%",
+  "Hạng thấp, 20%": "Low rated, 20%",
+  "Gói mới làm từ sáu dải hồng.": "The new pool made from the six pink bands.",
+  "Chuyện đã xảy ra thật, tính tới cuối năm 2009": "What actually happened, as of the end of 2009",
+  "Phần trái phiếu bán năm 2005 đến 2007 bị suy giảm nặng, nghĩa là đã mất tiền gốc hoặc bị hạ xuống hai hạng thấp nhất:": "The share of bonds issued from 2005 to 2007 that became severely impaired, meaning they lost principal or were downgraded to the two lowest ratings:",
+  "Nợ nhà dưới chuẩn, lúc bán chấm hạng cao nhất": "Subprime mortgage bonds rated highest at issue",
+  "Nợ nhà dưới chuẩn, lúc bán chấm Baa, tương đương BBB": "Subprime mortgage bonds rated Baa, equivalent to BBB, at issue",
+  "CDO, lúc bán cũng chấm hạng cao nhất": "CDOs that were also rated highest at issue",
+  "Hạng theo Moody's. Nguồn: báo cáo FCIC, trang 228 và 229.": "Ratings by Moody's. Source: FCIC report, pages 228 and 229.",
+  "Tầng trên gần như khô. Vậy cái gì đánh gục ngân hàng?": "The top floors stayed almost dry. So what brought the banks down?",
+  "Tới năm 2010, phần lớn tầng AAA của các gói nợ nhà vẫn chưa mất đồng nào. Tổng lỗ thật của nợ nhà rủi ro ở Mỹ vào khoảng 300 tỷ đô la, nhỏ so với nền kinh tế 14.000 tỷ. Nhưng nhiều nơi cầm giấy nợ này bằng tiền đi vay, và phải vay lại vài tuần một lần.": "By 2010, most AAA tranches of mortgage pools still hadn't lost a cent. Actual losses on risky US mortgages came to about 300 billion dollars, small next to a 14 trillion dollar economy. But many holders had bought these bonds with borrowed money, and had to roll over that borrowing every few weeks.",
+  "Thử làm một ngân hàng như vậy: có 100 đồng giấy nợ, trong đó 96 đồng là đi vay.": "Try running a bank like that: you hold 100 dollars of mortgage bonds, 96 of which are borrowed.",
+  "Kỳ hạn vay": "Loan term",
+  "Vay từng tháng": "Borrow month to month",
+  "Vay mười năm": "Borrow for ten years",
+  "Người ta sợ, nên trả rẻ hơn": "People are scared, so they pay less",
+  "Bán hết giấy nợ bây giờ được": "Sell all the bonds now and you get",
+  "đồng": "dollars",
+  "Phải trả người cho vay": "Owed to lenders",
+  "Ngân hàng này là ví dụ đặt ra cho dễ hiểu, không phải số của ngân hàng nào. Ngoài đời, năm 2007 có quỹ đã ghi giá một CDO còn 7 xu trên một đô la trong khi nó vẫn mang hạng AAA.": "This bank is a made-up example to keep things simple, not any real bank's figures. In real life, in 2007 one fund marked a CDO down to 7 cents on the dollar while it still carried a AAA rating.",
+  "Một tháng hè năm 2007": "One summer month in 2007",
+  "IKB là ngân hàng Đức chuyên cho doanh nghiệp vừa vay. Nó lập một quỹ nằm ngoài sổ sách tên Rhineland, vay ngắn hạn để ôm 14 tỷ euro giấy nợ, 95% là CDO và loại tương tự. Cơ quan quản lý Đức khi đó không buộc IKB để dành vốn cho khoản này.": "IKB is a German bank that specializes in lending to mid-sized businesses. It set up an off-balance-sheet vehicle called Rhineland, which borrowed short-term to hold 14 billion euros of bonds, 95% of them CDOs and similar products. German regulators at the time didn't require IKB to set aside capital for it.",
+  "Moody's hạ hạng 399 trái phiếu nợ nhà trong một ngày. Trong tháng, ba tầng M-9, M-10, M-11 của gói nợ bạn vừa kéo cũng bị hạ. Lúc này 11% khoản vay trong gói đã quá hạn từ 90 ngày hoặc đang bị siết.": "Moody's downgrades 399 mortgage bonds in a single day. That month, three tranches of the pool you just dragged, M-9, M-10 and M-11, are also downgraded. By now 11% of the loans in the pool are 90+ days delinquent or in foreclosure.",
+  "IKB trấn an nhà đầu tư rằng việc hạ hạng chỉ ảnh hưởng ít.": "IKB reassures investors that the downgrades will have only a small impact.",
+  "Deutsche Bank thấy làm ăn với IKB quá rủi ro, cắt hạn mức cho vay.": "Deutsche Bank decides dealing with IKB is too risky and cuts its credit line.",
+  "KfW, cổ đông lớn nhất của IKB, công bố cứu ngân hàng này. Sau đó KfW gánh số giấy nợ của Rhineland, dự kiến mất tới 95%.": "KfW, IKB's largest shareholder, announces a rescue. KfW later takes over Rhineland's bonds, expecting to lose up to 95%.",
+  "BNP Paribas, ngân hàng lớn nhất nước Pháp, ngừng cho khách rút tiền khỏi ba quỹ vì không còn định giá nổi giấy nợ Mỹ. Trong nhóm quỹ của BNP góp phần châm ngòi có Parvest ABS Euribor, nơi đã mua 20 triệu đô la tầng M-2 ở trên. Các ngân hàng bắt đầu ngại cho nhau vay.": "BNP Paribas, France's largest bank, freezes withdrawals from three funds because it can no longer value US mortgage bonds. Among the BNP funds that helped set things off was Parvest ABS Euribor, which had bought 20 million dollars of the M-2 tranche above. Banks start getting wary of lending to each other.",
+  "Cục Dự trữ Liên bang Mỹ hứa cấp tiền, Ngân hàng Trung ương châu Âu bơm hàng tỷ euro vào thị trường qua đêm.": "The US Federal Reserve promises liquidity, and the European Central Bank pumps billions of euros into the overnight market.",
+  "8 đến 10": "Aug to Oct",
+  "Cheyne Finance, quỹ quản lý từ London và đã mua 7 triệu đô la tầng M-1, phải cơ cấu lại hoặc thanh lý, cùng ba quỹ khác giống nó.": "Cheyne Finance, a London-managed fund that had bought 7 million dollars of the M-1 tranche, has to restructure or liquidate, along with three similar funds.",
+  "Thu 2008": "Fall 2008",
+  "Lehman Brothers đổ. Người gửi tiền rút khỏi các quỹ tiền tệ Mỹ, vốn là nơi cho ngân hàng ngoài nước Mỹ vay đô la nhiều nhất. Giá vay giữa các ngân hàng lên mức chưa từng có, và nhà nước phải đứng ra cấp tiền thay.": "Lehman Brothers collapses. Depositors pull out of US money market funds, which had been the biggest dollar lenders to banks outside the US. Interbank borrowing costs hit record highs, and governments have to step in and provide the money instead.",
+  "Đọc trang này cần biết": "Good to know before reading this page",
+  "Mô hình đã làm gọn": "The model is simplified",
+  "Trang chỉ tính tiền mất chia từ dưới lên. Gói thật còn có lãi dư làm lớp đệm, khoản vay được trả trước hạn, và ngưỡng mất tăng dần từ 1% lên 3%. Mức mất của mỗi nhà là do bạn chọn, báo cáo không cho con số cuối cùng của gói này.": "The page only allocates losses from the bottom up. A real pool also has excess interest as a cushion, loans that are paid off early, and loss triggers that rise step by step from 1% to 3%. The loss per house is whatever you choose; the report doesn't give a final figure for this pool.",
+  "IKB không có tên trong gói này": "IKB isn't named in this pool",
+  "Báo cáo chỉ nêu một số người mua, và phần lớn ngân hàng nước ngoài được ghi theo nước chứ không theo tên. IKB gục vì những gói cùng loại, trong đó có 150 triệu đô la Abacus 2007-AC1, mất sạch.": "The report lists only some of the buyers, and most foreign banks are identified by country rather than by name. IKB collapsed because of similar pools, including 150 million dollars of Abacus 2007-AC1, which was wiped out.",
+  "Vụ Abacus": "The Abacus case",
+  "Ủy ban Chứng khoán Mỹ cáo buộc Goldman Sachs giấu nhà đầu tư rằng quỹ Paulson vừa góp phần chọn nợ vừa đặt cược cho nó sập. Tháng 7/2010 Goldman trả 550 triệu đô la để dàn xếp, không nhận cũng không phủ nhận cáo buộc, nhưng thừa nhận tài liệu chào bán thiếu thông tin.": "The US Securities and Exchange Commission charged Goldman Sachs with hiding from investors that the Paulson fund helped pick the loans while betting they would fail. In July 2010 Goldman paid 550 million dollars to settle, without admitting or denying the charges, but acknowledged the marketing materials were incomplete.",
+  "Nguyên nhân vẫn còn tranh cãi": "The causes are still debated",
+  "Báo cáo FCIC có phần phản đối in kèm. Ủy viên Peter Wallison cho rằng gốc rễ là chính sách nhà ở của chính phủ Mỹ, và trách đa số ủy ban chỉ tìm những gì hợp với giả định ban đầu.": "The FCIC report includes a dissent. Commissioner Peter Wallison argued the root cause was US government housing policy, and accused the majority of only looking for what fit their initial assumptions.",
+  "Nguồn, mở đọc ngày 30/12/2026": "Sources, opened and read on 30 Dec 2026",
+  "The Financial Crisis Inquiry Report": "The Financial Crisis Inquiry Report",
+  ", Ủy ban điều tra khủng hoảng tài chính Mỹ (FCIC), 27/1/2011. Gói nợ và người mua: trang 71, 72, 115 đến 117. CDO: 127 đến 129. Hạ hạng: 221, 222. Lỗ thật: 227 đến 229. IKB, BNP Paribas, Cheyne: 247 đến 253. Vay liên ngân hàng: 355. Ý kiến phản đối: 443.": ", Financial Crisis Inquiry Commission (FCIC), 27 Jan 2011. The pool and its buyers: pages 71, 72, 115–117. CDOs: 127–129. Downgrades: 221, 222. Actual losses: 227–229. IKB, BNP Paribas, Cheyne: 247–253. Interbank lending: 355. Dissenting views: 443.",
+  "US dollar money market funds and non-US banks": "US dollar money market funds and non-US banks",
+  ", Ngân hàng Thanh toán Quốc tế, 2/3/2009. Chỉ dùng phần tóm tắt.": ", Bank for International Settlements, 2 Mar 2009. Only the summary was used.",
+  "Thông cáo 2010-123": "Press release 2010-123",
+  ", Ủy ban Chứng khoán Mỹ, 15/7/2010.": ", US Securities and Exchange Commission, 15 Jul 2010.",
+  "Fannie Mae, Mỹ": "Fannie Mae, USA",
+  "Chase, Mỹ; một quỹ ở Trung Quốc; sáu quỹ đầu tư": "Chase, USA; a fund in China; six investment funds",
+  "Ba ngân hàng ở Đức, Ý, Pháp; Ngân hàng Vay mua nhà Liên bang Chicago; 11 quỹ": "Three banks in Germany, Italy and France; the Federal Home Loan Bank of Chicago; 11 funds",
+  "Hai ngân hàng ở Mỹ và Đức": "Two banks in the US and Germany",
+  "Hai ngân hàng ở Ý; Cheyne Finance, London; bốn nơi khác": "Two banks in Italy; Cheyne Finance, London; four others",
+  "Parvest ABS Euribor của BNP Paribas, Pháp; một ngân hàng ở Trung Quốc; một CDO; bốn công ty quản lý quỹ": "BNP Paribas's Parvest ABS Euribor, France; a bank in China; a CDO; four fund managers",
+  "Hai CDO; một công ty quản lý quỹ": "Two CDOs; a fund manager",
+  "Một CDO; một quỹ phòng hộ": "A CDO; a hedge fund",
+  "Hai CDO; một ngân hàng": "Two CDOs; a bank",
+  "Năm CDO; hai công ty quản lý quỹ": "Five CDOs; two fund managers",
+  "Ba CDO; một công ty quản lý quỹ": "Three CDOs; a fund manager",
+  "Không rõ": "Unknown",
+  "không": "none",
+  "Citigroup và Capmark, giữ tầng chót": "Citigroup and Capmark, holding the bottom tranche",
+  "Chót": "Bottom",
+  "Chưa nhà nào bị siết, tầng nào cũng nhận đủ tiền.": "No homes foreclosed yet; every tranche gets paid in full.",
+  "Nước chưa tới dải BBB nên gói mới còn nguyên. Kéo thêm số nhà bị siết nợ.": "The water hasn't reached the BBB band, so the new pool is intact. Drag up the number of foreclosures.",
+  "Gói mới mất trắng. Nước đã lên tới cả tầng AAA của gói nợ gốc.": "The new pool is wiped out. The water has reached even the AAA tranche of the original pool.",
+  "Giá chưa giảm. Bạn còn 4 đồng vốn của mình.": "Prices haven't fallen. You still have 4 dollars of your own capital.",
+  "Bạn vừa hết sạch vốn của mình. Người cho vay bắt đầu ngại.": "You've just run out of your own capital. Lenders are getting nervous.",
+  "Hai CDO": "Two CDOs",
+  "Ba CDO": "Three CDOs",
+  "Bị hạ hạng tháng 10/2007": "Downgraded Oct 2007",
+  "Bị hạ hạng tháng 7/2007": "Downgraded Jul 2007"
+ },
+ "re": [
+  [
+   "^1 nhà$",
+   "1 home"
+  ],
+  [
+   "^(\\d{1,3})\\.(\\d{3}) nhà$",
+   "$1,$2 homes"
+  ],
+  [
+   "^(\\d+) nhà$",
+   "$1 homes"
+  ],
+  [
+   "^Chót (.+)$",
+   "Bottom $1"
+  ],
+  [
+   "^Gói mất (\\d+) triệu đô la\\. Citigroup và Capmark ở tầng chót chịu hết, mọi người khác vẫn được trả đủ\\.$",
+   "The pool loses $1 million dollars. Citigroup and Capmark in the bottom tranche absorb all of it; everyone else still gets paid in full."
+  ],
+  [
+   "^Gói mất (\\d+) triệu đô la\\. 1 tầng dưới mất sạch, một tầng đang ngập dở\\. Tầng AAA, 78% số tiền, vẫn được trả đủ\\.$",
+   "The pool loses $1 million dollars. The bottom tranche is wiped out and another is partly underwater. The AAA tranche, 78% of the money, still gets paid in full."
+  ],
+  [
+   "^Gói mất (\\d+) triệu đô la\\. 1 tầng dưới mất sạch\\. Tầng AAA, 78% số tiền, vẫn được trả đủ\\.$",
+   "The pool loses $1 million dollars. The bottom tranche is wiped out. The AAA tranche, 78% of the money, still gets paid in full."
+  ],
+  [
+   "^Gói mất (\\d+) triệu đô la\\. (\\d+) tầng dưới mất sạch, một tầng đang ngập dở\\. Tầng AAA, 78% số tiền, vẫn được trả đủ\\.$",
+   "The pool loses $1 million dollars. The bottom $2 tranches are wiped out and one more is partly underwater. The AAA tranche, 78% of the money, still gets paid in full."
+  ],
+  [
+   "^Gói mất (\\d+) triệu đô la\\. (\\d+) tầng dưới mất sạch\\. Tầng AAA, 78% số tiền, vẫn được trả đủ\\.$",
+   "The pool loses $1 million dollars. The bottom $2 tranches are wiped out. The AAA tranche, 78% of the money, still gets paid in full."
+  ],
+  [
+   "^Gói mất (\\d+) triệu đô la\\. Cả mười hai tầng dưới mất sạch và nước đã chạm tầng AAA\\. Fannie Mae cùng các ngân hàng ở Đức, Ý, Pháp bắt đầu mất tiền\\.$",
+   "The pool loses $1 million dollars. All twelve lower tranches are wiped out and the water has reached the AAA tranche. Fannie Mae and the banks in Germany, Italy and France start losing money."
+  ],
+  [
+   "^Dải BBB mới ngập (\\d+)%\\. Phần hạng thấp của gói mới đỡ được, phần AAA còn khô\\.$",
+   "The BBB band is only $1% underwater. The low-rated part of the new pool absorbs it, and the AAA part stays dry."
+  ],
+  [
+   "^Một gói ngập, năm gói khô\\. Gói mới mất (\\d+)% và phần hạng thấp đỡ hết\\. Đây là điều các hãng xếp hạng đã tin\\.$",
+   "One pool floods, five stay dry. The new pool loses $1%, and the low-rated part absorbs all of it. This is what the rating agencies believed would happen."
+  ],
+  [
+   "^Gói mới mất (\\d+)%, nước đã vào phần AAA\\. Trong khi đó tầng AAA của gói nợ gốc vẫn khô\\.$",
+   "The new pool loses $1%, and the water has reached its AAA part. Meanwhile the AAA tranche of the original pool is still dry."
+  ],
+  [
+   "^Gói nợ gốc mất (\\d+),(\\d)%, tầng AAA của nó vẫn khô\\. Gói mới thì mất trắng, kể cả phần từng được chấm AAA\\.$",
+   "The original pool loses $1.$2%, and its AAA tranche is still dry. The new pool is wiped out, including the part that was rated AAA."
+  ],
+  [
+   "^Bạn còn 1 đồng vốn\\. Người cho vay vẫn yên tâm cho vay lại\\.$",
+   "You have 1 dollar of capital left. Lenders are still happy to roll over your loans."
+  ],
+  [
+   "^Bạn còn (\\d+) đồng vốn\\. Người cho vay vẫn yên tâm cho vay lại\\.$",
+   "You have $1 dollars of capital left. Lenders are still happy to roll over your loans."
+  ],
+  [
+   "^Tháng này không ai cho vay lại\\. Bạn phải bán, thiếu 1 đồng và vỡ nợ, dù các nhà trong tầng của bạn vẫn đang trả tiền đều\\.$",
+   "This month nobody will roll over your loans. You have to sell, come up 1 dollar short and default, even though the homes in your tranche are still paying on time."
+  ],
+  [
+   "^Tháng này không ai cho vay lại\\. Bạn phải bán, thiếu (\\d+) đồng và vỡ nợ, dù các nhà trong tầng của bạn vẫn đang trả tiền đều\\.$",
+   "This month nobody will roll over your loans. You have to sell, come up $1 dollars short and default, even though the homes in your tranche are still paying on time."
+  ],
+  [
+   "^Trên giấy bạn đã âm 1 đồng, nhưng chưa ai đòi được\\. Nếu các nhà vẫn trả nợ đều, bạn nhận đủ 100 đồng và qua khỏi\\.$",
+   "On paper you're 1 dollar in the hole, but nobody can demand it yet. If the homes keep paying, you collect the full 100 dollars and pull through."
+  ],
+  [
+   "^Trên giấy bạn đã âm (\\d+) đồng, nhưng chưa ai đòi được\\. Nếu các nhà vẫn trả nợ đều, bạn nhận đủ 100 đồng và qua khỏi\\.$",
+   "On paper you're $1 dollars in the hole, but nobody can demand it yet. If the homes keep paying, you collect the full 100 dollars and pull through."
+  ]
+ ]
+}

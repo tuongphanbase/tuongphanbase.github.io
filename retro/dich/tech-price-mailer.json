@@ -1,0 +1,398 @@
+{
+ "t": {
+  "Trang": "Pages",
+  "Bot": "Bots",
+  "Giá hôm nay": "Today's prices",
+  "Dự án": "Projects",
+  "Mã nguồn": "Source code",
+  "Đang tải...": "Loading...",
+  "Những ngày qua": "Recent days",
+  "vừa xong": "just now",
+  "Chưa chạy lần nào": "Never run",
+  "Đang chạy": "Running",
+  "Thành công": "Succeeded",
+  "Đã hủy": "Cancelled",
+  "Lỗi": "Failed",
+  "Theo lịch": "Scheduled",
+  "Chạy tay": "Manual run",
+  "Khi có mã mới": "On new code",
+  "Không tải được": "Could not load",
+  "Chưa có dữ liệu.": "No data yet.",
+  "Giá RAM/SSD/Laptop": "RAM/SSD/Laptop prices",
+  "Giá RAM / SSD / Laptop": "RAM / SSD / Laptop prices",
+  "Tìm theo tên sản phẩm...": "Search by product name...",
+  "Đóng": "Close",
+  "VGA - Card màn hình": "VGA - Graphics cards",
+  "PSU - Nguồn máy tính": "PSU - Power supplies",
+  "Màn hình": "Monitors",
+  "Sản phẩm": "Products",
+  "Giảm nhiều nhất (7 ngày)": "Biggest drop (7 days)",
+  "Tăng nhiều nhất (7 ngày)": "Biggest rise (7 days)",
+  "Nhà bán": "Seller",
+  "Giá": "Price",
+  "7 ngày": "7 days",
+  "1 tháng": "1 month",
+  "6 tháng": "6 months",
+  "1 năm": "1 year",
+  "Xem sản phẩm →": "View product →",
+  "không đổi": "unchanged",
+  "Chưa đủ lịch sử để vẽ biểu đồ (cần ít nhất 2 ngày có số liệu).": "Not enough history for a chart yet (it needs values on at least 2 days).",
+  "Sản phẩm ↑": "Product ↑",
+  "Sản phẩm ↓": "Product ↓",
+  "Nhà bán ↑": "Seller ↑",
+  "Nhà bán ↓": "Seller ↓",
+  "Giá ↑": "Price ↑",
+  "Giá ↓": "Price ↓",
+  "7 ngày ↑": "7 days ↑",
+  "7 ngày ↓": "7 days ↓",
+  "1 tháng ↑": "1 month ↑",
+  "1 tháng ↓": "1 month ↓",
+  "6 tháng ↑": "6 months ↑",
+  "6 tháng ↓": "6 months ↓",
+  "1 năm ↑": "1 year ↑",
+  "1 năm ↓": "1 year ↓",
+  "Mức giá Laptop": "Price level: Laptops",
+  "Mức giá RAM Laptop": "Price level: Laptop RAM",
+  "Mức giá SSD": "Price level: SSDs",
+  "Mức giá HDD": "Price level: HDDs",
+  "Mức giá VGA": "Price level: Graphics cards",
+  "Mức giá Mainboard": "Price level: Motherboards",
+  "Mức giá PSU": "Price level: Power supplies",
+  "Mức giá Màn hình": "Price level: Monitors"
+ },
+ "re": [
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Other categories over $3 days: $4. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Other categories over $3 days: $4. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Other categories over $1 days: $2. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Other categories over $1 days: $2. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Other categories over $3 days: $4. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Other categories over $3 days: $4. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Other categories over $3 days: $4. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Other categories over $3 days: $4. Green is up, red is down."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Other categories over $3 days: $4. Green is down (good when buying), red is up."
+  ],
+  [
+   "^Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Other categories over $1 days: $2. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Other categories over $1 days: $2. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Other categories over $1 days: $2. The small numbers are the low and the high."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Other categories over $1 days: $2. Green is up, red is down."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Other categories over $1 days: $2. Green is down (good when buying), red is up."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Other categories over $3 days: $4. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "The $1 items with the biggest price drops in $2 days. Other categories over $3 days: $4. Green is up, red is down."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "The $1 items with the biggest price drops in $2 days. Other categories over $3 days: $4. Green is down (good when buying), red is up."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Green is up, red is down."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Green is down (good when buying), red is up."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100. Other categories over $3 days: $4."
+  ],
+  [
+   "^Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Other categories over $1 days: $2. The small numbers are the low and the high."
+  ],
+  [
+   "^Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "Other categories over $1 days: $2. Green is up, red is down."
+  ],
+  [
+   "^Các nhóm khác, trong (\\d+) ngày: (.+)\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "Other categories over $1 days: $2. Green is down (good when buying), red is up."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. The small numbers are the low and the high."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Green is up, red is down."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Green is down (good when buying), red is up."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100. Other categories over $1 days: $2."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The $1 items with the biggest price drops in $2 days. The small numbers are the low and the high."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "The $1 items with the biggest price drops in $2 days. Green is up, red is down."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "The $1 items with the biggest price drops in $2 days. Green is down (good when buying), red is up."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Các nhóm khác, trong (\\d+) ngày: (.+)\\.$",
+   "The $1 items with the biggest price drops in $2 days. Other categories over $3 days: $4."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.\\ Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.$",
+   "The $1 items with the biggest price drops in $2 days. Price level is the combined price of the whole category, with the first day at 100."
+  ],
+  [
+   "^Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "The small numbers are the low and the high."
+  ],
+  [
+   "^Xanh là tăng, đỏ là giảm\\.$",
+   "Green is up, red is down."
+  ],
+  [
+   "^Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "Green is down (good when buying), red is up."
+  ],
+  [
+   "^Các nhóm khác, trong (\\d+) ngày: (.+)\\.$",
+   "Other categories over $1 days: $2."
+  ],
+  [
+   "^Mức giá là giá chung của cả nhóm hàng, ngày đầu là 100\\.$",
+   "Price level is the combined price of the whole category, with the first day at 100."
+  ],
+  [
+   "^(\\d+) món giảm giá nhiều nhất trong (\\d+) ngày\\.$",
+   "The $1 items with the biggest price drops in $2 days."
+  ],
+  [
+   "^Cập nhật lúc (.+)$",
+   "Updated $1"
+  ],
+  [
+   "^1 nhà bán$",
+   "1 seller"
+  ],
+  [
+   "^(\\d+) nhà bán$",
+   "$1 sellers"
+  ],
+  [
+   "^so với (\\d+/\\d+)$",
+   "vs $1"
+  ],
+  [
+   "^từ (\\d+/\\d+)$",
+   "since $1"
+  ],
+  [
+   "^([▲▼] [+-][\\d.,]+) điểm %$",
+   "$1 pts"
+  ],
+  [
+   "^(-?[\\d.,]+) đ$",
+   "$1 VND"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) đ · cao nhất (-?[\\d.,]+) đ$",
+   "low $1 VND · high $2 VND"
+  ],
+  [
+   "^(-?[\\d.,]+) ₫$",
+   "$1 ₫"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) ₫ · cao nhất (-?[\\d.,]+) ₫$",
+   "low $1 ₫ · high $2 ₫"
+  ],
+  [
+   "^(-?[\\d.,]+) triệu$",
+   "$1 million VND"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) triệu · cao nhất (-?[\\d.,]+) triệu$",
+   "low $1 million VND · high $2 million VND"
+  ],
+  [
+   "^(-?[\\d.,]+) tin$",
+   "$1 listings"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) tin · cao nhất (-?[\\d.,]+) tin$",
+   "low $1 listings · high $2 listings"
+  ],
+  [
+   "^thấp nhất (.+) · cao nhất (.+)$",
+   "low $1 · high $2"
+  ],
+  [
+   "^(.+): (.+), không đổi (?:so với|từ) (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, unchanged since $3 (low $4, high $5)"
+  ],
+  [
+   "^(.+): (.+), không đổi (?:so với|từ) (\\d+/\\d+)$",
+   "$1: $2, unchanged since $3"
+  ],
+  [
+   "^(.+): (.+), (.+) điểm % so với (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, $3 pts vs $4 (low $5, high $6)"
+  ],
+  [
+   "^(.+): (.+), (.+) điểm % so với (\\d+/\\d+)$",
+   "$1: $2, $3 pts vs $4"
+  ],
+  [
+   "^(.+): (.+), (.*)so với (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, $3vs $4 (low $5, high $6)"
+  ],
+  [
+   "^(.+): (.+), (.*)so với (\\d+/\\d+)$",
+   "$1: $2, $3vs $4"
+  ],
+  [
+   "^(.+): (.+), từ (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, since $3 (low $4, high $5)"
+  ],
+  [
+   "^(.+): (.+), từ (\\d+/\\d+)$",
+   "$1: $2, since $3"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · vừa xong$",
+   "$1 · just now"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 phút trước$",
+   "$1 · 1 minute ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) phút trước$",
+   "$1 · $2 minutes ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 giờ trước$",
+   "$1 · 1 hour ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) giờ trước$",
+   "$1 · $2 hours ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 ngày trước$",
+   "$1 · 1 day ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) ngày trước$",
+   "$1 · $2 days ago"
+  ],
+  [
+   "^1 phút trước$",
+   "1 minute ago"
+  ],
+  [
+   "^(\\d+) phút trước$",
+   "$1 minutes ago"
+  ],
+  [
+   "^1 giờ trước$",
+   "1 hour ago"
+  ],
+  [
+   "^(\\d+) giờ trước$",
+   "$1 hours ago"
+  ],
+  [
+   "^1 ngày trước$",
+   "1 day ago"
+  ],
+  [
+   "^(\\d+) ngày trước$",
+   "$1 days ago"
+  ]
+ ],
+ "ghi-chu": "Tên sản phẩm và tên cửa hàng (dữ liệu từ các shop) giữ nguyên. Nhãn data-label của ô bảng trên điện thoại (CSS ::before) không dịch được vì retro.js không đổi thuộc tính data-label."
+}

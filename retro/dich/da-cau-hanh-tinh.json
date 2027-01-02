@@ -1,0 +1,139 @@
+{
+ "t": {
+  "Đá cầu trên hành tinh khác": "Shuttlecock on Other Planets",
+  "Sân đá cầu ở năm nơi": "Shuttlecock courts on five worlds",
+  "Trang khác": "More sites",
+  "Đá cả năm": "Kick all five",
+  "Kiểu: một mình": "Mode: solo",
+  "Kiểu: với máy": "Mode: vs computer",
+  "Kiểu: hai người": "Mode: two players",
+  "Đo cầu thật": "Measure a real one",
+  "Về năm sân": "Back to all five",
+  "Tắt tiếng": "Mute",
+  "Bật tiếng": "Unmute",
+  "Đo quả cầu của bạn": "Measure your shuttlecock",
+  "Trọng lực và không khí của năm nơi là số đo thật. Riêng sức cản của quả cầu đá thì mình chưa tìm thấy ai công bố, nên trang ước chừng ở Trái Đất cầu rơi nhanh nhất 7 mét mỗi giây.": "The gravity and air of all five places are real measurements. But I couldn't find anyone who has published the drag of a kick shuttlecock, so the page estimates that on Earth it falls at most 7 metres per second.",
+  "Muốn đúng với quả cầu nhà bạn, thả nó từ ban công xuống sân, không ném, rồi bấm giờ. Càng cao càng chuẩn, từ 6 mét trở lên. Nhớ ngó xem bên dưới có ai không.": "To match your own shuttlecock, drop it (don't throw it) from a balcony to the ground and time the fall. The higher, the more accurate: 6 metres or more. Check that nobody is standing below first.",
+  "Thả từ độ cao": "Drop height",
+  "mét": "metres",
+  "Chạm đất sau": "Hits the ground after",
+  "giây": "seconds",
+  "Tính": "Calculate",
+  "Dùng số ước chừng": "Use the estimate",
+  "Xong": "Done",
+  "Cùng một cú đá, 7 mét mỗi giây. Xem quả nào về trước.": "Same kick, 7 metres per second. See which one lands first.",
+  "Cùng một cú đá, ở đâu cầu bay cao nhất? Bấm Đá cả năm để xem, rồi chạm vào một sân để chơi.": "Same kick everywhere: where does the shuttlecock fly highest? Press Kick all five to find out, then tap a court to play.",
+  "Khí Sao Kim đặc quá, đá hết sức cầu cũng không sang nổi bên kia. Nơi này chỉ tâng một mình được.": "Venus's air is so thick that even your hardest kick can't get the shuttlecock to the other side. You can only play solo here.",
+  "Máy thắng. Chạm để đá ván nữa.": "The computer wins. Tap to play again.",
+  "Bạn thắng! Chạm để đá ván nữa.": "You win! Tap to play again.",
+  "Bên phải thắng. Chạm để đá ván nữa.": "Right side wins. Tap to play again.",
+  "Bên trái thắng. Chạm để đá ván nữa.": "Left side wins. Tap to play again.",
+  "Lượt giao của bạn: chạm vào cầu để đá.": "Your serve: tap the shuttlecock to kick it.",
+  "Lượt giao của bên trái: chạm vào cầu để đá.": "Left side serves: tap the shuttlecock to kick it.",
+  "Lượt giao của bên phải: chạm vào cầu để đá.": "Right side serves: tap the shuttlecock to kick it.",
+  "Cầu rơi bên máy. Máy giao cầu.": "It landed on the computer's side. The computer serves.",
+  "Cầu rơi bên bạn. Lượt giao của bạn: chạm vào cầu để đá.": "It landed on your side. Your serve: tap the shuttlecock to kick it.",
+  "Cầu rơi bên trái. Lượt giao của bên trái: chạm vào cầu để đá.": "It landed on the left side. Left side serves: tap the shuttlecock to kick it.",
+  "Cầu rơi bên phải. Lượt giao của bên phải: chạm vào cầu để đá.": "It landed on the right side. Right side serves: tap the shuttlecock to kick it.",
+  "Máy giao cầu.": "The computer serves.",
+  "Cầu sang thì chạm vào chỗ nó rơi để đá trả.": "When the shuttlecock comes over, tap where it's falling to kick it back.",
+  "Mỗi người chạm ở nửa sân của mình, đúng chỗ cầu rơi.": "Each player taps on their own half, right where the shuttlecock is falling.",
+  "Tâng cầu một mình, chọn một sân để vào.": "Keep the shuttlecock up on your own. Pick a court to start.",
+  "Đá qua lại với máy, ai được 5 điểm trước thì thắng. Chọn một sân.": "Kick it back and forth with the computer; first to 5 points wins. Pick a court.",
+  "Hai người chung một màn hình, mỗi người một nửa sân. Chọn một sân.": "Two players on one screen, each with half the court. Pick a court.",
+  "Bạn xem lại hai số nhé: độ cao từ 1 đến 100 mét.": "Please check the two numbers: the height must be 1 to 100 metres.",
+  "Lâu quá so với một quả cầu đá. Bạn đo lại nhé.": "That's far too slow for a kick shuttlecock. Please measure again.",
+  "Sân trường nhà mình.": "Just like our schoolyard.",
+  "Không có không khí nên cầu cứ lộn vòng, không chịu quay đế xuống. Chờ lâu lắm đấy.": "No air, so the shuttlecock keeps tumbling and never turns its base down. You'll be waiting a long time.",
+  "Khí loãng quá, lông vũ gần như vô dụng.": "The air is so thin the feathers are almost useless.",
+  "Khí đặc gấp hơn 50 lần ở nhà. Đá hết sức mà cầu chỉ nảy lên một gang tay, phải tâng thật nhanh.": "The air is over 50 times denser than at home. Kick as hard as you like and it only rises a hand's width, so you have to kick fast.",
+  "Vệ tinh của Sao Thổ. Cầu rơi chậm như lông chim.": "Saturn's moon. The shuttlecock floats down like a feather."
+ },
+ "re": [
+  [
+   "^Sân trường nhà mình\\. Kỷ lục: (\\d+)\\. Chạm vào chỗ cầu để đá\\.$",
+   "Just like our schoolyard. Record: $1. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Sân trường nhà mình\\. Kỷ lục: (\\d+)\\.$",
+   "Just like our schoolyard. Record: $1."
+  ],
+  [
+   "^Sân trường nhà mình\\. Chạm vào chỗ cầu để đá\\.$",
+   "Just like our schoolyard. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Không có không khí nên cầu cứ lộn vòng, không chịu quay đế xuống\\. Chờ lâu lắm đấy\\. Kỷ lục: (\\d+)\\. Chạm vào chỗ cầu để đá\\.$",
+   "No air, so the shuttlecock keeps tumbling and never turns its base down. You'll be waiting a long time. Record: $1. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Không có không khí nên cầu cứ lộn vòng, không chịu quay đế xuống\\. Chờ lâu lắm đấy\\. Kỷ lục: (\\d+)\\.$",
+   "No air, so the shuttlecock keeps tumbling and never turns its base down. You'll be waiting a long time. Record: $1."
+  ],
+  [
+   "^Không có không khí nên cầu cứ lộn vòng, không chịu quay đế xuống\\. Chờ lâu lắm đấy\\. Chạm vào chỗ cầu để đá\\.$",
+   "No air, so the shuttlecock keeps tumbling and never turns its base down. You'll be waiting a long time. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Khí loãng quá, lông vũ gần như vô dụng\\. Kỷ lục: (\\d+)\\. Chạm vào chỗ cầu để đá\\.$",
+   "The air is so thin the feathers are almost useless. Record: $1. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Khí loãng quá, lông vũ gần như vô dụng\\. Kỷ lục: (\\d+)\\.$",
+   "The air is so thin the feathers are almost useless. Record: $1."
+  ],
+  [
+   "^Khí loãng quá, lông vũ gần như vô dụng\\. Chạm vào chỗ cầu để đá\\.$",
+   "The air is so thin the feathers are almost useless. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Khí đặc gấp hơn 50 lần ở nhà\\. Đá hết sức mà cầu chỉ nảy lên một gang tay, phải tâng thật nhanh\\. Kỷ lục: (\\d+)\\. Chạm vào chỗ cầu để đá\\.$",
+   "The air is over 50 times denser than at home. Kick as hard as you like and it only rises a hand's width, so you have to kick fast. Record: $1. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Khí đặc gấp hơn 50 lần ở nhà\\. Đá hết sức mà cầu chỉ nảy lên một gang tay, phải tâng thật nhanh\\. Kỷ lục: (\\d+)\\.$",
+   "The air is over 50 times denser than at home. Kick as hard as you like and it only rises a hand's width, so you have to kick fast. Record: $1."
+  ],
+  [
+   "^Khí đặc gấp hơn 50 lần ở nhà\\. Đá hết sức mà cầu chỉ nảy lên một gang tay, phải tâng thật nhanh\\. Chạm vào chỗ cầu để đá\\.$",
+   "The air is over 50 times denser than at home. Kick as hard as you like and it only rises a hand's width, so you have to kick fast. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Vệ tinh của Sao Thổ\\. Cầu rơi chậm như lông chim\\. Kỷ lục: (\\d+)\\. Chạm vào chỗ cầu để đá\\.$",
+   "Saturn's moon. The shuttlecock floats down like a feather. Record: $1. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Vệ tinh của Sao Thổ\\. Cầu rơi chậm như lông chim\\. Kỷ lục: (\\d+)\\.$",
+   "Saturn's moon. The shuttlecock floats down like a feather. Record: $1."
+  ],
+  [
+   "^Vệ tinh của Sao Thổ\\. Cầu rơi chậm như lông chim\\. Chạm vào chỗ cầu để đá\\.$",
+   "Saturn's moon. The shuttlecock floats down like a feather. Tap the shuttlecock to kick it."
+  ],
+  [
+   "^Còn (\\d+) quả đang bay\\.$",
+   "$1 still in the air."
+  ],
+  [
+   "^Trên Mặt Trăng cầu lên tới ([\\d,]+) mét, trên Sao Kim chỉ nhích lên (-?\\d+) cm\\. Chạm vào một sân để chơi\\.$",
+   "On the Moon it went up $1 metres; on Venus it rose just $2 cm. Tap a court to play."
+  ],
+  [
+   "^Rơi rồi, được (\\d+) quả\\. Kỷ lục: (\\d+)\\. Chạm để đá lại\\.$",
+   "It dropped! You got $1 kicks. Record: $2. Tap to go again."
+  ],
+  [
+   "^Rơi rồi\\. Kỷ lục: (\\d+)\\. Chạm để đá lại\\.$",
+   "It dropped. Record: $1. Tap to go again."
+  ],
+  [
+   "^Đang dùng: cầu rơi nhanh nhất ([\\d,]+) mét mỗi giây ở Trái Đất, khoảng ([\\d,]+) trên Titan và ([\\d,]+) trên Sao Hỏa\\.$",
+   "Now using: top falling speed of $1 metres per second on Earth, about $2 on Titan and $3 on Mars."
+  ],
+  [
+   "^Từ ([\\d,]+) mét, không có không khí cũng phải mất ([\\d,]+) giây\\. Bạn bấm giờ lại nhé\\.$",
+   "From $1 metres, even with no air it would take $2 seconds. Please time it again."
+  ]
+ ],
+ "ghi-chu": "Chữ vẽ trên canvas (tên hành tinh, 'bay X giây', 'm') không dịch được bằng tệp này. Số thập phân giữ dấu phẩy như mã in ra."
+}

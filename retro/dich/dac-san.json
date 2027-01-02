@@ -1,0 +1,280 @@
+{
+"t": {
+"Bản đồ đặc sản": "Regional Specialities Map",
+"Mở Bản đồ quán xá": "Open the Eateries Map",
+"🍜 Quán xá": "🍜 Eateries",
+"Danh sách món": "Dish list",
+"Tìm món, tỉnh… (không cần dấu)": "Search dishes, provinces… (accents optional)",
+"Tìm món": "Search dishes",
+"Lọc theo miền": "Filter by region",
+"Cả nước": "Whole country",
+"Lọc theo loại": "Filter by type",
+"Mọi loại": "All types",
+"Chưa thử": "Not tried yet",
+"Bỏ lọc": "Clear filters",
+"Món ghi": "Dishes marked",
+"chưa kiểm": "unverified",
+"là chỗ còn ít chắc chắn. Cả bảng được soạn từ hiểu biết chung, chưa đối chiếu từng nguồn; nút": "are less certain. The whole list was written from general knowledge and not checked source by source; the",
+"giúp tra lại. Tỉnh mới theo Nghị quyết 202/2025/QH15.": "button helps you double-check. New provinces follow Resolution 202/2025/QH15.",
+"Bản đồ": "Map",
+"Xem mọi món đang lọc": "Show all filtered dishes",
+"🍜 Tìm trong Quán xá": "🍜 Find in Eateries",
+"✓ Đã thử": "✓ Tried",
+"Đánh dấu đã thử": "Mark as tried",
+"Đã thử": "Tried",
+"Không có món nào khớp. Thử bỏ dấu hoặc bỏ bớt bộ lọc.": "No dishes match. Try without accents or remove some filters.",
+"Trình duyệt không cho lưu, dấu “đã thử” sẽ mất khi tải lại trang.": "Your browser won't allow saving, so “tried” marks will be lost when you reload.",
+"Miền Bắc": "Northern Vietnam",
+"Miền Trung": "Central Vietnam",
+"Miền Nam": "Southern Vietnam",
+"Món nước": "Soups & noodles",
+"Món mặn": "Savoury dishes",
+"Bánh": "Cakes (bánh)",
+"Trái cây": "Fruit",
+"Quà mang về": "Take-home gifts",
+"Đồ uống": "Drinks",
+"Cháo nấu với củ ấu tẩu đã sơ chế kỹ, vị đắng nhẹ, thường ăn buổi tối cho ấm người.": "Rice porridge cooked with carefully prepared ấu tẩu root; slightly bitter, usually eaten in the evening to keep warm.",
+"Bánh làm từ bột hạt tam giác mạch, nướng hoặc hấp, gắn với mùa hoa trên cao nguyên đá.": "Cakes made from buckwheat flour, grilled or steamed, tied to the buckwheat flower season on the stone plateau.",
+"Bánh cuốn chan nước dùng xương, ăn kèm thịt băm và chả.": "Steamed rice rolls served in bone broth, with minced pork and chả sausage.",
+"Hạt dẻ nhỏ, bùi và thơm, thường rang ăn vào mùa thu.": "Small, nutty, fragrant chestnuts, usually roasted in autumn.",
+"Miến làm từ củ dong riềng, sợi dai, dùng xào hoặc nấu canh.": "Glass noodles made from canna root; chewy, used stir-fried or in soup.",
+"Cá suối, cá hồ nướng than, ăn cùng rau rừng quanh hồ Ba Bể.": "Stream and lake fish grilled over charcoal, eaten with wild greens from around Ba Bể Lake.",
+"Bánh gai nhân đỗ xanh, gói lá chuối khô.": "Black ramie-leaf cakes filled with mung beans, wrapped in dried banana leaves.",
+"Cam vỏ sần, mọng nước, vị ngọt đậm.": "King oranges with bumpy skin, juicy and very sweet.",
+"Món hầm thịt và nội tạng ngựa hoặc bò với gia vị núi, có ở các chợ phiên vùng cao.": "A stew of horse or beef meat and offal with mountain spices, found at highland market days.",
+"Cá hồi nuôi bằng nước suối lạnh, ăn gỏi hoặc nấu lẩu.": "Salmon raised in cold stream water, eaten raw as gỏi or in hotpot.",
+"Xôi từ nếp Tú Lệ dẻo và thơm, thường ăn với muối vừng.": "Sticky rice from Tú Lệ glutinous rice, soft and fragrant, often eaten with sesame salt.",
+"Cốm làm từ lúa nếp non của thung lũng Tú Lệ.": "Green rice flakes made from young glutinous rice of the Tú Lệ valley.",
+"Cá suối gập đôi, nhồi gia vị rồi nướng, món của người Thái.": "Stream fish folded in half, stuffed with spices and grilled; a Thái dish.",
+"Gạo trồng ở cánh đồng Mường Thanh, hạt dẻo và thơm.": "Rice grown on the Mường Thanh fields, soft and fragrant.",
+"Nước chấm giã từ ớt, mắc khén và rau thơm của người Thái Tây Bắc.": "A Northwest Thái dipping sauce pounded from chilli, mắc khén pepper and herbs.",
+"Lợn nhỏ thả rông, thịt chắc, thường nướng hoặc luộc.": "Small free-range 'armpit' pigs with firm meat, usually grilled or boiled.",
+"Thịt trâu tẩm gia vị, hun khói trên gác bếp, xé ra ăn với chẩm chéo.": "Spiced buffalo meat smoked above the kitchen fire, torn into strips and eaten with chẩm chéo.",
+"Thịt bê luộc rồi chao giòn, chấm tương hoặc muối tiêu.": "Veal boiled and then flash-fried until crisp, dipped in soy sauce or salt and pepper.",
+"Cam ngọt thanh, mùa thu hoạch cuối năm.": "Mildly sweet oranges, harvested at the end of the year.",
+"Gạo nếp nướng trong ống tre, ăn với muối vừng hoặc thịt nướng.": "Sticky rice cooked in bamboo tubes over the fire, eaten with sesame salt or grilled meat.",
+"Chè búp sao khô, nước xanh, vị chát dịu rồi ngọt hậu.": "Roasted tea buds that make a green brew, gently astringent with a sweet aftertaste.",
+"Bánh chưng nhỏ, gói chặt, bày bán dọc quốc lộ 3.": "Small, tightly wrapped bánh chưng rice cakes sold along Highway 3.",
+"Vịt nhồi lá mắc mật, quay giòn da.": "Duck stuffed with mắc mật leaves and roasted until the skin is crisp.",
+"Phở trộn nước sốt chua ngọt, khoai, lạc, thịt quay.": "Phở noodles tossed in a sweet and sour sauce with sweet potato, peanuts and roast pork.",
+"Thịt ba chỉ hấp cách thủy với khoai môn, mềm và béo.": "Pork belly steamed with taro, tender and rich.",
+"Mực giã tay rồi rán vàng, giòn và dai.": "Hand-pounded squid cakes fried golden, crisp and springy.",
+"Loài sống ở bãi cát ven biển, phơi khô làm ngọt nước dùng hoặc nướng.": "A creature that lives on sandy beaches, dried to sweeten broths or grilled.",
+"Vải cùi dày, hạt nhỏ, chín vào đầu mùa hè.": "Lychees with thick flesh and small seeds, ripening in early summer.",
+"Mì gạo sợi nhỏ, phơi khô, dùng xào hoặc nấu canh.": "Thin dried rice noodles, used stir-fried or in soup.",
+"Bánh đa nướng giòn, rắc vừng.": "Crisp grilled rice crackers sprinkled with sesame.",
+"Thịt lợn lên men với thính gạo, gói lá ổi hoặc lá sung.": "Pork fermented with toasted rice powder, wrapped in guava or fig leaves.",
+"Bưởi nhỏ, múi mọng, ngọt mát.": "Small pomelos with juicy segments, sweet and refreshing.",
+"Cá ướp thính gạo rang rồi ủ chua.": "Fish cured with toasted rice powder and left to sour.",
+"Bánh dẻo bọc lá dong, nhân đỗ xanh, gắn với lễ cưới.": "Chewy cakes wrapped in dong leaves with mung bean filling, tied to weddings.",
+"Nem thính từ thịt và bì lợn, ăn kèm lá sung.": "Cured pork and pork skin with toasted rice powder, eaten with fig leaves.",
+"Bánh phở chan nước dùng xương bò trong và thơm.": "Phở noodles in a clear, fragrant beef bone broth.",
+"Chả nướng than hoa, ăn với bún và nước chấm chua ngọt.": "Pork patties grilled over charcoal, eaten with rice noodles and sweet and sour dipping sauce.",
+"Cá lăng tẩm nghệ, rán trên chảo cùng thì là và hành.": "Turmeric-marinated hemibagrus fish fried in a pan with dill and spring onions.",
+"Cốm từ lúa nếp non, gói lá sen, ngon nhất mùa thu.": "Green rice flakes from young glutinous rice wrapped in lotus leaves, best in autumn.",
+"Bánh cuốn tráng mỏng không nhân, ăn với chả và nước chấm.": "Thin, unfilled steamed rice rolls eaten with chả sausage and dipping sauce.",
+"Bánh đa đỏ nấu với riêu cua đồng, chả lá lốt, rau muống.": "Red rice noodles cooked with field crab broth, betel-leaf rolls and water spinach.",
+"Nem rán vuông, nhân thịt cua biển.": "Square fried spring rolls filled with sea crab.",
+"Bánh bột đậu xanh, đường, mỡ, mịn và ngọt.": "Smooth, sweet cakes of mung bean flour, sugar and lard.",
+"Bánh gai nhân đỗ, dừa và mỡ, vỏ đen bóng từ lá gai.": "Ramie-leaf cakes filled with mung beans, coconut and lard, with a glossy black skin.",
+"Vải thiều chín sớm, vị ngọt đậm.": "Early-ripening lychees with a deep sweetness.",
+"Nhãn cùi dày, ngọt sắc, xưa từng dâng tiến vua.": "Longans with thick, intensely sweet flesh, once offered as tribute to the king.",
+"Giống gà chân to, thịt chắc, thường luộc hoặc hấp.": "A chicken breed with huge legs and firm meat, usually boiled or steamed.",
+"Bánh từ gạo nếp, mạch nha, gấc, gừng, cắt thành thỏi.": "Sweet bars made from glutinous rice, malt syrup, gấc fruit and ginger.",
+"Bánh đa nấu với nước dùng cá rô đồng.": "Rice noodles in a broth made from field perch.",
+"Cá trắm kho nhiều giờ trong niêu đất đến nhừ xương.": "Black carp braised for hours in a clay pot until even the bones are soft.",
+"Chuối quả nhỏ, vỏ mỏng, thơm và ngọt.": "Small bananas with thin skin, fragrant and sweet.",
+"Phở nước dùng đậm, có nhiều nhà nghề làng Giao Cù.": "Phở with a rich broth; many phở families come from Giao Cù village.",
+"Nem thính nắm tròn, ăn kèm lá đinh lăng.": "Balls of cured meat with toasted rice powder, eaten with đinh lăng leaves.",
+"Bánh tròn nhỏ như hạt nhãn, giòn và ngọt.": "Small round biscuits the size of a longan seed, crunchy and sweet.",
+"Cơm cháy giòn, ăn với nước sốt thịt bò hoặc ruốc.": "Crispy scorched rice, eaten with beef sauce or pork floss.",
+"Thịt dê tái chanh, nướng hoặc hấp, ăn với lá sung.": "Mountain goat meat, lime-cured rare, grilled or steamed, eaten with fig leaves.",
+"Nem chua gói lá chuối, vị chua và thơm tỏi ớt.": "Fermented pork rolls wrapped in banana leaves, sour with garlic and chilli.",
+"Bánh gai nhân đỗ, dừa, nhỏ và mềm.": "Small, soft ramie-leaf cakes filled with mung beans and coconut.",
+"Cháo nấu với lươn đồng xào nghệ và rau răm.": "Rice porridge with field eel stir-fried with turmeric and Vietnamese coriander.",
+"Cam vỏ mỏng, mọng nước, trồng nhiều ở các huyện miền núi.": "Thin-skinned, juicy oranges, grown mostly in the mountain districts.",
+"Mít non muối chua, xào hoặc nấu canh.": "Pickled young jackfruit, stir-fried or cooked in soup.",
+"Kẹo lạc với mật mía và gừng, kẹp giữa hai lớp bánh tráng.": "Peanut candy with cane molasses and ginger, sandwiched between two rice papers.",
+"Bưởi vỏ mỏng, múi hồng, ngọt thanh.": "Thin-skinned pomelos with pink segments, mildly sweet.",
+"Bánh mướt mềm ăn với ram (nem rán) và nước chấm.": "Soft rice sheets eaten with ram (fried spring rolls) and dipping sauce.",
+"Sợi bánh từ bột gạo nấu với cá lóc hoặc tôm.": "Rice-flour noodles cooked with snakehead fish or shrimp.",
+"Khoai lang hấp, phơi nắng gió Lào đến dẻo.": "Sweet potatoes steamed and dried in the hot Lào wind until chewy.",
+"Sợi bột gạo nấu với cá lóc, ăn nóng buổi sáng.": "Rice-flour noodles cooked with snakehead fish, eaten hot in the morning.",
+"Hạt tiêu trồng trên đất đỏ bazan, cay nồng.": "Black pepper grown on red basalt soil, strong and pungent.",
+"Bún sợi to, nước dùng sả và mắm ruốc, giò heo, chả cua.": "Thick rice noodles in a broth of lemongrass and shrimp paste, with pork hock and crab cake.",
+"Cơm nguội trộn hến xào, tóp mỡ, rau, chan nước luộc hến.": "Cold rice mixed with stir-fried baby clams, pork crackling and herbs, with clam broth poured over.",
+"Bộ ba bánh bột gạo, bột lọc hấp, chấm nước mắm ngọt.": "A trio of steamed rice-flour and tapioca cakes, dipped in sweet fish sauce.",
+"Thịt heo luộc cuốn bánh tráng và rau, chấm mắm nêm.": "Boiled pork rolled in rice paper with herbs, dipped in mắm nêm anchovy sauce.",
+"Bún với chả cá chiên và hấp, nước dùng ngọt từ cá và rau củ.": "Rice noodles with fried and steamed fish cakes in a sweet broth of fish and vegetables.",
+"Sợi mì dày, ít nước, ăn với tôm, thịt, bánh tráng nướng.": "Thick noodles with a little broth, eaten with shrimp, pork and grilled rice crackers.",
+"Sợi mì vàng dai, xá xíu, rau Trà Quế, ít nước.": "Chewy yellow noodles with char siu pork and Trà Quế herbs, with a little broth.",
+"Cơm nấu nước luộc gà, ăn với gà ta xé phay.": "Rice cooked in chicken stock, eaten with shredded free-range chicken.",
+"Tỏi củ nhỏ, cay nồng, trồng trên cát núi lửa ở đảo Lý Sơn.": "Small, pungent garlic bulbs grown in volcanic sand on Lý Sơn Island.",
+"Hai món từ đường mía: kẹo gương mỏng giòn, đường phổi xốp.": "Two cane-sugar sweets: thin crunchy kẹo gương and airy đường phổi.",
+"Loài hến nhỏ ở sông Trà Khúc, nấu canh ăn với bánh tráng.": "Tiny clams from the Trà Khúc River, cooked in soup and eaten with rice crackers.",
+"Hàng chục loại lá rừng cuốn với thịt, tôm, chấm nước sốt đặc.": "Dozens of kinds of wild leaves rolled with meat and shrimp, dipped in a thick sauce.",
+"Bánh xèo nhỏ đổ khuôn, nhân tôm đất tươi.": "Small sizzling pancakes cooked in moulds, filled with fresh river shrimp.",
+"Bánh nếp đen từ lá gai, nhân đậu xanh và dừa.": "Black glutinous-rice cakes made with ramie leaves, filled with mung beans and coconut.",
+"Rượu gạo nấu thủ công ở thôn Bàu Đá, An Nhơn.": "Handmade rice wine from Bàu Đá hamlet, An Nhơn.",
+"Phở hai tô: một tô bánh phở trộn, một tô nước dùng riêng.": "'Two-bowl' phở: one bowl of dressed noodles, one bowl of broth on the side.",
+"Muối giã cùng kiến vàng, ớt, sả, chấm thịt và rau.": "Salt pounded with weaver ants, chilli and lemongrass, a dip for meat and vegetables.",
+"Mắt cá ngừ hầm thuốc bắc hoặc nướng.": "Tuna eyes stewed with Chinese herbs or grilled.",
+"Sò từ đầm Ô Loan, nướng hoặc xào me.": "Blood cockles from Ô Loan Lagoon, grilled or stir-fried with tamarind.",
+"Bánh canh sợi to nấu với hẹ, chả cá.": "Thick noodles cooked with garlic chives and fish cake.",
+"Cà phê vối rang đậm, pha phin.": "Dark-roasted robusta coffee brewed in a phin filter.",
+"Bún sợi đỏ, nước dùng cua, ăn với trứng và chả.": "Red rice noodles in crab broth, eaten with egg and chả.",
+"Bún chả cá, có nơi thêm sứa, nước dùng xương cá.": "Rice noodles with fish cakes, sometimes jellyfish, in a fish bone broth.",
+"Nem nướng than, cuốn bánh tráng, chấm nước sốt sệt.": "Charcoal-grilled pork sausage rolled in rice paper, dipped in a thick sauce.",
+"Tổ yến khai thác ở các đảo, chưng với đường phèn.": "Swiftlet nests harvested on the islands, double-boiled with rock sugar.",
+"Nho đỏ và nho xanh trồng trên đất nắng gió.": "Red and green grapes grown in the sunny, windy land.",
+"Bánh đổ khuôn đất, nhân trứng, tôm hoặc mực.": "Little cakes cooked in clay moulds, topped with egg, shrimp or squid.",
+"Bánh tráng nướng than với trứng, hành, xúc xích.": "Rice paper grilled over charcoal with egg, spring onion and sausage.",
+"Lẩu gà nấu với lá é, vị thơm cay nhẹ.": "Chicken hotpot with é leaves, fragrant and mildly spicy.",
+"Hoa atisô hầm hoặc phơi khô pha trà.": "Artichokes, stewed or dried to make tea.",
+"Canh nấu trong ống tre, dùng que thụt cho nhuyễn, món của người Mnông.": "Soup cooked in a bamboo tube and mashed with a stick; a Mnông dish.",
+"Nước mắm cá cơm ủ chượp trong thùng gỗ.": "Anchovy fish sauce fermented in wooden barrels.",
+"Thanh long ruột trắng và ruột đỏ, trồng nhiều quanh Phan Thiết.": "White- and red-fleshed dragon fruit, grown widely around Phan Thiết.",
+"Cá mai trộn thính, cuốn bánh tráng, chấm nước đậu phộng.": "Mai fish mixed with toasted rice powder, rolled in rice paper, dipped in peanut sauce.",
+"Cơm từ gạo tấm, sườn nướng, bì, chả trứng, mỡ hành.": "Broken rice with grilled pork chop, shredded pork skin, egg meatloaf and spring onion oil.",
+"Ổ bánh mì giòn, kẹp pa tê, thịt nguội, đồ chua.": "A crusty baguette filled with pâté, cold cuts and pickles.",
+"Hủ tiếu với tôm, gan, thịt băm, nước dùng xương ngọt.": "Hủ tiếu noodles with shrimp, liver and minced pork in a sweet bone broth.",
+"Măng cụt vườn ven sông Sài Gòn, chín giữa năm.": "Mangosteens from orchards along the Sài Gòn River, ripe in mid-year.",
+"Gà xé trộn với múi măng cụt non.": "Shredded chicken salad tossed with young mangosteen segments.",
+"Bánh nhỏ đổ khuôn, nhân tôm, ăn với rau sống.": "Small mould-cooked pancakes with shrimp, eaten with fresh herbs.",
+"Lẩu cá đuối nấu chua với măng.": "Sour stingray hotpot with bamboo shoots.",
+"Bưởi đường lá cam trồng ven sông Đồng Nai.": "Đường lá cam pomelos grown along the Đồng Nai River.",
+"Hạt điều rang muối, vùng trồng điều lớn của cả nước.": "Salt-roasted cashews from the country's largest cashew-growing area.",
+"Bánh tráng phơi qua sương đêm cho dẻo, cuốn thịt luộc.": "Rice paper left out in the night dew to soften, rolled with boiled pork.",
+"Muối giã với tôm khô và ớt, chấm trái cây.": "Salt pounded with dried shrimp and chilli, a dip for fruit.",
+"Rượu gạo nấu thủ công ở vùng Gò Đen, Bến Lức.": "Handmade rice spirit from the Gò Đen area, Bến Lức.",
+"Lạp xưởng tươi hoặc khô, nướng hoặc chiên.": "Fresh or dried Chinese-style sausage, grilled or fried.",
+"Sợi hủ tiếu nhỏ và dai, nước dùng xương, có thể ăn khô.": "Thin, chewy hủ tiếu noodles in bone broth, also eaten dry.",
+"Vú sữa vỏ xanh mỏng, ruột trắng ngọt như sữa.": "Star apples with thin green skin and sweet, milky white flesh.",
+"Nem chua gói lá chuối, vị chua ngọt nhẹ.": "Fermented pork rolls wrapped in banana leaves, mildly sweet and sour.",
+"Quýt vỏ cam đỏ, chín dịp Tết.": "Tangerines with reddish-orange skin, ripe for Tết.",
+"Kẹo nấu từ nước cốt dừa và mạch nha.": "Candy cooked from coconut cream and malt syrup.",
+"Bánh tráng nướng, có loại pha nước cốt dừa.": "Grilled rice crackers, some made with coconut cream.",
+"Bưởi múi ráo, ít hạt, trồng nhiều ở Bình Minh.": "Pomelos with dry segments and few seeds, grown widely in Bình Minh.",
+"Khoai lang tím trồng trên đất cát giồng.": "Purple sweet potatoes grown on sandy ridges.",
+"Bánh tét nhân đậu, thịt, trứng muối.": "Bánh tét rice cakes filled with beans, pork and salted egg.",
+"Dừa có cơm đặc dẻo như sáp, thường xay với đá và sữa.": "Coconuts with thick, waxy flesh, often blended with ice and milk.",
+"Bánh tét nếp nhuộm lá cẩm màu tím, nhân đậu và thịt.": "Bánh tét made with sticky rice dyed purple by lá cẩm leaves, filled with beans and pork.",
+"Lẩu nấu từ mắm cá linh, cá sặc, ăn với nhiều rau đồng.": "Hotpot made from fermented linh and sặc fish, eaten with lots of field greens.",
+"Khóm (dứa) trồng trên đất phèn, ngọt và thơm.": "Pineapples grown on acid sulphate soil, sweet and fragrant.",
+"Bánh vỏ ngàn lớp, nhân đậu xanh, sầu riêng, trứng muối.": "Flaky pastries with mung bean, durian and salted egg filling.",
+"Bún với nước lèo nấu mắm bò hóc của người Khmer.": "Rice noodles in a Khmer broth made with fermented fish paste.",
+"Nhiều loại mắm cá: mắm thái, mắm linh, mắm sặc.": "Many kinds of fermented fish: mắm thái, mắm linh, mắm sặc.",
+"Bảy món từ thịt bò, nướng, nhúng, hấp.": "Seven beef dishes: grilled, dipped in hot broth and steamed.",
+"Đường nấu từ nước cây thốt nốt vùng Bảy Núi.": "Sugar boiled from the sap of palmyra palms in the Bảy Núi area.",
+"Bún với cá lóc, nước dùng nghệ vàng.": "Rice noodles with snakehead fish in a golden turmeric broth.",
+"Nước mắm cá cơm ủ trong thùng gỗ trên đảo.": "Anchovy fish sauce fermented in wooden barrels on the island.",
+"Cá trích tươi trộn dừa nạo, cuốn bánh tráng.": "Fresh herring mixed with grated coconut, rolled in rice paper.",
+"Sợi bánh tằm ăn với nước cốt dừa và thịt.": "Bánh tằm noodles eaten with coconut cream and pork.",
+"Bún sợi to, nước dùng cay nồng, thịt bò.": "Thick rice noodles in a fiery broth with beef.",
+"Cua biển rừng ngập mặn, chắc thịt, hấp hoặc rang me.": "Mangrove mud crabs with firm meat, steamed or stir-fried with tamarind.",
+"Ba khía muối, trộn tỏi ớt chua ngọt.": "Salted small mangrove crabs, mixed with garlic and chilli, sweet and sour."
+},
+"re": [
+[
+"^Món nước · (.+)$",
+"Soups & noodles · $1"
+],
+[
+"^· Món nước$",
+"· Soups & noodles"
+],
+[
+"^(.+) · Món nước$",
+"$1 · Soups & noodles"
+],
+[
+"^Món mặn · (.+)$",
+"Savoury dishes · $1"
+],
+[
+"^· Món mặn$",
+"· Savoury dishes"
+],
+[
+"^(.+) · Món mặn$",
+"$1 · Savoury dishes"
+],
+[
+"^Bánh · (.+)$",
+"Cakes (bánh) · $1"
+],
+[
+"^· Bánh$",
+"· Cakes (bánh)"
+],
+[
+"^(.+) · Bánh$",
+"$1 · Cakes (bánh)"
+],
+[
+"^Trái cây · (.+)$",
+"Fruit · $1"
+],
+[
+"^· Trái cây$",
+"· Fruit"
+],
+[
+"^(.+) · Trái cây$",
+"$1 · Fruit"
+],
+[
+"^Quà mang về · (.+)$",
+"Take-home gifts · $1"
+],
+[
+"^· Quà mang về$",
+"· Take-home gifts"
+],
+[
+"^(.+) · Quà mang về$",
+"$1 · Take-home gifts"
+],
+[
+"^Đồ uống · (.+)$",
+"Drinks · $1"
+],
+[
+"^· Đồ uống$",
+"· Drinks"
+],
+[
+"^(.+) · Đồ uống$",
+"$1 · Drinks"
+],
+[
+"^\\(nay thuộc (.+)\\)$",
+"(now part of $1)"
+],
+[
+"^· nay (.+)$",
+"· now $1"
+],
+[
+"^(\\d+) món$",
+"$1 dishes"
+],
+[
+"^(\\d+) / (\\d+) món$",
+"$1 / $2 dishes"
+],
+[
+"^đã thử (\\d+)$",
+"tried $1"
+],
+[
+"^Tìm “(.+)” trong các quán bạn đã ghi$",
+"Search for “$1” in the eateries you've saved"
+],
+[
+"^Không tải được dữ liệu món \\((.+)\\)\\. Hãy tải lại trang\\.$",
+"Couldn't load the dish data ($1). Please reload the page."
+]
+],
+"ghi-chu": "Tên món, tên tỉnh và nơi giữ tiếng Việt; đã dịch 140 mô tả món."
+}

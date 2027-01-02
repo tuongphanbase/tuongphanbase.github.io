@@ -1,0 +1,442 @@
+{
+ "t": {
+  "Kéo sợi chỉ thời trang nhanh": "Pull the Thread on Fast Fashion",
+  "Kéo sợi chỉ xem con số nào bung": "Pull a thread and see which number unravels",
+  "Chín con số hay được nhắc về thời trang nhanh, thêu trên một chiếc áo. Kéo một sợi, bạn lần ngược từ người nhắc lại tới người nói đầu tiên. Có số gỡ nút ra vẫn chắc, có số tuột sạch.": "Nine numbers often quoted about fast fashion, embroidered on a T-shirt. Pull a thread and you trace it back from the people repeating it to whoever said it first. Some numbers hold up once the knot comes undone; some unravel completely.",
+  "Kéo hết": "Pull them all",
+  "Khâu lại": "Sew it back up",
+  "Cùng một áo thun, nước tưới chênh nhau 23 lần": "Same T-shirt, 23 times the irrigation water",
+  "Con số 2.700 lít có gốc, nhưng nó là trung bình thế giới, và bốn phần mười là nước mưa rơi xuống ruộng bông. Bông Brazil hầu như chỉ uống nước mưa. Bông Turkmenistan và Uzbekistan gần như chỉ sống bằng nước tưới.": "The 2,700-liter figure has a real source, but it's a world average, and four tenths of it is rain falling on cotton fields. Brazilian cotton drinks almost nothing but rain. Cotton in Turkmenistan and Uzbekistan lives almost entirely on irrigation.",
+  "Hỏi “bông trồng ở đâu” có ích hơn hỏi “áo tốn bao nhiêu nước”.": "Asking “where was the cotton grown?” is more useful than asking “how much water does a shirt use?”",
+  "Lít nước cho 250 g vải bông thành phẩm, chưa tính phần nước để pha loãng chất thải. Mình chia từ bảng 3.5 của báo cáo UNESCO-IHE 2005, số liệu mùa vụ 1997 đến 2001, nên hãy đọc như so sánh giữa các nơi, đừng đọc như số của năm nay.": "Liters of water per 250 g of finished cotton fabric, not counting the water needed to dilute waste. I divided these from table 3.5 of the 2005 UNESCO-IHE report, using crop data for 1997 to 2001, so read them as a comparison between places, not as this year's figures.",
+  "Hơn nửa khí thải nằm ở khâu dệt, nhuộm và hoàn tất vải": "More than half the emissions come from weaving, dyeing and finishing",
+  "Trồng bông, khai thác nguyên liệu": "Growing cotton, extracting raw materials",
+  "241 triệu tấn CO₂ tương đương": "241 million tonnes CO₂ equivalent",
+  "Kéo sợi": "Spinning yarn",
+  "156 triệu tấn": "156 million tonnes",
+  "Dệt, nhuộm, hoàn tất vải": "Weaving, dyeing, finishing fabric",
+  "536 triệu tấn": "536 million tonnes",
+  "Cắt may": "Cutting and sewing",
+  "91 triệu tấn": "91 million tonnes",
+  "Viện Tài nguyên Thế giới (WRI) và Apparel Impact Institute ước tính cho năm 2019, tổng 1,025 tỉ tấn. Chưa tính giặt, sấy và vứt bỏ. Chính nhóm tác giả gọi đây là ước tính thô, dùng để biết nên sửa khâu nào trước.": "Estimate by the World Resources Institute (WRI) and the Apparel Impact Institute for 2019, totaling 1.025 billion tonnes. It doesn't include washing, drying or disposal. The authors themselves call it a rough estimate, meant to show which stage to fix first.",
+  "Phần đã tốn rồi thì chỉ còn cách mặc nhiều lần hơn": "What's already spent can only be offset by wearing it more",
+  "Một áo thun bông 250 g, mặc": "A 250 g cotton T-shirt, worn",
+  "lần rồi bỏ. Mỗi lần mặc gánh:": "times and then thrown away. Each wear carries:",
+  "lít nước": "liters of water",
+  "gam CO₂ tương đương": "grams CO₂ equivalent",
+  "Lấy 2.720 lít nước (UNESCO-IHE) và 17 kg CO₂ tương đương cho mỗi kg vải (Quỹ Ellen MacArthur, trung bình mọi loại vải) rồi chia đều. Chưa tính giặt giũ, nên đây là cách hình dung, không phải dấu chân thật của chiếc áo bạn đang mặc.": "Takes 2,720 liters of water (UNESCO-IHE) and 17 kg of CO₂ equivalent per kg of fabric (Ellen MacArthur Foundation, average across all fabrics) and divides them evenly. Washing isn't included, so this is a way to picture it, not the real footprint of the shirt you're wearing.",
+  "Đọc từ đâu, và chỗ nào chưa lần được": "Where this comes from, and what I couldn't trace",
+  "Các nguồn đã mở, đọc ngày 30/12/2026": "Sources opened and read on 30 Dec 2026",
+  "Chưa lần được": "Not yet traced",
+  "Thông cáo UNECE tháng 7/2018": "UNECE press release, July 2018",
+  ", nơi Liên Hợp Quốc dẫn cho con số 10%. Trang chặn trình duyệt của mình, nên mình không biết trong đó có dẫn tiếp nguồn nào không.": ", which the UN cites for the 10% figure. The page blocks my browser, so I don't know whether it cites any further source.",
+  "Bài của Alden Wicker trên Racked và Vox, bài của New York Times": "Alden Wicker's pieces in Racked and Vox, and a New York Times article",
+  "về câu “ngành ô nhiễm thứ hai”. Mình chỉ đọc lời kể lại trong báo cáo của Transformers Foundation.": "on the “second most polluting industry” claim. I only read the account of them in the Transformers Foundation report.",
+  "92 triệu tấn rác dệt may mỗi năm": "92 million tonnes of textile waste a year",
+  "và": "and",
+  "bông dùng 25% thuốc trừ sâu thế giới": "cotton uses 25% of the world's pesticides",
+  ": hai số rất hay gặp, mình chưa mở được nguồn gốc nên không thêu lên áo.": ": two numbers you see all the time, but I couldn't open their original sources, so they're not embroidered on the shirt.",
+  "Dữ liệu bán hàng của Euromonitor": "Euromonitor sales data",
+  ", gốc của “100 tỉ món” và “giảm 36% số lần mặc”: phải mua mới xem được.": ", the source of “100 billion garments” and “36% fewer wears”: it's behind a paywall.",
+  "Cách xếp loại": "How they're graded",
+  "Giữ được:": "Holds up:",
+  "tìm ra phép tính gốc, và nó nói đúng điều người ta nhắc lại.": "the original calculation was found, and it says what people repeat.",
+  "Sờn:": "Frayed:",
+  "có gốc, nhưng dọc đường rơi mất chữ, đổi nghĩa, hoặc gốc yếu hơn lời nhắc lại.": "there's a source, but along the way words got dropped, the meaning changed, or the source is weaker than the claim.",
+  "Bung hết:": "Unraveled:",
+  "mình không tìm ra phép tính hay phép đo nào đứng sau. Bung không có nghĩa là ngành này sạch, chỉ là con số ấy chưa chứng minh được gì.": "I couldn't find any calculation or measurement behind it. Unraveled doesn't mean the industry is clean, only that the number doesn't prove anything yet.",
+  "Transformers Foundation do các hãng denim và bông góp tiền, nên mình chỉ dùng báo cáo của họ cho việc ai đã đi tìm nguồn, không dùng cho số liệu về bông.": "Transformers Foundation is funded by denim and cotton companies, so I only use its report to see who went looking for sources, not for cotton data.",
+  "WRI và Apparel Impact Institute, Roadmap to Net Zero, 11/2021, trang 1, 5 và 11": "WRI and Apparel Impact Institute, Roadmap to Net Zero, Nov 2021, pages 1, 5 and 11",
+  "Quỹ Ellen MacArthur, A New Textiles Economy, 11/2017, trang 18 đến 21, 36 đến 38, 125 đến 127, 132 và 133": "Ellen MacArthur Foundation, A New Textiles Economy, Nov 2017, pages 18–21, 36–38, 125–127, 132 and 133",
+  "Chapagain, Hoekstra và cộng sự, The water footprint of cotton consumption, UNESCO-IHE, 9/2005, trang 18 và 21": "Chapagain, Hoekstra et al., The water footprint of cotton consumption, UNESCO-IHE, Sep 2005, pages 18 and 21",
+  "McKinsey, Style that’s sustainable, 20/10/2016, bản đã đính chính": "McKinsey, Style that’s sustainable, 20 Oct 2016, corrected version",
+  "IUCN, Primary Microplastics in the Oceans, 2017, trang 20 và 21": "IUCN, Primary Microplastics in the Oceans, 2017, pages 20 and 21",
+  "Cơ quan Môi trường châu Âu, Microplastics from textiles, 10/2/2022": "European Environment Agency, Microplastics from textiles, 10 Feb 2022",
+  "Thời Nay, báo Nhân Dân, 8/3/2023": "Thời Nay, Nhân Dân newspaper, 8 Mar 2023",
+  "Transformers Foundation, Cotton: A Case Study in Misinformation, 2021, trang 3, 6 và 8": "Transformers Foundation, Cotton: A Case Study in Misinformation, 2021, pages 3, 6 and 8",
+  "Morgan và Birtwistle, An investigation of young fashion consumers’ disposal habits, 2009, chỉ đọc tóm tắt": "Morgan and Birtwistle, An investigation of young fashion consumers’ disposal habits, 2009, abstract only",
+  "Barnardo’s, trang tin mà link cũ của khảo sát 2015 nay dẫn tới": "Barnardo’s, the news page the old link to its 2015 survey now redirects to",
+  "khí thải": "emissions",
+  "toàn cầu": "worldwide",
+  "Thời trang gây 10% khí thải toàn cầu": "Fashion causes 10% of global emissions",
+  "Viết rằng Quỹ Ellen MacArthur quy cho ngành thời trang 10% CO₂ toàn cầu.": "Writes that the Ellen MacArthur Foundation attributes 10% of global CO₂ to the fashion industry.",
+  "Quỹ Ellen MacArthur, 2017": "Ellen MacArthur Foundation, 2017",
+  "Ở các trang về khí hậu mình đọc, báo cáo này ghi 1,2 tỉ tấn và 2% ngân sách carbon. Không thấy 10%.": "On the climate pages I read, this report gives 1.2 billion tonnes and 2% of the carbon budget. No 10% anywhere.",
+  "Thông cáo UNECE, 7/2018": "UNECE press release, Jul 2018",
+  "Trang chặn trình duyệt của mình, chỉ đứt ở đây.": "The page blocks my browser; the trail breaks here.",
+  "Các nhóm có phép tính ra từ 2% đến gần 7%": "Groups that actually did the math got anywhere from 2% to nearly 7%",
+  "WRI ra khoảng 2% cho năm 2019. Bảng so sánh của họ ghi 4% cho McKinsey và Global Fashion Agenda, 6,7% cho Quantis. WRI còn dặn: các ước tính này, kể cả của họ, không đủ chắc để tuyên bố ngành may chiếm bao nhiêu phần trăm.": "WRI arrived at about 2% for 2019. Its comparison table lists 4% for McKinsey and Global Fashion Agenda, and 6.7% for Quantis. WRI also cautions that these estimates, its own included, aren't solid enough to declare what percentage the apparel industry accounts for.",
+  "một áo thun": "per T-shirt",
+  "Một áo thun bông tốn 2.700 lít nước": "A cotton T-shirt takes 2,700 liters of water",
+  "Lời nhắc lại": "The repeat",
+  "Thường chỉ có con số, không nói đó là nước gì, trồng ở đâu.": "Usually just the number, without saying what kind of water or where the cotton was grown.",
+  "Bảng 4.4: áo thun 250 g tốn 2.720 lít. Gồm 1.230 lít nước tưới và nước nhà máy, 1.110 lít nước mưa, 380 lít để pha loãng chất thải.": "Table 4.4: a 250 g T-shirt takes 2,720 liters. That's 1,230 liters of irrigation and factory water, 1,110 liters of rain, and 380 liters to dilute waste.",
+  "2.720 lít, và 1.110 lít trong đó là nước mưa": "2,720 liters, and 1,110 of them are rain",
+  "Số liệu mùa vụ 1997 đến 2001, tính trung bình thế giới. Bông trồng ở nơi khô hạn và nơi mưa nhiều khác nhau rất xa, xem dải xanh bên dưới.": "Crop data for 1997 to 2001, as a world average. Cotton grown in dry places and in rainy places differs enormously; see the blue bars below.",
+  "nước thải": "wastewater",
+  "Thời trang thải ra 20% nước thải toàn cầu": "Fashion produces 20% of global wastewater",
+  "Cũng câu ấy, cũng không ghi nguồn.": "Same line, also with no source.",
+  "Khoảng 124 lít nước thải nhà máy cho một áo thun": "About 124 liters of factory wastewater per T-shirt",
+  "Đây là số đo ở khâu tẩy, nhuộm, in và hoàn tất: 496 m³ cho mỗi tấn vải bông, theo số của Cơ quan Bảo vệ Môi trường Mỹ năm 1996 dẫn trong báo cáo UNESCO-IHE. Mình chia ra 250 g. Tỉ lệ trên toàn thế giới thì mình không tìm được phép tính nào.": "This is the figure measured for bleaching, dyeing, printing and finishing: 496 m³ per tonne of cotton fabric, from 1996 US Environmental Protection Agency figures cited in the UNESCO-IHE report. I divided it down to 250 g. I couldn't find any calculation for a worldwide share.",
+  "lần mặc": "wears",
+  "rồi vứt": "then binned",
+  "Mỗi món đồ chỉ được mặc 7 lần rồi vứt": "Clothes are worn only 7 times before being thrown away",
+  "Khảo sát 1.500 phụ nữ, do chính hội công bố. Link cũ nay chỉ về trang tin chung, bài trước 2020 phải hỏi phòng báo chí.": "A survey of 1,500 women, published by the charity itself. The old link now just goes to its general news page; articles from before 2020 have to be requested from its press office.",
+  "Số lần mặc giảm 36% trong 15 năm": "Number of wears fell 36% in 15 years",
+  "Đây là phép tính cho cả thế giới của Quỹ Ellen MacArthur, dựa trên dữ liệu bán hàng. Con số 7 là của một nhóm người ở Anh, về một phần tủ đồ, không phải của mọi chiếc áo.": "This is the Ellen MacArthur Foundation's worldwide calculation, based on sales data. The figure of 7 comes from a group of people in the UK, about part of their wardrobe, not every piece of clothing.",
+  "xe rác": "garbage truck",
+  "mỗi giây": "every second",
+  "Mỗi giây một xe rác quần áo bị chôn hoặc đốt": "Every second, a garbage truck of clothes is landfilled or burned",
+  "Nhắc đúng nguyên văn, không ghi nguồn.": "Repeated word for word, with no source.",
+  "Trang 37 có câu này, chú thích 61 cho biết cỡ xe: 17,5 m³, nén 150 kg mỗi m³, tức khoảng 2,6 tấn.": "Page 37 has this line, and footnote 61 gives the truck size: 17.5 m³, compacted at 150 kg per m³, or about 2.6 tonnes.",
+  "Đúng cỡ, hơi làm tròn lên": "About right, slightly rounded up",
+  "Mình tính lại bằng số của chính báo cáo: 87% của 53 triệu tấn sợi làm quần áo là một xe mỗi 1,8 giây. Lấy cả 71 triệu tấn vải các loại, giả sử cùng tỉ lệ, là một xe mỗi 1,3 giây.": "I redid the math with the report's own numbers: 87% of the 53 million tonnes of fiber used for clothing works out to one truck every 1.8 seconds. Taking all 71 million tonnes of textiles, assuming the same share, gives one truck every 1.3 seconds.",
+  "vi nhựa": "of microplastics",
+  "ngoài biển": "in the ocean",
+  "35% vi nhựa trong đại dương là từ giặt quần áo": "35% of ocean microplastics come from washing clothes",
+  "Báo Nhân Dân, 2023": "Nhân Dân newspaper, 2023",
+  "Khoảng 35% hạt vi nhựa trong đại dương là do giặt vải tổng hợp, theo IUCN.": "About 35% of microplastics in the ocean come from washing synthetic fabrics, according to IUCN.",
+  "Cơ quan Môi trường châu Âu, 2022": "European Environment Agency, 2022",
+  "Đưa cả khoảng: 16 đến 35% trên thế giới, riêng châu Âu 8%.": "Gives a range: 16 to 35% worldwide, and 8% in Europe.",
+  "34,8% lượng vi nhựa nguyên sinh thải ra biển mỗi năm, theo kịch bản giữa. Nguyên sinh là hạt ra môi trường khi đã nhỏ sẵn, chưa tính rác nhựa vỡ vụn dần.": "34.8% of the primary microplastics released into the sea each year, in the middle scenario. Primary means particles that are already tiny when they enter the environment, not counting plastic litter that slowly breaks apart.",
+  "35% của phần nguyên sinh, khoảng 5,5% nếu gộp cả rác nhựa": "35% of the primary share, about 5.5% if plastic litter is included",
+  "đứng thứ hai": "second worst",
+  "về ô nhiễm": "polluter",
+  "Thời trang là ngành gây ô nhiễm thứ hai thế giới": "Fashion is the world's second most polluting industry",
+  "Bài có câu này ngay ở tựa. Link cũ nay chuyển sang một bài khác.": "The article has this line right in its headline. The old link now redirects to a different article.",
+  "Alden Wicker, 2017, rồi New York Times": "Alden Wicker, 2017, then the New York Times",
+  "Hai lần đi tìm nguồn gốc, hai lần về tay không, theo lời kể của Transformers Foundation.": "Two attempts to find the original source, both came up empty, according to the Transformers Foundation.",
+  "Không ai có bảng xếp hạng": "No one has a ranking",
+  "Muốn xếp hạng thì phải quyết định so khí thải, nước hay hóa chất, và gộp ngành ra sao. Điều có phép tính là: làm vải năm 2015 thải 1,2 tỉ tấn CO₂ tương đương, nhiều hơn mọi chuyến bay quốc tế và tàu biển cộng lại, theo Quỹ Ellen MacArthur.": "To rank industries you'd have to decide whether to compare emissions, water or chemicals, and how to group industries. What has actually been calculated: making textiles in 2015 emitted 1.2 billion tonnes of CO₂ equivalent, more than all international flights and shipping combined, according to the Ellen MacArthur Foundation.",
+  "bị vứt trong": "thrown out",
+  "vòng một năm": "within a year",
+  "Ba phần năm quần áo bị vứt trong vòng một năm": "Three fifths of clothing is thrown away within a year",
+  "Hơn một nửa đồ thời trang nhanh bị bỏ khi chưa đầy một năm. Dẫn McKinsey.": "More than half of fast fashion is discarded in under a year. Cites McKinsey.",
+  "Bản hiện nay ghi: cứ 5 món làm ra thì có lượng tương đương 3 món bị chôn hoặc đốt mỗi năm. Cuối bài có lời đính chính đúng con số này.": "The current version says: for every 5 garments made, the equivalent of 3 end up landfilled or burned each year. The end of the article has a correction about exactly this number.",
+  "Mỗi năm vứt lượng bằng 3/5 lượng làm ra": "Each year, the amount thrown out equals 3/5 of what's made",
+  "Đồ bị vứt năm nay có thể đã mua từ nhiều năm trước. Bài gốc, ở bản đã sửa, không nói chiếc áo mới mua sẽ vào thùng rác trong 12 tháng.": "Clothes thrown out this year may have been bought years ago. The original article, in its corrected version, doesn't say a new shirt will end up in the trash within 12 months.",
+  "tỉ món": "billion garments",
+  "mỗi năm": "per year",
+  "Mỗi năm thế giới làm ra 100 tỉ món quần áo": "The world makes 100 billion garments a year",
+  "Sản lượng gấp đôi từ năm 2000, lần đầu vượt 100 tỉ món vào năm 2014, gần 14 món mỗi người.": "Production doubled from 2000, passing 100 billion garments for the first time in 2014, nearly 14 per person.",
+  "Khoảng 50 tỉ món năm 2000, hơn 100 tỉ món năm 2015.": "About 50 billion garments in 2000, more than 100 billion in 2015.",
+  "Dữ liệu bán hàng mà báo cáo trên dẫn. Phải mua mới xem được, nên mình dừng trước cửa.": "The sales data the report above cites. It's behind a paywall, so I stopped at the door.",
+  "Gấp đôi trong khoảng 15 năm": "Doubled in about 15 years",
+  "Hai nơi nói khớp nhau. Đây cũng là con số giải thích nhiều nhất: quần áo tăng gấp đôi trong khi mỗi món được mặc ít lần hơn. Cả hai dừng ở 2014 và 2015, mình chưa có số mới hơn.": "The two sources agree. This is also the number that explains the most: clothing doubled while each piece is worn fewer times. Both stop at 2014 and 2015; I don't have newer figures.",
+  "Bung hết": "Unraveled",
+  "Sờn": "Frayed",
+  "Giữ được": "Holds up",
+  "Mở nguồn": "Open source",
+  "Kéo sợi chỉ trên áo để xem ai nói trước.": "Pull a thread on the shirt to see who said it first.",
+  "Chưa kéo sợi nào": "No threads pulled yet",
+  "Ai Cập": "Egypt",
+  "Thổ Nhĩ Kỳ": "Turkey",
+  "Ấn Độ": "India",
+  "Trung bình": "Average",
+  "Hy Lạp": "Greece",
+  "Úc": "Australia",
+  "Trung Quốc": "China",
+  "Mỹ": "USA",
+  "UN Climate Change, 9/2018": "UN Climate Change, Sep 2018",
+  "Barnardo’s, Anh, 2015": "Barnardo’s, UK, 2015",
+  "Bông trồng ở": "Cotton grown in",
+  "tưới, nhà máy": "irrigation, factory",
+  "mưa": "rain",
+  "lít tưới, nhà máy": "liters irrigation, factory",
+  "Áo thun thêu chín con số": "A T-shirt embroidered with nine numbers",
+  "Bung hết.": "Unraveled.",
+  "Sờn.": "Frayed.",
+  "Giữ được.": "Holds up.",
+  "Đọc cho đúng là:": "Read correctly, it says:",
+  "Nói được gì thay vào đó:": "What can be said instead:",
+  "Ghi “khoảng 10%” và dẫn sang một thông cáo của UNECE. Sáu tháng sau, UN News ghi 8%.": "Says “about 10%” and links to a UNECE press release. Six months later, UN News says 8%.",
+  "“20% nước thải toàn cầu”, không ghi nguồn.": "“20% of global wastewater”, with no source.",
+  "Nói khác: 20% “ô nhiễm nước công nghiệp”, dẫn bài của Rita Kant.": "Says something different: 20% of “industrial water pollution”, citing an article by Rita Kant.",
+  "“Ngân hàng Thế giới ước tính 17 đến 20%”. Câu này không có số chú thích, và cả mười tài liệu tham khảo không có cái nào của Ngân hàng Thế giới.": "“The World Bank estimates 17 to 20%”. The sentence has no footnote, and none of the ten references are from the World Bank.",
+  "“Một số ước tính” cho thấy người ta bỏ đồ rẻ nhất sau 7 hoặc 8 lần mặc. Không ghi ước tính của ai.": "“Some estimates” suggest people throw out their cheapest clothes after 7 or 8 wears. It doesn't say whose estimates.",
+  "“Một số món” bị bỏ sau 7 đến 10 lần. Dẫn khảo sát của hội từ thiện Barnardo’s và một nghiên cứu về nữ giới trẻ.": "“Some garments” are discarded after 7 to 10 wears. Cites a survey by the charity Barnardo’s and a study of young women.",
+  "Chữ “nguyên sinh” rơi mất dọc đường. Con số 5,5% là mình tính từ kịch bản giữa của IUCN: 0,52 triệu tấn sợi vải trên 1,5 triệu tấn vi nhựa nguyên sinh cộng 8 triệu tấn rác nhựa. Vải rụng nhiều nhất ở 5 đến 10 lần giặt đầu, nên mua mới liên tục là rụng nhiều.": "The word “primary” got lost along the way. The 5.5% figure is my own calculation from IUCN's middle scenario: 0.52 million tonnes of textile fibers out of 1.5 million tonnes of primary microplastics plus 8 million tonnes of plastic litter. Fabrics shed the most in their first 5 to 10 washes, so constantly buying new clothes means more shedding.",
+  "“Nhiều người tin là” ngành ô nhiễm thứ hai. Không nói ai tin.": "“Many people believe” it's the second most polluting industry. It doesn't say who believes it.",
+  "“Thời trang gây 10% khí thải toàn cầu”": "“Fashion causes 10% of global emissions”",
+  "Kéo chỉ: Thời trang gây 10% khí thải toàn cầu": "Pull the thread: Fashion causes 10% of global emissions",
+  "“Một áo thun bông tốn 2.700 lít nước”": "“A cotton T-shirt takes 2,700 liters of water”",
+  "Kéo chỉ: Một áo thun bông tốn 2.700 lít nước": "Pull the thread: A cotton T-shirt takes 2,700 liters of water",
+  "“Thời trang thải ra 20% nước thải toàn cầu”": "“Fashion produces 20% of global wastewater”",
+  "Kéo chỉ: Thời trang thải ra 20% nước thải toàn cầu": "Pull the thread: Fashion produces 20% of global wastewater",
+  "“Mỗi món đồ chỉ được mặc 7 lần rồi vứt”": "“Clothes are worn only 7 times before being thrown away”",
+  "Kéo chỉ: Mỗi món đồ chỉ được mặc 7 lần rồi vứt": "Pull the thread: Clothes are worn only 7 times before being thrown away",
+  "“Mỗi giây một xe rác quần áo bị chôn hoặc đốt”": "“Every second, a garbage truck of clothes is landfilled or burned”",
+  "Kéo chỉ: Mỗi giây một xe rác quần áo bị chôn hoặc đốt": "Pull the thread: Every second, a garbage truck of clothes is landfilled or burned",
+  "“35% vi nhựa trong đại dương là từ giặt quần áo”": "“35% of ocean microplastics come from washing clothes”",
+  "Kéo chỉ: 35% vi nhựa trong đại dương là từ giặt quần áo": "Pull the thread: 35% of ocean microplastics come from washing clothes",
+  "“Thời trang là ngành gây ô nhiễm thứ hai thế giới”": "“Fashion is the world's second most polluting industry”",
+  "Kéo chỉ: Thời trang là ngành gây ô nhiễm thứ hai thế giới": "Pull the thread: Fashion is the world's second most polluting industry",
+  "“Ba phần năm quần áo bị vứt trong vòng một năm”": "“Three fifths of clothing is thrown away within a year”",
+  "Kéo chỉ: Ba phần năm quần áo bị vứt trong vòng một năm": "Pull the thread: Three fifths of clothing is thrown away within a year",
+  "“Mỗi năm thế giới làm ra 100 tỉ món quần áo”": "“The world makes 100 billion garments a year”",
+  "Kéo chỉ: Mỗi năm thế giới làm ra 100 tỉ món quần áo": "Pull the thread: The world makes 100 billion garments a year"
+ },
+ "re": [
+  [
+   "^Đã kéo (\\d+)/9: (\\d+) bung hết, (\\d+) sờn, (\\d+) giữ được$",
+   "Pulled $1/9: $2 unraveled, $3 frayed, $4 held up"
+  ],
+  [
+   "^Turkmenistan: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Turkmenistan: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Turkmenistan: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Turkmenistan: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Turkmenistan: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Turkmenistan: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Turkmenistan: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Turkmenistan: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Uzbekistan: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Uzbekistan: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Uzbekistan: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Uzbekistan: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Uzbekistan: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Uzbekistan: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Uzbekistan: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Uzbekistan: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Ai Cập: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Egypt: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Ai Cập: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Egypt: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Ai Cập: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Egypt: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Ai Cập: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Egypt: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Pakistan: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Pakistan: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Pakistan: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Pakistan: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Pakistan: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Pakistan: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Pakistan: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Pakistan: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Syria: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Syria: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Syria: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Syria: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Syria: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Syria: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Syria: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Syria: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Thổ Nhĩ Kỳ: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Turkey: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Thổ Nhĩ Kỳ: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Turkey: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Thổ Nhĩ Kỳ: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Turkey: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Thổ Nhĩ Kỳ: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Turkey: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Argentina: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Argentina: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Argentina: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Argentina: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Argentina: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Argentina: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Argentina: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Argentina: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Ấn Độ: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "India: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Ấn Độ: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "India: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Ấn Độ: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "India: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Ấn Độ: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "India: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Trung bình: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Average: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Trung bình: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Average: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Trung bình: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Average: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Trung bình: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Average: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Hy Lạp: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Greece: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Hy Lạp: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Greece: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Hy Lạp: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Greece: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Hy Lạp: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Greece: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Mexico: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Mexico: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Mexico: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Mexico: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Mexico: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Mexico: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Mexico: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Mexico: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Mali: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Mali: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Mali: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Mali: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Mali: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Mali: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Mali: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Mali: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Úc: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Australia: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Úc: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Australia: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Úc: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Australia: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Úc: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Australia: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Trung Quốc: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "China: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Trung Quốc: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "China: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Trung Quốc: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "China: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Trung Quốc: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "China: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Mỹ: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "USA: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Mỹ: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "USA: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Mỹ: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "USA: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Mỹ: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "USA: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ],
+  [
+   "^Brazil: (\\d+) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Brazil: $1 liters irrigation and factory, $2 liters rain"
+  ],
+  [
+   "^Brazil: (\\d+) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Brazil: $1 liters irrigation and factory, $2,$3 liters rain"
+  ],
+  [
+   "^Brazil: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+) lít mưa$",
+   "Brazil: $1,$2 liters irrigation and factory, $3 liters rain"
+  ],
+  [
+   "^Brazil: (\\d+)\\.(\\d{3}) lít tưới và nhà máy, (\\d+)\\.(\\d{3}) lít mưa$",
+   "Brazil: $1,$2 liters irrigation and factory, $3,$4 liters rain"
+  ]
+ ],
+ "ghi-chu": "Big embroidered numbers are drawn as SVG stitches (not text). Numbers shown alone (bar values, results) keep Vietnamese separators."
+}

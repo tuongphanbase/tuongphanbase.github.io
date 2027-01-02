@@ -1,0 +1,840 @@
+{
+ "t": {
+  "Trang": "Pages",
+  "Bot": "Bots",
+  "Giá hôm nay": "Today's prices",
+  "Dự án": "Projects",
+  "Mã nguồn": "Source code",
+  "Lần chạy gần nhất": "Latest run",
+  "Đang tải…": "Loading…",
+  "Trạng thái": "Status",
+  "Cập nhật": "Updated",
+  "Lịch đặt": "Schedule",
+  "Những ngày qua": "Recent days",
+  "Chưa có dữ liệu": "No data yet",
+  "vừa xong": "just now",
+  "Chất lượng không khí": "Air quality",
+  "Sáng nào AQI ở Hà Nội hoặc TP.HCM xấu thì gửi email kèm gợi ý.": "On mornings when the AQI in Hà Nội or Ho Chi Minh City is bad, it sends an email with tips.",
+  "Email hôm nay": "Email today",
+  "Từ 06:17 hằng ngày (giờ Việt Nam), lượt chạy đầu tiên kiểm tra": "Daily from 06:17 (Vietnam time); the first run of the day checks",
+  "Các thành phố": "Cities",
+  "Đọc được dữ liệu": "Data read OK",
+  "Không đọc được nguồn": "Could not read the source",
+  "Không gửi": "Not sent",
+  "Có, vì không khí xấu": "Yes, the air is bad",
+  "Không, không khí ổn": "No, the air is fine",
+  "Lần chạy này không đọc được chỉ số của thành phố nào, nên không gửi email. Bot sẽ thử lại vào sáng mai.": "This run could not read any city's index, so it sent no email. The bot will try again tomorrow morning.",
+  "Cảnh báo thiên tai": "Natural hazard alerts",
+  "Bão, lũ các sông lớn, mưa lớn, rét hại, nắng nóng, gió mạnh và động đất ở Việt Nam.": "Storms, floods on major rivers, heavy rain, severe cold, heat waves, strong winds and earthquakes in Vietnam.",
+  "Email gấp lượt này": "Urgent email this run",
+  "Lịch chạy": "Schedule",
+  "3 giờ một lần, từ 05:23 (giờ Việt Nam)": "Every 3 hours, from 05:23 (Vietnam time)",
+  "Đây là cảnh báo tham khảo từ mô hình và nguồn quốc tế, không thay tin chính thức. Hãy theo dõi tin của": "These are reference alerts from models and international sources, not a substitute for official warnings. Follow the news from the",
+  "Trung tâm Dự báo khí tượng thủy văn quốc gia": "National Center for Hydro-Meteorological Forecasting",
+  "và chính quyền địa phương.": "and local authorities.",
+  "Cảnh báo đang có": "Current alerts",
+  "Bản đồ": "Map",
+  "Chấm đỏ: nguy hiểm, cam: cảnh báo, xám: theo dõi. Chấm xanh nhỏ là điểm đo sông.": "Red dots: danger, orange: warning, grey: watch. Small blue dots are river gauges.",
+  "Lưu lượng các sông lớn": "Flow of major rivers",
+  "30 ngày qua (nét liền) và dự báo 7 ngày (nét đứt, vùng nhạt là mức cao nhất trong các kịch bản dự báo), theo mô hình GloFAS qua Open-Meteo, m³/s. Mức lũ 2, 5, 20 năm tính từ số liệu 2015 đến 2024 của chính mô hình, không phải mức báo động chính thức theo mực nước.": "The last 30 days (solid line) and a 7-day forecast (dashed; the light band is the highest of the forecast scenarios), from the GloFAS model via Open-Meteo, in m³/s. The 2-, 5- and 20-year flood levels are computed from the model's own 2015–2024 data, not official water-level alarm thresholds.",
+  "Dự báo 3 ngày": "3-day forecast",
+  "Cao nhất / thấp nhất (°C), mưa trong ngày (mm), gió giật từ 50 km/h. Mưa to từ 50 mm, rất to từ 100 mm; nắng nóng từ 35°C; rét đậm khi nhiệt độ trung bình ngày từ 15°C trở xuống, rét hại từ 13°C (không tính Đà Lạt).": "High / low (°C), rain for the day (mm), gusts from 50 km/h. Heavy rain from 50 mm, very heavy from 100 mm; heat wave from 35°C; cold spell when the daily mean is 15°C or below, severe cold from 13°C (Đà Lạt excluded).",
+  "Nguồn: Open-Meteo (GloFAS, Copernicus), GDACS, USGS. Bản đồ: © OpenStreetMap.": "Sources: Open-Meteo (GloFAS, Copernicus), GDACS, USGS. Map: © OpenStreetMap.",
+  "Có, vì có cảnh báo mới": "Yes, there is a new alert",
+  "Không": "No",
+  "Nguồn": "Source",
+  "Dưới mức lũ": "Below flood level",
+  "Chưa có mức lũ": "No flood level yet",
+  "Thành phố": "City",
+  "Hôm nay": "Today",
+  "Nguy hiểm": "Danger",
+  "Cảnh báo": "Warning",
+  "Theo dõi": "Watch",
+  "Bình thường": "Normal",
+  "Bão, áp thấp": "Storm, depression",
+  "Lũ sông": "River flood",
+  "Lũ lụt": "Flooding",
+  "Mưa lớn": "Heavy rain",
+  "Gió mạnh": "Strong wind",
+  "Động đất": "Earthquake",
+  "Rét": "Cold",
+  "Nắng nóng": "Heat",
+  "Hạn hán": "Drought",
+  "Lũ 2 năm": "2-year flood",
+  "Lũ 5 năm": "5-year flood",
+  "Lũ 20 năm": "20-year flood",
+  "hôm nay": "today",
+  "Tốt": "Good",
+  "Trung bình": "Moderate",
+  "Kém": "Unhealthy for sensitive groups",
+  "Xấu": "Unhealthy",
+  "Rất xấu": "Very unhealthy",
+  "Nguy hại": "Hazardous",
+  "Lũ lụt GDACS ghi nhận ở Việt Nam": "Flooding recorded by GDACS in Vietnam",
+  "Hạn hán GDACS ghi nhận có Việt Nam": "Drought recorded by GDACS including Vietnam",
+  "dưới đập Hòa Bình, lưu lượng do hồ điều tiết": "below the Hòa Bình dam, flow is regulated by the reservoir",
+  "dưới hồ Trị An, lưu lượng do hồ điều tiết": "below the Trị An reservoir, flow is regulated by the reservoir"
+ },
+ "re": [
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Tốt\\) · (.+) · trạm (.+)$",
+   "$1Today's peak at $2:00: $3 (Good) · $4 · station $5"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Tốt\\) · ([^·]+)$",
+   "$1Today's peak at $2:00: $3 (Good) · $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Tốt\\) · (.+) · trạm (.+)$",
+   "$1Today's peak: $2 (Good) · $3 · station $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Tốt\\) · ([^·]+)$",
+   "$1Today's peak: $2 (Good) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Tốt\\) · (.+) · trạm (.+)$",
+   "Today's peak at $1:00: $2 (Good) · $3 · station $4"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Tốt\\) · ([^·]+)$",
+   "Today's peak at $1:00: $2 (Good) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Tốt\\) · (.+) · trạm (.+)$",
+   "Today's peak: $1 (Good) · $2 · station $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Tốt\\) · ([^·]+)$",
+   "Today's peak: $1 (Good) · $2"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Trung\\ bình\\) · (.+) · trạm (.+)$",
+   "$1Today's peak at $2:00: $3 (Moderate) · $4 · station $5"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Trung\\ bình\\) · ([^·]+)$",
+   "$1Today's peak at $2:00: $3 (Moderate) · $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Trung\\ bình\\) · (.+) · trạm (.+)$",
+   "$1Today's peak: $2 (Moderate) · $3 · station $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Trung\\ bình\\) · ([^·]+)$",
+   "$1Today's peak: $2 (Moderate) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Trung\\ bình\\) · (.+) · trạm (.+)$",
+   "Today's peak at $1:00: $2 (Moderate) · $3 · station $4"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Trung\\ bình\\) · ([^·]+)$",
+   "Today's peak at $1:00: $2 (Moderate) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Trung\\ bình\\) · (.+) · trạm (.+)$",
+   "Today's peak: $1 (Moderate) · $2 · station $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Trung\\ bình\\) · ([^·]+)$",
+   "Today's peak: $1 (Moderate) · $2"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Kém\\) · (.+) · trạm (.+)$",
+   "$1Today's peak at $2:00: $3 (Unhealthy for sensitive groups) · $4 · station $5"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Kém\\) · ([^·]+)$",
+   "$1Today's peak at $2:00: $3 (Unhealthy for sensitive groups) · $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Kém\\) · (.+) · trạm (.+)$",
+   "$1Today's peak: $2 (Unhealthy for sensitive groups) · $3 · station $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Kém\\) · ([^·]+)$",
+   "$1Today's peak: $2 (Unhealthy for sensitive groups) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Kém\\) · (.+) · trạm (.+)$",
+   "Today's peak at $1:00: $2 (Unhealthy for sensitive groups) · $3 · station $4"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Kém\\) · ([^·]+)$",
+   "Today's peak at $1:00: $2 (Unhealthy for sensitive groups) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Kém\\) · (.+) · trạm (.+)$",
+   "Today's peak: $1 (Unhealthy for sensitive groups) · $2 · station $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Kém\\) · ([^·]+)$",
+   "Today's peak: $1 (Unhealthy for sensitive groups) · $2"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Xấu\\) · (.+) · trạm (.+)$",
+   "$1Today's peak at $2:00: $3 (Unhealthy) · $4 · station $5"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Xấu\\) · ([^·]+)$",
+   "$1Today's peak at $2:00: $3 (Unhealthy) · $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Xấu\\) · (.+) · trạm (.+)$",
+   "$1Today's peak: $2 (Unhealthy) · $3 · station $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Xấu\\) · ([^·]+)$",
+   "$1Today's peak: $2 (Unhealthy) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Xấu\\) · (.+) · trạm (.+)$",
+   "Today's peak at $1:00: $2 (Unhealthy) · $3 · station $4"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Xấu\\) · ([^·]+)$",
+   "Today's peak at $1:00: $2 (Unhealthy) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Xấu\\) · (.+) · trạm (.+)$",
+   "Today's peak: $1 (Unhealthy) · $2 · station $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Xấu\\) · ([^·]+)$",
+   "Today's peak: $1 (Unhealthy) · $2"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Rất\\ xấu\\) · (.+) · trạm (.+)$",
+   "$1Today's peak at $2:00: $3 (Very unhealthy) · $4 · station $5"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Rất\\ xấu\\) · ([^·]+)$",
+   "$1Today's peak at $2:00: $3 (Very unhealthy) · $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Rất\\ xấu\\) · (.+) · trạm (.+)$",
+   "$1Today's peak: $2 (Very unhealthy) · $3 · station $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Rất\\ xấu\\) · ([^·]+)$",
+   "$1Today's peak: $2 (Very unhealthy) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Rất\\ xấu\\) · (.+) · trạm (.+)$",
+   "Today's peak at $1:00: $2 (Very unhealthy) · $3 · station $4"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Rất\\ xấu\\) · ([^·]+)$",
+   "Today's peak at $1:00: $2 (Very unhealthy) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Rất\\ xấu\\) · (.+) · trạm (.+)$",
+   "Today's peak: $1 (Very unhealthy) · $2 · station $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Rất\\ xấu\\) · ([^·]+)$",
+   "Today's peak: $1 (Very unhealthy) · $2"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Nguy\\ hại\\) · (.+) · trạm (.+)$",
+   "$1Today's peak at $2:00: $3 (Hazardous) · $4 · station $5"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Nguy\\ hại\\) · ([^·]+)$",
+   "$1Today's peak at $2:00: $3 (Hazardous) · $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Nguy\\ hại\\) · (.+) · trạm (.+)$",
+   "$1Today's peak: $2 (Hazardous) · $3 · station $4"
+  ],
+  [
+   "^(PM2\\.5 [^·]+ · )Cao nhất hôm nay: (\\d+) \\(Nguy\\ hại\\) · ([^·]+)$",
+   "$1Today's peak: $2 (Hazardous) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Nguy\\ hại\\) · (.+) · trạm (.+)$",
+   "Today's peak at $1:00: $2 (Hazardous) · $3 · station $4"
+  ],
+  [
+   "^Cao nhất hôm nay lúc (\\d+)h: (\\d+) \\(Nguy\\ hại\\) · ([^·]+)$",
+   "Today's peak at $1:00: $2 (Hazardous) · $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Nguy\\ hại\\) · (.+) · trạm (.+)$",
+   "Today's peak: $1 (Hazardous) · $2 · station $3"
+  ],
+  [
+   "^Cao nhất hôm nay: (\\d+) \\(Nguy\\ hại\\) · ([^·]+)$",
+   "Today's peak: $1 (Hazardous) · $2"
+  ],
+  [
+   "^(.+ · )?(.+) · trạm ([^·]+)$",
+   "$1$2 · station $3"
+  ],
+  [
+   "^Không đọc được dữ liệu: (.+)$",
+   "Could not read data: $1"
+  ],
+  [
+   "^(\\d+/\\d+): (\\d+) \\(Tốt\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "$1: $2 (Good) · peak $3 on $4 · $5/$6 days above 100"
+  ],
+  [
+   "^AQI cao nhất mỗi ngày ở (.+), (\\d+) ngày\\. (\\d+/\\d+): (\\d+) \\(Tốt\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "Highest daily AQI in $1, $2 days. $3: $4 (Good) · peak $5 on $6 · $7/$8 days above 100"
+  ],
+  [
+   "^(\\d+/\\d+): (\\d+) \\(Trung\\ bình\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "$1: $2 (Moderate) · peak $3 on $4 · $5/$6 days above 100"
+  ],
+  [
+   "^AQI cao nhất mỗi ngày ở (.+), (\\d+) ngày\\. (\\d+/\\d+): (\\d+) \\(Trung\\ bình\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "Highest daily AQI in $1, $2 days. $3: $4 (Moderate) · peak $5 on $6 · $7/$8 days above 100"
+  ],
+  [
+   "^(\\d+/\\d+): (\\d+) \\(Kém\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "$1: $2 (Unhealthy for sensitive groups) · peak $3 on $4 · $5/$6 days above 100"
+  ],
+  [
+   "^AQI cao nhất mỗi ngày ở (.+), (\\d+) ngày\\. (\\d+/\\d+): (\\d+) \\(Kém\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "Highest daily AQI in $1, $2 days. $3: $4 (Unhealthy for sensitive groups) · peak $5 on $6 · $7/$8 days above 100"
+  ],
+  [
+   "^(\\d+/\\d+): (\\d+) \\(Xấu\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "$1: $2 (Unhealthy) · peak $3 on $4 · $5/$6 days above 100"
+  ],
+  [
+   "^AQI cao nhất mỗi ngày ở (.+), (\\d+) ngày\\. (\\d+/\\d+): (\\d+) \\(Xấu\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "Highest daily AQI in $1, $2 days. $3: $4 (Unhealthy) · peak $5 on $6 · $7/$8 days above 100"
+  ],
+  [
+   "^(\\d+/\\d+): (\\d+) \\(Rất\\ xấu\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "$1: $2 (Very unhealthy) · peak $3 on $4 · $5/$6 days above 100"
+  ],
+  [
+   "^AQI cao nhất mỗi ngày ở (.+), (\\d+) ngày\\. (\\d+/\\d+): (\\d+) \\(Rất\\ xấu\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "Highest daily AQI in $1, $2 days. $3: $4 (Very unhealthy) · peak $5 on $6 · $7/$8 days above 100"
+  ],
+  [
+   "^(\\d+/\\d+): (\\d+) \\(Nguy\\ hại\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "$1: $2 (Hazardous) · peak $3 on $4 · $5/$6 days above 100"
+  ],
+  [
+   "^AQI cao nhất mỗi ngày ở (.+), (\\d+) ngày\\. (\\d+/\\d+): (\\d+) \\(Nguy\\ hại\\) · cao nhất (\\d+) ngày (\\d+/\\d+) · (\\d+)/(\\d+) ngày trên 100$",
+   "Highest daily AQI in $1, $2 days. $3: $4 (Hazardous) · peak $5 on $6 · $7/$8 days above 100"
+  ],
+  [
+   "^Email gửi khi AQI \\(thang US\\) lúc chạy hoặc trong dự báo hôm nay từ (\\d+) trở lên\\. Open-Meteo dùng dữ liệu CAMS \\(Copernicus\\), là mô hình theo vùng nên có thể khác số của một trạm đo\\.$",
+   "An email goes out when the AQI (US scale) at run time or in today's forecast is $1 or higher. Open-Meteo uses CAMS (Copernicus) data, a regional model, so it can differ from a single monitoring station."
+  ],
+  [
+   "^Lượt này không đọc được: lưu lượng sông\\. Lượt sau sẽ thử lại\\.$",
+   "This run could not read: river flow. The next run will try again."
+  ],
+  [
+   "^Lượt này không đọc được: dự báo thời tiết\\. Lượt sau sẽ thử lại\\.$",
+   "This run could not read: weather forecast. The next run will try again."
+  ],
+  [
+   "^Lượt này không đọc được: bão và lũ \\(GDACS\\)\\. Lượt sau sẽ thử lại\\.$",
+   "This run could not read: storms and floods (GDACS). The next run will try again."
+  ],
+  [
+   "^Lượt này không đọc được: động đất \\(USGS\\)\\. Lượt sau sẽ thử lại\\.$",
+   "This run could not read: earthquakes (USGS). The next run will try again."
+  ],
+  [
+   "^Lượt này không đọc được: (.+)\\. Lượt sau sẽ thử lại\\.$",
+   "This run could not read: $1. The next run will try again."
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Bão,\\ áp\\ thấp$",
+   "Danger · Storm, depression"
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Lũ\\ sông$",
+   "Danger · River flood"
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Lũ\\ lụt$",
+   "Danger · Flooding"
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Mưa\\ lớn$",
+   "Danger · Heavy rain"
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Gió\\ mạnh$",
+   "Danger · Strong wind"
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Động\\ đất$",
+   "Danger · Earthquake"
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Rét$",
+   "Danger · Cold"
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Nắng\\ nóng$",
+   "Danger · Heat"
+  ],
+  [
+   "^Nguy\\ hiểm\\ ·\\ Hạn\\ hán$",
+   "Danger · Drought"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Bão,\\ áp\\ thấp$",
+   "Warning · Storm, depression"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Lũ\\ sông$",
+   "Warning · River flood"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Lũ\\ lụt$",
+   "Warning · Flooding"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Mưa\\ lớn$",
+   "Warning · Heavy rain"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Gió\\ mạnh$",
+   "Warning · Strong wind"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Động\\ đất$",
+   "Warning · Earthquake"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Rét$",
+   "Warning · Cold"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Nắng\\ nóng$",
+   "Warning · Heat"
+  ],
+  [
+   "^Cảnh\\ báo\\ ·\\ Hạn\\ hán$",
+   "Warning · Drought"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Bão,\\ áp\\ thấp$",
+   "Watch · Storm, depression"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Lũ\\ sông$",
+   "Watch · River flood"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Lũ\\ lụt$",
+   "Watch · Flooding"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Mưa\\ lớn$",
+   "Watch · Heavy rain"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Gió\\ mạnh$",
+   "Watch · Strong wind"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Động\\ đất$",
+   "Watch · Earthquake"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Rét$",
+   "Watch · Cold"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Nắng\\ nóng$",
+   "Watch · Heat"
+  ],
+  [
+   "^Theo\\ dõi\\ ·\\ Hạn\\ hán$",
+   "Watch · Drought"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Bão,\\ áp\\ thấp$",
+   "Normal · Storm, depression"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Lũ\\ sông$",
+   "Normal · River flood"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Lũ\\ lụt$",
+   "Normal · Flooding"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Mưa\\ lớn$",
+   "Normal · Heavy rain"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Gió\\ mạnh$",
+   "Normal · Strong wind"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Động\\ đất$",
+   "Normal · Earthquake"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Rét$",
+   "Normal · Cold"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Nắng\\ nóng$",
+   "Normal · Heat"
+  ],
+  [
+   "^Bình\\ thường\\ ·\\ Hạn\\ hán$",
+   "Normal · Drought"
+  ],
+  [
+   "^Nắng\\ nóng\\ đặc\\ biệt\\ gay\\ gắt ở (.+) hôm nay$",
+   "Extreme heat wave in $1 today"
+  ],
+  [
+   "^Nắng\\ nóng\\ đặc\\ biệt\\ gay\\ gắt ở (.+) ngày mai$",
+   "Extreme heat wave in $1 tomorrow"
+  ],
+  [
+   "^Nắng\\ nóng\\ đặc\\ biệt\\ gay\\ gắt ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Extreme heat wave in $1 on $2"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 10\\ trở\\ lên ở (.+) hôm nay$",
+   "Force 10+ gusts in $1 today"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 10\\ trở\\ lên ở (.+) ngày mai$",
+   "Force 10+ gusts in $1 tomorrow"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 10\\ trở\\ lên ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Force 10+ gusts in $1 on $2"
+  ],
+  [
+   "^Nắng\\ nóng\\ gay\\ gắt ở (.+) hôm nay$",
+   "Severe heat wave in $1 today"
+  ],
+  [
+   "^Nắng\\ nóng\\ gay\\ gắt ở (.+) ngày mai$",
+   "Severe heat wave in $1 tomorrow"
+  ],
+  [
+   "^Nắng\\ nóng\\ gay\\ gắt ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Severe heat wave in $1 on $2"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 8 ở (.+) hôm nay$",
+   "Force 8 gusts in $1 today"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 8 ở (.+) ngày mai$",
+   "Force 8 gusts in $1 tomorrow"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 8 ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Force 8 gusts in $1 on $2"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 9 ở (.+) hôm nay$",
+   "Force 9 gusts in $1 today"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 9 ở (.+) ngày mai$",
+   "Force 9 gusts in $1 tomorrow"
+  ],
+  [
+   "^Gió\\ giật\\ cấp\\ 9 ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Force 9 gusts in $1 on $2"
+  ],
+  [
+   "^Mưa\\ rất\\ to ở (.+) hôm nay$",
+   "Very heavy rain in $1 today"
+  ],
+  [
+   "^Mưa\\ rất\\ to ở (.+) ngày mai$",
+   "Very heavy rain in $1 tomorrow"
+  ],
+  [
+   "^Mưa\\ rất\\ to ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Very heavy rain in $1 on $2"
+  ],
+  [
+   "^Nắng\\ nóng ở (.+) hôm nay$",
+   "Heat wave in $1 today"
+  ],
+  [
+   "^Nắng\\ nóng ở (.+) ngày mai$",
+   "Heat wave in $1 tomorrow"
+  ],
+  [
+   "^Nắng\\ nóng ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Heat wave in $1 on $2"
+  ],
+  [
+   "^Rét\\ đậm ở (.+) hôm nay$",
+   "Cold spell in $1 today"
+  ],
+  [
+   "^Rét\\ đậm ở (.+) ngày mai$",
+   "Cold spell in $1 tomorrow"
+  ],
+  [
+   "^Rét\\ đậm ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Cold spell in $1 on $2"
+  ],
+  [
+   "^Rét\\ hại ở (.+) hôm nay$",
+   "Severe cold in $1 today"
+  ],
+  [
+   "^Rét\\ hại ở (.+) ngày mai$",
+   "Severe cold in $1 tomorrow"
+  ],
+  [
+   "^Rét\\ hại ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Severe cold in $1 on $2"
+  ],
+  [
+   "^Mưa\\ to ở (.+) hôm nay$",
+   "Heavy rain in $1 today"
+  ],
+  [
+   "^Mưa\\ to ở (.+) ngày mai$",
+   "Heavy rain in $1 tomorrow"
+  ],
+  [
+   "^Mưa\\ to ở (.+) ngày (\\d\\d/\\d\\d)$",
+   "Heavy rain in $1 on $2"
+  ],
+  [
+   "^Lũ đặc biệt lớn trên (Sông .+) tại (.+)$",
+   "Exceptional flood on the $1 at $2"
+  ],
+  [
+   "^Lũ đặc biệt lớn \\(đỉnh (\\d\\d/\\d\\d)\\)$",
+   "Exceptional flood (peak $1)"
+  ],
+  [
+   "^Lũ lớn trên (Sông .+) tại (.+)$",
+   "Major flood on the $1 at $2"
+  ],
+  [
+   "^Lũ lớn \\(đỉnh (\\d\\d/\\d\\d)\\)$",
+   "Major flood (peak $1)"
+  ],
+  [
+   "^Lũ trên (Sông .+) tại (.+)$",
+   "Flood on the $1 at $2"
+  ],
+  [
+   "^Lũ \\(đỉnh (\\d\\d/\\d\\d)\\)$",
+   "Flood (peak $1)"
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s hôm nay, vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\. Lưu ý: dưới\\ đập\\ Hòa\\ Bình,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết\\.$",
+   "Forecast peak $1 m³/s today, above the model's $2-year flood level ($3 m³/s). Note: below the Hòa Bình dam, flow is regulated by the reservoir."
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s hôm nay, vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\. Lưu ý: dưới\\ hồ\\ Trị\\ An,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết\\.$",
+   "Forecast peak $1 m³/s today, above the model's $2-year flood level ($3 m³/s). Note: below the Trị An reservoir, flow is regulated by the reservoir."
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s hôm nay, vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\.$",
+   "Forecast peak $1 m³/s today, above the model's $2-year flood level ($3 m³/s)."
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s ngày mai, vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\. Lưu ý: dưới\\ đập\\ Hòa\\ Bình,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết\\.$",
+   "Forecast peak $1 m³/s tomorrow, above the model's $2-year flood level ($3 m³/s). Note: below the Hòa Bình dam, flow is regulated by the reservoir."
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s ngày mai, vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\. Lưu ý: dưới\\ hồ\\ Trị\\ An,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết\\.$",
+   "Forecast peak $1 m³/s tomorrow, above the model's $2-year flood level ($3 m³/s). Note: below the Trị An reservoir, flow is regulated by the reservoir."
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s ngày mai, vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\.$",
+   "Forecast peak $1 m³/s tomorrow, above the model's $2-year flood level ($3 m³/s)."
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s ngày (\\d\\d/\\d\\d), vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\. Lưu ý: dưới\\ đập\\ Hòa\\ Bình,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết\\.$",
+   "Forecast peak $1 m³/s on $2, above the model's $3-year flood level ($4 m³/s). Note: below the Hòa Bình dam, flow is regulated by the reservoir."
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s ngày (\\d\\d/\\d\\d), vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\. Lưu ý: dưới\\ hồ\\ Trị\\ An,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết\\.$",
+   "Forecast peak $1 m³/s on $2, above the model's $3-year flood level ($4 m³/s). Note: below the Trị An reservoir, flow is regulated by the reservoir."
+  ],
+  [
+   "^Dự báo đỉnh (.+) m³/s ngày (\\d\\d/\\d\\d), vượt mức lũ (\\d+) năm một lần \\((.+) m³/s\\) của mô hình\\.$",
+   "Forecast peak $1 m³/s on $2, above the model's $3-year flood level ($4 m³/s)."
+  ],
+  [
+   "^Lượng mưa dự báo (\\d+) mm trong ngày\\.$",
+   "Forecast rainfall $1 mm for the day."
+  ],
+  [
+   "^Nhiệt độ cao nhất dự báo (\\d+)°C\\.$",
+   "Forecast high $1°C."
+  ],
+  [
+   "^Gió giật dự báo (\\d+) km/h\\.$",
+   "Forecast gusts $1 km/h."
+  ],
+  [
+   "^Nhiệt độ trung bình ngày dự báo ([\\d.]+)°C, thấp nhất (.+)°C\\.$",
+   "Forecast daily mean $1°C, low $2°C."
+  ],
+  [
+   "^Bão/áp thấp nhiệt đới (.+)$",
+   "Tropical storm/depression $1"
+  ],
+  [
+   "^Cách (.+) khoảng (\\d+) km \\(GDACS mức (\\w+)\\)\\. Gió mạnh nhất (\\d+) km/h\\.$",
+   "About $2 km from $1 (GDACS level $3). Maximum wind $4 km/h."
+  ],
+  [
+   "^Cách (.+) khoảng (\\d+) km \\(GDACS mức (\\w+)\\)\\.$",
+   "About $2 km from $1 (GDACS level $3)."
+  ],
+  [
+   "^Cách (.+) khoảng (\\d+) km \\(GDACS mức (\\w+)\\)\\. (.+)$",
+   "About $2 km from $1 (GDACS level $3). $4"
+  ],
+  [
+   "^(.*) ?\\(mức (\\w+)\\)\\.$",
+   "$1 (level $2)."
+  ],
+  [
+   "^Hạn nông nghiệp mức trung bình trên (.+) km²$",
+   "Medium agricultural drought over $1 km²"
+  ],
+  [
+   "^Động đất ([\\d,]+) độ richter, cách (.+) khoảng (\\d+) km$",
+   "Magnitude $1 earthquake, about $3 km from $2"
+  ],
+  [
+   "^Lúc (\\d\\d:\\d\\d \\d\\d/\\d\\d), sâu (\\d+) km \\((.+)\\)\\.$",
+   "At $1, depth $2 km ($3)."
+  ],
+  [
+   "^Lúc (\\d\\d:\\d\\d \\d\\d/\\d\\d), sâu (\\d+) km\\.$",
+   "At $1, depth $2 km."
+  ],
+  [
+   "^Lúc (\\d\\d:\\d\\d \\d\\d/\\d\\d) \\((.+)\\)\\.$",
+   "At $1 ($2)."
+  ],
+  [
+   "^Lúc (\\d\\d:\\d\\d \\d\\d/\\d\\d)\\.$",
+   "At $1."
+  ],
+  [
+   "^Hôm nay (.+) m³/s, đỉnh dự báo (.+) m³/s$",
+   "Today $1 m³/s, forecast peak $2 m³/s"
+  ],
+  [
+   "^Hôm nay (.+?) m³/s · đỉnh 7 ngày (.+?) m³/s ·$",
+   "Today $1 m³/s · 7-day peak $2 m³/s ·"
+  ],
+  [
+   "^Hôm nay (.+?) m³/s · đỉnh 7 ngày (.+?) m³/s · Dưới mức lũ · dưới\\ đập\\ Hòa\\ Bình,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết$",
+   "Today $1 m³/s · 7-day peak $2 m³/s · below flood level · below the Hòa Bình dam, flow is regulated by the reservoir"
+  ],
+  [
+   "^Hôm nay (.+?) m³/s · đỉnh 7 ngày (.+?) m³/s · Dưới mức lũ · dưới\\ hồ\\ Trị\\ An,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết$",
+   "Today $1 m³/s · 7-day peak $2 m³/s · below flood level · below the Trị An reservoir, flow is regulated by the reservoir"
+  ],
+  [
+   "^Hôm nay (.+?) m³/s · đỉnh 7 ngày (.+?) m³/s · Dưới mức lũ$",
+   "Today $1 m³/s · 7-day peak $2 m³/s · below flood level"
+  ],
+  [
+   "^Hôm nay (.+?) m³/s · đỉnh 7 ngày (.+?) m³/s · Chưa có mức lũ · dưới\\ đập\\ Hòa\\ Bình,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết$",
+   "Today $1 m³/s · 7-day peak $2 m³/s · no flood level yet · below the Hòa Bình dam, flow is regulated by the reservoir"
+  ],
+  [
+   "^Hôm nay (.+?) m³/s · đỉnh 7 ngày (.+?) m³/s · Chưa có mức lũ · dưới\\ hồ\\ Trị\\ An,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết$",
+   "Today $1 m³/s · 7-day peak $2 m³/s · no flood level yet · below the Trị An reservoir, flow is regulated by the reservoir"
+  ],
+  [
+   "^Hôm nay (.+?) m³/s · đỉnh 7 ngày (.+?) m³/s · Chưa có mức lũ$",
+   "Today $1 m³/s · 7-day peak $2 m³/s · no flood level yet"
+  ],
+  [
+   "^· dưới\\ đập\\ Hòa\\ Bình,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết$",
+   "· below the Hòa Bình dam, flow is regulated by the reservoir"
+  ],
+  [
+   "^· dưới\\ hồ\\ Trị\\ An,\\ lưu\\ lượng\\ do\\ hồ\\ điều\\ tiết$",
+   "· below the Trị An reservoir, flow is regulated by the reservoir"
+  ],
+  [
+   "^(Sông .+) tại (.+)$",
+   "$1 at $2"
+  ],
+  [
+   "^Lưu lượng (.+)$",
+   "Flow of $1"
+  ],
+  [
+   "^(.+) · gió (\\d+) km/h$",
+   "$1 · gusts $2 km/h"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · vừa xong$",
+   "$1 · just now"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 phút trước$",
+   "$1 · 1 minute ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) phút trước$",
+   "$1 · $2 minutes ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 giờ trước$",
+   "$1 · 1 hour ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) giờ trước$",
+   "$1 · $2 hours ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 ngày trước$",
+   "$1 · 1 day ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) ngày trước$",
+   "$1 · $2 days ago"
+  ],
+  [
+   "^1 phút trước$",
+   "1 minute ago"
+  ],
+  [
+   "^(\\d+) phút trước$",
+   "$1 minutes ago"
+  ],
+  [
+   "^1 giờ trước$",
+   "1 hour ago"
+  ],
+  [
+   "^(\\d+) giờ trước$",
+   "$1 hours ago"
+  ],
+  [
+   "^1 ngày trước$",
+   "1 day ago"
+  ],
+  [
+   "^(\\d+) ngày trước$",
+   "$1 days ago"
+  ]
+ ]
+}

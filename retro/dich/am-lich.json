@@ -1,0 +1,4400 @@
+{
+"t": {
+"Lịch âm dương Việt Nam": "Vietnamese Lunar–Solar Calendar",
+"Lịch âm dương": "Lunar–Solar Calendar",
+"In lịch": "Print calendar",
+"Bản cho Kindle": "Kindle version",
+"Tháng trước": "Previous month",
+"Tháng": "Month",
+"Năm": "Year",
+"Tháng sau": "Next month",
+"Hôm nay": "Today",
+"Rằm, mùng một": "Full moon, new moon",
+"Ngày lễ": "Holiday",
+"Nghỉ lễ": "Public holiday (day off)",
+"Ngày riêng": "Personal date",
+"Sắp tới": "Coming up",
+"Đổi ngày": "Convert a date",
+"Dương lịch": "Solar date",
+"Ra âm lịch": "To lunar",
+"Âm lịch": "Lunar date",
+"ngày": "day",
+"tháng": "month",
+"năm": "year",
+"tháng nhuận": "leap month",
+"Ra dương lịch": "To solar",
+"Ngày giỗ, ngày riêng": "Death anniversaries and personal dates",
+"Tính theo âm lịch, lặp lại mỗi năm. Chỉ lưu trong trình duyệt này.": "Counted by the lunar calendar and repeated every year. Saved only in this browser.",
+"Tên, ví dụ Giỗ ông nội": "Name, e.g. Grandpa's death anniversary",
+"Thêm": "Add",
+"Cho bot email": "For the email bot",
+"Chép đoạn này vào file ngay-rieng.json trong repo để email báo cả những ngày này.": "Copy this into ngay-rieng.json in the repo so the email also reminds you of these dates.",
+"Tính tại chỗ theo thuật toán âm lịch của Hồ Ngọc Đức, giờ Việt Nam (UTC+7), năm 1900 đến 2100.": "Calculated right in your browser with Hồ Ngọc Đức's lunar calendar algorithm, Vietnam time (UTC+7), years 1900 to 2100.",
+"Lịch âm (Kindle)": "Lunar Calendar (Kindle)",
+"Lịch âm": "Lunar Calendar",
+"Bản đầy đủ": "Full version",
+"In lịch âm dương": "Print the lunar–solar calendar",
+"← Về lịch": "← Back to calendar",
+"Cả năm (12 tháng)": "Whole year (12 months)",
+"In": "Print",
+"Cả năm vừa hai tờ A4 ngang, một tháng vừa một tờ.": "A whole year fits on two landscape A4 sheets; one month fits on one sheet.",
+"nghỉ lễ": "day off",
+"Ngày": "Day",
+"Tiết khí": "Solar term",
+"Giờ hoàng đạo": "Lucky hours",
+"Không có ngày nào trong 60 ngày tới.": "Nothing in the next 60 days.",
+"Xoá": "Delete",
+"Chỉ tính được năm 1900 đến 2100.": "Only years 1900 to 2100 can be calculated.",
+"‹ Trước": "‹ Previous",
+"Sau ›": "Next ›",
+"T2": "Mon",
+"T3": "Tue",
+"T4": "Wed",
+"T5": "Thu",
+"T6": "Fri",
+"T7": "Sat",
+"CN": "Sun",
+"Rằm": "15 full",
+"Tháng 1": "January",
+"Tháng 2": "February",
+"Tháng 3": "March",
+"Tháng 4": "April",
+"Tháng 5": "May",
+"Tháng 6": "June",
+"Tháng 7": "July",
+"Tháng 8": "August",
+"Tháng 9": "September",
+"Tháng 10": "October",
+"Tháng 11": "November",
+"Tháng 12": "December",
+"Xuân phân": "Xuân phân (Spring Equinox)",
+"Xuân phân (bắt đầu hôm nay)": "Xuân phân (Spring Equinox, starts today)",
+"Thanh minh": "Thanh minh (Clear and Bright)",
+"Thanh minh (bắt đầu hôm nay)": "Thanh minh (Clear and Bright, starts today)",
+"Cốc vũ": "Cốc vũ (Grain Rain)",
+"Cốc vũ (bắt đầu hôm nay)": "Cốc vũ (Grain Rain, starts today)",
+"Lập hạ": "Lập hạ (Start of Summer)",
+"Lập hạ (bắt đầu hôm nay)": "Lập hạ (Start of Summer, starts today)",
+"Tiểu mãn": "Tiểu mãn (Grain Buds)",
+"Tiểu mãn (bắt đầu hôm nay)": "Tiểu mãn (Grain Buds, starts today)",
+"Mang chủng": "Mang chủng (Grain in Ear)",
+"Mang chủng (bắt đầu hôm nay)": "Mang chủng (Grain in Ear, starts today)",
+"Hạ chí": "Hạ chí (Summer Solstice)",
+"Hạ chí (bắt đầu hôm nay)": "Hạ chí (Summer Solstice, starts today)",
+"Tiểu thử": "Tiểu thử (Minor Heat)",
+"Tiểu thử (bắt đầu hôm nay)": "Tiểu thử (Minor Heat, starts today)",
+"Đại thử": "Đại thử (Major Heat)",
+"Đại thử (bắt đầu hôm nay)": "Đại thử (Major Heat, starts today)",
+"Lập thu": "Lập thu (Start of Autumn)",
+"Lập thu (bắt đầu hôm nay)": "Lập thu (Start of Autumn, starts today)",
+"Xử thử": "Xử thử (End of Heat)",
+"Xử thử (bắt đầu hôm nay)": "Xử thử (End of Heat, starts today)",
+"Bạch lộ": "Bạch lộ (White Dew)",
+"Bạch lộ (bắt đầu hôm nay)": "Bạch lộ (White Dew, starts today)",
+"Thu phân": "Thu phân (Autumn Equinox)",
+"Thu phân (bắt đầu hôm nay)": "Thu phân (Autumn Equinox, starts today)",
+"Hàn lộ": "Hàn lộ (Cold Dew)",
+"Hàn lộ (bắt đầu hôm nay)": "Hàn lộ (Cold Dew, starts today)",
+"Sương giáng": "Sương giáng (Frost Descent)",
+"Sương giáng (bắt đầu hôm nay)": "Sương giáng (Frost Descent, starts today)",
+"Lập đông": "Lập đông (Start of Winter)",
+"Lập đông (bắt đầu hôm nay)": "Lập đông (Start of Winter, starts today)",
+"Tiểu tuyết": "Tiểu tuyết (Minor Snow)",
+"Tiểu tuyết (bắt đầu hôm nay)": "Tiểu tuyết (Minor Snow, starts today)",
+"Đại tuyết": "Đại tuyết (Major Snow)",
+"Đại tuyết (bắt đầu hôm nay)": "Đại tuyết (Major Snow, starts today)",
+"Đông chí": "Đông chí (Winter Solstice)",
+"Đông chí (bắt đầu hôm nay)": "Đông chí (Winter Solstice, starts today)",
+"Tiểu hàn": "Tiểu hàn (Minor Cold)",
+"Tiểu hàn (bắt đầu hôm nay)": "Tiểu hàn (Minor Cold, starts today)",
+"Đại hàn": "Đại hàn (Major Cold)",
+"Đại hàn (bắt đầu hôm nay)": "Đại hàn (Major Cold, starts today)",
+"Lập xuân": "Lập xuân (Start of Spring)",
+"Lập xuân (bắt đầu hôm nay)": "Lập xuân (Start of Spring, starts today)",
+"Vũ thủy": "Vũ thủy (Rain Water)",
+"Vũ thủy (bắt đầu hôm nay)": "Vũ thủy (Rain Water, starts today)",
+"Kinh trập": "Kinh trập (Awakening of Insects)",
+"Kinh trập (bắt đầu hôm nay)": "Kinh trập (Awakening of Insects, starts today)",
+"Tết Dương lịch": "New Year's Day",
+"Ngày thành lập Đảng Cộng sản Việt Nam": "Communist Party of Vietnam Founding Day",
+"Lễ Tình nhân": "Valentine's Day",
+"Quốc tế Phụ nữ": "International Women's Day",
+"Ngày Giải phóng miền Nam": "Reunification Day",
+"Quốc tế Lao động": "International Workers' Day",
+"Ngày sinh Chủ tịch Hồ Chí Minh": "President Hồ Chí Minh's Birthday",
+"Quốc tế Thiếu nhi": "International Children's Day",
+"Ngày Gia đình Việt Nam": "Vietnamese Family Day",
+"Ngày Thương binh Liệt sĩ": "War Invalids and Martyrs Day",
+"Quốc khánh": "National Day",
+"Ngày Giải phóng Thủ đô": "Capital Liberation Day",
+"Ngày Phụ nữ Việt Nam": "Vietnamese Women's Day",
+"Ngày Nhà giáo Việt Nam": "Vietnamese Teachers' Day",
+"Ngày thành lập Quân đội Nhân dân": "People's Army Founding Day",
+"Đêm Giáng sinh": "Christmas Eve",
+"Lễ Giáng sinh": "Christmas Day",
+"Tết Nguyên đán (mùng 1)": "Tết, Lunar New Year (day 1)",
+"Tết Nguyên đán (mùng 2)": "Tết, Lunar New Year (day 2)",
+"Tết Nguyên đán (mùng 3)": "Tết, Lunar New Year (day 3)",
+"Tết Nguyên tiêu (Rằm tháng Giêng)": "Lantern Festival (first full moon of the year)",
+"Tết Hàn thực": "Cold Food Festival",
+"Giỗ tổ Hùng Vương": "Hùng Kings' Commemoration Day",
+"Lễ Phật đản": "Buddha's Birthday",
+"Tết Đoan ngọ": "Tết Đoan ngọ (Double Fifth Festival)",
+"Lễ Vu Lan": "Vu Lan (Ghost Festival)",
+"Tết Trung thu": "Mid-Autumn Festival",
+"Ông Công Ông Táo về trời": "Kitchen Gods' Day",
+"Giao thừa (Tất niên)": "Lunar New Year's Eve",
+"Tết Thanh minh": "Tết Thanh minh (Tomb-Sweeping Day)",
+"Mùng một tháng Giêng": "New moon, lunar month 1",
+"Rằm tháng Giêng": "Full moon, lunar month 1",
+"Mùng một tháng Giêng nhuận": "New moon, leap lunar month 1",
+"Rằm tháng Giêng nhuận": "Full moon, leap lunar month 1",
+"Mùng một tháng Hai": "New moon, lunar month 2",
+"Rằm tháng Hai": "Full moon, lunar month 2",
+"Mùng một tháng Hai nhuận": "New moon, leap lunar month 2",
+"Rằm tháng Hai nhuận": "Full moon, leap lunar month 2",
+"Mùng một tháng Ba": "New moon, lunar month 3",
+"Rằm tháng Ba": "Full moon, lunar month 3",
+"Mùng một tháng Ba nhuận": "New moon, leap lunar month 3",
+"Rằm tháng Ba nhuận": "Full moon, leap lunar month 3",
+"Mùng một tháng Tư": "New moon, lunar month 4",
+"Rằm tháng Tư": "Full moon, lunar month 4",
+"Mùng một tháng Tư nhuận": "New moon, leap lunar month 4",
+"Rằm tháng Tư nhuận": "Full moon, leap lunar month 4",
+"Mùng một tháng Năm": "New moon, lunar month 5",
+"Rằm tháng Năm": "Full moon, lunar month 5",
+"Mùng một tháng Năm nhuận": "New moon, leap lunar month 5",
+"Rằm tháng Năm nhuận": "Full moon, leap lunar month 5",
+"Mùng một tháng Sáu": "New moon, lunar month 6",
+"Rằm tháng Sáu": "Full moon, lunar month 6",
+"Mùng một tháng Sáu nhuận": "New moon, leap lunar month 6",
+"Rằm tháng Sáu nhuận": "Full moon, leap lunar month 6",
+"Mùng một tháng Bảy": "New moon, lunar month 7",
+"Rằm tháng Bảy": "Full moon, lunar month 7",
+"Mùng một tháng Bảy nhuận": "New moon, leap lunar month 7",
+"Rằm tháng Bảy nhuận": "Full moon, leap lunar month 7",
+"Mùng một tháng Tám": "New moon, lunar month 8",
+"Rằm tháng Tám": "Full moon, lunar month 8",
+"Mùng một tháng Tám nhuận": "New moon, leap lunar month 8",
+"Rằm tháng Tám nhuận": "Full moon, leap lunar month 8",
+"Mùng một tháng Chín": "New moon, lunar month 9",
+"Rằm tháng Chín": "Full moon, lunar month 9",
+"Mùng một tháng Chín nhuận": "New moon, leap lunar month 9",
+"Rằm tháng Chín nhuận": "Full moon, leap lunar month 9",
+"Mùng một tháng Mười": "New moon, lunar month 10",
+"Rằm tháng Mười": "Full moon, lunar month 10",
+"Mùng một tháng Mười nhuận": "New moon, leap lunar month 10",
+"Rằm tháng Mười nhuận": "Full moon, leap lunar month 10",
+"Mùng một tháng Mười một": "New moon, lunar month 11",
+"Rằm tháng Mười một": "Full moon, lunar month 11",
+"Mùng một tháng Mười một nhuận": "New moon, leap lunar month 11",
+"Rằm tháng Mười một nhuận": "Full moon, leap lunar month 11",
+"Mùng một tháng Chạp": "New moon, lunar month 12",
+"Rằm tháng Chạp": "Full moon, lunar month 12",
+"Mùng một tháng Chạp nhuận": "New moon, leap lunar month 12",
+"Rằm tháng Chạp nhuận": "Full moon, leap lunar month 12"
+},
+"re": [
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})( ·)?$",
+"Sunday, $1$2"
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})( ·)?$",
+"Monday, $1$2"
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})( ·)?$",
+"Tuesday, $1$2"
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})( ·)?$",
+"Wednesday, $1$2"
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})( ·)?$",
+"Thursday, $1$2"
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})( ·)?$",
+"Friday, $1$2"
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})( ·)?$",
+"Saturday, $1$2"
+],
+[
+"^Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 1, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 1, $2 year"
+],
+[
+"^Rằm tháng\\ Giêng năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 1, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+)$",
+"Day $1 of lunar month 1, $2 year"
+],
+[
+"^Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 2, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 2, $2 year"
+],
+[
+"^Rằm tháng\\ Hai năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 2, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+)$",
+"Day $1 of lunar month 2, $2 year"
+],
+[
+"^Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 3, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 3, $2 year"
+],
+[
+"^Rằm tháng\\ Ba năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 3, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+)$",
+"Day $1 of lunar month 3, $2 year"
+],
+[
+"^Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 4, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 4, $2 year"
+],
+[
+"^Rằm tháng\\ Tư năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 4, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+)$",
+"Day $1 of lunar month 4, $2 year"
+],
+[
+"^Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 5, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 5, $2 year"
+],
+[
+"^Rằm tháng\\ Năm năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 5, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+)$",
+"Day $1 of lunar month 5, $2 year"
+],
+[
+"^Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 6, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 6, $2 year"
+],
+[
+"^Rằm tháng\\ Sáu năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 6, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+)$",
+"Day $1 of lunar month 6, $2 year"
+],
+[
+"^Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 7, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 7, $2 year"
+],
+[
+"^Rằm tháng\\ Bảy năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 7, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+)$",
+"Day $1 of lunar month 7, $2 year"
+],
+[
+"^Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 8, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 8, $2 year"
+],
+[
+"^Rằm tháng\\ Tám năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 8, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+)$",
+"Day $1 of lunar month 8, $2 year"
+],
+[
+"^Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 9, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 9, $2 year"
+],
+[
+"^Rằm tháng\\ Chín năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 9, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+)$",
+"Day $1 of lunar month 9, $2 year"
+],
+[
+"^Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 10, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 10, $2 year"
+],
+[
+"^Rằm tháng\\ Mười năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 10, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+)$",
+"Day $1 of lunar month 10, $2 year"
+],
+[
+"^Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 11, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 11, $2 year"
+],
+[
+"^Rằm tháng\\ Mười\\ một năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 11, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+)$",
+"Day $1 of lunar month 11, $2 year"
+],
+[
+"^Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+)$",
+"Day 15 (full moon) of leap lunar month 12, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+)$",
+"Day $1 of leap lunar month 12, $2 year"
+],
+[
+"^Rằm tháng\\ Chạp năm (\\S+ \\S+)$",
+"Day 15 (full moon) of lunar month 12, $1 year"
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+)$",
+"Day $1 of lunar month 12, $2 year"
+],
+[
+"^· còn (\\d+) ngày đến Tết (\\S+ \\S+)$",
+"· $1 days until Tết ($2 year)"
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of leap lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of leap lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day 15 (full moon) of lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Sunday, $1 is day $2 of lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of leap lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of leap lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day 15 (full moon) of lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Monday, $1 is day $2 of lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of leap lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of leap lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day 15 (full moon) of lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Tuesday, $1 is day $2 of lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of leap lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of leap lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day 15 (full moon) of lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Wednesday, $1 is day $2 of lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of leap lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of leap lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day 15 (full moon) of lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Thursday, $1 is day $2 of lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of leap lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of leap lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day 15 (full moon) of lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Friday, $1 is day $2 of lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 1, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 1, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 2, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 2, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 3, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 3, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 4, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 4, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 5, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 5, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 6, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 6, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 7, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 7, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 8, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 8, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 9, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 9, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 10, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 10, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 11, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 11, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of leap lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of leap lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là Rằm tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day 15 (full moon) of lunar month 12, $2 year (a $3 day)."
+],
+[
+"^Thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4}) là (?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) \\(ngày (\\S+ \\S+)\\)\\.$",
+"Saturday, $1 is day $2 of lunar month 12, $3 year (a $4 day)."
+],
+[
+"^Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 1, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 1, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Giêng năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 1, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 1, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 2, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 2, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Hai năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 2, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 2, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 3, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 3, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Ba năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 3, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 3, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 4, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 4, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Tư năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 4, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 4, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 5, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 5, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Năm năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 5, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 5, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 6, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 6, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Sáu năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 6, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 6, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 7, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 7, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Bảy năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 7, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 7, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 8, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 8, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Tám năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 8, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 8, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 9, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 9, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Chín năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 9, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 9, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 10, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 10, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Mười năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 10, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 10, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 11, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 11, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 11, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 11, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 12, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 12, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Chạp năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 12, $1 year, is Sunday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) là chủ nhật, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 12, $2 year, is Sunday, $3."
+],
+[
+"^Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 1, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 1, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Giêng năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 1, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 1, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 2, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 2, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Hai năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 2, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 2, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 3, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 3, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Ba năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 3, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 3, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 4, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 4, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Tư năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 4, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 4, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 5, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 5, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Năm năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 5, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 5, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 6, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 6, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Sáu năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 6, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 6, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 7, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 7, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Bảy năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 7, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 7, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 8, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 8, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Tám năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 8, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 8, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 9, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 9, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Chín năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 9, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 9, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 10, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 10, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Mười năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 10, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 10, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 11, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 11, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 11, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 11, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 12, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 12, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Chạp năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 12, $1 year, is Monday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) là thứ hai, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 12, $2 year, is Monday, $3."
+],
+[
+"^Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 1, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 1, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Giêng năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 1, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 1, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 2, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 2, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Hai năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 2, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 2, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 3, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 3, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Ba năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 3, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 3, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 4, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 4, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Tư năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 4, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 4, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 5, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 5, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Năm năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 5, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 5, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 6, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 6, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Sáu năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 6, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 6, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 7, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 7, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Bảy năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 7, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 7, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 8, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 8, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Tám năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 8, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 8, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 9, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 9, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Chín năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 9, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 9, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 10, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 10, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Mười năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 10, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 10, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 11, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 11, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 11, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 11, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 12, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 12, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Chạp năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 12, $1 year, is Tuesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) là thứ ba, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 12, $2 year, is Tuesday, $3."
+],
+[
+"^Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 1, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 1, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Giêng năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 1, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 1, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 2, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 2, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Hai năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 2, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 2, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 3, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 3, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Ba năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 3, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 3, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 4, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 4, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Tư năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 4, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 4, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 5, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 5, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Năm năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 5, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 5, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 6, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 6, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Sáu năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 6, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 6, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 7, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 7, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Bảy năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 7, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 7, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 8, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 8, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Tám năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 8, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 8, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 9, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 9, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Chín năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 9, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 9, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 10, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 10, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Mười năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 10, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 10, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 11, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 11, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 11, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 11, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 12, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 12, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Chạp năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 12, $1 year, is Wednesday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) là thứ tư, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 12, $2 year, is Wednesday, $3."
+],
+[
+"^Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 1, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 1, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Giêng năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 1, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 1, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 2, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 2, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Hai năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 2, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 2, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 3, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 3, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Ba năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 3, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 3, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 4, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 4, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Tư năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 4, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 4, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 5, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 5, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Năm năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 5, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 5, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 6, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 6, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Sáu năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 6, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 6, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 7, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 7, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Bảy năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 7, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 7, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 8, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 8, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Tám năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 8, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 8, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 9, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 9, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Chín năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 9, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 9, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 10, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 10, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Mười năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 10, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 10, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 11, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 11, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 11, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 11, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 12, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 12, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Chạp năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 12, $1 year, is Thursday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) là thứ năm, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 12, $2 year, is Thursday, $3."
+],
+[
+"^Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 1, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 1, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Giêng năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 1, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 1, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 2, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 2, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Hai năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 2, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 2, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 3, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 3, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Ba năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 3, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 3, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 4, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 4, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Tư năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 4, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 4, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 5, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 5, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Năm năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 5, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 5, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 6, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 6, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Sáu năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 6, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 6, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 7, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 7, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Bảy năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 7, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 7, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 8, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 8, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Tám năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 8, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 8, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 9, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 9, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Chín năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 9, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 9, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 10, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 10, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Mười năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 10, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 10, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 11, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 11, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 11, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 11, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 12, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 12, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Chạp năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 12, $1 year, is Friday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) là thứ sáu, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 12, $2 year, is Friday, $3."
+],
+[
+"^Rằm tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 1, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 1, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Giêng năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 1, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Giêng năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 1, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 2, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 2, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Hai năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 2, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Hai năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 2, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 3, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 3, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Ba năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 3, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Ba năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 3, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 4, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 4, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Tư năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 4, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tư năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 4, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 5, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 5, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Năm năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 5, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Năm năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 5, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 6, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 6, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Sáu năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 6, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Sáu năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 6, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 7, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 7, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Bảy năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 7, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Bảy năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 7, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 8, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 8, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Tám năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 8, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Tám năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 8, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 9, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 9, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Chín năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 9, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chín năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 9, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 10, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 10, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Mười năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 10, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 10, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 11, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 11, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 11, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Mười\\ một năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 11, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of leap lunar month 12, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of leap lunar month 12, $2 year, is Saturday, $3."
+],
+[
+"^Rằm tháng\\ Chạp năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day 15 (full moon) of lunar month 12, $1 year, is Saturday, $2."
+],
+[
+"^(?:mùng )?(\\d{1,2}) tháng\\ Chạp năm (\\S+ \\S+) là thứ bảy, (\\d{1,2}/\\d{1,2}/\\d{4})\\.$",
+"Day $1 of lunar month 12, $2 year, is Saturday, $3."
+],
+[
+"^Năm (\\d+) không có tháng\\ Giêng\\ nhuận\\.$",
+"Year $1 has no leap lunar month 1."
+],
+[
+"^tháng\\ Giêng\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 1 of $1 has only $2 days."
+],
+[
+"^tháng\\ Giêng năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 1 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Hai\\ nhuận\\.$",
+"Year $1 has no leap lunar month 2."
+],
+[
+"^tháng\\ Hai\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 2 of $1 has only $2 days."
+],
+[
+"^tháng\\ Hai năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 2 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Ba\\ nhuận\\.$",
+"Year $1 has no leap lunar month 3."
+],
+[
+"^tháng\\ Ba\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 3 of $1 has only $2 days."
+],
+[
+"^tháng\\ Ba năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 3 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Tư\\ nhuận\\.$",
+"Year $1 has no leap lunar month 4."
+],
+[
+"^tháng\\ Tư\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 4 of $1 has only $2 days."
+],
+[
+"^tháng\\ Tư năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 4 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Năm\\ nhuận\\.$",
+"Year $1 has no leap lunar month 5."
+],
+[
+"^tháng\\ Năm\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 5 of $1 has only $2 days."
+],
+[
+"^tháng\\ Năm năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 5 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Sáu\\ nhuận\\.$",
+"Year $1 has no leap lunar month 6."
+],
+[
+"^tháng\\ Sáu\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 6 of $1 has only $2 days."
+],
+[
+"^tháng\\ Sáu năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 6 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Bảy\\ nhuận\\.$",
+"Year $1 has no leap lunar month 7."
+],
+[
+"^tháng\\ Bảy\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 7 of $1 has only $2 days."
+],
+[
+"^tháng\\ Bảy năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 7 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Tám\\ nhuận\\.$",
+"Year $1 has no leap lunar month 8."
+],
+[
+"^tháng\\ Tám\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 8 of $1 has only $2 days."
+],
+[
+"^tháng\\ Tám năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 8 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Chín\\ nhuận\\.$",
+"Year $1 has no leap lunar month 9."
+],
+[
+"^tháng\\ Chín\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 9 of $1 has only $2 days."
+],
+[
+"^tháng\\ Chín năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 9 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Mười\\ nhuận\\.$",
+"Year $1 has no leap lunar month 10."
+],
+[
+"^tháng\\ Mười\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 10 of $1 has only $2 days."
+],
+[
+"^tháng\\ Mười năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 10 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Mười\\ một\\ nhuận\\.$",
+"Year $1 has no leap lunar month 11."
+],
+[
+"^tháng\\ Mười\\ một\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 11 of $1 has only $2 days."
+],
+[
+"^tháng\\ Mười\\ một năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 11 of $1 has only $2 days."
+],
+[
+"^Năm (\\d+) không có tháng\\ Chạp\\ nhuận\\.$",
+"Year $1 has no leap lunar month 12."
+],
+[
+"^tháng\\ Chạp\\ nhuận năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Leap lunar month 12 of $1 has only $2 days."
+],
+[
+"^tháng\\ Chạp năm (\\d+) chỉ có (\\d+) ngày\\.$",
+"Lunar month 12 of $1 has only $2 days."
+],
+[
+"^Âm lịch: tháng\\ Giêng năm (\\S+ \\S+)$",
+"Lunar calendar: month 1, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Giêng năm (\\S+ \\S+) đến tháng\\ Giêng\\ nhuận$",
+"Lunar calendar: month 1 to leap month 1, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Giêng năm (\\S+ \\S+) đến tháng\\ Hai$",
+"Lunar calendar: month 1 to month 2, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Giêng\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 1, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Giêng\\ nhuận năm (\\S+ \\S+) đến tháng\\ Hai$",
+"Lunar calendar: leap month 1 to month 2, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Hai năm (\\S+ \\S+)$",
+"Lunar calendar: month 2, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Hai năm (\\S+ \\S+) đến tháng\\ Hai\\ nhuận$",
+"Lunar calendar: month 2 to leap month 2, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Hai năm (\\S+ \\S+) đến tháng\\ Ba$",
+"Lunar calendar: month 2 to month 3, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Hai\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 2, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Hai\\ nhuận năm (\\S+ \\S+) đến tháng\\ Ba$",
+"Lunar calendar: leap month 2 to month 3, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Ba năm (\\S+ \\S+)$",
+"Lunar calendar: month 3, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Ba năm (\\S+ \\S+) đến tháng\\ Ba\\ nhuận$",
+"Lunar calendar: month 3 to leap month 3, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Ba năm (\\S+ \\S+) đến tháng\\ Tư$",
+"Lunar calendar: month 3 to month 4, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Ba\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 3, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Ba\\ nhuận năm (\\S+ \\S+) đến tháng\\ Tư$",
+"Lunar calendar: leap month 3 to month 4, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tư năm (\\S+ \\S+)$",
+"Lunar calendar: month 4, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tư năm (\\S+ \\S+) đến tháng\\ Tư\\ nhuận$",
+"Lunar calendar: month 4 to leap month 4, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tư năm (\\S+ \\S+) đến tháng\\ Năm$",
+"Lunar calendar: month 4 to month 5, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tư\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 4, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tư\\ nhuận năm (\\S+ \\S+) đến tháng\\ Năm$",
+"Lunar calendar: leap month 4 to month 5, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Năm năm (\\S+ \\S+)$",
+"Lunar calendar: month 5, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Năm năm (\\S+ \\S+) đến tháng\\ Năm\\ nhuận$",
+"Lunar calendar: month 5 to leap month 5, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Năm năm (\\S+ \\S+) đến tháng\\ Sáu$",
+"Lunar calendar: month 5 to month 6, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Năm\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 5, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Năm\\ nhuận năm (\\S+ \\S+) đến tháng\\ Sáu$",
+"Lunar calendar: leap month 5 to month 6, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Sáu năm (\\S+ \\S+)$",
+"Lunar calendar: month 6, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Sáu năm (\\S+ \\S+) đến tháng\\ Sáu\\ nhuận$",
+"Lunar calendar: month 6 to leap month 6, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Sáu năm (\\S+ \\S+) đến tháng\\ Bảy$",
+"Lunar calendar: month 6 to month 7, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Sáu\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 6, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Sáu\\ nhuận năm (\\S+ \\S+) đến tháng\\ Bảy$",
+"Lunar calendar: leap month 6 to month 7, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Bảy năm (\\S+ \\S+)$",
+"Lunar calendar: month 7, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Bảy năm (\\S+ \\S+) đến tháng\\ Bảy\\ nhuận$",
+"Lunar calendar: month 7 to leap month 7, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Bảy năm (\\S+ \\S+) đến tháng\\ Tám$",
+"Lunar calendar: month 7 to month 8, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Bảy\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 7, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Bảy\\ nhuận năm (\\S+ \\S+) đến tháng\\ Tám$",
+"Lunar calendar: leap month 7 to month 8, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tám năm (\\S+ \\S+)$",
+"Lunar calendar: month 8, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tám năm (\\S+ \\S+) đến tháng\\ Tám\\ nhuận$",
+"Lunar calendar: month 8 to leap month 8, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tám năm (\\S+ \\S+) đến tháng\\ Chín$",
+"Lunar calendar: month 8 to month 9, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tám\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 8, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Tám\\ nhuận năm (\\S+ \\S+) đến tháng\\ Chín$",
+"Lunar calendar: leap month 8 to month 9, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chín năm (\\S+ \\S+)$",
+"Lunar calendar: month 9, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chín năm (\\S+ \\S+) đến tháng\\ Chín\\ nhuận$",
+"Lunar calendar: month 9 to leap month 9, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chín năm (\\S+ \\S+) đến tháng\\ Mười$",
+"Lunar calendar: month 9 to month 10, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chín\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 9, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chín\\ nhuận năm (\\S+ \\S+) đến tháng\\ Mười$",
+"Lunar calendar: leap month 9 to month 10, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười năm (\\S+ \\S+)$",
+"Lunar calendar: month 10, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười năm (\\S+ \\S+) đến tháng\\ Mười\\ nhuận$",
+"Lunar calendar: month 10 to leap month 10, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười năm (\\S+ \\S+) đến tháng\\ Mười\\ một$",
+"Lunar calendar: month 10 to month 11, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 10, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười\\ nhuận năm (\\S+ \\S+) đến tháng\\ Mười\\ một$",
+"Lunar calendar: leap month 10 to month 11, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười\\ một năm (\\S+ \\S+)$",
+"Lunar calendar: month 11, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười\\ một năm (\\S+ \\S+) đến tháng\\ Mười\\ một\\ nhuận$",
+"Lunar calendar: month 11 to leap month 11, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười\\ một năm (\\S+ \\S+) đến tháng\\ Chạp$",
+"Lunar calendar: month 11 to month 12, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 11, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Mười\\ một\\ nhuận năm (\\S+ \\S+) đến tháng\\ Chạp$",
+"Lunar calendar: leap month 11 to month 12, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chạp năm (\\S+ \\S+)$",
+"Lunar calendar: month 12, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chạp năm (\\S+ \\S+) đến tháng\\ Chạp\\ nhuận$",
+"Lunar calendar: month 12 to leap month 12, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chạp năm (\\S+ \\S+) đến tháng\\ Giêng năm (\\S+ \\S+)$",
+"Lunar calendar: month 12 of $1 year to month 1 of $2 year"
+],
+[
+"^Âm lịch: tháng\\ Chạp\\ nhuận năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 12, $1 year"
+],
+[
+"^Âm lịch: tháng\\ Chạp\\ nhuận năm (\\S+ \\S+) đến tháng\\ Giêng năm (\\S+ \\S+)$",
+"Lunar calendar: leap month 12 of $1 year to month 1 of $2 year"
+],
+[
+"^\\(Rằm/(\\d+) nhuận âm, hôm nay\\)$",
+"(lunar 15/$1 (leap), full moon, today)"
+],
+[
+"^\\((?:mùng )?(\\d+)/(\\d+) nhuận âm, hôm nay\\)$",
+"(lunar $1/$2 (leap), today)"
+],
+[
+"^\\(Rằm/(\\d+) âm, hôm nay\\)$",
+"(lunar 15/$1, full moon, today)"
+],
+[
+"^\\((?:mùng )?(\\d+)/(\\d+) âm, hôm nay\\)$",
+"(lunar $1/$2, today)"
+],
+[
+"^\\(Rằm/(\\d+) nhuận âm, ngày mai\\)$",
+"(lunar 15/$1 (leap), full moon, tomorrow)"
+],
+[
+"^\\((?:mùng )?(\\d+)/(\\d+) nhuận âm, ngày mai\\)$",
+"(lunar $1/$2 (leap), tomorrow)"
+],
+[
+"^\\(Rằm/(\\d+) âm, ngày mai\\)$",
+"(lunar 15/$1, full moon, tomorrow)"
+],
+[
+"^\\((?:mùng )?(\\d+)/(\\d+) âm, ngày mai\\)$",
+"(lunar $1/$2, tomorrow)"
+],
+[
+"^\\(Rằm/(\\d+) nhuận âm, còn (\\d+) ngày\\)$",
+"(lunar 15/$1 (leap), full moon, in $2 days)"
+],
+[
+"^\\((?:mùng )?(\\d+)/(\\d+) nhuận âm, còn (\\d+) ngày\\)$",
+"(lunar $1/$2 (leap), in $3 days)"
+],
+[
+"^\\(Rằm/(\\d+) âm, còn (\\d+) ngày\\)$",
+"(lunar 15/$1, full moon, in $2 days)"
+],
+[
+"^\\((?:mùng )?(\\d+)/(\\d+) âm, còn (\\d+) ngày\\)$",
+"(lunar $1/$2, in $3 days)"
+],
+[
+"^\\((\\d+)/(\\d+) âm, năm nay rơi vào (\\d+/\\d+/\\d+)\\)$",
+"(lunar $1/$2, this year on $3)"
+],
+[
+"^\\((\\d+)/(\\d+) âm\\)$",
+"(lunar $1/$2)"
+],
+[
+"^(\\S+ \\S+) \\(nhuận\\)$",
+"$1 (leap)"
+],
+[
+"^1/(\\d+)N$",
+"1/$1L"
+],
+[
+"^Tháng 1/(\\d+)$",
+"January $1"
+],
+[
+"^Tháng 1 năm (\\d+)$",
+"January $1"
+],
+[
+"^Tháng 2/(\\d+)$",
+"February $1"
+],
+[
+"^Tháng 2 năm (\\d+)$",
+"February $1"
+],
+[
+"^Tháng 3/(\\d+)$",
+"March $1"
+],
+[
+"^Tháng 3 năm (\\d+)$",
+"March $1"
+],
+[
+"^Tháng 4/(\\d+)$",
+"April $1"
+],
+[
+"^Tháng 4 năm (\\d+)$",
+"April $1"
+],
+[
+"^Tháng 5/(\\d+)$",
+"May $1"
+],
+[
+"^Tháng 5 năm (\\d+)$",
+"May $1"
+],
+[
+"^Tháng 6/(\\d+)$",
+"June $1"
+],
+[
+"^Tháng 6 năm (\\d+)$",
+"June $1"
+],
+[
+"^Tháng 7/(\\d+)$",
+"July $1"
+],
+[
+"^Tháng 7 năm (\\d+)$",
+"July $1"
+],
+[
+"^Tháng 8/(\\d+)$",
+"August $1"
+],
+[
+"^Tháng 8 năm (\\d+)$",
+"August $1"
+],
+[
+"^Tháng 9/(\\d+)$",
+"September $1"
+],
+[
+"^Tháng 9 năm (\\d+)$",
+"September $1"
+],
+[
+"^Tháng 10/(\\d+)$",
+"October $1"
+],
+[
+"^Tháng 10 năm (\\d+)$",
+"October $1"
+],
+[
+"^Tháng 11/(\\d+)$",
+"November $1"
+],
+[
+"^Tháng 11 năm (\\d+)$",
+"November $1"
+],
+[
+"^Tháng 12/(\\d+)$",
+"December $1"
+],
+[
+"^Tháng 12 năm (\\d+)$",
+"December $1"
+],
+[
+"^\\(tháng\\ Giêng\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 1, $1 year)"
+],
+[
+"^\\(tháng\\ Giêng (\\S+ \\S+)\\)$",
+"(lunar month 1, $1 year)"
+],
+[
+"^\\(tháng\\ Hai\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 2, $1 year)"
+],
+[
+"^\\(tháng\\ Hai (\\S+ \\S+)\\)$",
+"(lunar month 2, $1 year)"
+],
+[
+"^\\(tháng\\ Ba\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 3, $1 year)"
+],
+[
+"^\\(tháng\\ Ba (\\S+ \\S+)\\)$",
+"(lunar month 3, $1 year)"
+],
+[
+"^\\(tháng\\ Tư\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 4, $1 year)"
+],
+[
+"^\\(tháng\\ Tư (\\S+ \\S+)\\)$",
+"(lunar month 4, $1 year)"
+],
+[
+"^\\(tháng\\ Năm\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 5, $1 year)"
+],
+[
+"^\\(tháng\\ Năm (\\S+ \\S+)\\)$",
+"(lunar month 5, $1 year)"
+],
+[
+"^\\(tháng\\ Sáu\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 6, $1 year)"
+],
+[
+"^\\(tháng\\ Sáu (\\S+ \\S+)\\)$",
+"(lunar month 6, $1 year)"
+],
+[
+"^\\(tháng\\ Bảy\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 7, $1 year)"
+],
+[
+"^\\(tháng\\ Bảy (\\S+ \\S+)\\)$",
+"(lunar month 7, $1 year)"
+],
+[
+"^\\(tháng\\ Tám\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 8, $1 year)"
+],
+[
+"^\\(tháng\\ Tám (\\S+ \\S+)\\)$",
+"(lunar month 8, $1 year)"
+],
+[
+"^\\(tháng\\ Chín\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 9, $1 year)"
+],
+[
+"^\\(tháng\\ Chín (\\S+ \\S+)\\)$",
+"(lunar month 9, $1 year)"
+],
+[
+"^\\(tháng\\ Mười\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 10, $1 year)"
+],
+[
+"^\\(tháng\\ Mười (\\S+ \\S+)\\)$",
+"(lunar month 10, $1 year)"
+],
+[
+"^\\(tháng\\ Mười\\ một\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 11, $1 year)"
+],
+[
+"^\\(tháng\\ Mười\\ một (\\S+ \\S+)\\)$",
+"(lunar month 11, $1 year)"
+],
+[
+"^\\(tháng\\ Chạp\\ nhuận (\\S+ \\S+)\\)$",
+"(leap lunar month 12, $1 year)"
+],
+[
+"^\\(tháng\\ Chạp (\\S+ \\S+)\\)$",
+"(lunar month 12, $1 year)"
+],
+[
+"^Hôm nay (\\d+/\\d+):$",
+"Today $1:"
+],
+[
+"^Lịch âm dương (\\d+) · năm (\\S+ \\S+)$",
+"Lunar–solar calendar $1 · $2 year"
+],
+[
+"^Lịch âm dương (\\d+) tháng (\\d+)$",
+"Lunar–solar calendar $1, month $2"
+],
+[
+"^Lịch âm dương (\\d+)$",
+"Lunar–solar calendar $1"
+],
+[
+"^Tết\\ Dương\\ lịch \\(còn (\\d+) ngày\\)$",
+"New Year's Day (in $1 days)"
+],
+[
+"^Tết\\ Dương\\ lịch \\(hôm nay\\)$",
+"New Year's Day (today)"
+],
+[
+"^Ngày\\ thành\\ lập\\ Đảng\\ Cộng\\ sản\\ Việt\\ Nam \\(còn (\\d+) ngày\\)$",
+"Communist Party of Vietnam Founding Day (in $1 days)"
+],
+[
+"^Ngày\\ thành\\ lập\\ Đảng\\ Cộng\\ sản\\ Việt\\ Nam \\(hôm nay\\)$",
+"Communist Party of Vietnam Founding Day (today)"
+],
+[
+"^Lễ\\ Tình\\ nhân \\(còn (\\d+) ngày\\)$",
+"Valentine's Day (in $1 days)"
+],
+[
+"^Lễ\\ Tình\\ nhân \\(hôm nay\\)$",
+"Valentine's Day (today)"
+],
+[
+"^Quốc\\ tế\\ Phụ\\ nữ \\(còn (\\d+) ngày\\)$",
+"International Women's Day (in $1 days)"
+],
+[
+"^Quốc\\ tế\\ Phụ\\ nữ \\(hôm nay\\)$",
+"International Women's Day (today)"
+],
+[
+"^Ngày\\ Giải\\ phóng\\ miền\\ Nam \\(còn (\\d+) ngày\\)$",
+"Reunification Day (in $1 days)"
+],
+[
+"^Ngày\\ Giải\\ phóng\\ miền\\ Nam \\(hôm nay\\)$",
+"Reunification Day (today)"
+],
+[
+"^Quốc\\ tế\\ Lao\\ động \\(còn (\\d+) ngày\\)$",
+"International Workers' Day (in $1 days)"
+],
+[
+"^Quốc\\ tế\\ Lao\\ động \\(hôm nay\\)$",
+"International Workers' Day (today)"
+],
+[
+"^Ngày\\ sinh\\ Chủ\\ tịch\\ Hồ\\ Chí\\ Minh \\(còn (\\d+) ngày\\)$",
+"President Hồ Chí Minh's Birthday (in $1 days)"
+],
+[
+"^Ngày\\ sinh\\ Chủ\\ tịch\\ Hồ\\ Chí\\ Minh \\(hôm nay\\)$",
+"President Hồ Chí Minh's Birthday (today)"
+],
+[
+"^Quốc\\ tế\\ Thiếu\\ nhi \\(còn (\\d+) ngày\\)$",
+"International Children's Day (in $1 days)"
+],
+[
+"^Quốc\\ tế\\ Thiếu\\ nhi \\(hôm nay\\)$",
+"International Children's Day (today)"
+],
+[
+"^Ngày\\ Gia\\ đình\\ Việt\\ Nam \\(còn (\\d+) ngày\\)$",
+"Vietnamese Family Day (in $1 days)"
+],
+[
+"^Ngày\\ Gia\\ đình\\ Việt\\ Nam \\(hôm nay\\)$",
+"Vietnamese Family Day (today)"
+],
+[
+"^Ngày\\ Thương\\ binh\\ Liệt\\ sĩ \\(còn (\\d+) ngày\\)$",
+"War Invalids and Martyrs Day (in $1 days)"
+],
+[
+"^Ngày\\ Thương\\ binh\\ Liệt\\ sĩ \\(hôm nay\\)$",
+"War Invalids and Martyrs Day (today)"
+],
+[
+"^Quốc\\ khánh \\(còn (\\d+) ngày\\)$",
+"National Day (in $1 days)"
+],
+[
+"^Quốc\\ khánh \\(hôm nay\\)$",
+"National Day (today)"
+],
+[
+"^Ngày\\ Giải\\ phóng\\ Thủ\\ đô \\(còn (\\d+) ngày\\)$",
+"Capital Liberation Day (in $1 days)"
+],
+[
+"^Ngày\\ Giải\\ phóng\\ Thủ\\ đô \\(hôm nay\\)$",
+"Capital Liberation Day (today)"
+],
+[
+"^Ngày\\ Phụ\\ nữ\\ Việt\\ Nam \\(còn (\\d+) ngày\\)$",
+"Vietnamese Women's Day (in $1 days)"
+],
+[
+"^Ngày\\ Phụ\\ nữ\\ Việt\\ Nam \\(hôm nay\\)$",
+"Vietnamese Women's Day (today)"
+],
+[
+"^Ngày\\ Nhà\\ giáo\\ Việt\\ Nam \\(còn (\\d+) ngày\\)$",
+"Vietnamese Teachers' Day (in $1 days)"
+],
+[
+"^Ngày\\ Nhà\\ giáo\\ Việt\\ Nam \\(hôm nay\\)$",
+"Vietnamese Teachers' Day (today)"
+],
+[
+"^Ngày\\ thành\\ lập\\ Quân\\ đội\\ Nhân\\ dân \\(còn (\\d+) ngày\\)$",
+"People's Army Founding Day (in $1 days)"
+],
+[
+"^Ngày\\ thành\\ lập\\ Quân\\ đội\\ Nhân\\ dân \\(hôm nay\\)$",
+"People's Army Founding Day (today)"
+],
+[
+"^Đêm\\ Giáng\\ sinh \\(còn (\\d+) ngày\\)$",
+"Christmas Eve (in $1 days)"
+],
+[
+"^Đêm\\ Giáng\\ sinh \\(hôm nay\\)$",
+"Christmas Eve (today)"
+],
+[
+"^Lễ\\ Giáng\\ sinh \\(còn (\\d+) ngày\\)$",
+"Christmas Day (in $1 days)"
+],
+[
+"^Lễ\\ Giáng\\ sinh \\(hôm nay\\)$",
+"Christmas Day (today)"
+],
+[
+"^Tết\\ Nguyên\\ đán\\ \\(mùng\\ 1\\) \\(còn (\\d+) ngày\\)$",
+"Tết, Lunar New Year (day 1) (in $1 days)"
+],
+[
+"^Tết\\ Nguyên\\ đán\\ \\(mùng\\ 1\\) \\(hôm nay\\)$",
+"Tết, Lunar New Year (day 1) (today)"
+],
+[
+"^Tết\\ Nguyên\\ đán\\ \\(mùng\\ 2\\) \\(còn (\\d+) ngày\\)$",
+"Tết, Lunar New Year (day 2) (in $1 days)"
+],
+[
+"^Tết\\ Nguyên\\ đán\\ \\(mùng\\ 2\\) \\(hôm nay\\)$",
+"Tết, Lunar New Year (day 2) (today)"
+],
+[
+"^Tết\\ Nguyên\\ đán\\ \\(mùng\\ 3\\) \\(còn (\\d+) ngày\\)$",
+"Tết, Lunar New Year (day 3) (in $1 days)"
+],
+[
+"^Tết\\ Nguyên\\ đán\\ \\(mùng\\ 3\\) \\(hôm nay\\)$",
+"Tết, Lunar New Year (day 3) (today)"
+],
+[
+"^Tết\\ Nguyên\\ tiêu\\ \\(Rằm\\ tháng\\ Giêng\\) \\(còn (\\d+) ngày\\)$",
+"Lantern Festival (first full moon of the year) (in $1 days)"
+],
+[
+"^Tết\\ Nguyên\\ tiêu\\ \\(Rằm\\ tháng\\ Giêng\\) \\(hôm nay\\)$",
+"Lantern Festival (first full moon of the year) (today)"
+],
+[
+"^Tết\\ Hàn\\ thực \\(còn (\\d+) ngày\\)$",
+"Cold Food Festival (in $1 days)"
+],
+[
+"^Tết\\ Hàn\\ thực \\(hôm nay\\)$",
+"Cold Food Festival (today)"
+],
+[
+"^Giỗ\\ tổ\\ Hùng\\ Vương \\(còn (\\d+) ngày\\)$",
+"Hùng Kings' Commemoration Day (in $1 days)"
+],
+[
+"^Giỗ\\ tổ\\ Hùng\\ Vương \\(hôm nay\\)$",
+"Hùng Kings' Commemoration Day (today)"
+],
+[
+"^Lễ\\ Phật\\ đản \\(còn (\\d+) ngày\\)$",
+"Buddha's Birthday (in $1 days)"
+],
+[
+"^Lễ\\ Phật\\ đản \\(hôm nay\\)$",
+"Buddha's Birthday (today)"
+],
+[
+"^Tết\\ Đoan\\ ngọ \\(còn (\\d+) ngày\\)$",
+"Tết Đoan ngọ (Double Fifth Festival) (in $1 days)"
+],
+[
+"^Tết\\ Đoan\\ ngọ \\(hôm nay\\)$",
+"Tết Đoan ngọ (Double Fifth Festival) (today)"
+],
+[
+"^Lễ\\ Vu\\ Lan \\(còn (\\d+) ngày\\)$",
+"Vu Lan (Ghost Festival) (in $1 days)"
+],
+[
+"^Lễ\\ Vu\\ Lan \\(hôm nay\\)$",
+"Vu Lan (Ghost Festival) (today)"
+],
+[
+"^Tết\\ Trung\\ thu \\(còn (\\d+) ngày\\)$",
+"Mid-Autumn Festival (in $1 days)"
+],
+[
+"^Tết\\ Trung\\ thu \\(hôm nay\\)$",
+"Mid-Autumn Festival (today)"
+],
+[
+"^Ông\\ Công\\ Ông\\ Táo\\ về\\ trời \\(còn (\\d+) ngày\\)$",
+"Kitchen Gods' Day (in $1 days)"
+],
+[
+"^Ông\\ Công\\ Ông\\ Táo\\ về\\ trời \\(hôm nay\\)$",
+"Kitchen Gods' Day (today)"
+],
+[
+"^Giao\\ thừa\\ \\(Tất\\ niên\\) \\(còn (\\d+) ngày\\)$",
+"Lunar New Year's Eve (in $1 days)"
+],
+[
+"^Giao\\ thừa\\ \\(Tất\\ niên\\) \\(hôm nay\\)$",
+"Lunar New Year's Eve (today)"
+],
+[
+"^Tết\\ Thanh\\ minh \\(còn (\\d+) ngày\\)$",
+"Tết Thanh minh (Tomb-Sweeping Day) (in $1 days)"
+],
+[
+"^Tết\\ Thanh\\ minh \\(hôm nay\\)$",
+"Tết Thanh minh (Tomb-Sweeping Day) (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Giêng \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 1 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Giêng \\(hôm nay\\)$",
+"New moon, lunar month 1 (today)"
+],
+[
+"^Rằm\\ tháng\\ Giêng \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 1 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Giêng \\(hôm nay\\)$",
+"Full moon, lunar month 1 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Giêng\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 1 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Giêng\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 1 (today)"
+],
+[
+"^Rằm\\ tháng\\ Giêng\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 1 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Giêng\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 1 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Hai \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 2 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Hai \\(hôm nay\\)$",
+"New moon, lunar month 2 (today)"
+],
+[
+"^Rằm\\ tháng\\ Hai \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 2 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Hai \\(hôm nay\\)$",
+"Full moon, lunar month 2 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Hai\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 2 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Hai\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 2 (today)"
+],
+[
+"^Rằm\\ tháng\\ Hai\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 2 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Hai\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 2 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Ba \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 3 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Ba \\(hôm nay\\)$",
+"New moon, lunar month 3 (today)"
+],
+[
+"^Rằm\\ tháng\\ Ba \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 3 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Ba \\(hôm nay\\)$",
+"Full moon, lunar month 3 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Ba\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 3 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Ba\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 3 (today)"
+],
+[
+"^Rằm\\ tháng\\ Ba\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 3 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Ba\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 3 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Tư \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 4 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Tư \\(hôm nay\\)$",
+"New moon, lunar month 4 (today)"
+],
+[
+"^Rằm\\ tháng\\ Tư \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 4 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Tư \\(hôm nay\\)$",
+"Full moon, lunar month 4 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Tư\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 4 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Tư\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 4 (today)"
+],
+[
+"^Rằm\\ tháng\\ Tư\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 4 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Tư\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 4 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Năm \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 5 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Năm \\(hôm nay\\)$",
+"New moon, lunar month 5 (today)"
+],
+[
+"^Rằm\\ tháng\\ Năm \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 5 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Năm \\(hôm nay\\)$",
+"Full moon, lunar month 5 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Năm\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 5 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Năm\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 5 (today)"
+],
+[
+"^Rằm\\ tháng\\ Năm\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 5 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Năm\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 5 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Sáu \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 6 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Sáu \\(hôm nay\\)$",
+"New moon, lunar month 6 (today)"
+],
+[
+"^Rằm\\ tháng\\ Sáu \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 6 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Sáu \\(hôm nay\\)$",
+"Full moon, lunar month 6 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Sáu\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 6 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Sáu\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 6 (today)"
+],
+[
+"^Rằm\\ tháng\\ Sáu\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 6 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Sáu\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 6 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Bảy \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 7 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Bảy \\(hôm nay\\)$",
+"New moon, lunar month 7 (today)"
+],
+[
+"^Rằm\\ tháng\\ Bảy \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 7 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Bảy \\(hôm nay\\)$",
+"Full moon, lunar month 7 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Bảy\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 7 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Bảy\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 7 (today)"
+],
+[
+"^Rằm\\ tháng\\ Bảy\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 7 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Bảy\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 7 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Tám \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 8 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Tám \\(hôm nay\\)$",
+"New moon, lunar month 8 (today)"
+],
+[
+"^Rằm\\ tháng\\ Tám \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 8 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Tám \\(hôm nay\\)$",
+"Full moon, lunar month 8 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Tám\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 8 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Tám\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 8 (today)"
+],
+[
+"^Rằm\\ tháng\\ Tám\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 8 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Tám\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 8 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Chín \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 9 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Chín \\(hôm nay\\)$",
+"New moon, lunar month 9 (today)"
+],
+[
+"^Rằm\\ tháng\\ Chín \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 9 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Chín \\(hôm nay\\)$",
+"Full moon, lunar month 9 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Chín\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 9 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Chín\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 9 (today)"
+],
+[
+"^Rằm\\ tháng\\ Chín\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 9 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Chín\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 9 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Mười \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 10 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Mười \\(hôm nay\\)$",
+"New moon, lunar month 10 (today)"
+],
+[
+"^Rằm\\ tháng\\ Mười \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 10 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Mười \\(hôm nay\\)$",
+"Full moon, lunar month 10 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Mười\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 10 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Mười\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 10 (today)"
+],
+[
+"^Rằm\\ tháng\\ Mười\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 10 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Mười\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 10 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Mười\\ một \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 11 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Mười\\ một \\(hôm nay\\)$",
+"New moon, lunar month 11 (today)"
+],
+[
+"^Rằm\\ tháng\\ Mười\\ một \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 11 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Mười\\ một \\(hôm nay\\)$",
+"Full moon, lunar month 11 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Mười\\ một\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 11 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Mười\\ một\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 11 (today)"
+],
+[
+"^Rằm\\ tháng\\ Mười\\ một\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 11 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Mười\\ một\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 11 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Chạp \\(còn (\\d+) ngày\\)$",
+"New moon, lunar month 12 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Chạp \\(hôm nay\\)$",
+"New moon, lunar month 12 (today)"
+],
+[
+"^Rằm\\ tháng\\ Chạp \\(còn (\\d+) ngày\\)$",
+"Full moon, lunar month 12 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Chạp \\(hôm nay\\)$",
+"Full moon, lunar month 12 (today)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Chạp\\ nhuận \\(còn (\\d+) ngày\\)$",
+"New moon, leap lunar month 12 (in $1 days)"
+],
+[
+"^Mùng\\ một\\ tháng\\ Chạp\\ nhuận \\(hôm nay\\)$",
+"New moon, leap lunar month 12 (today)"
+],
+[
+"^Rằm\\ tháng\\ Chạp\\ nhuận \\(còn (\\d+) ngày\\)$",
+"Full moon, leap lunar month 12 (in $1 days)"
+],
+[
+"^Rằm\\ tháng\\ Chạp\\ nhuận \\(hôm nay\\)$",
+"Full moon, leap lunar month 12 (today)"
+],
+[
+"^(.+) \\(còn (\\d+) ngày\\)$",
+"$1 (in $2 days)"
+],
+[
+"^(.+) \\(hôm nay\\)$",
+"$1 (today)"
+]
+],
+"ghi-chu": "Tên can chi (Giáp Tý...) giữ nguyên. Ghi chú ngày lễ trên tờ in một tháng (in.html, nhiều ngày ghép '; ') và dòng có hai ngày lễ cùng ngày không dịch được vì ghép tự do."
+}

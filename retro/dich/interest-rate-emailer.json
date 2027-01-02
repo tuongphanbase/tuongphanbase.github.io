@@ -1,0 +1,232 @@
+{
+ "t": {
+  "Trang": "Pages",
+  "Bot": "Bots",
+  "Giá hôm nay": "Today's prices",
+  "Dự án": "Projects",
+  "Mã nguồn": "Source code",
+  "Lần chạy gần nhất": "Latest run",
+  "Đang tải…": "Loading…",
+  "Chạy lúc": "Ran at",
+  "Kiểu chạy": "Triggered by",
+  "Gửi email": "Email",
+  "Những ngày qua": "Recent days",
+  "Biểu đồ hiện sau lần chạy kế tiếp của bot.": "The chart will appear after the bot's next run.",
+  "Giá mỗi ngày có trong email tổng hợp buổi sáng. Bot này chỉ gửi email riêng khi có thay đổi lớn.": "Daily prices are in the morning summary email. This bot only sends its own email when there is a big change.",
+  "vừa xong": "just now",
+  "Chưa chạy lần nào": "Never run",
+  "Đang chạy": "Running",
+  "Thành công": "Succeeded",
+  "Đã hủy": "Cancelled",
+  "Lỗi": "Failed",
+  "Theo lịch": "Scheduled",
+  "Chạy tay": "Manual run",
+  "Khi có mã mới": "On new code",
+  "Không tải được": "Could not load",
+  "Chưa có dữ liệu.": "No data yet.",
+  "Lãi suất": "Interest rates",
+  "Lãi suất điều hành của các ngân hàng trung ương và lãi tiết kiệm của 10 ngân hàng Việt Nam. Bot đặt lịch 30 phút một lần, nhưng GitHub thường chỉ chạy vài tiếng một lần; giờ chạy thật ghi ở mục Lần chạy gần nhất.": "Central banks' policy rates and savings rates at 10 Vietnamese banks. The bot is scheduled every 30 minutes, but GitHub often runs it only every few hours; the real run time is under Latest run.",
+  "Khi có lãi suất thay đổi": "When a rate changes",
+  "không đổi": "unchanged",
+  "Chưa đủ lịch sử để vẽ biểu đồ (cần ít nhất 2 ngày có số liệu).": "Not enough history for a chart yet (it needs values on at least 2 days).",
+  "Trung bình tiết kiệm 12 tháng": "Average 12-month savings rate"
+ },
+ "re": [
+  [
+   "^Chỉ vẽ các lãi suất có thay đổi\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Only rates that changed are drawn. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Chỉ vẽ các lãi suất có thay đổi\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Only rates that changed are drawn. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Không lãi suất nào trong (\\d+) lãi suất theo dõi thay đổi trong (\\d+) ngày qua\\.\\ Xanh là tăng, đỏ là giảm\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "None of the $1 tracked rates changed in the last $2 days. Green is up, red is down. The small numbers are the low and the high."
+  ],
+  [
+   "^Không lãi suất nào trong (\\d+) lãi suất theo dõi thay đổi trong (\\d+) ngày qua\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "None of the $1 tracked rates changed in the last $2 days. Green is down (good when buying), red is up. The small numbers are the low and the high."
+  ],
+  [
+   "^Chỉ vẽ các lãi suất có thay đổi\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "Only rates that changed are drawn. The small numbers are the low and the high."
+  ],
+  [
+   "^Chỉ vẽ các lãi suất có thay đổi\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "Only rates that changed are drawn. Green is up, red is down."
+  ],
+  [
+   "^Chỉ vẽ các lãi suất có thay đổi\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "Only rates that changed are drawn. Green is down (good when buying), red is up."
+  ],
+  [
+   "^Không lãi suất nào trong (\\d+) lãi suất theo dõi thay đổi trong (\\d+) ngày qua\\.\\ Số nhỏ là mức thấp nhất và cao nhất\\.$",
+   "None of the $1 tracked rates changed in the last $2 days. The small numbers are the low and the high."
+  ],
+  [
+   "^Không lãi suất nào trong (\\d+) lãi suất theo dõi thay đổi trong (\\d+) ngày qua\\.\\ Xanh là tăng, đỏ là giảm\\.$",
+   "None of the $1 tracked rates changed in the last $2 days. Green is up, red is down."
+  ],
+  [
+   "^Không lãi suất nào trong (\\d+) lãi suất theo dõi thay đổi trong (\\d+) ngày qua\\.\\ Xanh là giảm \\(có lợi khi mua\\), đỏ là tăng\\.$",
+   "None of the $1 tracked rates changed in the last $2 days. Green is down (good when buying), red is up."
+  ],
+  [
+   "^Chỉ vẽ các lãi suất có thay đổi\\.$",
+   "Only rates that changed are drawn."
+  ],
+  [
+   "^Không lãi suất nào trong (\\d+) lãi suất theo dõi thay đổi trong (\\d+) ngày qua\\.$",
+   "None of the $1 tracked rates changed in the last $2 days."
+  ],
+  [
+   "^(.+), 12 tháng tại quầy$",
+   "$1, 12 months at the counter"
+  ],
+  [
+   "^(.+), 12 tháng online$",
+   "$1, 12 months online"
+  ],
+  [
+   "^(.+), lãi suất điều hành$",
+   "$1, policy rate"
+  ],
+  [
+   "^(.+), lãi suất tiền gửi$",
+   "$1, deposit rate"
+  ],
+  [
+   "^so với (\\d+/\\d+)$",
+   "vs $1"
+  ],
+  [
+   "^từ (\\d+/\\d+)$",
+   "since $1"
+  ],
+  [
+   "^([▲▼] [+-][\\d.,]+) điểm %$",
+   "$1 pts"
+  ],
+  [
+   "^(-?[\\d.,]+) đ$",
+   "$1 VND"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) đ · cao nhất (-?[\\d.,]+) đ$",
+   "low $1 VND · high $2 VND"
+  ],
+  [
+   "^(-?[\\d.,]+) ₫$",
+   "$1 ₫"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) ₫ · cao nhất (-?[\\d.,]+) ₫$",
+   "low $1 ₫ · high $2 ₫"
+  ],
+  [
+   "^(-?[\\d.,]+) triệu$",
+   "$1 million VND"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) triệu · cao nhất (-?[\\d.,]+) triệu$",
+   "low $1 million VND · high $2 million VND"
+  ],
+  [
+   "^(-?[\\d.,]+) tin$",
+   "$1 listings"
+  ],
+  [
+   "^thấp nhất (-?[\\d.,]+) tin · cao nhất (-?[\\d.,]+) tin$",
+   "low $1 listings · high $2 listings"
+  ],
+  [
+   "^thấp nhất (.+) · cao nhất (.+)$",
+   "low $1 · high $2"
+  ],
+  [
+   "^(.+): (.+), không đổi (?:so với|từ) (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, unchanged since $3 (low $4, high $5)"
+  ],
+  [
+   "^(.+): (.+), không đổi (?:so với|từ) (\\d+/\\d+)$",
+   "$1: $2, unchanged since $3"
+  ],
+  [
+   "^(.+): (.+), (.+) điểm % so với (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, $3 pts vs $4 (low $5, high $6)"
+  ],
+  [
+   "^(.+): (.+), (.+) điểm % so với (\\d+/\\d+)$",
+   "$1: $2, $3 pts vs $4"
+  ],
+  [
+   "^(.+): (.+), (.*)so với (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, $3vs $4 (low $5, high $6)"
+  ],
+  [
+   "^(.+): (.+), (.*)so với (\\d+/\\d+)$",
+   "$1: $2, $3vs $4"
+  ],
+  [
+   "^(.+): (.+), từ (\\d+/\\d+) \\(thấp nhất (.+), cao nhất (.+)\\)$",
+   "$1: $2, since $3 (low $4, high $5)"
+  ],
+  [
+   "^(.+): (.+), từ (\\d+/\\d+)$",
+   "$1: $2, since $3"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · vừa xong$",
+   "$1 · just now"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 phút trước$",
+   "$1 · 1 minute ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) phút trước$",
+   "$1 · $2 minutes ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 giờ trước$",
+   "$1 · 1 hour ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) giờ trước$",
+   "$1 · $2 hours ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 ngày trước$",
+   "$1 · 1 day ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) ngày trước$",
+   "$1 · $2 days ago"
+  ],
+  [
+   "^1 phút trước$",
+   "1 minute ago"
+  ],
+  [
+   "^(\\d+) phút trước$",
+   "$1 minutes ago"
+  ],
+  [
+   "^1 giờ trước$",
+   "1 hour ago"
+  ],
+  [
+   "^(\\d+) giờ trước$",
+   "$1 hours ago"
+  ],
+  [
+   "^1 ngày trước$",
+   "1 day ago"
+  ],
+  [
+   "^(\\d+) ngày trước$",
+   "$1 days ago"
+  ]
+ ]
+}

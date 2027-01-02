@@ -1,0 +1,1377 @@
+{
+ "t": {
+  "Trang": "Pages",
+  "Bot": "Bots",
+  "Giá hôm nay": "Today's prices",
+  "Dự án": "Projects",
+  "Mã nguồn": "Source code",
+  "Lần chạy gần nhất": "Latest run",
+  "Đang tải…": "Loading…",
+  "Chạy lúc": "Ran at",
+  "Trạng thái": "Status",
+  "Những ngày qua": "Recent days",
+  "Không rõ": "Unknown",
+  "vừa xong": "just now",
+  "Đang chạy": "Running",
+  "Thành công": "Succeeded",
+  "Lỗi": "Failed",
+  "Bot gửi email": "Email bots",
+  "GitHub": "GitHub",
+  "Đổi giao diện sáng / tối": "Switch light / dark theme",
+  "Nhóm": "Group",
+  "Tất cả": "All",
+  "Giá": "Prices",
+  "Tài chính": "Finance",
+  "Mạng xã hội": "Social",
+  "Đời sống": "Daily life",
+  "Kết nối GitHub": "Connect GitHub",
+  "Token (để dùng nút Chạy)": "Token (for the Run button)",
+  "Dán fine-grained token": "Paste a fine-grained token",
+  "Lưu": "Save",
+  "Làm mới": "Refresh",
+  "Tìm bot": "Search bots",
+  "10 lần gần nhất": "Last 10 runs",
+  "Lần chạy cuối": "Last run",
+  "Không có bot nào khớp": "No bots match",
+  "Xoá bộ lọc": "Clear filters",
+  "Thị trường": "Markets",
+  "Khoảng thời gian": "Time range",
+  "7 ngày": "7 days",
+  "30 ngày": "30 days",
+  "90 ngày": "90 days",
+  "theo lịch": "scheduled",
+  "chạy tay": "manual run",
+  "sau workflow khác": "after another workflow",
+  "Đã huỷ": "Cancelled",
+  "Bỏ qua": "Skipped",
+  "Quá giờ": "Timed out",
+  "Cần xử lý": "Action required",
+  "Quá cũ": "Stale",
+  "Chưa chạy": "Not run yet",
+  "Đang chờ": "Queued",
+  "Chạy": "Run",
+  "hết lượt gọi GitHub API, dán token để có thêm": "out of GitHub API calls; paste a token to get more",
+  "Không có tin": "No items",
+  "Thiếu nguồn": "Missing source",
+  "Không gửi email": "No email sent",
+  "chưa có lần chạy nào": "no runs yet",
+  "Không có dữ liệu": "No data",
+  "Hãy dán token vào ô \"Token\" ở cột bên trái rồi bấm \"Lưu\" trước. Cần fine-grained token có quyền Actions: Read and write (hoặc classic token có quyền repo).": "Paste a token into the \"Token\" box in the left column and press \"Save\" first. You need a fine-grained token with Actions: Read and write (or a classic token with the repo scope).",
+  "Đang gửi…": "Sending…",
+  "Đã gửi lệnh": "Request sent",
+  "401: token bị từ chối. Kiểm tra token được dán đủ, không thừa dấu cách và chưa hết hạn.": "401: token rejected. Check that the whole token was pasted, with no extra spaces, and that it has not expired.",
+  "Không có quyền": "No permission",
+  "403: token hợp lệ nhưng thiếu quyền Actions: Read and write trên repo này.": "403: the token is valid but lacks Actions: Read and write on this repo.",
+  "Không tìm thấy": "Not found",
+  "404: repo không nằm trong danh sách repo của token, hoặc tên workflow trong config.json không khớp với file trong .github/workflows/.": "404: the repo is not in the token's repo list, or the workflow name in config.json does not match a file in .github/workflows/.",
+  "Lưu cho bản tin sáng": "Saved for the morning digest",
+  "(không có tin mới)": "(no new items)",
+  "(không có tiêu đề)": "(no subject)",
+  "(không lưu nội dung)": "(content not saved)",
+  "Bấm để xem email đã gửi": "Click to see the email that was sent",
+  "Đi tới mục": "Jump to section",
+  "Các trang web và bot tự động gửi email.": "Websites and bots that send emails automatically.",
+  "Trang web": "Websites",
+  "Mở": "Open",
+  "Bảng giá": "Prices",
+  "chưa đủ dữ liệu": "not enough data",
+  "không có dữ liệu trong khoảng này": "no data in this range",
+  "Giá vé máy bay từ Hà Nội": "Flight prices from Hà Nội",
+  "Giá rẻ nhất mỗi tháng trong 12 tháng tới, từ Nội Bài đi các nơi trong nước và nước ngoài. Bot lấy giá mỗi sáng từ 5:00 và lưu lại từng ngày để thấy giá lên xuống.": "The cheapest fare for each of the next 12 months, from Nội Bài to destinations in Vietnam and abroad. The bot fetches prices every morning from 5:00 and keeps each day so you can see prices go up and down.",
+  "Trang của bot vé máy bay": "Flight bot pages",
+  "Bảng giá 12 tháng": "12-month fares",
+  "Tháng này đi đâu": "Where to go this month",
+  "Lịch lễ hội": "Festival calendar",
+  "Giá lấy ngày": "Prices from",
+  "Báo trong email sáng": "Flagged in the morning email",
+  "Khi giá một tháng bay giảm từ 10% so với khoảng một tuần trước": "When a month's fare drops 10% or more from about a week earlier",
+  "Giá tham khảo bằng VND, lấy từ dữ liệu tìm kiếm của người dùng Aviasales (qua Travelpayouts) trong mấy ngày gần nhất, không phải giá đặt chỗ trực tiếp, nên có tháng trống và giá ở hãng có thể khác. Ô xanh là tháng rẻ nhất của chặng; rê chuột vào ô để xem hãng, điểm dừng, ngày bay và một chiều hay khứ hồi.": "Reference prices in VND, from Aviasales users' searches (via Travelpayouts) over the last few days, not live booking prices, so some months are empty and the airline's price may differ. A green cell is the route's cheapest month; hover over a cell to see the airline, stops, travel date and whether it is one-way or round trip.",
+  "Lọc": "Filter",
+  "Trong nước": "Domestic",
+  "Nước ngoài": "International",
+  "Đang tải bảng giá…": "Loading fares…",
+  "Biểu đồ hiện sau vài lần chạy của bot.": "The chart will appear after a few runs of the bot.",
+  "Giá:": "Prices:",
+  "(Aviasales Data API). Mỗi ô ghi giá một chiều hay khứ hồi như dữ liệu trả về; hai loại không so lẫn với nhau.": "(Aviasales Data API). Each cell shows a one-way or round-trip fare, as the data returns it; the two kinds are not compared with each other.",
+  "một chiều": "one-way",
+  "khứ hồi": "round trip",
+  "bay thẳng": "nonstop",
+  "Chọn một tháng để xem mỗi nơi lúc đó nắng mưa ra sao, có vào mùa bão hay mùa đông khách không, và giá vé rẻ nhất từ Hà Nội tháng đó.": "Pick a month to see each place's sun and rain then, whether it is storm season or peak season, and the cheapest fare from Hà Nội that month.",
+  "Chọn": "Choose",
+  "Tháng": "Month",
+  "Sắp xếp": "Sort",
+  "Rẻ nhất trước": "Cheapest first",
+  "Ít mưa nhất trước": "Driest first",
+  "Ấm nhất trước": "Warmest first",
+  "Mát nhất trước": "Coolest first",
+  "Khí hậu: trung bình nhiều năm từ": "Climate: long-term averages from",
+  "(CC BY 4.0). Giá vé: Travelpayouts (Aviasales), giá tham khảo. Mùa bão, mùa đông khách và ghi chú là ghi theo hiểu biết chung, chưa kiểm với nguồn nào.": "(CC BY 4.0). Fares: Travelpayouts (Aviasales), reference prices. Storm seasons, peak seasons and notes are from general knowledge and have not been checked against any source.",
+  "Lịch lễ hội Việt Nam": "Vietnamese festival calendar",
+  "Các lễ hội lớn theo lịch âm, đổi sang ngày dương của lần tới, kèm sân bay gần và giá vé rẻ nhất từ Hà Nội tháng đó. Lễ hội đi đường bộ từ Hà Nội thì không có giá vé.": "Major festivals on the lunar calendar, converted to the solar date of the next one, with the nearest airport and the cheapest fare from Hà Nội that month. Festivals reached by road from Hà Nội have no fare.",
+  "Có chuyến bay": "By air",
+  "Đi đường bộ": "By road",
+  "Cả nước": "Nationwide",
+  "Ngày âm lịch theo": "Lunar dates from",
+  "Wikipedia: List of traditional festivals in Vietnam": "Wikipedia: List of traditional festivals in Vietnam",
+  "; lễ hội ghi \"chưa kiểm\" là ghi theo hiểu biết chung. Nơi tổ chức và sân bay gần là ghi thêm. Đổi âm sang dương bằng thuật toán của Hồ Ngọc Đức (giờ Việt Nam), cùng bản với trang": "; festivals marked \"unchecked\" are from general knowledge. Venues and nearest airports were added by us. Lunar-to-solar conversion uses Hồ Ngọc Đức's algorithm (Vietnam time), the same version as the",
+  "Lịch âm": "Lunar calendar",
+  ". Ngày tổ chức thật có năm đổi, nên xem thông báo của địa phương trước khi đi.": " page. The actual dates change in some years, so check local announcements before you go.",
+  "Tình trạng các bot": "Bot health",
+  "Giá vàng": "Gold prices",
+  "Tỷ giá": "Exchange rates",
+  "Chứng khoán": "Stocks",
+  "Lãi suất": "Interest rates",
+  "Giá xăng dầu": "Fuel prices",
+  "Giá RAM / SSD / Laptop": "RAM / SSD / Laptop prices",
+  "Giá điện thoại & máy tính bảng": "Phone & tablet prices",
+  "Chất lượng không khí": "Air quality",
+  "Lịch sử": "History",
+  "Giá bán, VND/lượng": "Selling price, VND per tael",
+  "Giá Vùng 1, đ/lít, thay đổi so với kỳ điều chỉnh trước": "Zone 1 prices, VND per litre, change since the previous adjustment",
+  "Thay đổi giá trong 7 ngày": "Price changes over 7 days",
+  "Model bán ở nhiều cửa hàng nhất, giá rẻ nhất hiện tại": "Models sold at the most shops, current lowest price",
+  "AQI (thang US) cao nhất trong ngày, ngày mới nhất là dự báo": "Highest AQI (US scale) of the day; the latest day is a forecast",
+  "Sản phẩm": "Product",
+  "Giá bán (VND)": "Selling price (VND)",
+  "So với hôm trước": "vs previous day",
+  "Mã": "Ticker",
+  "24 giờ": "24 hours",
+  "Biến động mạnh nhất": "Biggest moves",
+  "Ngân hàng": "Bank",
+  "12 tháng online (%)": "12 months online (%)",
+  "Tại quầy (%)": "At the counter (%)",
+  "Lãi suất tiết kiệm 12 tháng": "12-month savings rates",
+  "Ngân hàng trung ương": "Central bank",
+  "Lãi suất điều hành": "Policy rate",
+  "Giá (VND)": "Price (VND)",
+  "Giảm giá nhiều nhất": "Biggest price drops",
+  "Tăng giá nhiều nhất": "Biggest price rises",
+  "Không có thay đổi giá trong 7 ngày qua.": "No price changes in the last 7 days.",
+  "Model": "Model",
+  "Rẻ nhất (VND)": "Lowest (VND)",
+  "Cửa hàng": "Shop",
+  "Số shop": "Shops",
+  "kỳ đầu": "first period",
+  "điều chỉnh giá": "price adjusted",
+  "Tốt": "Good",
+  "Trung bình": "Moderate",
+  "Kém": "Unhealthy for sensitive groups",
+  "Xấu": "Unhealthy",
+  "Rất xấu": "Very unhealthy",
+  "Nguy hại": "Hazardous",
+  "Sử Việt": "Sử Việt (Vietnamese history)",
+  "Lịch sử Việt Nam tương tác: dòng thời gian, bản đồ cương vực, nhân vật và trắc nghiệm.": "Interactive Vietnamese history: a timeline, maps of the territory, historical figures and quizzes.",
+  "Truyện Kiều": "Truyện Kiều (The Tale of Kiều)",
+  "Đọc Truyện Kiều của Nguyễn Du, có chú thích, đánh dấu và đọc to.": "Read Nguyễn Du's Truyện Kiều with notes, highlights and read-aloud.",
+  "Chinh Phụ Ngâm": "Chinh Phụ Ngâm (Lament of a Soldier's Wife)",
+  "Đọc Chinh Phụ Ngâm (bản dịch Đoàn Thị Điểm), có đánh dấu, đọc to và chia sẻ câu thơ.": "Read Chinh Phụ Ngâm (translated by Đoàn Thị Điểm), with highlights, read-aloud and verse sharing.",
+  "Study Lab": "Study Lab",
+  "Bài học có theo dõi tiến độ và trắc nghiệm.": "Lessons with progress tracking and quizzes.",
+  "Windows 7 trên web": "Windows 7 on the web",
+  "Màn hình Windows 7 chạy trong trình duyệt: Explorer, Command Prompt, Thùng rác, Control Panel.": "A Windows 7 desktop in the browser: Explorer, Command Prompt, Recycle Bin, Control Panel.",
+  "Bảng điều khiển bot": "Bot dashboard",
+  "Theo dõi các bot gửi email, biểu đồ thị trường và email tổng hợp buổi sáng.": "Keep an eye on the email bots, market charts and the morning summary email.",
+  "Kho trò chơi cho Kindle": "Games for Kindle",
+  "Câu đố, trò chơi, bảng tin và sách cổ (Lục Vân Tiên, Chinh phụ ngâm, Cung oán) cho máy đọc Kindle, chơi được khi mất mạng.": "Puzzles, games, a news board and classic books (Lục Vân Tiên, Chinh phụ ngâm, Cung oán) for Kindle e-readers, playable offline.",
+  "Tên đường kể chuyện": "Stories behind street names",
+  "Bản đồ tên đường Hà Nội, TP.HCM: bấm một con đường để biết tên ấy là ai, có dòng thời gian và đố vui.": "A map of street names in Hà Nội and Ho Chi Minh City: tap a street to learn who it is named after, with a timeline and a quiz.",
+  "Bản đồ chữ Nôm": "Chữ Nôm map",
+  "Câu đối, hoành phi chữ Hán Nôm ở đình chùa Hà Nội, có ảnh, phiên âm, nghĩa và chế độ tự đoán.": "Parallel sentences and horizontal boards in Hán Nôm script at temples and pagodas in Hà Nội, with photos, transliteration, meaning and a guessing mode.",
+  "Bản đồ di tích quốc gia": "National heritage sites map",
+  "Di tích quốc gia và quốc gia đặc biệt trên bản đồ, lọc theo tỉnh, thời kỳ, cấp xếp hạng.": "National and special national heritage sites on a map, filtered by province, period and ranking.",
+  "Từ điển Hán Việt nhỏ": "Small Sino-Vietnamese dictionary",
+  "Gõ từ Hán Việt (không cần dấu) hoặc chữ Hán để tách từng chữ, cách đọc, nghĩa và các từ cùng chữ.": "Type a Sino-Vietnamese word (no accents needed) or Chinese characters to split them into characters, readings, meanings and related words.",
+  "Lịch âm dương": "Lunar-solar calendar",
+  "Lịch tháng âm dương, đổi ngày, ngày lễ, ngày giỗ riêng, bản in và bản cho Kindle.": "A lunar-solar monthly calendar, date conversion, holidays, your own memorial days, a printable version and a Kindle version.",
+  "Ca dao tục ngữ": "Ca dao & proverbs",
+  "Tra ca dao, tục ngữ theo chủ đề, câu mỗi ngày và trò đoán vế sau.": "Look up Vietnamese folk verses and proverbs by topic, a verse of the day and a finish-the-line game.",
+  "Tủ truyện Việt": "Vietnamese story shelf",
+  "Đọc trọn bảy truyện Việt đã hết bản quyền của Nguyễn Trọng Quản, Phạm Duy Tốn, Tản Đà, Thạch Lam.": "Read seven complete public-domain Vietnamese stories by Nguyễn Trọng Quản, Phạm Duy Tốn, Tản Đà and Thạch Lam.",
+  "Bản đồ đặc sản": "Regional specialties map",
+  "140 món đặc sản theo tỉnh trên bản đồ, tìm không dấu, đánh dấu đã thử, mở thẳng sang Quán xá.": "140 regional specialty dishes by province on a map, accent-free search, mark what you have tried, open straight in Quán xá.",
+  "Bản đồ quán xá": "My restaurant map",
+  "Bản đồ quán ăn riêng của bạn: ghi quán, chấm điểm, lọc theo món; dữ liệu nằm trong trình duyệt.": "Your own map of places to eat: save places, rate them, filter by dish; the data stays in your browser.",
+  "Tập đàn bầu, đàn tranh": "Đàn bầu & đàn tranh practice",
+  "Bài tập theo hò xự xang xê cống: nghe nốt mẫu, đánh theo, trang nghe qua micro và chấm từng nốt.": "Exercises in hò xự xang xê cống notation: hear the model notes, play along, and a page that listens through the microphone and grades each note.",
+  "Nhận diện nhạc cụ": "Instrument recognition",
+  "Nghe một bài hát và tách ra các nhạc cụ, hợp âm, nhịp; có trang tập đàn theo bài.": "Listen to a song and pick out the instruments, chords and rhythm; with a page to practise playing along.",
+  "Thiệp và bao lì xì Tết": "Tết cards & lucky-money envelopes",
+  "Làm thiệp Tết và bao lì xì theo bốn mẫu, tải ảnh hoặc PDF khổ A4 để in.": "Make Tết cards and lucky-money envelopes from four designs; download an image or an A4 PDF to print.",
+  "Mùa hoa Hà Nội": "Hà Nội flower seasons",
+  "Dự báo mùa ban, sưa, gạo, loa kèn, bằng lăng theo nhiệt độ, có thanh kéo ngày.": "Forecasts for ban, sưa, gạo, loa kèn and bằng lăng blossoms from temperatures, with a date slider.",
+  "Giải Sudoku từng bước": "Step-by-step Sudoku solver",
+  "Nhập đề Sudoku và xem lời giải từng bước, kèm lý do cho mỗi ô.": "Enter a Sudoku puzzle and see the solution step by step, with the reason for each cell.",
+  "Theo dõi bản phát hành Claude": "Claude release watch",
+  "Tin mới về các bản phát hành Claude, cập nhật mỗi ngày.": "News about Claude releases, updated daily.",
+  "So sánh giá điện thoại, máy tính bảng ở 18 cửa hàng, báo khi giảm giá.": "Compare phone and tablet prices at 18 shops, with alerts on price drops.",
+  "Giá linh kiện và laptop từ nhiều cửa hàng, có lịch sử giá.": "Component and laptop prices from many shops, with price history.",
+  "Giá vàng và bạc mỗi ngày qua email.": "Gold and silver prices every day by email.",
+  "Tỷ giá ngoại tệ so với VND.": "Foreign exchange rates against VND.",
+  "Chứng khoán Việt Nam": "Vietnam stocks",
+  "Giá cổ phiếu trong danh sách theo dõi.": "Prices of the stocks on the watchlist.",
+  "Lãi suất tiết kiệm các ngân hàng và lãi suất điều hành.": "Banks' savings rates and policy rates.",
+  "Giá nhà đất": "Property prices",
+  "Tin rao bán nhà đất mới và giá.": "New property listings for sale and their prices.",
+  "Ứng dụng miễn phí": "Free apps",
+  "Ứng dụng trả phí đang được tặng miễn phí.": "Paid apps that are free for a limited time.",
+  "Meme 9GAG": "9GAG memes",
+  "Meme hot nhất trên 9GAG: ảnh, video và GIF.": "The hottest memes on 9GAG: images, videos and GIFs.",
+  "Hacker News nổi bật": "Hacker News highlights",
+  "Bài nhiều điểm nhất trên trang đầu Hacker News, gửi mỗi sáng.": "The top-scoring posts on the Hacker News front page, sent every morning.",
+  "Văn bản pháp luật mới": "New legal documents",
+  "Sáng thứ Hai: luật, nghị định, thông tư mới và các mốc hiệu lực sắp tới.": "Monday mornings: new laws, decrees and circulars, and upcoming effective dates.",
+  "Nông lịch": "Farmer's almanac",
+  "Sáng nào cũng có thời tiết Hà Nội, tiết khí và ngày âm lịch.": "Every morning: Hà Nội weather, the solar term and the lunar date.",
+  "Báo khi AQI ở Hà Nội, TP.HCM lên mức kém, có trang trạng thái.": "Alerts when the AQI in Hà Nội or Ho Chi Minh City gets unhealthy, with a status page.",
+  "Cảnh báo thiên tai": "Natural hazard alerts",
+  "Bão, lũ các sông lớn, mưa lớn, rét hại, nắng nóng, gió mạnh, động đất ở Việt Nam; email riêng khi gấp. Tạm đặt trong thư mục thien-tai của repo không khí.": "Storms, floods on major rivers, heavy rain, severe cold, heat waves, strong winds and earthquakes in Vietnam; a separate email when urgent. For now it lives in the thien-tai folder of the air quality repo.",
+  "Báo khi Petrolimex điều chỉnh giá xăng dầu, có trang trạng thái.": "Alerts when Petrolimex adjusts fuel prices, with a status page.",
+  "Giá vé rẻ nhất từng tháng trong 12 tháng tới, từ Nội Bài đi 10 nơi trong nước và 21 nơi nước ngoài; báo trong email sáng khi giá giảm rõ. Tạm đặt trong emailer-dashboard.": "The cheapest fare for each of the next 12 months from Nội Bài to 10 domestic and 21 international destinations; flagged in the morning email when prices drop clearly. For now it lives in emailer-dashboard.",
+  "So sánh luật trước và sau sửa": "Compare laws before and after amendment",
+  "Trang trạng thái": "Status page",
+  "Bản đồ và biểu đồ": "Map and charts",
+  "TP. Hồ Chí Minh": "Ho Chi Minh City",
+  "Mùa mưa khoảng tháng 5 đến 11, mưa rào chiều; ít bão.": "Rainy season roughly May to November, with afternoon showers; few storms.",
+  "Mưa bão nhiều từ tháng 9 đến 12; hè đông khách, có lễ hội pháo hoa.": "Lots of rain and storms from September to December; busy in summer, with a fireworks festival.",
+  "Đẹp nhất từ tháng 11 đến 4; mùa mưa, sóng phía tây từ tháng 5 đến 10.": "Best from November to April; rainy season and rough seas on the west side from May to October.",
+  "Mưa nhiều từ tháng 9 đến 12; nắng đẹp từ tháng 2 đến 8.": "Rainy from September to December; sunny from February to August.",
+  "Mùa mưa khoảng tháng 5 đến 10; mùa khô se lạnh từ tháng 11 đến 4.": "Rainy season roughly May to October; cool dry season from November to April.",
+  "Mưa dầm, lũ từ tháng 9 đến 12; mùa hè rất nóng.": "Long rains and floods from September to December; very hot summers.",
+  "Mưa bão từ tháng 9 đến 12; biển đẹp từ tháng 3 đến 8.": "Rain and storms from September to December; lovely sea from March to August.",
+  "Biển êm từ tháng 3 đến 6; mùa mưa, có lúc biển động từ tháng 7 đến 10.": "Calm sea from March to June; rainy season with rough seas at times from July to October.",
+  "Mùa nước nổi khoảng tháng 8 đến 11; mùa khô từ tháng 12 đến 4.": "Flood season roughly August to November; dry season from December to April.",
+  "Mùa mưa khoảng tháng 5 đến 10; mùa thu hoạch cà phê cuối năm.": "Rainy season roughly May to October; the coffee harvest is at the end of the year.",
+  "Mát và khô từ tháng 11 đến 2; Tết té nước Songkran giữa tháng 4; mưa từ tháng 5 đến 10.": "Cool and dry from November to February; Songkran water festival in mid-April; rain from May to October.",
+  "Nóng ẩm quanh năm; mưa nhiều từ tháng 11 đến 1.": "Hot and humid all year; most rain from November to January.",
+  "Nóng ẩm quanh năm; mưa nhiều tháng 3 đến 4 và 10 đến 11.": "Hot and humid all year; most rain in March–April and October–November.",
+  "Mùa khô từ tháng 4 đến 10; mùa mưa từ tháng 11 đến 3.": "Dry season from April to October; rainy season from November to March.",
+  "Bão nhiều từ tháng 7 đến 10; mùa khô từ tháng 12 đến 5.": "Many typhoons from July to October; dry season from December to May.",
+  "Mát và khô từ tháng 11 đến 2; nóng nhất tháng 4; mưa từ tháng 5 đến 10.": "Cool and dry from November to February; hottest in April; rain from May to October.",
+  "Mùa khô mát từ tháng 11 đến 2; khói đốt nương tháng 3 đến 4; mưa từ tháng 5 đến 10.": "Cool dry season from November to February; smoke from field burning in March–April; rain from May to October.",
+  "Đài Bắc": "Taipei",
+  "Bão từ tháng 7 đến 9; mưa phùn mùa đông, mưa mai tháng 5 đến 6.": "Typhoons from July to September; drizzle in winter, plum rains in May–June.",
+  "Hồng Kông": "Hong Kong",
+  "Bão từ tháng 6 đến 9; thu và đầu đông khô, đẹp trời.": "Typhoons from June to September; autumn and early winter are dry with fine weather.",
+  "Hoa anh đào đầu tháng 4, lá đỏ tháng 10 đến 11; mưa dầm tháng 7; đông rất lạnh.": "Cherry blossoms in early April, autumn leaves in October–November; long rains in July; very cold winters.",
+  "Hoa anh đào cuối tháng 3; bãi biển đông vào hè; bão tháng 8 đến 9.": "Cherry blossoms in late March; busy beaches in summer; typhoons in August–September.",
+  "Hoa anh đào cuối tháng 3 đến đầu tháng 4; mưa tháng 6; bão tháng 8 đến 10; lá đỏ tháng 11.": "Cherry blossoms late March to early April; rain in June; typhoons August to October; autumn leaves in November.",
+  "Hoa anh đào cuối tháng 3 đến đầu tháng 4; mưa tháng 6; lá đỏ tháng 11 ở Kyoto gần đó.": "Cherry blossoms late March to early April; rain in June; autumn leaves in November in nearby Kyoto.",
+  "Thượng Hải": "Shanghai",
+  "Mưa mai tháng 6 đến 7; bão tháng 7 đến 9; dịp lễ 1/5 và 1/10 rất đông.": "Plum rains in June–July; typhoons July to September; very crowded around the 1 May and 1 October holidays.",
+  "Rất nóng từ tháng 6 đến 9; dễ chịu từ tháng 11 đến 3.": "Very hot from June to September; pleasant from November to March.",
+  "Nóng gắt tháng 4 đến 6; mưa gió mùa tháng 7 đến 9; khói mù tháng 11 đến 1.": "Scorching April to June; monsoon rains July to September; smog November to January.",
+  "Mùa ngược với Việt Nam: hè tháng 12 đến 2, đông tháng 6 đến 8.": "Seasons are the reverse of Vietnam: summer December to February, winter June to August.",
+  "Mùa ngược với Việt Nam; thời tiết đổi nhanh trong ngày.": "Seasons are the reverse of Vietnam; the weather changes quickly within a day.",
+  "Hè đông khách; xuân tháng 4 đến 5 và thu tháng 9 đến 10 dễ chịu; đông lạnh.": "Busy in summer; spring (April–May) and autumn (September–October) are pleasant; cold winters.",
+  "Mưa rải rác quanh năm; hè dài ngày; đông tối sớm.": "Scattered rain all year; long summer days; early dark in winter.",
+  "Chợ Giáng sinh tháng 12; đông lạnh; hè ấm.": "Christmas markets in December; cold winters; warm summers.",
+  "Việt Nam": "Vietnam",
+  "Thái Lan": "Thailand",
+  "Campuchia": "Cambodia",
+  "Lào": "Laos",
+  "Đài Loan": "Taiwan",
+  "Hàn Quốc": "South Korea",
+  "Nhật Bản": "Japan",
+  "Trung Quốc": "China",
+  "Ấn Độ": "India",
+  "Úc": "Australia",
+  "Pháp": "France",
+  "Anh": "UK",
+  "Đức": "Germany",
+  "Tết Nguyên đán": "Tết Nguyên đán (Lunar New Year)",
+  "Theo Wikipedia: từ ngày cuối năm cũ đến mùng 5 tháng Giêng.": "Per Wikipedia: from the last day of the old year to the 5th day of the first month.",
+  "Hội vật Liễu Đôi": "Liễu Đôi wrestling festival",
+  "Khai hội mùng 6 tháng Giêng, kéo dài đến hết tháng Ba.": "Opens on the 6th day of the first month and lasts until the end of the third month.",
+  "Hội vật làng Sình": "Sình village wrestling festival",
+  "Khai hội mùng 10 tháng Giêng, kéo dài đến hết tháng Ba.": "Opens on the 10th day of the first month and lasts until the end of the third month.",
+  "Tết Nguyên tiêu (Rằm tháng Giêng)": "Tết Nguyên tiêu (first full moon of the year)",
+  "Gần sân bay Vinh, bot không theo dõi chặng này.": "Near Vinh airport; the bot does not track this route.",
+  "Tết Hàn thực": "Tết Hàn thực (Cold Food Festival)",
+  "Hội đua voi Tây Nguyên": "Central Highlands elephant race",
+  "Wikipedia chỉ ghi tháng Ba âm lịch, không ghi ngày.": "Wikipedia only gives the third lunar month, not the day.",
+  "Giỗ Tổ Hùng Vương (Lễ hội Đền Hùng)": "Giỗ Tổ Hùng Vương (Hùng Kings Festival)",
+  "Wikipedia không ghi nơi; lễ chính ở Đền Hùng, Phú Thọ.": "Wikipedia gives no place; the main ceremony is at Đền Hùng, Phú Thọ.",
+  "Sân bay Cần Thơ cách Châu Đốc khoảng 120 km.": "Cần Thơ airport is about 120 km from Châu Đốc.",
+  "Tết Đoan ngọ": "Tết Đoan ngọ (Double Fifth Festival)",
+  "Lễ Vu Lan (Rằm tháng Bảy)": "Lễ Vu Lan (7th-month full moon)",
+  "Lễ hội chọi trâu Đồ Sơn": "Đồ Sơn buffalo fighting festival",
+  "Tết Trung thu": "Tết Trung thu (Mid-Autumn Festival)",
+  "Lễ hội Ok Om Bok, đua ghe ngo": "Ok Om Bok festival, ngo boat races",
+  "Ngày đua ghe có năm đổi theo tỉnh.": "The race date changes in some years, set by the province."
+ },
+ "re": [
+  [
+   "^(\\d+) bot · (\\d+) chạy tốt ở lần gần nhất$",
+   "$1 bots · $2 ran fine last time"
+  ],
+  [
+   "^(\\d+) bot · (\\d+) chạy tốt ở lần gần nhất · (\\d+) cần xem$",
+   "$1 bots · $2 ran fine last time · $3 need a look"
+  ],
+  [
+   "^(\\d+) / (\\d+) bot · (\\d+) chạy tốt ở lần gần nhất$",
+   "$1 / $2 bots · $3 ran fine last time"
+  ],
+  [
+   "^(\\d+) / (\\d+) bot · (\\d+) chạy tốt ở lần gần nhất · (\\d+) cần xem$",
+   "$1 / $2 bots · $3 ran fine last time · $4 need a look"
+  ],
+  [
+   "^với từ khoá \"(.+)\"$",
+   "for the search \"$1\""
+  ],
+  [
+   "^với nhóm \"Giá\"$",
+   "in the group \"Prices\""
+  ],
+  [
+   "^với nhóm \"Giá\" và từ khoá \"(.+)\"$",
+   "in the group \"Prices\" for the search \"$1\""
+  ],
+  [
+   "^với nhóm \"Tài chính\"$",
+   "in the group \"Finance\""
+  ],
+  [
+   "^với nhóm \"Tài chính\" và từ khoá \"(.+)\"$",
+   "in the group \"Finance\" for the search \"$1\""
+  ],
+  [
+   "^với nhóm \"Mạng xã hội\"$",
+   "in the group \"Social\""
+  ],
+  [
+   "^với nhóm \"Mạng xã hội\" và từ khoá \"(.+)\"$",
+   "in the group \"Social\" for the search \"$1\""
+  ],
+  [
+   "^với nhóm \"Đời sống\"$",
+   "in the group \"Daily life\""
+  ],
+  [
+   "^với nhóm \"Đời sống\" và từ khoá \"(.+)\"$",
+   "in the group \"Daily life\" for the search \"$1\""
+  ],
+  [
+   "^Không đọc được config\\.json \\((.+)\\)\\. File này phải nằm cùng thư mục với index\\.html\\.$",
+   "Could not read config.json ($1). This file must be in the same folder as index.html."
+  ],
+  [
+   "^Không đọc được config\\.json \\((.+)\\)\\.$",
+   "Could not read config.json ($1)."
+  ],
+  [
+   "^Cập nhật lúc (\\d\\d:\\d\\d), tự làm mới mỗi 5 phút\\.$",
+   "Updated at $1, refreshes every 5 minutes."
+  ],
+  [
+   "^GitHub API còn (\\d+) lượt gọi trong giờ này\\.$",
+   "GitHub API: $1 calls left this hour."
+  ],
+  [
+   "^Bot báo: (.+)$",
+   "Bot says: $1"
+  ],
+  [
+   "^không tải được \\((.+)\\)$",
+   "could not load ($1)"
+  ],
+  [
+   "^Lỗi (\\d+)$",
+   "Error $1"
+  ],
+  [
+   "^(#\\d+) · theo lịch$",
+   "$1 · scheduled"
+  ],
+  [
+   "^(#\\d+) · chạy tay$",
+   "$1 · manual run"
+  ],
+  [
+   "^(#\\d+) · sau khi push$",
+   "$1 · after a push"
+  ],
+  [
+   "^(#\\d+) · sau workflow khác$",
+   "$1 · after another workflow"
+  ],
+  [
+   "^Gửi vừa xong$",
+   "Sent just now"
+  ],
+  [
+   "^Lưu vừa xong$",
+   "Saved just now"
+  ],
+  [
+   "^Gửi —$",
+   "Sent —"
+  ],
+  [
+   "^Gửi 1 phút trước$",
+   "Sent 1 minute ago"
+  ],
+  [
+   "^Gửi (\\d+) phút trước$",
+   "Sent $1 minutes ago"
+  ],
+  [
+   "^Gửi 1 giờ trước$",
+   "Sent 1 hour ago"
+  ],
+  [
+   "^Gửi (\\d+) giờ trước$",
+   "Sent $1 hours ago"
+  ],
+  [
+   "^Gửi 1 ngày trước$",
+   "Sent 1 day ago"
+  ],
+  [
+   "^Gửi (\\d+) ngày trước$",
+   "Sent $1 days ago"
+  ],
+  [
+   "^Lưu —$",
+   "Saved —"
+  ],
+  [
+   "^Lưu 1 phút trước$",
+   "Saved 1 minute ago"
+  ],
+  [
+   "^Lưu (\\d+) phút trước$",
+   "Saved $1 minutes ago"
+  ],
+  [
+   "^Lưu 1 giờ trước$",
+   "Saved 1 hour ago"
+  ],
+  [
+   "^Lưu (\\d+) giờ trước$",
+   "Saved $1 hours ago"
+  ],
+  [
+   "^Lưu 1 ngày trước$",
+   "Saved 1 day ago"
+  ],
+  [
+   "^Lưu (\\d+) ngày trước$",
+   "Saved $1 days ago"
+  ],
+  [
+   "^(.+\\d): Thành công$",
+   "$1: Succeeded"
+  ],
+  [
+   "^(.+\\d): Lỗi$",
+   "$1: Failed"
+  ],
+  [
+   "^(.+\\d): Đang chạy$",
+   "$1: Running"
+  ],
+  [
+   "^(.+\\d): Đang chờ$",
+   "$1: Queued"
+  ],
+  [
+   "^(.+\\d): Đã huỷ$",
+   "$1: Cancelled"
+  ],
+  [
+   "^(.+\\d): Bỏ qua$",
+   "$1: Skipped"
+  ],
+  [
+   "^(.+\\d): Quá giờ$",
+   "$1: Timed out"
+  ],
+  [
+   "^(.+\\d): Không rõ$",
+   "$1: Unknown"
+  ],
+  [
+   "^(.+\\d): Cần xử lý$",
+   "$1: Action required"
+  ],
+  [
+   "^(.+\\d): Quá cũ$",
+   "$1: Stale"
+  ],
+  [
+   "^(?:Thứ Hai|thứ hai), (\\d+) tháng (\\d+),? (\\d{4})$",
+   "Monday, $1/$2/$3"
+  ],
+  [
+   "^(?:Thứ Ba|thứ ba), (\\d+) tháng (\\d+),? (\\d{4})$",
+   "Tuesday, $1/$2/$3"
+  ],
+  [
+   "^(?:Thứ Tư|thứ tư), (\\d+) tháng (\\d+),? (\\d{4})$",
+   "Wednesday, $1/$2/$3"
+  ],
+  [
+   "^(?:Thứ Năm|thứ năm), (\\d+) tháng (\\d+),? (\\d{4})$",
+   "Thursday, $1/$2/$3"
+  ],
+  [
+   "^(?:Thứ Sáu|thứ sáu), (\\d+) tháng (\\d+),? (\\d{4})$",
+   "Friday, $1/$2/$3"
+  ],
+  [
+   "^(?:Thứ Bảy|thứ bảy), (\\d+) tháng (\\d+),? (\\d{4})$",
+   "Saturday, $1/$2/$3"
+  ],
+  [
+   "^(?:Chủ Nhật|chủ nhật), (\\d+) tháng (\\d+),? (\\d{4})$",
+   "Sunday, $1/$2/$3"
+  ],
+  [
+   "^Cập nhật (.+) · làm mới mỗi 3 giờ$",
+   "Updated $1 · refreshes every 3 hours"
+  ],
+  [
+   "^Chưa có dữ liệu \\((.+)\\)\\. Workflow Daily Summary tạo data/summary\\.json ở lần chạy đầu tiên\\.$",
+   "No data yet ($1). The Daily Summary workflow creates data/summary.json on its first run."
+  ],
+  [
+   "^Xem tất cả (\\d+) dòng$",
+   "View all $1 rows"
+  ],
+  [
+   "^([▲▼■] [+-]?[\\d.,]+%) so với kỳ trước$",
+   "$1 vs previous period"
+  ],
+  [
+   "^cập nhật (.+)$",
+   "updated $1"
+  ],
+  [
+   "^Giá đã điều chỉnh \\(chia, thưởng cổ phiếu\\), không tính biến động: (.+?)(?: · cập nhật (.+))?$",
+   "Prices adjusted (split, bonus shares), not counted as moves: $1 · updated $2"
+  ],
+  [
+   "^Giá\\ bán,\\ VND/lượng · cập nhật (.+)$",
+   "Selling price, VND per tael · updated $1"
+  ],
+  [
+   "^Giá\\ Vùng\\ 1,\\ đ/lít,\\ thay\\ đổi\\ so\\ với\\ kỳ\\ điều\\ chỉnh\\ trước · cập nhật (.+)$",
+   "Zone 1 prices, VND per litre, change since the previous adjustment · updated $1"
+  ],
+  [
+   "^Thay\\ đổi\\ giá\\ trong\\ 7\\ ngày · cập nhật (.+)$",
+   "Price changes over 7 days · updated $1"
+  ],
+  [
+   "^Model\\ bán\\ ở\\ nhiều\\ cửa\\ hàng\\ nhất,\\ giá\\ rẻ\\ nhất\\ hiện\\ tại · cập nhật (.+)$",
+   "Models sold at the most shops, current lowest price · updated $1"
+  ],
+  [
+   "^AQI\\ \\(thang\\ US\\)\\ cao\\ nhất\\ trong\\ ngày,\\ ngày\\ mới\\ nhất\\ là\\ dự\\ báo · cập nhật (.+)$",
+   "Highest AQI (US scale) of the day; the latest day is a forecast · updated $1"
+  ],
+  [
+   "^Chưa có dữ liệu \\(chưa\\ có\\ lịch\\ sử\\ giá\\ vàng\\)\\.$",
+   "No data yet (no gold price history yet)."
+  ],
+  [
+   "^Chưa có dữ liệu \\(chưa\\ có\\ lịch\\ sử\\ giá\\ xăng\\ dầu\\)\\.$",
+   "No data yet (no fuel price history yet)."
+  ],
+  [
+   "^Chưa có dữ liệu \\(chưa\\ có\\ lịch\\ sử\\ chất\\ lượng\\ không\\ khí\\)\\.$",
+   "No data yet (no air quality history yet)."
+  ],
+  [
+   "^Chưa có dữ liệu \\(chưa\\ có\\ dữ\\ liệu\\ lãi\\ suất\\)\\.$",
+   "No data yet (no interest rate data yet)."
+  ],
+  [
+   "^Chưa có dữ liệu \\(chưa\\ có\\ dữ\\ liệu\\ giá\\ linh\\ kiện\\)\\.$",
+   "No data yet (no component price data yet)."
+  ],
+  [
+   "^Chưa có dữ liệu \\(chưa\\ có\\ dữ\\ liệu\\ giá\\ điện\\ thoại\\)\\.$",
+   "No data yet (no phone price data yet)."
+  ],
+  [
+   "^Chưa có dữ liệu \\(chưa có (.+)\\)\\.$",
+   "No data yet ($1 not found)."
+  ],
+  [
+   "^Chưa có dữ liệu \\((.+)\\)\\.$",
+   "No data yet ($1)."
+  ],
+  [
+   "^Chưa có dữ liệu\\.$",
+   "No data yet."
+  ],
+  [
+   "^Xăng (.+)$",
+   "Petrol $1"
+  ],
+  [
+   "^Dầu hỏa (.+)$",
+   "Kerosene $1"
+  ],
+  [
+   "^DO (.+)$",
+   "Diesel $1"
+  ],
+  [
+   "^Tháng 1/(\\d{4})$",
+   "January $1"
+  ],
+  [
+   "^Tháng 2/(\\d{4})$",
+   "February $1"
+  ],
+  [
+   "^Tháng 3/(\\d{4})$",
+   "March $1"
+  ],
+  [
+   "^Tháng 4/(\\d{4})$",
+   "April $1"
+  ],
+  [
+   "^Tháng 5/(\\d{4})$",
+   "May $1"
+  ],
+  [
+   "^Tháng 6/(\\d{4})$",
+   "June $1"
+  ],
+  [
+   "^Tháng 7/(\\d{4})$",
+   "July $1"
+  ],
+  [
+   "^Tháng 8/(\\d{4})$",
+   "August $1"
+  ],
+  [
+   "^Tháng 9/(\\d{4})$",
+   "September $1"
+  ],
+  [
+   "^Tháng 10/(\\d{4})$",
+   "October $1"
+  ],
+  [
+   "^Tháng 11/(\\d{4})$",
+   "November $1"
+  ],
+  [
+   "^Tháng 12/(\\d{4})$",
+   "December $1"
+  ],
+  [
+   "^Việt\\ Nam · ([A-Z]{3})$",
+   "Vietnam · $1"
+  ],
+  [
+   "^Thái\\ Lan · ([A-Z]{3})$",
+   "Thailand · $1"
+  ],
+  [
+   "^Singapore · ([A-Z]{3})$",
+   "Singapore · $1"
+  ],
+  [
+   "^Malaysia · ([A-Z]{3})$",
+   "Malaysia · $1"
+  ],
+  [
+   "^Indonesia · ([A-Z]{3})$",
+   "Indonesia · $1"
+  ],
+  [
+   "^Philippines · ([A-Z]{3})$",
+   "Philippines · $1"
+  ],
+  [
+   "^Campuchia · ([A-Z]{3})$",
+   "Cambodia · $1"
+  ],
+  [
+   "^Lào · ([A-Z]{3})$",
+   "Laos · $1"
+  ],
+  [
+   "^Đài\\ Loan · ([A-Z]{3})$",
+   "Taiwan · $1"
+  ],
+  [
+   "^Hồng\\ Kông · ([A-Z]{3})$",
+   "Hong Kong · $1"
+  ],
+  [
+   "^Hàn\\ Quốc · ([A-Z]{3})$",
+   "South Korea · $1"
+  ],
+  [
+   "^Nhật\\ Bản · ([A-Z]{3})$",
+   "Japan · $1"
+  ],
+  [
+   "^Trung\\ Quốc · ([A-Z]{3})$",
+   "China · $1"
+  ],
+  [
+   "^UAE · ([A-Z]{3})$",
+   "UAE · $1"
+  ],
+  [
+   "^Ấn\\ Độ · ([A-Z]{3})$",
+   "India · $1"
+  ],
+  [
+   "^Úc · ([A-Z]{3})$",
+   "Australia · $1"
+  ],
+  [
+   "^Pháp · ([A-Z]{3})$",
+   "France · $1"
+  ],
+  [
+   "^Anh · ([A-Z]{3})$",
+   "UK · $1"
+  ],
+  [
+   "^Đức · ([A-Z]{3})$",
+   "Germany · $1"
+  ],
+  [
+   "^([\\d,]+) tr$",
+   "$1M"
+  ],
+  [
+   "^1 điểm dừng$",
+   "1 stop"
+  ],
+  [
+   "^(\\d+) điểm dừng$",
+   "$1 stops"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+)\\)$",
+   "$1 VND, one-way, $2, nonstop (out $3)"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, nonstop (out $3); lowest seen $4 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, one-way, $2, nonstop (out $3); $4% vs $5"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, nonstop (out $3); $4% vs $5; lowest seen $6 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+), về ([\\d-]+)\\)$",
+   "$1 VND, one-way, $2, nonstop (out $3, back $4)"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+), về ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, nonstop (out $3, back $4); lowest seen $5 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, one-way, $2, nonstop (out $3, back $4); $5% vs $6"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, nonstop (out $3, back $4); $5% vs $6; lowest seen $7 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+)\\)$",
+   "$1 VND, one-way, $2, 1 stop (out $3)"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, 1 stop (out $3); lowest seen $4 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, one-way, $2, 1 stop (out $3); $4% vs $5"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, 1 stop (out $3); $4% vs $5; lowest seen $6 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\)$",
+   "$1 VND, one-way, $2, 1 stop (out $3, back $4)"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, 1 stop (out $3, back $4); lowest seen $5 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, one-way, $2, 1 stop (out $3, back $4); $5% vs $6"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, 1 stop (out $3, back $4); $5% vs $6; lowest seen $7 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+)\\)$",
+   "$1 VND, one-way, $2, $3 stops (out $4)"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, $3 stops (out $4); lowest seen $5 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, one-way, $2, $3 stops (out $4); $5% vs $6"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, $3 stops (out $4); $5% vs $6; lowest seen $7 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\)$",
+   "$1 VND, one-way, $2, $3 stops (out $4, back $5)"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, $3 stops (out $4, back $5); lowest seen $6 VND"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, one-way, $2, $3 stops (out $4, back $5); $6% vs $7"
+  ],
+  [
+   "^([\\d.]+) đ, một chiều, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, one-way, $2, $3 stops (out $4, back $5); $6% vs $7; lowest seen $8 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+)\\)$",
+   "$1 VND, round trip, $2, nonstop (out $3)"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, nonstop (out $3); lowest seen $4 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, round trip, $2, nonstop (out $3); $4% vs $5"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, nonstop (out $3); $4% vs $5; lowest seen $6 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+), về ([\\d-]+)\\)$",
+   "$1 VND, round trip, $2, nonstop (out $3, back $4)"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+), về ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, nonstop (out $3, back $4); lowest seen $5 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, round trip, $2, nonstop (out $3, back $4); $5% vs $6"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?bay thẳng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, nonstop (out $3, back $4); $5% vs $6; lowest seen $7 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+)\\)$",
+   "$1 VND, round trip, $2, 1 stop (out $3)"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, 1 stop (out $3); lowest seen $4 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, round trip, $2, 1 stop (out $3); $4% vs $5"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, 1 stop (out $3); $4% vs $5; lowest seen $6 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\)$",
+   "$1 VND, round trip, $2, 1 stop (out $3, back $4)"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, 1 stop (out $3, back $4); lowest seen $5 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, round trip, $2, 1 stop (out $3, back $4); $5% vs $6"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?1 điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, 1 stop (out $3, back $4); $5% vs $6; lowest seen $7 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+)\\)$",
+   "$1 VND, round trip, $2, $3 stops (out $4)"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, $3 stops (out $4); lowest seen $5 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, round trip, $2, $3 stops (out $4); $5% vs $6"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, $3 stops (out $4); $5% vs $6; lowest seen $7 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\)$",
+   "$1 VND, round trip, $2, $3 stops (out $4, back $5)"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, $3 stops (out $4, back $5); lowest seen $6 VND"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+)$",
+   "$1 VND, round trip, $2, $3 stops (out $4, back $5); $6% vs $7"
+  ],
+  [
+   "^([\\d.]+) đ, khứ hồi, (?:(.+?), )?(\\d+) điểm dừng \\(đi ([\\d-]+), về ([\\d-]+)\\); ([+-]?[\\d,]+)% so với ([\\d-]+); thấp nhất từng thấy ([\\d.]+) đ$",
+   "$1 VND, round trip, $2, $3 stops (out $4, back $5); $6% vs $7; lowest seen $8 VND"
+  ],
+  [
+   "^(.+) · bay thẳng · đi (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 · nonstop · departs $2"
+  ],
+  [
+   "^bay thẳng · đi (\\d\\d/\\d\\d/\\d{4})$",
+   "nonstop · departs $1"
+  ],
+  [
+   "^(.+) · 1 điểm dừng · đi (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 · 1 stop · departs $2"
+  ],
+  [
+   "^1 điểm dừng · đi (\\d\\d/\\d\\d/\\d{4})$",
+   "1 stop · departs $1"
+  ],
+  [
+   "^(.+) · (\\d+) điểm dừng · đi (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 · $2 stops · departs $3"
+  ],
+  [
+   "^(\\d+) điểm dừng · đi (\\d\\d/\\d\\d/\\d{4})$",
+   "$1 stops · departs $2"
+  ],
+  [
+   "^([\\d.]+) đ$",
+   "$1 VND"
+  ],
+  [
+   "^([\\d,]+) giờ$",
+   "$1 h"
+  ],
+  [
+   "^([\\d,—]+) ngày mưa trong tháng; nắng là số giờ mỗi ngày\\.$",
+   "$1 rainy days in the month; sun is hours per day."
+  ],
+  [
+   "^đến (\\d\\d/\\d\\d/\\d{4})$",
+   "to $1"
+  ],
+  [
+   "^còn 1 ngày$",
+   "in 1 day"
+  ],
+  [
+   "^còn (\\d+) ngày$",
+   "in $1 days"
+  ],
+  [
+   "^Bay tới (.+) \\(([A-Z]{3})\\)$",
+   "Fly to $1 ($2)"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 1/(\\d{4})$",
+   "one-way, cheapest in January $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 1/(\\d{4})$",
+   "round trip, cheapest in January $1"
+  ],
+  [
+   "^Chưa có giá tháng 1/(\\d{4})$",
+   "No fare yet for January $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 2/(\\d{4})$",
+   "one-way, cheapest in February $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 2/(\\d{4})$",
+   "round trip, cheapest in February $1"
+  ],
+  [
+   "^Chưa có giá tháng 2/(\\d{4})$",
+   "No fare yet for February $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 3/(\\d{4})$",
+   "one-way, cheapest in March $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 3/(\\d{4})$",
+   "round trip, cheapest in March $1"
+  ],
+  [
+   "^Chưa có giá tháng 3/(\\d{4})$",
+   "No fare yet for March $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 4/(\\d{4})$",
+   "one-way, cheapest in April $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 4/(\\d{4})$",
+   "round trip, cheapest in April $1"
+  ],
+  [
+   "^Chưa có giá tháng 4/(\\d{4})$",
+   "No fare yet for April $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 5/(\\d{4})$",
+   "one-way, cheapest in May $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 5/(\\d{4})$",
+   "round trip, cheapest in May $1"
+  ],
+  [
+   "^Chưa có giá tháng 5/(\\d{4})$",
+   "No fare yet for May $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 6/(\\d{4})$",
+   "one-way, cheapest in June $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 6/(\\d{4})$",
+   "round trip, cheapest in June $1"
+  ],
+  [
+   "^Chưa có giá tháng 6/(\\d{4})$",
+   "No fare yet for June $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 7/(\\d{4})$",
+   "one-way, cheapest in July $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 7/(\\d{4})$",
+   "round trip, cheapest in July $1"
+  ],
+  [
+   "^Chưa có giá tháng 7/(\\d{4})$",
+   "No fare yet for July $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 8/(\\d{4})$",
+   "one-way, cheapest in August $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 8/(\\d{4})$",
+   "round trip, cheapest in August $1"
+  ],
+  [
+   "^Chưa có giá tháng 8/(\\d{4})$",
+   "No fare yet for August $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 9/(\\d{4})$",
+   "one-way, cheapest in September $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 9/(\\d{4})$",
+   "round trip, cheapest in September $1"
+  ],
+  [
+   "^Chưa có giá tháng 9/(\\d{4})$",
+   "No fare yet for September $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 10/(\\d{4})$",
+   "one-way, cheapest in October $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 10/(\\d{4})$",
+   "round trip, cheapest in October $1"
+  ],
+  [
+   "^Chưa có giá tháng 10/(\\d{4})$",
+   "No fare yet for October $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 11/(\\d{4})$",
+   "one-way, cheapest in November $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 11/(\\d{4})$",
+   "round trip, cheapest in November $1"
+  ],
+  [
+   "^Chưa có giá tháng 11/(\\d{4})$",
+   "No fare yet for November $1"
+  ],
+  [
+   "^một chiều, rẻ nhất tháng 12/(\\d{4})$",
+   "one-way, cheapest in December $1"
+  ],
+  [
+   "^khứ hồi, rẻ nhất tháng 12/(\\d{4})$",
+   "round trip, cheapest in December $1"
+  ],
+  [
+   "^Chưa có giá tháng 12/(\\d{4})$",
+   "No fare yet for December $1"
+  ],
+  [
+   "^Cả nước · âm lịch: cả tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: all of month $1 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: cuối tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: last day of month $1 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: rằm tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: 15th (full moon) of month $1 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: mùng (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: ngày (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: (\\d+) đến (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: days $1–$2 of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: cuối tháng (\\d+) đến cuối tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: last day of month $1 to last day of month $2 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: cuối tháng (\\d+) đến rằm tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: last day of month $1 to 15th (full moon) of month $2 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: cuối tháng (\\d+) đến mùng (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: last day of month $1 to day $2 of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: cuối tháng (\\d+) đến ngày (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: last day of month $1 to day $2 of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: rằm tháng (\\d+) đến cuối tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: 15th (full moon) of month $1 to last day of month $2 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: rằm tháng (\\d+) đến rằm tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: 15th (full moon) of month $1 to 15th (full moon) of month $2 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: rằm tháng (\\d+) đến mùng (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: 15th (full moon) of month $1 to day $2 of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: rằm tháng (\\d+) đến ngày (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: 15th (full moon) of month $1 to day $2 of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: mùng (\\d+) tháng (\\d+) đến cuối tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 to last day of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: mùng (\\d+) tháng (\\d+) đến rằm tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 to 15th (full moon) of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: mùng (\\d+) tháng (\\d+) đến mùng (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 to day $3 of month $4 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: mùng (\\d+) tháng (\\d+) đến ngày (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 to day $3 of month $4 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: ngày (\\d+) tháng (\\d+) đến cuối tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 to last day of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: ngày (\\d+) tháng (\\d+) đến rằm tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 to 15th (full moon) of month $3 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: ngày (\\d+) tháng (\\d+) đến mùng (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 to day $3 of month $4 ·"
+  ],
+  [
+   "^Cả nước · âm lịch: ngày (\\d+) tháng (\\d+) đến ngày (\\d+) tháng (\\d+) ·$",
+   "Nationwide · lunar calendar: day $1 of month $2 to day $3 of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: cả tháng (\\d+) ·$",
+   "$1 · lunar calendar: all of month $2 ·"
+  ],
+  [
+   "^(.+) · âm lịch: cuối tháng (\\d+) ·$",
+   "$1 · lunar calendar: last day of month $2 ·"
+  ],
+  [
+   "^(.+) · âm lịch: rằm tháng (\\d+) ·$",
+   "$1 · lunar calendar: 15th (full moon) of month $2 ·"
+  ],
+  [
+   "^(.+) · âm lịch: mùng (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 ·"
+  ],
+  [
+   "^(.+) · âm lịch: ngày (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 ·"
+  ],
+  [
+   "^(.+) · âm lịch: (\\d+) đến (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: days $2–$3 of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: cuối tháng (\\d+) đến cuối tháng (\\d+) ·$",
+   "$1 · lunar calendar: last day of month $2 to last day of month $3 ·"
+  ],
+  [
+   "^(.+) · âm lịch: cuối tháng (\\d+) đến rằm tháng (\\d+) ·$",
+   "$1 · lunar calendar: last day of month $2 to 15th (full moon) of month $3 ·"
+  ],
+  [
+   "^(.+) · âm lịch: cuối tháng (\\d+) đến mùng (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: last day of month $2 to day $3 of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: cuối tháng (\\d+) đến ngày (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: last day of month $2 to day $3 of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: rằm tháng (\\d+) đến cuối tháng (\\d+) ·$",
+   "$1 · lunar calendar: 15th (full moon) of month $2 to last day of month $3 ·"
+  ],
+  [
+   "^(.+) · âm lịch: rằm tháng (\\d+) đến rằm tháng (\\d+) ·$",
+   "$1 · lunar calendar: 15th (full moon) of month $2 to 15th (full moon) of month $3 ·"
+  ],
+  [
+   "^(.+) · âm lịch: rằm tháng (\\d+) đến mùng (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: 15th (full moon) of month $2 to day $3 of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: rằm tháng (\\d+) đến ngày (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: 15th (full moon) of month $2 to day $3 of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: mùng (\\d+) tháng (\\d+) đến cuối tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 to last day of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: mùng (\\d+) tháng (\\d+) đến rằm tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 to 15th (full moon) of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: mùng (\\d+) tháng (\\d+) đến mùng (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 to day $4 of month $5 ·"
+  ],
+  [
+   "^(.+) · âm lịch: mùng (\\d+) tháng (\\d+) đến ngày (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 to day $4 of month $5 ·"
+  ],
+  [
+   "^(.+) · âm lịch: ngày (\\d+) tháng (\\d+) đến cuối tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 to last day of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: ngày (\\d+) tháng (\\d+) đến rằm tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 to 15th (full moon) of month $4 ·"
+  ],
+  [
+   "^(.+) · âm lịch: ngày (\\d+) tháng (\\d+) đến mùng (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 to day $4 of month $5 ·"
+  ],
+  [
+   "^(.+) · âm lịch: ngày (\\d+) tháng (\\d+) đến ngày (\\d+) tháng (\\d+) ·$",
+   "$1 · lunar calendar: day $2 of month $3 to day $4 of month $5 ·"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · vừa xong$",
+   "$1 · just now"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 phút trước$",
+   "$1 · 1 minute ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) phút trước$",
+   "$1 · $2 minutes ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 giờ trước$",
+   "$1 · 1 hour ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) giờ trước$",
+   "$1 · $2 hours ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · 1 ngày trước$",
+   "$1 · 1 day ago"
+  ],
+  [
+   "^(\\d\\d:\\d\\d \\d\\d/\\d\\d) · (\\d+) ngày trước$",
+   "$1 · $2 days ago"
+  ],
+  [
+   "^1 phút trước$",
+   "1 minute ago"
+  ],
+  [
+   "^(\\d+) phút trước$",
+   "$1 minutes ago"
+  ],
+  [
+   "^1 giờ trước$",
+   "1 hour ago"
+  ],
+  [
+   "^(\\d+) giờ trước$",
+   "$1 hours ago"
+  ],
+  [
+   "^1 ngày trước$",
+   "1 day ago"
+  ],
+  [
+   "^(\\d+) ngày trước$",
+   "$1 days ago"
+  ]
+ ],
+ "ghi-chu": "Tiêu đề/nội dung email của bot, tên bot (tên repo), tên sản phẩm, tên lễ hội riêng và tên hãng bay giữ nguyên. Số tiền giữ dấu chấm kiểu Việt."
+}

@@ -1,0 +1,468 @@
+{
+ "t": {
+  "Giải Sudoku từng bước": "Step-by-step Sudoku solver",
+  "Giải Sudoku": "Sudoku Solver",
+  "Nhập đề hoặc tạo đề mới, rồi giải ngay, xem từng bước suy luận hoặc xin gợi ý cho ô tiếp theo.": "Enter a puzzle or generate a new one, then solve it instantly, walk through each logical step, or ask for a hint for the next cell.",
+  "Lưới Sudoku 9 x 9": "9 x 9 Sudoku grid",
+  "Bàn số": "Number pad",
+  "Đây là đề mẫu mức trung bình, đã điền sẵn vài ô. Bấm “Tạo đề mới” hoặc “Lưới trống” để bắt đầu đề của bạn.": "This is a sample medium puzzle with a few cells already filled in. Click “New puzzle” or “Empty grid” to start your own.",
+  "Chế độ": "Mode",
+  "Nhập đề": "Enter puzzle",
+  "Tự giải": "Solve myself",
+  "Gợi ý": "Hint",
+  "Giải từng bước": "Solve step by step",
+  "Giải ngay": "Solve now",
+  "Kiểm tra": "Check",
+  "Tạo đề mới": "New puzzle",
+  "Dễ": "Easy",
+  "Trung bình": "Medium",
+  "Khó": "Hard",
+  "Chấm độ khó": "Rate difficulty",
+  "Hoàn tác": "Undo",
+  "Xóa phần đã điền": "Clear my entries",
+  "Lưới trống": "Empty grid",
+  "Hiện các số có thể điền vào ô trống": "Show possible numbers in empty cells",
+  "Dán hoặc chép đề dạng chữ": "Paste or copy the puzzle as text",
+  "81 ký tự theo từng hàng, dùng 0 hoặc dấu chấm cho ô trống": "81 characters row by row, using 0 or a dot for empty cells",
+  "Nạp đề này": "Load this puzzle",
+  "Chép đề hiện tại": "Copy current puzzle",
+  "Lưới đang có số trùng nhau (tô đỏ). Sửa các ô đó trước rồi xin gợi ý.": "The grid has duplicate numbers (in red). Fix those cells first, then ask for a hint.",
+  "Đề này vô nghiệm nên không có gợi ý. Kiểm tra lại các số cho sẵn.": "This puzzle has no solution, so there’s no hint. Check the given numbers.",
+  "Đề có nhiều lời giải và không còn bước suy luận chắc chắn nào, nên chưa có gợi ý.": "The puzzle has several solutions and no certain logical step left, so there’s no hint yet.",
+  "Không giải được: các số cho sẵn bị trùng nhau.": "Can’t solve: the given numbers clash.",
+  "Không giải được: đề này vô nghiệm, không có cách điền nào hợp lệ.": "Can’t solve: this puzzle has no solution; there’s no valid way to fill it.",
+  "Chưa tìm được lời giải trong giới hạn tìm kiếm.": "No solution found within the search limit.",
+  "Đề có nhiều lời giải nên không thể đối chiếu từng ô.": "The puzzle has several solutions, so cells can’t be checked one by one.",
+  "Đề chưa hợp lệ nên không thể đối chiếu.": "The puzzle isn’t valid yet, so it can’t be checked.",
+  "Bạn chưa điền ô nào.": "You haven’t filled in any cells.",
+  "Đang tạo…": "Generating…",
+  "Không chạy được từng bước: lưới có số trùng nhau.": "Can’t run step by step: the grid has duplicate numbers.",
+  "Không chạy được từng bước: lưới hiện tại vô nghiệm. Có thể có ô điền sai; bấm “Kiểm tra” hoặc “Xóa phần đã điền”.": "Can’t run step by step: the current grid has no solution. Some cells may be wrong; click “Check” or “Clear my entries”.",
+  "Không chạy được từng bước: đề có nhiều lời giải, nên không có chuỗi suy luận chắc chắn.": "Can’t run step by step: the puzzle has several solutions, so there’s no certain chain of reasoning.",
+  "Tìm kiếm quá lâu.": "The search took too long.",
+  "Có lỗi khi suy luận.": "Something went wrong during the reasoning.",
+  "Đã giữ các số tới bước bạn chọn. Bạn có thể giải tiếp.": "Kept the numbers up to the step you chose. You can carry on solving.",
+  "Đang chạy từng bước": "Running step by step",
+  "Đang xem từng bước suy luận": "Viewing the reasoning step by step",
+  "Dùng nút Sau và Trước, hoặc phím mũi tên trái phải.": "Use the Next and Previous buttons, or the left and right arrow keys.",
+  "Có số trùng nhau trong cùng hàng, cột hoặc khối (tô đỏ).": "Duplicate numbers in the same row, column or box (in red).",
+  "Lưới đang trống.": "The grid is empty.",
+  "Gõ các số cho sẵn của đề, hoặc tạo đề mới.": "Type the puzzle’s given numbers, or generate a new puzzle.",
+  "Đề này vô nghiệm: không có cách điền nào hợp lệ.": "This puzzle has no solution: there’s no valid way to fill it.",
+  "Chưa xác định được số lời giải.": "Couldn’t determine the number of solutions.",
+  "Một đề Sudoku chuẩn cần đúng một lời giải.": "A proper Sudoku needs exactly one solution.",
+  "Bạn đã giải xong đề này.": "You’ve solved this puzzle.",
+  "Đề hợp lệ, có đúng một lời giải.": "Valid puzzle with exactly one solution.",
+  "Đang nhập đề: số bạn gõ trở thành số cho sẵn.": "Entering puzzle: numbers you type become given numbers.",
+  "Chỉ cần tìm ô còn một khả năng hoặc chỗ duy nhất cho một số trong hàng, cột, khối.": "Only needs cells with one possibility left, or the only spot for a number in a row, column or box.",
+  "Cần thêm kỹ thuật loại ứng viên: khóa ứng viên hoặc cặp đôi.": "Needs candidate-elimination techniques as well: locked candidates or pairs.",
+  "Về đầu": "First",
+  "Giữ kết quả tới đây": "Keep results up to here",
+  "Thoát": "Exit",
+  "Trước hết, loại bớt ứng viên:": "First, eliminate some candidates:",
+  "Sau đó:": "Then:",
+  "Đóng": "Close",
+  "Độ khó của đề": "Puzzle difficulty",
+  "Đề mới đã sẵn sàng": "New puzzle ready",
+  "Đề có đúng một lời giải, đã được kiểm tra khi tạo.": "The puzzle has exactly one solution, checked when it was generated.",
+  "Cách dùng": "How to use",
+  "Chọn một ô rồi gõ số": "Select a cell and type a number",
+  "hoặc bấm bàn số. Phím mũi tên để di chuyển,": "or use the number pad. Arrow keys move around,",
+  "để xóa.": "to delete.",
+  "“Nhập đề” để gõ đề của bạn, “Tự giải” để điền lời giải. Số trùng nhau được tô đỏ ngay khi gõ.": "“Enter puzzle” to type in your own puzzle, “Solve myself” to fill in the solution. Duplicate numbers turn red as you type.",
+  "số cho sẵn": "given number",
+  "số bạn điền": "your number",
+  "H3C5: hàng 3, cột 5": "H3C5: row (hàng) 3, column (cột) 5",
+  "Đã xóa các số bạn điền, giữ nguyên đề.": "Cleared your numbers and kept the puzzle.",
+  "Cần đúng 81 chữ số (0 hoặc dấu chấm là ô trống).": "Need exactly 81 digits (0 or a dot for an empty cell).",
+  "Đã nạp đề.": "Puzzle loaded.",
+  "Đã chép đề vào bộ nhớ tạm.": "Puzzle copied to the clipboard.",
+  "Đề đã hiện ở ô trên, bạn có thể tự chép.": "The puzzle is shown in the box above; you can copy it yourself.",
+  "Số duy nhất của ô": "Naked single",
+  "Chỗ duy nhất trong vùng": "Hidden single",
+  "Khóa ứng viên (khối → đường)": "Locked candidates (box → line)",
+  "Khóa ứng viên (đường → khối)": "Locked candidates (line → box)",
+  "Cặp đôi lộ": "Naked pair",
+  "Cặp đôi ẩn": "Hidden pair",
+  "Còn lại sau khi quay lui": "Forced after backtracking",
+  "Thử và quay lui": "Trial and backtrack",
+  "Đoán (thử một nhánh)": "Guess (try a branch)",
+  "Rất khó": "Very hard",
+  "Lưới đã đầy và đúng. Xong rồi!": "The grid is full and correct. Done!",
+  "Cần thử và quay lui": "Needs trial and backtracking",
+  "Xóa ô": "Clear cell",
+  "Bắt đầu": "Start",
+  "‹ Trước": "‹ Previous",
+  "Sau ›": "Next ›",
+  "Đến cuối": "Last",
+  "Giải": "Solve",
+  "Đề có số trùng nhau nên chưa chấm được.": "The puzzle has duplicate numbers, so it can’t be rated yet.",
+  "Đề vô nghiệm nên không chấm được.": "The puzzle has no solution, so it can’t be rated.",
+  "Đề có nhiều lời giải nên không chấm được độ khó.": "The puzzle has several solutions, so its difficulty can’t be rated.",
+  "Chưa chấm được.": "Not rated yet.",
+  "Đề này giải được hoàn toàn bằng suy luận.": "This puzzle can be solved entirely by logic.",
+  "Đề có nhiều lời giải; đây là một trong số đó. Số do máy điền có màu nhạt hơn. Bấm “Hoàn tác” để quay lại.": "The puzzle has several solutions; this is one of them. Numbers filled in by the computer are lighter. Click “Undo” to go back.",
+  "Đã điền lời giải duy nhất của đề. Số do máy điền có màu nhạt hơn. Bấm “Hoàn tác” để quay lại.": "Filled in the puzzle’s unique solution. Numbers filled in by the computer are lighter. Click “Undo” to go back.",
+  "Đang nhập đề: số bạn gõ trở thành số cho sẵn. Một đề Sudoku chuẩn cần đúng một lời giải.": "Entering puzzle: numbers you type become given numbers. A proper Sudoku needs exactly one solution.",
+  "Đang nhập đề: số bạn gõ trở thành số cho sẵn. Gõ các số cho sẵn của đề, hoặc tạo đề mới.": "Entering puzzle: numbers you type become given numbers. Type the puzzle’s given numbers, or generate a new puzzle."
+ },
+ "re": [
+  [
+   "^Số\\ duy\\ nhất\\ của\\ ô: (H\\dC\\d) = ([1-9])$",
+   "Naked single: $1 = $2"
+  ],
+  [
+   "^Số\\ duy\\ nhất\\ của\\ ô: loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Naked single: eliminate $1 in $2 cells"
+  ],
+  [
+   "^Số\\ duy\\ nhất\\ của\\ ô: thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Naked single: try $1 = $2, backtrack"
+  ],
+  [
+   "^Chỗ\\ duy\\ nhất\\ trong\\ vùng: (H\\dC\\d) = ([1-9])$",
+   "Hidden single: $1 = $2"
+  ],
+  [
+   "^Chỗ\\ duy\\ nhất\\ trong\\ vùng: loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Hidden single: eliminate $1 in $2 cells"
+  ],
+  [
+   "^Chỗ\\ duy\\ nhất\\ trong\\ vùng: thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Hidden single: try $1 = $2, backtrack"
+  ],
+  [
+   "^Khóa\\ ứng\\ viên\\ \\(khối\\ →\\ đường\\): (H\\dC\\d) = ([1-9])$",
+   "Locked candidates (box → line): $1 = $2"
+  ],
+  [
+   "^Khóa\\ ứng\\ viên\\ \\(khối\\ →\\ đường\\): loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Locked candidates (box → line): eliminate $1 in $2 cells"
+  ],
+  [
+   "^Khóa\\ ứng\\ viên\\ \\(khối\\ →\\ đường\\): thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Locked candidates (box → line): try $1 = $2, backtrack"
+  ],
+  [
+   "^Khóa\\ ứng\\ viên\\ \\(đường\\ →\\ khối\\): (H\\dC\\d) = ([1-9])$",
+   "Locked candidates (line → box): $1 = $2"
+  ],
+  [
+   "^Khóa\\ ứng\\ viên\\ \\(đường\\ →\\ khối\\): loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Locked candidates (line → box): eliminate $1 in $2 cells"
+  ],
+  [
+   "^Khóa\\ ứng\\ viên\\ \\(đường\\ →\\ khối\\): thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Locked candidates (line → box): try $1 = $2, backtrack"
+  ],
+  [
+   "^Cặp\\ đôi\\ lộ: (H\\dC\\d) = ([1-9])$",
+   "Naked pair: $1 = $2"
+  ],
+  [
+   "^Cặp\\ đôi\\ lộ: loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Naked pair: eliminate $1 in $2 cells"
+  ],
+  [
+   "^Cặp\\ đôi\\ lộ: thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Naked pair: try $1 = $2, backtrack"
+  ],
+  [
+   "^Cặp\\ đôi\\ ẩn: (H\\dC\\d) = ([1-9])$",
+   "Hidden pair: $1 = $2"
+  ],
+  [
+   "^Cặp\\ đôi\\ ẩn: loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Hidden pair: eliminate $1 in $2 cells"
+  ],
+  [
+   "^Cặp\\ đôi\\ ẩn: thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Hidden pair: try $1 = $2, backtrack"
+  ],
+  [
+   "^Còn\\ lại\\ sau\\ khi\\ quay\\ lui: (H\\dC\\d) = ([1-9])$",
+   "Forced after backtracking: $1 = $2"
+  ],
+  [
+   "^Còn\\ lại\\ sau\\ khi\\ quay\\ lui: loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Forced after backtracking: eliminate $1 in $2 cells"
+  ],
+  [
+   "^Còn\\ lại\\ sau\\ khi\\ quay\\ lui: thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Forced after backtracking: try $1 = $2, backtrack"
+  ],
+  [
+   "^Thử\\ và\\ quay\\ lui: (H\\dC\\d) = ([1-9])$",
+   "Trial and backtrack: $1 = $2"
+  ],
+  [
+   "^Thử\\ và\\ quay\\ lui: loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Trial and backtrack: eliminate $1 in $2 cells"
+  ],
+  [
+   "^Thử\\ và\\ quay\\ lui: thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Trial and backtrack: try $1 = $2, backtrack"
+  ],
+  [
+   "^Đoán\\ \\(thử\\ một\\ nhánh\\): (H\\dC\\d) = ([1-9])$",
+   "Guess (try a branch): $1 = $2"
+  ],
+  [
+   "^Đoán\\ \\(thử\\ một\\ nhánh\\): loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Guess (try a branch): eliminate $1 in $2 cells"
+  ],
+  [
+   "^Đoán\\ \\(thử\\ một\\ nhánh\\): thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Guess (try a branch): try $1 = $2, backtrack"
+  ],
+  [
+   "^Cần\\ thử\\ và\\ quay\\ lui: (H\\dC\\d) = ([1-9])$",
+   "Needs trial and backtracking: $1 = $2"
+  ],
+  [
+   "^Cần\\ thử\\ và\\ quay\\ lui: loại ([1-9](?:, [1-9])*) ở (\\d+) ô$",
+   "Needs trial and backtracking: eliminate $1 in $2 cells"
+  ],
+  [
+   "^Cần\\ thử\\ và\\ quay\\ lui: thử (H\\dC\\d) = ([1-9]), quay lui$",
+   "Needs trial and backtracking: try $1 = $2, backtrack"
+  ],
+  [
+   "^Điền ([1-9])$",
+   "Fill $1"
+  ],
+  [
+   "^Điền ([1-9]) vào (H\\dC\\d)$",
+   "Fill $1 into $2"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), số cho sẵn ([1-9])$",
+   "Row $1, column $2, given $3"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), số cho sẵn ([1-9]),\\ bị\\ trùng$",
+   "Row $1, column $2, given $3, duplicate"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), số cho sẵn ([1-9]),\\ sai$",
+   "Row $1, column $2, given $3, wrong"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), số cho sẵn ([1-9]),\\ bị\\ trùng,\\ sai$",
+   "Row $1, column $2, given $3, duplicate, wrong"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), ([1-9])$",
+   "Row $1, column $2, $3"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), ([1-9]),\\ bị\\ trùng$",
+   "Row $1, column $2, $3, duplicate"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), ([1-9]),\\ sai$",
+   "Row $1, column $2, $3, wrong"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), ([1-9]),\\ bị\\ trùng,\\ sai$",
+   "Row $1, column $2, $3, duplicate, wrong"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), trống$",
+   "Row $1, column $2, empty"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), trống,\\ bị\\ trùng$",
+   "Row $1, column $2, empty, duplicate"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), trống,\\ sai$",
+   "Row $1, column $2, empty, wrong"
+  ],
+  [
+   "^Hàng (\\d), cột (\\d), trống,\\ bị\\ trùng,\\ sai$",
+   "Row $1, column $2, empty, duplicate, wrong"
+  ],
+  [
+   "^Ô (H\\dC\\d) là số cho sẵn của đề\\. Chuyển sang “Nhập đề” nếu muốn sửa đề\\.$",
+   "$1 is a given number of the puzzle. Switch to “Enter puzzle” if you want to change the puzzle."
+  ],
+  [
+   "^Đề\\ có\\ nhiều\\ lời\\ giải;\\ đây\\ là\\ một\\ trong\\ số\\ đó\\. Đã sửa (\\d+) ô bạn điền sai\\.\\ Số\\ do\\ máy\\ điền\\ có\\ màu\\ nhạt\\ hơn\\.\\ Bấm\\ “Hoàn\\ tác”\\ để\\ quay\\ lại\\.$",
+   "The puzzle has several solutions; this is one of them. Fixed $1 cells you got wrong. Numbers filled in by the computer are lighter. Click “Undo” to go back."
+  ],
+  [
+   "^Đã\\ điền\\ lời\\ giải\\ duy\\ nhất\\ của\\ đề\\. Đã sửa (\\d+) ô bạn điền sai\\.\\ Số\\ do\\ máy\\ điền\\ có\\ màu\\ nhạt\\ hơn\\.\\ Bấm\\ “Hoàn\\ tác”\\ để\\ quay\\ lại\\.$",
+   "Filled in the puzzle’s unique solution. Fixed $1 cells you got wrong. Numbers filled in by the computer are lighter. Click “Undo” to go back."
+  ],
+  [
+   "^Có (\\d+) ô điền sai \\(gạch đỏ dưới số\\): (.+)\\.$",
+   "$1 wrong cells (underlined in red): $2."
+  ],
+  [
+   "^Cả (\\d+) ô bạn điền đều đúng\\.$",
+   "All $1 cells you filled in are correct."
+  ],
+  [
+   "^Cả (\\d+) ô bạn điền đều đúng\\. Còn (\\d+) ô trống\\.$",
+   "All $1 cells you filled in are correct. $2 cells left empty."
+  ],
+  [
+   "^Đề có nhiều hơn một lời giải \\((\\d+) số cho sẵn\\)\\.$",
+   "The puzzle has more than one solution ($1 given numbers)."
+  ],
+  [
+   "^(\\d+) số cho sẵn · đã điền (\\d+) trên (\\d+) ô trống$",
+   "$1 given numbers · $2 of $3 empty cells filled"
+  ],
+  [
+   "^Đang\\ nhập\\ đề:\\ số\\ bạn\\ gõ\\ trở\\ thành\\ số\\ cho\\ sẵn\\.\\ (\\d+) số cho sẵn · đã điền (\\d+) trên (\\d+) ô trống$",
+   "Entering puzzle: numbers you type become given numbers. $1 given numbers · $2 of $3 empty cells filled"
+  ],
+  [
+   "^Suy luận cơ bản bị bế tắc, phải thử và quay lui (\\d+) lần\\.$",
+   "Basic logic gets stuck; it needed $1 rounds of trial and backtracking."
+  ],
+  [
+   "^(\\d+) số cho sẵn · (\\d+) bước để giải$",
+   "$1 given numbers · $2 steps to solve"
+  ],
+  [
+   "^Bước (\\d+) / (\\d+)$",
+   "Step $1 / $2"
+  ],
+  [
+   "^Lưới hiện tại còn (\\d+) ô trống\\. Mỗi bước dưới đây là một suy luận; ô đang xét tô vàng đậm, vùng liên quan tô vàng nhạt, số bị loại gạch đỏ\\.$",
+   "The current grid has $1 empty cells. Each step below is one deduction: the cell in focus is dark yellow, the related area light yellow, and eliminated numbers are struck out in red."
+  ],
+  [
+   "^Đề này cần thử và quay lui (\\d+) lần\\.$",
+   "This puzzle needs $1 rounds of trial and backtracking."
+  ],
+  [
+   "^Ô\\ (H\\dC\\d)\\ không\\ còn\\ số\\ nào\\ có\\ thể\\ điền\\.$",
+   "$1 has no possible number left."
+  ],
+  [
+   "^Ô\\ (H\\dC\\d)\\ chỉ\\ còn\\ một\\ khả\\ năng\\ là\\ ([1-9]),\\ vì\\ tám\\ số\\ còn\\ lại\\ đều\\ đã\\ có\\ trong\\ cùng\\ hàng,\\ cột\\ hoặc\\ khối\\.$",
+   "$1 can only be $2, because the other eight numbers are already in the same row, column or box."
+  ],
+  [
+   "^Ô\\ (H\\dC\\d)\\ chỉ\\ còn\\ một\\ khả\\ năng\\ là\\ ([1-9]),\\ vì\\ các\\ số\\ khác\\ hoặc\\ đã\\ có\\ trong\\ cùng\\ hàng,\\ cột,\\ khối,\\ hoặc\\ đã\\ bị\\ loại\\ ở\\ các\\ bước\\ trước\\.$",
+   "$1 can only be $2, because the other numbers are either already in the same row, column or box, or were eliminated in earlier steps."
+  ],
+  [
+   "^Trong\\ hàng\\ (\\d)\\ không\\ còn\\ chỗ\\ nào\\ cho\\ số\\ ([1-9])\\.$",
+   "There’s no place left for $2 in row $1."
+  ],
+  [
+   "^Trong\\ cột\\ (\\d)\\ không\\ còn\\ chỗ\\ nào\\ cho\\ số\\ ([1-9])\\.$",
+   "There’s no place left for $2 in column $1."
+  ],
+  [
+   "^Trong\\ khối\\ (\\d)\\ không\\ còn\\ chỗ\\ nào\\ cho\\ số\\ ([1-9])\\.$",
+   "There’s no place left for $2 in box $1."
+  ],
+  [
+   "^Trong\\ hàng\\ (\\d),\\ số\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d):\\ các\\ ô\\ trống\\ khác\\ của\\ hàng\\ (\\d)\\ đều\\ không\\ nhận\\ được\\ ([1-9])\\.$",
+   "In row $1, $2 can only go in $3: none of the other empty cells of row $1 can take $2."
+  ],
+  [
+   "^Trong\\ cột\\ (\\d),\\ số\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d):\\ các\\ ô\\ trống\\ khác\\ của\\ cột\\ (\\d)\\ đều\\ không\\ nhận\\ được\\ ([1-9])\\.$",
+   "In column $1, $2 can only go in $3: none of the other empty cells of column $1 can take $2."
+  ],
+  [
+   "^Trong\\ khối\\ (\\d),\\ số\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d):\\ các\\ ô\\ trống\\ khác\\ của\\ khối\\ (\\d)\\ đều\\ không\\ nhận\\ được\\ ([1-9])\\.$",
+   "In box $1, $2 can only go in $3: none of the other empty cells of box $1 can take $2."
+  ],
+  [
+   "^Trong\\ khối\\ (\\d),\\ số\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ trên\\ hàng\\ (\\d)\\ \\(ở\\ (H\\dC\\d(?:, H\\dC\\d)*)\\)\\.\\ Vậy\\ số\\ ([1-9])\\ của\\ hàng\\ (\\d)\\ chắc\\ chắn\\ nằm\\ trong\\ khối\\ này,\\ nên\\ loại\\ ([1-9])\\ khỏi\\ (H\\dC\\d(?:, H\\dC\\d)*)\\.$",
+   "In box $1, $2 can only be on row $3 (at $4). So the $2 of row $3 must be inside this box, and $2 is eliminated from $8."
+  ],
+  [
+   "^Trong\\ khối\\ (\\d),\\ số\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ trên\\ cột\\ (\\d)\\ \\(ở\\ (H\\dC\\d(?:, H\\dC\\d)*)\\)\\.\\ Vậy\\ số\\ ([1-9])\\ của\\ cột\\ (\\d)\\ chắc\\ chắn\\ nằm\\ trong\\ khối\\ này,\\ nên\\ loại\\ ([1-9])\\ khỏi\\ (H\\dC\\d(?:, H\\dC\\d)*)\\.$",
+   "In box $1, $2 can only be on column $3 (at $4). So the $2 of column $3 must be inside this box, and $2 is eliminated from $8."
+  ],
+  [
+   "^Trong\\ hàng\\ (\\d),\\ số\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ trong\\ khối\\ (\\d)\\ \\(ở\\ (H\\dC\\d(?:, H\\dC\\d)*)\\)\\.\\ Vậy\\ các\\ ô\\ khác\\ của\\ khối\\ (\\d)\\ không\\ thể\\ là\\ ([1-9]):\\ loại\\ ([1-9])\\ khỏi\\ (H\\dC\\d(?:, H\\dC\\d)*)\\.$",
+   "In row $1, $2 can only be inside box $3 (at $4). So the other cells of box $3 can’t be $2: eliminate $2 from $8."
+  ],
+  [
+   "^Trong\\ cột\\ (\\d),\\ số\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ trong\\ khối\\ (\\d)\\ \\(ở\\ (H\\dC\\d(?:, H\\dC\\d)*)\\)\\.\\ Vậy\\ các\\ ô\\ khác\\ của\\ khối\\ (\\d)\\ không\\ thể\\ là\\ ([1-9]):\\ loại\\ ([1-9])\\ khỏi\\ (H\\dC\\d(?:, H\\dC\\d)*)\\.$",
+   "In column $1, $2 can only be inside box $3 (at $4). So the other cells of box $3 can’t be $2: eliminate $2 from $8."
+  ],
+  [
+   "^(H\\dC\\d)\\ và\\ (H\\dC\\d)\\ chỉ\\ có\\ thể\\ là\\ ([1-9])\\ hoặc\\ ([1-9]),\\ nên\\ hai\\ số\\ này\\ thuộc\\ về\\ hai\\ ô\\ đó\\.\\ Loại\\ ([1-9])\\ và\\ ([1-9])\\ khỏi\\ các\\ ô\\ khác\\ của\\ hàng\\ (\\d):\\ (H\\dC\\d(?:, H\\dC\\d)*)\\.$",
+   "$1 and $2 can only be $3 or $4, so those two numbers belong to those two cells. Eliminate $5 and $6 from the other cells of row $7: $8."
+  ],
+  [
+   "^(H\\dC\\d)\\ và\\ (H\\dC\\d)\\ chỉ\\ có\\ thể\\ là\\ ([1-9])\\ hoặc\\ ([1-9]),\\ nên\\ hai\\ số\\ này\\ thuộc\\ về\\ hai\\ ô\\ đó\\.\\ Loại\\ ([1-9])\\ và\\ ([1-9])\\ khỏi\\ các\\ ô\\ khác\\ của\\ cột\\ (\\d):\\ (H\\dC\\d(?:, H\\dC\\d)*)\\.$",
+   "$1 and $2 can only be $3 or $4, so those two numbers belong to those two cells. Eliminate $5 and $6 from the other cells of column $7: $8."
+  ],
+  [
+   "^(H\\dC\\d)\\ và\\ (H\\dC\\d)\\ chỉ\\ có\\ thể\\ là\\ ([1-9])\\ hoặc\\ ([1-9]),\\ nên\\ hai\\ số\\ này\\ thuộc\\ về\\ hai\\ ô\\ đó\\.\\ Loại\\ ([1-9])\\ và\\ ([1-9])\\ khỏi\\ các\\ ô\\ khác\\ của\\ khối\\ (\\d):\\ (H\\dC\\d(?:, H\\dC\\d)*)\\.$",
+   "$1 and $2 can only be $3 or $4, so those two numbers belong to those two cells. Eliminate $5 and $6 from the other cells of box $7: $8."
+  ],
+  [
+   "^Trong\\ hàng\\ (\\d),\\ số\\ ([1-9])\\ và\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d)\\ và\\ (H\\dC\\d)\\.\\ Vậy\\ hai\\ ô\\ này\\ phải\\ là\\ ([1-9])\\ và\\ ([1-9]),\\ loại\\ các\\ khả\\ năng\\ khác\\ của\\ chúng\\ \\(([1-9])\\)\\.$",
+   "In row $1, $2 and $3 can only go in $4 and $5. So those two cells must be $6 and $7; eliminate their other candidates ($8)."
+  ],
+  [
+   "^Trong\\ hàng\\ (\\d),\\ số\\ ([1-9])\\ và\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d)\\ và\\ (H\\dC\\d)\\.\\ Vậy\\ hai\\ ô\\ này\\ phải\\ là\\ ([1-9])\\ và\\ ([1-9]),\\ loại\\ các\\ khả\\ năng\\ khác\\ của\\ chúng\\ \\(([1-9](?:, [1-9])*) và ([1-9])\\)\\.$",
+   "In row $1, $2 and $3 can only go in $4 and $5. So those two cells must be $6 and $7; eliminate their other candidates ($8 and $9)."
+  ],
+  [
+   "^Trong\\ cột\\ (\\d),\\ số\\ ([1-9])\\ và\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d)\\ và\\ (H\\dC\\d)\\.\\ Vậy\\ hai\\ ô\\ này\\ phải\\ là\\ ([1-9])\\ và\\ ([1-9]),\\ loại\\ các\\ khả\\ năng\\ khác\\ của\\ chúng\\ \\(([1-9])\\)\\.$",
+   "In column $1, $2 and $3 can only go in $4 and $5. So those two cells must be $6 and $7; eliminate their other candidates ($8)."
+  ],
+  [
+   "^Trong\\ cột\\ (\\d),\\ số\\ ([1-9])\\ và\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d)\\ và\\ (H\\dC\\d)\\.\\ Vậy\\ hai\\ ô\\ này\\ phải\\ là\\ ([1-9])\\ và\\ ([1-9]),\\ loại\\ các\\ khả\\ năng\\ khác\\ của\\ chúng\\ \\(([1-9](?:, [1-9])*) và ([1-9])\\)\\.$",
+   "In column $1, $2 and $3 can only go in $4 and $5. So those two cells must be $6 and $7; eliminate their other candidates ($8 and $9)."
+  ],
+  [
+   "^Trong\\ khối\\ (\\d),\\ số\\ ([1-9])\\ và\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d)\\ và\\ (H\\dC\\d)\\.\\ Vậy\\ hai\\ ô\\ này\\ phải\\ là\\ ([1-9])\\ và\\ ([1-9]),\\ loại\\ các\\ khả\\ năng\\ khác\\ của\\ chúng\\ \\(([1-9])\\)\\.$",
+   "In box $1, $2 and $3 can only go in $4 and $5. So those two cells must be $6 and $7; eliminate their other candidates ($8)."
+  ],
+  [
+   "^Trong\\ khối\\ (\\d),\\ số\\ ([1-9])\\ và\\ ([1-9])\\ chỉ\\ có\\ thể\\ nằm\\ ở\\ (H\\dC\\d)\\ và\\ (H\\dC\\d)\\.\\ Vậy\\ hai\\ ô\\ này\\ phải\\ là\\ ([1-9])\\ và\\ ([1-9]),\\ loại\\ các\\ khả\\ năng\\ khác\\ của\\ chúng\\ \\(([1-9](?:, [1-9])*) và ([1-9])\\)\\.$",
+   "In box $1, $2 and $3 can only go in $4 and $5. So those two cells must be $6 and $7; eliminate their other candidates ($8 and $9)."
+  ],
+  [
+   "^Các\\ khả\\ năng\\ khác\\ của\\ (H\\dC\\d)\\ đều\\ đã\\ dẫn\\ tới\\ mâu\\ thuẫn,\\ nên\\ ô\\ này\\ phải\\ là\\ ([1-9])\\.$",
+   "Every other possibility for $1 led to a contradiction, so this cell must be $2."
+  ],
+  [
+   "^Thử\\ đặt\\ ([1-9])\\ vào\\ (H\\dC\\d)\\.\\ Tìm\\ kiếm\\ tiếp\\ từ\\ đây\\ gặp\\ mâu\\ thuẫn\\ ở\\ mọi\\ nhánh\\ \\(đã\\ thử\\ (\\d+)\\ lần\\ điền\\)\\.\\ Quay\\ lui\\ và\\ loại\\ ([1-9])\\ khỏi\\ ô\\ này\\.$",
+   "Try putting $1 in $2. Searching on from here hits a contradiction in every branch ($3 placements tried). Backtrack and eliminate $4 from this cell."
+  ],
+  [
+   "^Không\\ còn\\ suy\\ luận\\ nào\\ áp\\ dụng\\ được\\.\\ Chọn\\ (H\\dC\\d)\\ vì\\ ô\\ này\\ ít\\ khả\\ năng\\ nhất\\ \\(([1-9])\\),\\ thử\\ đặt\\ ([1-9])\\.\\ Nếu\\ về\\ sau\\ gặp\\ mâu\\ thuẫn\\ sẽ\\ phải\\ quay\\ lui\\.$",
+   "No deduction applies any more. Pick $1 because it has the fewest possibilities ($2) and try $3. If that leads to a contradiction later, we’ll have to backtrack."
+  ],
+  [
+   "^Không\\ còn\\ suy\\ luận\\ nào\\ áp\\ dụng\\ được\\.\\ Chọn\\ (H\\dC\\d)\\ vì\\ ô\\ này\\ ít\\ khả\\ năng\\ nhất\\ \\(([1-9](?:, [1-9])*) và ([1-9])\\),\\ thử\\ đặt\\ ([1-9])\\.\\ Nếu\\ về\\ sau\\ gặp\\ mâu\\ thuẫn\\ sẽ\\ phải\\ quay\\ lui\\.$",
+   "No deduction applies any more. Pick $1 because it has the fewest possibilities ($2 and $3) and try $4. If that leads to a contradiction later, we’ll have to backtrack."
+  ],
+  [
+   "^Có\\ số\\ trùng\\ nhau\\ ở\\ (H\\dC\\d(?:, H\\dC\\d)*)\\.\\ Sửa\\ các\\ ô\\ này\\ trước\\ đã\\.$",
+   "Duplicate numbers at $1. Fix these cells first."
+  ],
+  [
+   "^Ô\\ (H\\dC\\d(?:, H\\dC\\d)*)\\ đang\\ điền\\ sai\\ so\\ với\\ lời\\ giải\\ duy\\ nhất\\ của\\ đề\\.$",
+   "$1 is wrong compared with the puzzle’s unique solution."
+  ],
+  [
+   "^Các\\ ô\\ (H\\dC\\d(?:, H\\dC\\d)*)\\ đang\\ điền\\ sai\\ so\\ với\\ lời\\ giải\\ duy\\ nhất\\ của\\ đề\\.$",
+   "$1 are wrong compared with the puzzle’s unique solution."
+  ],
+  [
+   "^Từ\\ đây\\ không\\ còn\\ suy\\ luận\\ đơn\\ giản\\ nào\\.\\ Ô\\ ít\\ khả\\ năng\\ nhất\\ là\\ (H\\dC\\d)\\ \\(([1-9])\\);\\ đáp\\ án\\ đúng\\ của\\ ô\\ này\\ là\\ ([1-9])\\.$",
+   "From here there are no simple deductions left. The cell with the fewest possibilities is $1 ($2); its correct answer is $3."
+  ],
+  [
+   "^Từ\\ đây\\ không\\ còn\\ suy\\ luận\\ đơn\\ giản\\ nào\\.\\ Ô\\ ít\\ khả\\ năng\\ nhất\\ là\\ (H\\dC\\d)\\ \\(([1-9](?:, [1-9])*) và ([1-9])\\);\\ đáp\\ án\\ đúng\\ của\\ ô\\ này\\ là\\ ([1-9])\\.$",
+   "From here there are no simple deductions left. The cell with the fewest possibilities is $1 ($2 and $3); its correct answer is $4."
+  ]
+ ],
+ "ghi-chu": "Giữ cách gọi ô H3C5 (hàng 3, cột 5) vì tên ô nằm trong chuỗi do mã ghép; chú thích ở trang đã ghi nghĩa. Hộp thoại alert/confirm (nếu có) không dịch được."
+}

@@ -1,0 +1,324 @@
+{
+"t": {
+"Bản đồ di tích quốc gia": "Map of National Heritage Sites",
+"Tìm tên di tích…": "Search site names…",
+"Tìm tên di tích": "Search site names",
+"Tỉnh, thành": "Province or city",
+"Thời kỳ": "Period",
+"Đặc biệt": "Special",
+"Quốc gia": "National",
+"Chỉ hiện di tích mà Wikidata có ghi nguồn cho cấp xếp hạng": "Only show sites whose ranking has a cited source on Wikidata",
+"Có nguồn": "Has source",
+"Bản đồ": "Map",
+"Đang tải dữ liệu…": "Loading data…",
+"Dữ liệu di tích:": "Site data:",
+"(CC0) và thể loại trên": "(CC0) and categories on",
+"Wikipedia tiếng Việt": "Vietnamese Wikipedia",
+"(CC BY-SA 4.0), dựng sẵn mỗi tháng": "(CC BY-SA 4.0), rebuilt every month",
+". Hai nguồn này do cộng đồng soạn nên còn thiếu nhiều di tích và có chỗ sai: chỗ ghi \"chưa kiểm\" là chưa đối chiếu với quyết định xếp hạng, hoặc tỉnh được đoán từ tên.": ". Both sources are community-written, so many sites are missing and some details are wrong: \"unverified\" means not yet checked against the official ranking decision, or the province was guessed from the name.",
+"Tỉnh, thành theo 34 đơn vị từ 1/7/2025; tên tỉnh cũ được đổi sang tỉnh mới. Thời kỳ tính theo năm ghi trên Wikidata (năm khởi dựng hay năm sự kiện), chưa kiểm.": "Provinces follow the 34 units in place since 1/7/2025; old province names are mapped to the new provinces. Periods are based on the year given on Wikidata (year built or year of the event), unverified.",
+"Nền bản đồ ©": "Map tiles ©",
+"những người đóng góp OpenStreetMap": "OpenStreetMap contributors",
+". Ảnh: Wikimedia Commons, theo giấy phép của từng ảnh.": ". Photos: Wikimedia Commons, under each photo's own licence.",
+"Trang liên quan:": "Related pages:",
+"Tên đường kể chuyện": "Street Name Stories",
+"Bản đồ chữ Nôm": "Chữ Nôm Map",
+"Mã nguồn": "Source code",
+"Mọi tỉnh, thành": "All provinces",
+"Mọi thời kỳ": "All periods",
+"Đóng": "Close",
+"Di tích quốc gia đặc biệt": "Special national site",
+"Di tích quốc gia": "National site",
+"chưa kiểm": "unverified",
+"tỉnh chưa kiểm": "province unverified",
+"đoán từ thể loại": "guessed from category",
+"Chưa rõ tỉnh": "Province unknown",
+"Nơi": "Place",
+"Năm": "Year",
+"Chưa rõ": "Unknown",
+"Chưa có dữ liệu. Dữ liệu được dựng sẵn mỗi tháng, hãy quay lại sau ít phút.": "No data yet. The data is rebuilt every month; please check back in a few minutes.",
+"Trước Công nguyên": "Before the Common Era",
+"Năm 1 – 938": "Year 1 – 938",
+"Ngô, Đinh, Tiền Lê (939 – 1008)": "Ngô, Đinh, Early Lê (939 – 1008)",
+"Thời Pháp thuộc (1885 – 1945)": "French colonial period (1885 – 1945)",
+"Từ 1946": "Since 1946",
+"Chưa rõ năm": "Year unknown",
+"Cấp xếp hạng theo: Wikidata, có dẫn nguồn.": "Ranking according to: Wikidata, with a cited source.",
+"Cấp xếp hạng theo: Wikidata, chưa có dẫn nguồn. Chưa kiểm với văn bản xếp hạng.": "Ranking according to: Wikidata, no cited source. Not checked against the ranking document.",
+"Cấp xếp hạng theo: thể loại trên Wikipedia tiếng Việt.": "Ranking according to: categories on Vietnamese Wikipedia.",
+"Cấp xếp hạng theo: thể loại trên Wikipedia tiếng Việt. Chưa kiểm với văn bản xếp hạng.": "Ranking according to: categories on Vietnamese Wikipedia. Not checked against the ranking document.",
+"Cấp xếp hạng theo: Wikidata, có dẫn nguồn; thể loại trên Wikipedia tiếng Việt.": "Ranking according to: Wikidata, with a cited source; categories on Vietnamese Wikipedia.",
+"Cấp xếp hạng theo: Wikidata, chưa có dẫn nguồn; thể loại trên Wikipedia tiếng Việt. Chưa kiểm với văn bản xếp hạng.": "Ranking according to: Wikidata, no cited source; categories on Vietnamese Wikipedia. Not checked against the ranking document."
+},
+"re": [
+[
+"^(\\d+) di tích, (\\d+) chưa có toạ độ nên không hiện trên bản đồ$",
+"$1 sites, $2 have no coordinates so aren't shown on the map"
+],
+[
+"^(\\d+) di tích$",
+"$1 sites"
+],
+[
+"^và (\\d+) di tích nữa, lọc thêm để xem$",
+"and $1 more sites; filter further to see them"
+],
+[
+"^, lần dựng gần nhất (.+)$",
+", last rebuilt $1"
+],
+[
+"^Chưa rõ tỉnh \\((\\d+)\\)$",
+"Province unknown ($1)"
+],
+[
+"^Chưa rõ tỉnh · không có toạ độ · chưa kiểm$",
+"Province unknown · no coordinates · unverified"
+],
+[
+"^Chưa rõ tỉnh · không có toạ độ$",
+"Province unknown · no coordinates"
+],
+[
+"^Chưa rõ tỉnh · chưa kiểm$",
+"Province unknown · unverified"
+],
+[
+"^(.+) · không có toạ độ · chưa kiểm$",
+"$1 · no coordinates · unverified"
+],
+[
+"^(.+) · không có toạ độ$",
+"$1 · no coordinates"
+],
+[
+"^(.+) · chưa kiểm$",
+"$1 · unverified"
+],
+[
+"^(.+) \\(trước 7/2025: (.+)\\)$",
+"$1 (before 7/2025: $2)"
+],
+[
+"^Trước\\ Công\\ nguyên \\((\\d+)\\)$",
+"Before the Common Era ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Trước\\ Công\\ nguyên$",
+"around $1 BCE · Before the Common Era"
+],
+[
+"^(\\d+) TCN · Trước\\ Công\\ nguyên$",
+"$1 BCE · Before the Common Era"
+],
+[
+"^khoảng (\\d+) · Trước\\ Công\\ nguyên$",
+"around $1 · Before the Common Era"
+],
+[
+"^(\\d+) · Trước\\ Công\\ nguyên$",
+"$1 · Before the Common Era"
+],
+[
+"^Năm\\ 1\\ –\\ 938 \\((\\d+)\\)$",
+"Year 1 – 938 ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Năm\\ 1\\ –\\ 938$",
+"around $1 BCE · Year 1 – 938"
+],
+[
+"^(\\d+) TCN · Năm\\ 1\\ –\\ 938$",
+"$1 BCE · Year 1 – 938"
+],
+[
+"^khoảng (\\d+) · Năm\\ 1\\ –\\ 938$",
+"around $1 · Year 1 – 938"
+],
+[
+"^(\\d+) · Năm\\ 1\\ –\\ 938$",
+"$1 · Year 1 – 938"
+],
+[
+"^Ngô,\\ Đinh,\\ Tiền\\ Lê\\ \\(939\\ –\\ 1008\\) \\((\\d+)\\)$",
+"Ngô, Đinh, Early Lê (939 – 1008) ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Ngô,\\ Đinh,\\ Tiền\\ Lê\\ \\(939\\ –\\ 1008\\)$",
+"around $1 BCE · Ngô, Đinh, Early Lê (939 – 1008)"
+],
+[
+"^(\\d+) TCN · Ngô,\\ Đinh,\\ Tiền\\ Lê\\ \\(939\\ –\\ 1008\\)$",
+"$1 BCE · Ngô, Đinh, Early Lê (939 – 1008)"
+],
+[
+"^khoảng (\\d+) · Ngô,\\ Đinh,\\ Tiền\\ Lê\\ \\(939\\ –\\ 1008\\)$",
+"around $1 · Ngô, Đinh, Early Lê (939 – 1008)"
+],
+[
+"^(\\d+) · Ngô,\\ Đinh,\\ Tiền\\ Lê\\ \\(939\\ –\\ 1008\\)$",
+"$1 · Ngô, Đinh, Early Lê (939 – 1008)"
+],
+[
+"^Lý\\ \\(1009\\ –\\ 1225\\) \\((\\d+)\\)$",
+"Lý (1009 – 1225) ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Lý\\ \\(1009\\ –\\ 1225\\)$",
+"around $1 BCE · Lý (1009 – 1225)"
+],
+[
+"^(\\d+) TCN · Lý\\ \\(1009\\ –\\ 1225\\)$",
+"$1 BCE · Lý (1009 – 1225)"
+],
+[
+"^khoảng (\\d+) · Lý\\ \\(1009\\ –\\ 1225\\)$",
+"around $1 · Lý (1009 – 1225)"
+],
+[
+"^(\\d+) · Lý\\ \\(1009\\ –\\ 1225\\)$",
+"$1 · Lý (1009 – 1225)"
+],
+[
+"^Trần,\\ Hồ\\ \\(1226\\ –\\ 1407\\) \\((\\d+)\\)$",
+"Trần, Hồ (1226 – 1407) ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Trần,\\ Hồ\\ \\(1226\\ –\\ 1407\\)$",
+"around $1 BCE · Trần, Hồ (1226 – 1407)"
+],
+[
+"^(\\d+) TCN · Trần,\\ Hồ\\ \\(1226\\ –\\ 1407\\)$",
+"$1 BCE · Trần, Hồ (1226 – 1407)"
+],
+[
+"^khoảng (\\d+) · Trần,\\ Hồ\\ \\(1226\\ –\\ 1407\\)$",
+"around $1 · Trần, Hồ (1226 – 1407)"
+],
+[
+"^(\\d+) · Trần,\\ Hồ\\ \\(1226\\ –\\ 1407\\)$",
+"$1 · Trần, Hồ (1226 – 1407)"
+],
+[
+"^Lê,\\ Mạc\\ \\(1408\\ –\\ 1788\\) \\((\\d+)\\)$",
+"Lê, Mạc (1408 – 1788) ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Lê,\\ Mạc\\ \\(1408\\ –\\ 1788\\)$",
+"around $1 BCE · Lê, Mạc (1408 – 1788)"
+],
+[
+"^(\\d+) TCN · Lê,\\ Mạc\\ \\(1408\\ –\\ 1788\\)$",
+"$1 BCE · Lê, Mạc (1408 – 1788)"
+],
+[
+"^khoảng (\\d+) · Lê,\\ Mạc\\ \\(1408\\ –\\ 1788\\)$",
+"around $1 · Lê, Mạc (1408 – 1788)"
+],
+[
+"^(\\d+) · Lê,\\ Mạc\\ \\(1408\\ –\\ 1788\\)$",
+"$1 · Lê, Mạc (1408 – 1788)"
+],
+[
+"^Tây\\ Sơn\\ \\(1789\\ –\\ 1801\\) \\((\\d+)\\)$",
+"Tây Sơn (1789 – 1801) ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Tây\\ Sơn\\ \\(1789\\ –\\ 1801\\)$",
+"around $1 BCE · Tây Sơn (1789 – 1801)"
+],
+[
+"^(\\d+) TCN · Tây\\ Sơn\\ \\(1789\\ –\\ 1801\\)$",
+"$1 BCE · Tây Sơn (1789 – 1801)"
+],
+[
+"^khoảng (\\d+) · Tây\\ Sơn\\ \\(1789\\ –\\ 1801\\)$",
+"around $1 · Tây Sơn (1789 – 1801)"
+],
+[
+"^(\\d+) · Tây\\ Sơn\\ \\(1789\\ –\\ 1801\\)$",
+"$1 · Tây Sơn (1789 – 1801)"
+],
+[
+"^Nguyễn\\ \\(1802\\ –\\ 1884\\) \\((\\d+)\\)$",
+"Nguyễn (1802 – 1884) ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Nguyễn\\ \\(1802\\ –\\ 1884\\)$",
+"around $1 BCE · Nguyễn (1802 – 1884)"
+],
+[
+"^(\\d+) TCN · Nguyễn\\ \\(1802\\ –\\ 1884\\)$",
+"$1 BCE · Nguyễn (1802 – 1884)"
+],
+[
+"^khoảng (\\d+) · Nguyễn\\ \\(1802\\ –\\ 1884\\)$",
+"around $1 · Nguyễn (1802 – 1884)"
+],
+[
+"^(\\d+) · Nguyễn\\ \\(1802\\ –\\ 1884\\)$",
+"$1 · Nguyễn (1802 – 1884)"
+],
+[
+"^Thời\\ Pháp\\ thuộc\\ \\(1885\\ –\\ 1945\\) \\((\\d+)\\)$",
+"French colonial period (1885 – 1945) ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Thời\\ Pháp\\ thuộc\\ \\(1885\\ –\\ 1945\\)$",
+"around $1 BCE · French colonial period (1885 – 1945)"
+],
+[
+"^(\\d+) TCN · Thời\\ Pháp\\ thuộc\\ \\(1885\\ –\\ 1945\\)$",
+"$1 BCE · French colonial period (1885 – 1945)"
+],
+[
+"^khoảng (\\d+) · Thời\\ Pháp\\ thuộc\\ \\(1885\\ –\\ 1945\\)$",
+"around $1 · French colonial period (1885 – 1945)"
+],
+[
+"^(\\d+) · Thời\\ Pháp\\ thuộc\\ \\(1885\\ –\\ 1945\\)$",
+"$1 · French colonial period (1885 – 1945)"
+],
+[
+"^Từ\\ 1946 \\((\\d+)\\)$",
+"Since 1946 ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Từ\\ 1946$",
+"around $1 BCE · Since 1946"
+],
+[
+"^(\\d+) TCN · Từ\\ 1946$",
+"$1 BCE · Since 1946"
+],
+[
+"^khoảng (\\d+) · Từ\\ 1946$",
+"around $1 · Since 1946"
+],
+[
+"^(\\d+) · Từ\\ 1946$",
+"$1 · Since 1946"
+],
+[
+"^Chưa\\ rõ\\ năm \\((\\d+)\\)$",
+"Year unknown ($1)"
+],
+[
+"^khoảng (\\d+) TCN · Chưa\\ rõ\\ năm$",
+"around $1 BCE · Year unknown"
+],
+[
+"^(\\d+) TCN · Chưa\\ rõ\\ năm$",
+"$1 BCE · Year unknown"
+],
+[
+"^khoảng (\\d+) · Chưa\\ rõ\\ năm$",
+"around $1 · Year unknown"
+],
+[
+"^(\\d+) · Chưa\\ rõ\\ năm$",
+"$1 · Year unknown"
+]
+],
+"ghi-chu": "Tên di tích, tên tỉnh, nơi và mô tả lấy từ Wikidata (dữ liệu ngoài, dựng lại mỗi tháng) không dịch."
+}

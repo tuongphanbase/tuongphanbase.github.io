@@ -1,0 +1,420 @@
+{
+ "t": {
+  "Khắc tên bạn lên silic": "Engrave Your Name on Silicon",
+  "Chip được in bằng ánh sáng, và ánh sáng có cỡ của nó. Thu nhỏ một cái tên tiếng Việt, dấu sẽ mất trước, rồi mới tới chữ.": "Chips are printed with light, and light has a size. Shrink a Vietnamese name and the diacritics vanish first, long before the letters do.",
+  "Tên cần khắc": "Name to engrave",
+  "Tên mẫu. Tên bạn gõ chỉ nằm trong máy của bạn.": "A sample name. Whatever you type stays on your device.",
+  "Hình mô phỏng cái tên sau khi in": "Simulated image of the name after printing",
+  "Máy đọc lại": "What the machine reads back",
+  "Chiều cao chữ hoa": "Cap height",
+  "Nhỏ nhất còn đủ dấu": "Smallest with all diacritics",
+  "Nhỏ nhất còn ra chữ": "Smallest still legible",
+  "Thả hạt bụi 100 nm": "Drop a 100 nm dust particle",
+  "Quét sạch bụi": "Clear the dust",
+  "Máy quang khắc": "Lithography machine",
+  "Đang xem": "Viewing",
+  "Hình đã khắc": "Engraved result",
+  "Ánh sáng": "Light",
+  "Mặt nạ gốc": "Original mask",
+  "Giữ dấu tốn silic hơn giữ chữ": "Keeping diacritics costs more silicon than keeping letters",
+  "Đang đo cái tên này trên sáu máy…": "Measuring this name on six machines…",
+  "Thanh đậm: cỡ nhỏ nhất còn đọc ra chữ. Thanh sọc: cỡ nhỏ nhất còn đủ dấu. Máy càng mới, ánh sáng càng ngắn và khẩu độ càng rộng thì nét càng nhỏ, theo công thức": "Solid bar: the smallest size that's still legible. Striped bar: the smallest size that keeps every diacritic. The newer the machine, the shorter the light and the wider the aperture, so the finer the lines, following the formula",
+  "k₁ × bước sóng ÷ khẩu độ": "k₁ × wavelength ÷ numerical aperture",
+  "Cả nước cùng ký tên thì hết bao nhiêu silic?": "If the whole country signed their names, how much silicon would it take?",
+  "102,3 triệu người, mỗi người một cái tên dài bằng tên trên, viết nhỏ nhất mà vẫn đủ dấu.": "102.3 million people, each with a name as long as the one above, written as small as possible while keeping every diacritic.",
+  "Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so.": "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison.",
+  "Cắt ngang cái tên": "A cross-section of the name",
+  "Nhìn từ trên xuống là chữ, nhìn ngang là những lớp mỏng. Đây là một lượt làm chip, trên chính hàng điểm ảnh bạn chọn.": "From above it's letters; from the side it's thin layers. This is one pass of chipmaking, along the exact row of pixels you choose.",
+  "Lát cắt ngang qua cái tên, theo từng bước làm chip": "Cross-section through the name, step by step through chipmaking",
+  "Các bước": "Steps",
+  "Vị trí lát cắt": "Slice position",
+  "tới 100 lần": "up to 100 times",
+  "lặp lại bảy bước này cho một con chip, theo ASML": "these seven steps are repeated for a single chip, according to ASML",
+  "tới 4 tháng": "up to 4 months",
+  "từ thiết kế tới sản xuất hàng loạt, theo ASML. Báo Chính phủ ghi 3 tháng, 1.000 bước": "from design to mass production, according to ASML. Vietnam's government newspaper says 3 months and 1,000 steps",
+  "10 hạt": "10 particles",
+  "bụi 100 đến 200 nm là mức tối đa trong 1 m³ không khí phòng sạch ISO 1, theo ASML": "of 100–200 nm dust is the maximum allowed per 1 m³ of air in an ISO 1 cleanroom, according to ASML",
+  "11 số 9": "eleven nines",
+  "(99,999999999%) là độ sạch của silic trước khi nấu chảy ở khoảng 1.420 °C và kéo thành thỏi, theo SUMCO": "(99.999999999%) is how pure silicon is before it's melted at about 1,420 °C and pulled into an ingot, according to SUMCO",
+  "Một con chip đi qua tay nhiều nơi": "A chip passes through many hands",
+  "Chọn một nơi để xem nơi đó nắm khâu nào.": "Pick a place to see which stages it controls.",
+  "Chọn nơi": "Choose a place",
+  "Số liệu 2020 đến 2022 của": "Figures for 2020 to 2022 from the",
+  "cơ quan nghiên cứu Quốc hội Mỹ": "US Congressional Research Service",
+  ", bản mới hơn theo từng nơi thì mình chưa đọc được. Ô viền trống là phần còn lại.": "; I haven't been able to read a newer breakdown by country. The empty outlined box is everyone else.",
+  "1 hãng": "1 company",
+  "làm được máy EUV: ASML, Hà Lan. Cả CRS và ASML đều ghi như vậy.": "can build EUV machines: ASML, in the Netherlands. Both CRS and ASML say so.",
+  "doanh thu khắc chip thuê thuộc về TSMC, Đài Loan, trong": "of contract chip manufacturing revenue goes to TSMC, Taiwan, in",
+  "quý 3 năm 2026": "Q3 2026",
+  ". Samsung 5,4%, SMIC 5,1%.": ". Samsung 5.4%, SMIC 5.1%.",
+  "Việt Nam đã đóng gói chip, và đang xây nhà máy khắc chip đầu tiên": "Vietnam already packages chips, and is building its first chip fab",
+  "Hana Micron khánh thành nhà máy ở khu công nghiệp Vân Trung, nay thuộc Bắc Ninh.": "Hana Micron opened a plant in Vân Trung industrial park, now part of Bắc Ninh.",
+  "Nguồn": "Source",
+  "Amkor khánh thành nhà máy 1,6 tỷ USD ở Yên Phong, Bắc Ninh.": "Amkor opened a 1.6 billion USD plant in Yên Phong, Bắc Ninh.",
+  "Quyết định 1018/QĐ-TTg đặt đích cho năm 2030: ít nhất 100 doanh nghiệp thiết kế, 1 nhà máy khắc chip quy mô nhỏ, 10 nhà máy đóng gói và kiểm thử, trên 50.000 kỹ sư, cử nhân.": "Decision 1018/QĐ-TTg sets targets for 2030: at least 100 design companies, 1 small-scale chip fab, 10 packaging and testing plants, and over 50,000 engineers and graduates.",
+  "Khởi công nhà máy khắc chip đầu tiên, 27 ha ở Hòa Lạc, do Viettel làm. Lúc đó báo viết khâu khắc chip \"hiện chưa thể thực hiện trong nước\".": "Ground broken on the first chip fab, 27 ha in Hòa Lạc, built by Viettel. At the time, the press wrote that chip fabrication “cannot yet be done in the country”.",
+  "FPT chạy thử nhà máy kiểm thử và đóng gói ở Bắc Ninh, tối đa 300 triệu chip mỗi năm.": "FPT began trial runs at its testing and packaging plant in Bắc Ninh, with up to 300 million chips a year.",
+  "Cuối 2027": "Late 2027",
+  "Hòa Lạc sản xuất thử.": "Hòa Lạc begins trial production.",
+  "Một bài": "One article",
+  "viết là bắt đầu vào cuối năm 2027,": "says it starts at the end of 2027,",
+  "bài khác": "another",
+  "viết là kéo dài tới hết năm 2027. Chưa bài nào nêu nét chip nhỏ tới bao nhiêu nanomet.": "says it runs through the end of 2027. Neither says how many nanometers its features will be.",
+  "Intel cũng có nhà máy": "Intel also has a",
+  "đóng gói và kiểm thử ở TP.HCM": "packaging and testing plant in Ho Chi Minh City",
+  "Trang này tính thế nào": "How this page works it out",
+  "Mặt nạ là tên bạn, chữ trắng trên nền đen. Trang phân tích nó thành sóng, chỉ giữ phần lọt qua thấu kính có khẩu độ của từng máy, rồi cộng ánh sáng lại từ 37 hướng chiếu. Chỗ nào đủ sáng thì tính là đã in, liều sáng được chỉnh để diện tích in ra bằng diện tích trên mặt nạ.": "The mask is your name, white letters on black. The page breaks it down into waves, keeps only the part that gets through a lens with each machine's numerical aperture, then adds the light back up from 37 illumination directions. Wherever there's enough light counts as printed, and the exposure dose is tuned so the printed area matches the area on the mask.",
+  "Phần đọc lại so từng ô chữ với mọi chữ cái tiếng Việt và lấy chữ giống nhất. Mắt người có thể đọc giỏi hơn hoặc kém hơn máy một chút.": "The read-back compares each letter cell with every letter of the Vietnamese alphabet and picks the closest match. A human eye might read a little better or worse than the machine.",
+  "Còn thiếu so với nhà máy thật:": "What's missing compared with a real fab:",
+  "cản quang tự nhòe, hạt sáng rơi ngẫu nhiên ở EUV, lệch nét. Ngược lại, nhà máy sửa trước hình trên mặt nạ và chiếu nhiều lần để in nhỏ hơn thế này. Nên hãy xem các con số nanomet ở trên là ước lượng, không phải thông số máy.": "resist blur, random photon noise in EUV, overlay errors. On the other hand, fabs pre-correct the mask pattern and expose several times to print smaller than this. So treat the nanometer figures above as estimates, not machine specs.",
+  "Tên thế hệ chip như \"3 nm\" chỉ là tên gọi,": "Chip generation names like “3 nm” are just names,",
+  "không phải kích thước thật": "not the real size",
+  "của nét nào trên chip.": "of any feature on the chip.",
+  "Đọc ngày 30/12/2026.": "Read on 30 Dec 2026.",
+  "ASML, How microchips are made (không đề ngày)": "ASML, How microchips are made (undated)",
+  "ASML, The Rayleigh criterion (không đề ngày)": "ASML, The Rayleigh criterion (undated)",
+  "Congressional Research Service, R47508, 19/4/2023, số liệu 2020 đến 2022": "Congressional Research Service, R47508, 19 Apr 2023, data for 2020 to 2022",
+  "TrendForce, 10/12/2026, quý 3 năm 2026": "TrendForce, 10 Dec 2026, Q3 2026",
+  "SUMCO, Production Processes (không đề ngày)": "SUMCO, Production Processes (undated)",
+  "Cục Thống kê, 6/1/2026, dân số trung bình ước tính năm 2025": "General Statistics Office of Vietnam, 6 Jan 2026, estimated average population for 2025",
+  "StatPearls, NIH, cập nhật 14/9/2026: virus SARS-CoV-2 rộng khoảng 60 đến 140 nm": "StatPearls, NIH, updated 14 Sep 2026: the SARS-CoV-2 virus is about 60 to 140 nm across",
+  "nano.gov: sợi tóc rộng khoảng 80.000 đến 100.000 nm": "nano.gov: a strand of hair is about 80,000 to 100,000 nm wide",
+  "Wikipedia, SIM card: nano SIM 12,3 × 8,8 mm": "Wikipedia, SIM card: nano SIM is 12.3 × 8.8 mm",
+  "Wikipedia, Cleanroom: vì sao phòng quang khắc dùng đèn vàng": "Wikipedia, Cleanroom: why lithography rooms use yellow light",
+  "Báo Chính phủ, 21/9/2024, Quyết định 1018/QĐ-TTg": "Vietnam Government News, 21 Sep 2024, Decision 1018/QĐ-TTg",
+  "Báo Chính phủ, 16/1/2026, khởi công nhà máy ở Hòa Lạc": "Vietnam Government News, 16 Jan 2026, groundbreaking of the Hòa Lạc fab",
+  "Báo Chính phủ, 25/12/2026, 10 sự kiện công nghệ năm 2026": "Vietnam Government News, 25 Dec 2026, top 10 tech events of 2026",
+  "Báo Chính phủ, 16/1/2026, bài về lộ trình nhà máy": "Vietnam Government News, 16 Jan 2026, article on the fab's roadmap",
+  "Báo Chính phủ, 25/12/2025, Intel Products Vietnam": "Vietnam Government News, 25 Dec 2025, Intel Products Vietnam",
+  "Báo Chính phủ, 16/9/2023, Hana Micron Vina": "Vietnam Government News, 16 Sep 2023, Hana Micron Vina",
+  "Báo Chính phủ, 11/10/2023, Amkor Bắc Ninh": "Vietnam Government News, 11 Oct 2023, Amkor Bắc Ninh",
+  "Báo Chính phủ, 3/11/2026, nhà máy FPT ở Bắc Ninh": "Vietnam Government News, 3 Nov 2026, FPT plant in Bắc Ninh",
+  "ArF khô": "Dry ArF",
+  "ArF nhúng nước": "ArF immersion",
+  "EUV khẩu độ cao": "High-NA EUV",
+  "Phần mềm và khối thiết kế có sẵn": "Software and ready-made design blocks (IP)",
+  "doanh thu theo nơi đặt trụ sở, 2021": "revenue by headquarters location, 2021",
+  "Thiết kế chip": "Chip design",
+  "doanh số của hãng chỉ thiết kế, 2020, khoảng": "sales of design-only (fabless) firms, 2020, approx.",
+  "Làm tấm silic": "Silicon wafer making",
+  "theo nơi đặt trụ sở": "by headquarters location",
+  "Chế tạo máy móc": "Equipment manufacturing",
+  "Khắc chip lên tấm silic": "Fabricating chips on wafers",
+  "công suất đặt tại chỗ, mọi loại chip, 2021": "installed capacity by location, all chip types, 2021",
+  "Đóng gói và kiểm thử": "Packaging and testing",
+  "công suất đặt tại chỗ, 2021": "installed capacity by location, 2021",
+  "Phủ": "Deposit",
+  "Phủ một lớp mỏng lên tấm silic. Lớp này có thể dẫn điện, cách điện hoặc bán dẫn.": "Coat the wafer with a thin layer. This layer can be a conductor, an insulator or a semiconductor.",
+  "Bôi cản quang": "Apply resist",
+  "Phủ thêm một lớp nhạy sáng, gọi là cản quang. Từ đây tới lúc rửa, phòng chỉ bật đèn vàng.": "Add a light-sensitive layer called photoresist. From here until development, the room uses only yellow light.",
+  "Chiếu": "Expose",
+  "Ánh sáng qua mặt nạ rọi xuống. Đường cong là lượng sáng thật sự tới từng chỗ, đã nhòe vì nhiễu xạ.": "Light shines down through the mask. The curve is how much light actually reaches each spot, already blurred by diffraction.",
+  "Nung, rửa": "Bake and develop",
+  "Chỗ đủ sáng bị rửa trôi, để lộ lớp bên dưới.": "The areas that got enough light wash away, exposing the layer underneath.",
+  "Ăn mòn": "Etch",
+  "Khí ăn xuống qua các khe hở. Cái tên giờ là những rãnh thật.": "Gas eats down through the openings. The name is now a set of real trenches.",
+  "Bắn ion": "Ion implant",
+  "Ion lao vào chỗ hở và đổi tính dẫn điện của silic ở đó. Chữ \"bán dẫn\" nằm ở bước này: dẫn điện ra sao là do người ta chỉnh.": "Ions shoot into the open areas and change how well the silicon there conducts. This is where “semi” in semiconductor comes from: how it conducts is tuned by people.",
+  "Bóc": "Strip",
+  "Bóc phần cản quang còn lại. Xong một lượt, rồi phủ lớp mới và làm lại, tới 100 lần cho một con chip.": "Strip off the remaining resist. One pass done; then coat a new layer and do it again, up to 100 times for one chip.",
+  "Không còn chữ nào đọc đúng. Máy này không in được nét nhỏ như vậy trong một lần chiếu.": "Not a single letter reads correctly. This machine can't print features that small in a single exposure.",
+  "Chữ còn nguyên, dấu đã hỏng:": "The letters survived, but the diacritics broke:",
+  "Đủ từng chữ, từng dấu. Kéo nhỏ nữa thử xem.": "Every letter and every diacritic intact. Try dragging it smaller.",
+  "Tên này máy đọc lại chưa chắc, nên chưa đo được cỡ nhỏ nhất. Bạn thử tên khác nhé.": "The machine can't read this name back reliably yet, so the smallest size couldn't be measured. Try another name.",
+  "Tên này không có dấu nào nên rẻ nhất có thể: chữ còn là đủ.": "This name has no diacritics, so it's as cheap as it gets: legible is enough.",
+  "Với tên này, dấu và chữ hỏng gần như cùng lúc.": "For this name, the diacritics and the letters break at almost the same time.",
+  "Gõ ít nhất một chữ cái.": "Type at least one letter.",
+  "Bỏ qua ký hiệu, chỉ khắc chữ và số.": "Symbols skipped; only letters and numbers get engraved.",
+  "Tên bạn gõ chỉ nằm trong máy của bạn.": "Whatever you type stays on your device.",
+  "Tia i": "i-line",
+  "Thẻ nano SIM": "Nano SIM card",
+  "ASML, trang từng máy:": "ASML product page for each machine:",
+  "13,5 nm": "13.5 nm",
+  "ASML XT:400M, bước sóng 365 nm, khẩu độ 0,65": "ASML XT:400M, wavelength 365 nm, NA 0.65",
+  "ASML NXT:870B, bước sóng 248 nm, khẩu độ 0,8": "ASML NXT:870B, wavelength 248 nm, NA 0.8",
+  "ASML XT:1460K, bước sóng 193 nm, khẩu độ 0,93": "ASML XT:1460K, wavelength 193 nm, NA 0.93",
+  "ASML NXT:2150i, bước sóng 193 nm, khẩu độ 1,35": "ASML NXT:2150i, wavelength 193 nm, NA 1.35",
+  "ASML NXE:3800E, bước sóng 13,5 nm, khẩu độ 0,33": "ASML NXE:3800E, wavelength 13.5 nm, NA 0.33",
+  "ASML EXE:5200B, bước sóng 13,5 nm, khẩu độ 0,55": "ASML EXE:5200B, wavelength 13.5 nm, NA 0.55",
+  "1. Phủ": "1. Deposit",
+  "2. Bôi cản quang": "2. Apply resist",
+  "3. Chiếu": "3. Expose",
+  "4. Nung, rửa": "4. Bake and develop",
+  "5. Ăn mòn": "5. Etch",
+  "6. Bắn ion": "6. Ion implant",
+  "7. Bóc": "7. Strip",
+  "doanh thu theo nơi đặt trụ sở, 2021. Nguồn không nêu riêng Đài Loan": "revenue by headquarters location, 2021. The source doesn't list Taiwan separately",
+  "doanh thu theo nơi đặt trụ sở, 2021. Nguồn không nêu riêng Mỹ": "revenue by headquarters location, 2021. The source doesn't list US separately",
+  "doanh thu theo nơi đặt trụ sở, 2021. Nguồn không nêu riêng Nhật": "revenue by headquarters location, 2021. The source doesn't list Japan separately",
+  "doanh thu theo nơi đặt trụ sở, 2021. Nguồn không nêu riêng Hàn Quốc": "revenue by headquarters location, 2021. The source doesn't list South Korea separately",
+  "doanh thu theo nơi đặt trụ sở, 2021. Nguồn không nêu riêng Trung Quốc": "revenue by headquarters location, 2021. The source doesn't list China separately",
+  "doanh thu theo nơi đặt trụ sở, 2021. Nguồn không nêu riêng Châu Âu": "revenue by headquarters location, 2021. The source doesn't list Europe separately",
+  "doanh số của hãng chỉ thiết kế, 2020, khoảng. Nguồn không nêu riêng Đài Loan": "sales of design-only (fabless) firms, 2020, approx.. The source doesn't list Taiwan separately",
+  "doanh số của hãng chỉ thiết kế, 2020, khoảng. Nguồn không nêu riêng Mỹ": "sales of design-only (fabless) firms, 2020, approx.. The source doesn't list US separately",
+  "doanh số của hãng chỉ thiết kế, 2020, khoảng. Nguồn không nêu riêng Nhật": "sales of design-only (fabless) firms, 2020, approx.. The source doesn't list Japan separately",
+  "doanh số của hãng chỉ thiết kế, 2020, khoảng. Nguồn không nêu riêng Hàn Quốc": "sales of design-only (fabless) firms, 2020, approx.. The source doesn't list South Korea separately",
+  "doanh số của hãng chỉ thiết kế, 2020, khoảng. Nguồn không nêu riêng Trung Quốc": "sales of design-only (fabless) firms, 2020, approx.. The source doesn't list China separately",
+  "doanh số của hãng chỉ thiết kế, 2020, khoảng. Nguồn không nêu riêng Châu Âu": "sales of design-only (fabless) firms, 2020, approx.. The source doesn't list Europe separately",
+  "theo nơi đặt trụ sở. Nguồn không nêu riêng Đài Loan": "by headquarters location. The source doesn't list Taiwan separately",
+  "theo nơi đặt trụ sở. Nguồn không nêu riêng Mỹ": "by headquarters location. The source doesn't list US separately",
+  "theo nơi đặt trụ sở. Nguồn không nêu riêng Nhật": "by headquarters location. The source doesn't list Japan separately",
+  "theo nơi đặt trụ sở. Nguồn không nêu riêng Hàn Quốc": "by headquarters location. The source doesn't list South Korea separately",
+  "theo nơi đặt trụ sở. Nguồn không nêu riêng Trung Quốc": "by headquarters location. The source doesn't list China separately",
+  "theo nơi đặt trụ sở. Nguồn không nêu riêng Châu Âu": "by headquarters location. The source doesn't list Europe separately",
+  "công suất đặt tại chỗ, mọi loại chip, 2021. Nguồn không nêu riêng Đài Loan": "installed capacity by location, all chip types, 2021. The source doesn't list Taiwan separately",
+  "công suất đặt tại chỗ, mọi loại chip, 2021. Nguồn không nêu riêng Mỹ": "installed capacity by location, all chip types, 2021. The source doesn't list US separately",
+  "công suất đặt tại chỗ, mọi loại chip, 2021. Nguồn không nêu riêng Nhật": "installed capacity by location, all chip types, 2021. The source doesn't list Japan separately",
+  "công suất đặt tại chỗ, mọi loại chip, 2021. Nguồn không nêu riêng Hàn Quốc": "installed capacity by location, all chip types, 2021. The source doesn't list South Korea separately",
+  "công suất đặt tại chỗ, mọi loại chip, 2021. Nguồn không nêu riêng Trung Quốc": "installed capacity by location, all chip types, 2021. The source doesn't list China separately",
+  "công suất đặt tại chỗ, mọi loại chip, 2021. Nguồn không nêu riêng Châu Âu": "installed capacity by location, all chip types, 2021. The source doesn't list Europe separately",
+  "công suất đặt tại chỗ, 2021. Nguồn không nêu riêng Đài Loan": "installed capacity by location, 2021. The source doesn't list Taiwan separately",
+  "công suất đặt tại chỗ, 2021. Nguồn không nêu riêng Mỹ": "installed capacity by location, 2021. The source doesn't list US separately",
+  "công suất đặt tại chỗ, 2021. Nguồn không nêu riêng Nhật": "installed capacity by location, 2021. The source doesn't list Japan separately",
+  "công suất đặt tại chỗ, 2021. Nguồn không nêu riêng Hàn Quốc": "installed capacity by location, 2021. The source doesn't list South Korea separately",
+  "công suất đặt tại chỗ, 2021. Nguồn không nêu riêng Trung Quốc": "installed capacity by location, 2021. The source doesn't list China separately",
+  "công suất đặt tại chỗ, 2021. Nguồn không nêu riêng Châu Âu": "installed capacity by location, 2021. The source doesn't list Europe separately"
+ },
+ "re": [
+  [
+   "^Đài Loan (\\d+%)$",
+   "Taiwan $1"
+  ],
+  [
+   "^Mỹ (\\d+%)$",
+   "US $1"
+  ],
+  [
+   "^Nhật (\\d+%)$",
+   "Japan $1"
+  ],
+  [
+   "^Hàn Quốc (\\d+%)$",
+   "South Korea $1"
+  ],
+  [
+   "^Trung Quốc (\\d+%)$",
+   "China $1"
+  ],
+  [
+   "^Châu Âu (\\d+%)$",
+   "Europe $1"
+  ],
+  [
+   "^Chữ hoa cao (.+)$",
+   "Cap height $1"
+  ],
+  [
+   "^Khoảng (\\d{1,3}) cái tên nối nhau qua một sợi tóc$",
+   "About $1 names laid end to end would span one human hair"
+  ],
+  [
+   "^Khoảng (\\d{1,3})\\.(\\d{3}) cái tên nối nhau qua một sợi tóc$",
+   "About $1,$2 names laid end to end would span one human hair"
+  ],
+  [
+   "^Khoảng (\\d+),(\\d+) cái tên nối nhau qua một sợi tóc$",
+   "About $1.$2 names laid end to end would span one human hair"
+  ],
+  [
+   "^(.+) ra chữ, (.+) đủ dấu$",
+   "$1 legible, $2 with all diacritics"
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d{1,3}) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d{1,3}) lần\\.$",
+   "To keep every diacritic, this name has to be written $1 times taller than just to stay legible. By area, that costs $2 times as much."
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d{1,3}) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d{1,3})\\.(\\d{3}) lần\\.$",
+   "To keep every diacritic, this name has to be written $1 times taller than just to stay legible. By area, that costs $2,$3 times as much."
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d{1,3}) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d+),(\\d+) lần\\.$",
+   "To keep every diacritic, this name has to be written $1 times taller than just to stay legible. By area, that costs $2.$3 times as much."
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d{1,3})\\.(\\d{3}) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d{1,3}) lần\\.$",
+   "To keep every diacritic, this name has to be written $1,$2 times taller than just to stay legible. By area, that costs $3 times as much."
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d{1,3})\\.(\\d{3}) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d{1,3})\\.(\\d{3}) lần\\.$",
+   "To keep every diacritic, this name has to be written $1,$2 times taller than just to stay legible. By area, that costs $3,$4 times as much."
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d{1,3})\\.(\\d{3}) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d+),(\\d+) lần\\.$",
+   "To keep every diacritic, this name has to be written $1,$2 times taller than just to stay legible. By area, that costs $3.$4 times as much."
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d+),(\\d+) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d{1,3}) lần\\.$",
+   "To keep every diacritic, this name has to be written $1.$2 times taller than just to stay legible. By area, that costs $3 times as much."
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d+),(\\d+) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d{1,3})\\.(\\d{3}) lần\\.$",
+   "To keep every diacritic, this name has to be written $1.$2 times taller than just to stay legible. By area, that costs $3,$4 times as much."
+  ],
+  [
+   "^Muốn đủ dấu, tên này phải viết cao gấp (\\d+),(\\d+) lần so với chỉ cần ra chữ\\. Tính theo diện tích là tốn gấp (\\d+),(\\d+) lần\\.$",
+   "To keep every diacritic, this name has to be written $1.$2 times taller than just to stay legible. By area, that costs $3.$4 times as much."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d{1,3}) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d{1,3}) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $2 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d{1,3}) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d{1,3})\\.(\\d{3}) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $2,$3 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d{1,3}) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d+),(\\d+) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $2.$3 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d{1,3})\\.(\\d{3}) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d{1,3}) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1,$2 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $3 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d{1,3})\\.(\\d{3}) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d{1,3})\\.(\\d{3}) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1,$2 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $3,$4 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d{1,3})\\.(\\d{3}) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d+),(\\d+) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1,$2 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $3.$4 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d+),(\\d+) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d{1,3}) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1.$2 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $3 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d+),(\\d+) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d{1,3})\\.(\\d{3}) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1.$2 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $3,$4 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Các ô vẽ đúng tỉ lệ với nhau, thẻ nano SIM bên cạnh để so\\. Một tấm silic 300 mm chứa được cỡ (\\d+),(\\d+) tỷ cái tên như vậy nếu in kín bằng máy EUV, và máy đó in xong một tấm trong khoảng (\\d+),(\\d+) giây, theo tốc độ hãng công bố\\.$",
+   "The boxes are drawn to scale with each other, with a nano SIM card alongside for comparison. A 300 mm silicon wafer could hold about $1.$2 billion names like this if printed edge to edge on an EUV machine, and that machine finishes a wafer in about $3.$4 seconds, at the maker's stated speed."
+  ],
+  [
+   "^Không còn chữ nào đọc đúng\\. Máy này không in được nét nhỏ như vậy trong một lần chiếu\\.$",
+   "Not a single letter reads correctly. This machine can't print features that small in a single exposure."
+  ],
+  [
+   "^Sai (\\d+) trên (\\d+) chữ, và sai dấu ở (\\d+) chữ nữa\\.$",
+   "$1 of $2 letters read wrong, and $3 more have wrong diacritics."
+  ],
+  [
+   "^Sai (\\d+) trên (\\d+) chữ\\.$",
+   "$1 of $2 letters read wrong."
+  ],
+  [
+   "^Đủ từng chữ, từng dấu\\. Kéo nhỏ nữa thử xem\\.$",
+   "Every letter and every diacritic intact. Try dragging it smaller."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4, $5 → $6."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4, $5 → $6, $7 → $8."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4, $5 → $6, $7 → $8, $9 → $10."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4, $5 → $6, $7 → $8, $9 → $10, $11 → $12."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4, $5 → $6, $7 → $8, $9 → $10, $11 → $12, $13 → $14."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4, $5 → $6, $7 → $8, $9 → $10, $11 → $12, $13 → $14, $15 → $16."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4, $5 → $6, $7 → $8, $9 → $10, $11 → $12, $13 → $14, $15 → $16, $17 → $18."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "The letters survived, but the diacritics broke: $1 → $2, $3 → $4, $5 → $6, $7 → $8, $9 → $10, $11 → $12, $13 → $14, $15 → $16, $17 → $18, $19 → $20."
+  ],
+  [
+   "^Chữ còn nguyên, dấu đã hỏng: (.+)\\.$",
+   "The letters survived, but the diacritics broke: $1."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Không còn chữ nào đọc đúng\\. Máy này không in được nét nhỏ như vậy trong một lần chiếu\\.$",
+   "Dust particles blocking the light: $1. Not a single letter reads correctly. This machine can't print features that small in a single exposure."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Sai (\\d+) trên (\\d+) chữ, và sai dấu ở (\\d+) chữ nữa\\.$",
+   "Dust particles blocking the light: $1. $2 of $3 letters read wrong, and $4 more have wrong diacritics."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Sai (\\d+) trên (\\d+) chữ\\.$",
+   "Dust particles blocking the light: $1. $2 of $3 letters read wrong."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Đủ từng chữ, từng dấu\\. Kéo nhỏ nữa thử xem\\.$",
+   "Dust particles blocking the light: $1. Every letter and every diacritic intact. Try dragging it smaller."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5, $6 → $7."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5, $6 → $7, $8 → $9."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5, $6 → $7, $8 → $9, $10 → $11."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5, $6 → $7, $8 → $9, $10 → $11, $12 → $13."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5, $6 → $7, $8 → $9, $10 → $11, $12 → $13, $14 → $15."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5, $6 → $7, $8 → $9, $10 → $11, $12 → $13, $14 → $15, $16 → $17."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5, $6 → $7, $8 → $9, $10 → $11, $12 → $13, $14 → $15, $16 → $17, $18 → $19."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+), (\\S+) thành (\\S+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2 → $3, $4 → $5, $6 → $7, $8 → $9, $10 → $11, $12 → $13, $14 → $15, $16 → $17, $18 → $19, $20 → $21."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\. Chữ còn nguyên, dấu đã hỏng: (.+)\\.$",
+   "Dust particles blocking the light: $1. The letters survived, but the diacritics broke: $2."
+  ],
+  [
+   "^(\\d+) hạt bụi đang chắn sáng\\.$",
+   "Dust particles blocking the light: $1."
+  ]
+ ],
+ "ghi-chu": "Country buttons in 'Chọn một nơi' stay Vietnamese on purpose: trang.js reads the button text (s.noi = b.textContent) and matches it against KHAU data, so translating them would break the chart. To translate them, trang.js should keep the Vietnamese name in a data attribute. Canvas labels (Tấm silic, Cản quang, virus corona...) are drawn on canvas and can't be translated by retro.js."
+}

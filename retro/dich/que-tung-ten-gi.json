@@ -1,0 +1,634 @@
+{
+ "t": {
+  "Quê mình từng tên gì": "What was my hometown called?",
+  "Gõ tên xã, phường, huyện ghi trên giấy tờ cũ để biết nơi đó đã đổi tên, chia tách, sáp nhập ra sao và nay thuộc đâu.": "Type the name of a commune (xã), ward (phường) or district (huyện) from an old document to find out how it was renamed, split or merged, and where it belongs today.",
+  "Mới có bốn huyện ngoại thành cũ của Hà Nội:": "So far only the four former suburban districts of Hà Nội:",
+  "Từ Liêm, Thanh Trì, Gia Lâm, Đông Anh, tính từ ngày 31/5/1961.": "Từ Liêm, Thanh Trì, Gia Lâm, Đông Anh, starting from 31/5/1961.",
+  "Tên trên giấy tờ": "Name on the document",
+  "Ví dụ: Tân Tiến": "E.g. Tân Tiến",
+  "Tìm": "Search",
+  "Tra theo huyện năm 1961": "Look up by 1961 district",
+  "Tên năm 1961": "Name in 1961",
+  "Rồi thành": "Then became",
+  "Nay thuộc": "Now part of",
+  "Những tên dễ nhầm": "Easily confused names",
+  "Nguồn và chỗ chưa chắc": "Sources and uncertainties",
+  "Trang này để tham khảo, không thay cho giấy xác nhận của cơ quan nhà nước.": "This page is for reference only and doesn’t replace an official certificate from the authorities.",
+  "Khi làm giấy tờ, bạn hỏi lại Ủy ban nhân dân xã, phường.": "When you’re doing paperwork, check with the People’s Committee of the commune or ward.",
+  "Đã đọc bản gốc trên cổng Chính phủ": "Original text read on the Government portal",
+  "Lấy từ Wikipedia tiếng Việt": "Taken from Vietnamese Wikipedia",
+  "Các đợt từ 1961 đến 2005. Số văn bản là số mà Wikipedia dẫn, trang này chưa mở được bản gốc. Nội dung Wikipedia dùng theo giấy phép": "The rounds from 1961 to 2005. Document numbers are the ones Wikipedia cites; this page couldn’t open the originals. Wikipedia content is used under the license",
+  "Chưa chắc": "Uncertain",
+  "Các đợt đổi tên tháng 11/1964, tháng 11/1965 và năm 1968 chưa tìm được số văn bản.": "The document numbers for the renaming rounds of November 1964, November 1965 and 1968 haven’t been found.",
+  "Xã Yên Lãng về khu phố Đống Đa ngày nào thì hai bài Wikipedia ghi lệch nhau: 15/10/1972 và 9/8/1973. Trang ghi theo ngày đầu, cả cho phần cắt từ Thịnh Liệt và Hoàng Văn Thụ.": "The two Wikipedia articles disagree on when Yên Lãng commune joined khu phố Đống Đa: 15/10/1972 or 9/8/1973. The page uses the first date, also for the parts cut from Thịnh Liệt and Hoàng Văn Thụ.",
+  "Tên các xã năm 1961 lấy từ một bài Wikipedia. Bài về từng huyện lại dùng luôn tên đặt sau này.": "The 1961 commune names come from one Wikipedia article. The articles on individual districts use the names given later.",
+  "Hai lần chuyển đất nhỏ bị bỏ ngoài vì không có nguồn: thôn Đại Bi từ Cổ Loa sang Uy Nỗ, và một phần thôn Mai Động về tiểu khu Minh Khai.": "Two small land transfers are left out because there’s no source: thôn Đại Bi from Cổ Loa to Uy Nỗ, and part of thôn Mai Động to tiểu khu Minh Khai.",
+  "Chưa có ở đây": "Not covered yet",
+  "Các quận nội thành cũ, các huyện khác của Hà Nội và các tỉnh khác.": "The old inner-city districts, the other districts of Hà Nội and other provinces.",
+  "Tên làng, tổng, xã trước ngày 31/5/1961.": "Names of villages, cantons (tổng) and communes before 31/5/1961.",
+  "Khi một xã bị chia, trang chỉ cho biết phần đất về những đâu, không biết từng số nhà thuộc phần nào.": "When a commune was split, the page only shows where the land went, not which house numbers ended up in which part.",
+  "Cách ghi ngày": "About the dates",
+  "Ngày trong trang là ngày ký văn bản. Riêng ba đợt 2021, 2024 và 2025 ghi ngày có hiệu lực hoặc ngày bắt đầu hoạt động.": "Dates on this page are the dates the documents were signed. For the 2021, 2024 and 2025 rounds only, the date is when they took effect or started operating.",
+  "Trước 1/7/2025": "Before 1/7/2025",
+  "Tên cũ hơn": "Older names",
+  "Phần về đây": "Part that came here",
+  "Toàn bộ đất và dân.": "All of its land and people.",
+  "Các lần thay đổi": "Changes over time",
+  "Thành huyện ngoại thành Hà Nội, có 26 xã.": "Became a suburban district of Hà Nội, with 26 communes.",
+  "Năm xã Tứ Liên, Nhật Tân, Quảng An, Xuân La, Phú Thượng về quận Tây Hồ mới.": "Five communes, Tứ Liên, Nhật Tân, Quảng An, Xuân La and Phú Thượng, went to the new quận Tây Hồ.",
+  "Bảy xã, thị trấn thành quận Cầu Giấy, xã Nhân Chính về quận Thanh Xuân.": "Seven communes and townships became quận Cầu Giấy; Nhân Chính commune went to quận Thanh Xuân.",
+  "Cả huyện chia thành quận Bắc Từ Liêm và quận Nam Từ Liêm.": "The whole district was split into quận Bắc Từ Liêm and quận Nam Từ Liêm.",
+  "Phường Từ Liêm ngày nay chỉ là một phần nhỏ của huyện cũ.": "Today’s Từ Liêm ward is only a small part of the old district.",
+  "Thành huyện ngoại thành Hà Nội, có 21 xã và thị trấn Văn Điển.": "Became a suburban district of Hà Nội, with 21 communes and Văn Điển township.",
+  "Nhận thêm Liên Ninh, Ngọc Hồi, Đại Áng, Tả Thanh Oai và Hữu Hòa.": "Gained Liên Ninh, Ngọc Hồi, Đại Áng, Tả Thanh Oai and Hữu Hòa.",
+  "Xã Khương Đình về quận Thanh Xuân mới.": "Khương Đình commune went to the new quận Thanh Xuân.",
+  "Chín xã và một phần xã Tứ Hiệp về quận Hoàng Mai mới.": "Nine communes and part of Tứ Hiệp commune went to the new quận Hoàng Mai.",
+  "Xã Thanh Trì ngày nay chỉ là một phần của huyện cũ, và khác với xã rồi phường Thanh Trì trước đây.": "Today’s Thanh Trì commune is only part of the old district, and differs from the earlier Thanh Trì commune, later ward.",
+  "Thành huyện ngoại thành Hà Nội, có 31 xã và hai thị trấn Gia Lâm, Yên Viên.": "Became a suburban district of Hà Nội, with 31 communes and two townships, Gia Lâm and Yên Viên.",
+  "Mười xã và ba thị trấn Gia Lâm, Đức Giang, Sài Đồng thành quận Long Biên.": "Ten communes and three townships, Gia Lâm, Đức Giang and Sài Đồng, became quận Long Biên.",
+  "Xã Gia Lâm ngày nay chỉ là một phần của huyện cũ, và không trùng với thị trấn Gia Lâm trước 2003.": "Today’s Gia Lâm commune is only part of the old district, and isn’t the same as Gia Lâm township before 2003.",
+  "Thành huyện ngoại thành Hà Nội, có 23 xã.": "Became a suburban district of Hà Nội, with 23 communes.",
+  "Lập thêm thị trấn Đông Anh.": "Đông Anh township was created.",
+  "Xã Đông Anh ngày nay chỉ là một phần của huyện cũ.": "Today’s Đông Anh commune is only part of the old district.",
+  "Lập từ năm xã của Từ Liêm và ba phường của Ba Đình.": "Formed from five communes of Từ Liêm and three wards of Ba Đình.",
+  "Lập từ bảy xã, thị trấn của Từ Liêm.": "Formed from seven communes and townships of Từ Liêm.",
+  "Lập từ đất quận Đống Đa, xã Nhân Chính của Từ Liêm và xã Khương Đình của Thanh Trì.": "Formed from land of quận Đống Đa, Nhân Chính commune of Từ Liêm and Khương Đình commune of Thanh Trì.",
+  "Lập từ mười xã và ba thị trấn của Gia Lâm.": "Formed from ten communes and three townships of Gia Lâm.",
+  "Lập từ chín xã, một phần xã Tứ Hiệp của Thanh Trì và năm phường của Hai Bà Trưng.": "Formed from nine communes and part of Tứ Hiệp commune of Thanh Trì, and five wards of Hai Bà Trưng.",
+  "Lập từ phía bắc huyện Từ Liêm, có 13 phường.": "Formed from the northern part of huyện Từ Liêm, with 13 wards.",
+  "Lập từ phía nam huyện Từ Liêm, có 10 phường.": "Formed from the southern part of huyện Từ Liêm, with 10 wards.",
+  "Không còn cấp quận, huyện. Xã, phường trực thuộc thành phố.": "District level abolished. Communes and wards come directly under the city.",
+  "Theo": "According to",
+  "Giữ tên": "Kept its name",
+  "Ở Từ Liêm, xã Đức Thắng năm 1961 là Đông Ngạc. Ở Gia Lâm, xã Đức Thắng là Dương Xá. Từ 2013 lại có phường Đức Thắng, tách từ Đông Ngạc.": "In Từ Liêm, the 1961 Đức Thắng commune is Đông Ngạc. In Gia Lâm, Đức Thắng commune is Dương Xá. Since 2013 there has also been Đức Thắng ward, split from Đông Ngạc.",
+  "Xã Phúc Thịnh trước 1965 là Nguyên Khê. Xã Phúc Thịnh lập năm 2025 rộng hơn nhiều, chỉ có phần còn lại của Nguyên Khê.": "Phúc Thịnh commune before 1965 is Nguyên Khê. The Phúc Thịnh commune created in 2025 is much bigger and contains only the remaining part of Nguyên Khê.",
+  "Ở Thanh Trì là Vĩnh Quỳnh, ở Gia Lâm là Đa Tốn.": "In Thanh Trì it’s Vĩnh Quỳnh, in Gia Lâm it’s Đa Tốn.",
+  "Ở Từ Liêm là Liên Mạc, ở Đông Anh là Vĩnh Ngọc.": "In Từ Liêm it’s Liên Mạc, in Đông Anh it’s Vĩnh Ngọc.",
+  "Ở Từ Liêm là Yên Lãng, nay là vùng Láng. Ở Gia Lâm là Cổ Bi.": "In Từ Liêm it’s Yên Lãng, now the Láng area. In Gia Lâm it’s Cổ Bi.",
+  "Ở Gia Lâm là Gia Thụy, ở Đông Anh là Thụy Lâm.": "In Gia Lâm it’s Gia Thụy, in Đông Anh it’s Thụy Lâm.",
+  "Ở Gia Lâm là Lệ Chi, ở Đông Anh là Tiên Dương.": "In Gia Lâm it’s Lệ Chi, in Đông Anh it’s Tiên Dương.",
+  "Xã Vĩnh Tuy của Thanh Trì thành phường Vĩnh Hưng năm 2003, không phải phường Vĩnh Tuy của Hai Bà Trưng.": "Vĩnh Tuy commune of Thanh Trì became Vĩnh Hưng ward in 2003; it isn’t Vĩnh Tuy ward of Hai Bà Trưng.",
+  "Ở Từ Liêm là Phú Diễn. Ở Thanh Trì, xã Trần Phú giữ tên tới khi thành phường của Hoàng Mai.": "In Từ Liêm it’s Phú Diễn. In Thanh Trì, Trần Phú commune kept its name until it became a ward of Hoàng Mai.",
+  "phố Văn Điển tách ra thành thị trấn": "phố Văn Điển split off as a township",
+  ": phố Văn Điển tách ra thành thị trấn.": ": phố Văn Điển split off as a township.",
+  "một phần xã tách ra thành thị trấn": "part of the commune split off as a township",
+  ": một phần xã tách ra thành thị trấn.": ": part of the commune split off as a township.",
+  "thôn Giáp Bát và thôn Giáp Lục": "thôn Giáp Bát and thôn Giáp Lục",
+  ": thôn Giáp Bát và thôn Giáp Lục.": ": thôn Giáp Bát and thôn Giáp Lục.",
+  "đất thôn Phùng Khoang": "land of hôn Phùng Khoang",
+  ": đất thôn Phùng Khoang.": ": land of hôn Phùng Khoang.",
+  "đất thôn Triều Khúc": "land of hôn Triều Khúc",
+  ": đất thôn Triều Khúc.": ": land of hôn Triều Khúc.",
+  "đất thôn Cự Chính": "land of hôn Cự Chính",
+  ": đất thôn Cự Chính.": ": land of hôn Cự Chính.",
+  "phần đất còn lại của thôn Cự Chính": "the rest of the land of thôn Cự Chính",
+  ": phần đất còn lại của thôn Cự Chính.": ": the rest of the land of thôn Cự Chính.",
+  "13 ha của thôn Kim Giang": "13 ha of thôn Kim Giang",
+  ": 13 ha của thôn Kim Giang.": ": 13 ha of thôn Kim Giang.",
+  "thôn Mai Động và xóm Mơ Táo": "thôn Mai Động and xóm Mơ Táo",
+  ": thôn Mai Động và xóm Mơ Táo.": ": thôn Mai Động and xóm Mơ Táo.",
+  "một phần đất": "part of the land",
+  ": một phần đất.": ": part of the land.",
+  "14,8 ha": "14.8 ha",
+  ": 14,8 ha.": ": 14.8 ha.",
+  "4,2 ha": "4.2 ha",
+  ": 4,2 ha.": ": 4.2 ha.",
+  "69,5 ha và 6.417 người": "69.5 ha and 6,417 people",
+  ": 69,5 ha và 6.417 người.": ": 69.5 ha and 6,417 people.",
+  "32,8 ha và 8.266 người": "32.8 ha and 8,266 people",
+  ": 32,8 ha và 8.266 người.": ": 32.8 ha and 8,266 people.",
+  "77,68 ha và 7.207 người": "77.68 ha and 7,207 people",
+  ": 77,68 ha và 7.207 người.": ": 77.68 ha and 7,207 people.",
+  "83,04 ha và 19.604 người": "83.04 ha and 19,604 people",
+  ": 83,04 ha và 19.604 người.": ": 83.04 ha and 19,604 people.",
+  "6.271 người": "6,271 people",
+  ": 6.271 người.": ": 6,271 people.",
+  "42,64 ha và 2.514 người": "42.64 ha and 2,514 people",
+  ": 42,64 ha và 2.514 người.": ": 42.64 ha and 2,514 people.",
+  "494,76 ha và 6.994 người": "494.76 ha and 6,994 people",
+  ": 494,76 ha và 6.994 người.": ": 494.76 ha and 6,994 people.",
+  "379,92 ha và 9.888 người": "379.92 ha and 9,888 people",
+  ": 379,92 ha và 9.888 người.": ": 379.92 ha and 9,888 people.",
+  "12,44 ha và 1.370 người": "12.44 ha and 1,370 people",
+  ": 12,44 ha và 1.370 người.": ": 12.44 ha and 1,370 people.",
+  "48,10 ha và 9.898 người": "48.10 ha and 9,898 people",
+  ": 48,10 ha và 9.898 người.": ": 48.10 ha and 9,898 people.",
+  "52,88 ha và 8.684 người": "52.88 ha and 8,684 people",
+  ": 52,88 ha và 8.684 người.": ": 52.88 ha and 8,684 people.",
+  "94,84 ha và 11.281 người": "94.84 ha and 11,281 people",
+  ": 94,84 ha và 11.281 người.": ": 94.84 ha and 11,281 people.",
+  "9,30 ha và 596 người": "9.30 ha and 596 people",
+  ": 9,30 ha và 596 người.": ": 9.30 ha and 596 people.",
+  "241 ha và 23.922 người": "241 ha and 23,922 people",
+  ": 241 ha và 23.922 người.": ": 241 ha and 23,922 people.",
+  "120 ha và 19.923 người": "120 ha and 19,923 people",
+  ": 120 ha và 19.923 người.": ": 120 ha and 19,923 people.",
+  "352,20 ha và 33.659 người": "352.20 ha and 33,659 people",
+  ": 352,20 ha và 33.659 người.": ": 352.20 ha and 33,659 people.",
+  "226,30 ha và 12.622 người": "226.30 ha and 12,622 people",
+  ": 226,30 ha và 12.622 người.": ": 226.30 ha and 12,622 people.",
+  "217,70 ha và 33.346 người": "217.70 ha and 33,346 people",
+  ": 217,70 ha và 33.346 người.": ": 217.70 ha and 33,346 people.",
+  "3,30 ha và 372 người": "3.30 ha and 372 people",
+  ": 3,30 ha và 372 người.": ": 3.30 ha and 372 people.",
+  "403,43 ha và 44.488 người": "403.43 ha and 44,488 people",
+  ": 403,43 ha và 44.488 người.": ": 403.43 ha and 44,488 people.",
+  "1,60 ha và 292 người": "1.60 ha and 292 people",
+  ": 1,60 ha và 292 người.": ": 1.60 ha and 292 people.",
+  "209,03 ha và 21.820 người": "209.03 ha and 21,820 people",
+  ": 209,03 ha và 21.820 người.": ": 209.03 ha and 21,820 people.",
+  "8 ha và 1.914 người, phía nam quốc lộ 32, phía tây sông Nhuệ": "8 ha and 1,914 people, south of National Route 32, west of the Nhuệ River",
+  ": 8 ha và 1.914 người, phía nam quốc lộ 32, phía tây sông Nhuệ.": ": 8 ha and 1,914 people, south of National Route 32, west of the Nhuệ River.",
+  "189,62 ha và 19.514 người": "189.62 ha and 19,514 people",
+  ": 189,62 ha và 19.514 người.": ": 189.62 ha and 19,514 people.",
+  "62,58 ha và 7.548 người, phía bắc quốc lộ 32": "62.58 ha and 7,548 people, north of National Route 32",
+  ": 62,58 ha và 7.548 người, phía bắc quốc lộ 32.": ": 62.58 ha and 7,548 people, north of National Route 32.",
+  "467,30 ha và 26.688 người": "467.30 ha and 26,688 people",
+  ": 467,30 ha và 26.688 người.": ": 467.30 ha and 26,688 people.",
+  "239 ha và 13.856 người": "239 ha and 13,856 people",
+  ": 239 ha và 13.856 người.": ": 239 ha and 13,856 people.",
+  "228,20 ha và 23.987 người": "228.20 ha and 23,987 people",
+  ": 228,20 ha và 23.987 người.": ": 228.20 ha and 23,987 people.",
+  "197 ha và 26.991 người": "197 ha and 26,991 people",
+  ": 197 ha và 26.991 người.": ": 197 ha and 26,991 people.",
+  "137,75 ha và 23.279 người, phía nam quốc lộ 32, phía đông sông Nhuệ": "137.75 ha and 23,279 people, south of National Route 32, east of the Nhuệ River",
+  ": 137,75 ha và 23.279 người, phía nam quốc lộ 32, phía đông sông Nhuệ.": ": 137.75 ha and 23,279 people, south of National Route 32, east of the Nhuệ River.",
+  "41,47 ha và 4.893 người": "41.47 ha and 4,893 people",
+  ": 41,47 ha và 4.893 người.": ": 41.47 ha and 4,893 people.",
+  "260,76 ha và 20.243 người": "260.76 ha and 20,243 people",
+  ": 260,76 ha và 20.243 người.": ": 260.76 ha and 20,243 people.",
+  "275,58 ha và 13.809 người": "275.58 ha and 13,809 people",
+  ": 275,58 ha và 13.809 người.": ": 275.58 ha and 13,809 people.",
+  "10,32 ha, khu 8 tổ dân phố Bắc Nghĩa Tân": "10.32 ha, area 8 of tổ dân phố Bắc Nghĩa Tân",
+  ": 10,32 ha, khu 8 tổ dân phố Bắc Nghĩa Tân.": ": 10.32 ha, area 8 of tổ dân phố Bắc Nghĩa Tân.",
+  "1,86 ha, tổ dân phố số 28": "1.86 ha, residential group no. 28",
+  ": 1,86 ha, tổ dân phố số 28.": ": 1.86 ha, residential group no. 28.",
+  "0,14 km² và 7.188 người": "0.14 km² and 7,188 people",
+  ": 0,14 km² và 7.188 người.": ": 0.14 km² and 7,188 people.",
+  "0,05 km² và 120 người": "0.05 km² and 120 people",
+  ": 0,05 km² và 120 người.": ": 0.05 km² and 120 people.",
+  "0,16 km² và 2.750 người": "0.16 km² and 2,750 people",
+  ": 0,16 km² và 2.750 người.": ": 0.16 km² and 2,750 people.",
+  "0,12 km² và 2.439 người": "0.12 km² and 2,439 people",
+  ": 0,12 km² và 2.439 người.": ": 0.12 km² and 2,439 people.",
+  "0,16 km² và 3.380 người": "0.16 km² and 3,380 people",
+  ": 0,16 km² và 3.380 người.": ": 0.16 km² and 3,380 people.",
+  "0,13 km² và 4.817 người": "0.13 km² and 4,817 people",
+  ": 0,13 km² và 4.817 người.": ": 0.13 km² and 4,817 people.",
+  "0,73 km² và 13.175 người": "0.73 km² and 13,175 people",
+  ": 0,73 km² và 13.175 người.": ": 0.73 km² and 13,175 people.",
+  "toàn bộ": "all of it",
+  ": toàn bộ.": ": all of it.",
+  "một phần đất và dân": "part of the land and people",
+  ": một phần đất và dân.": ": part of the land and people.",
+  "một phần đất, toàn bộ dân": "part of the land, all of the people",
+  ": một phần đất, toàn bộ dân.": ": part of the land, all of the people.",
+  "chỉ một phần đất, nghị quyết không nhắc tới dân": "only part of the land; the resolution doesn’t mention the people",
+  ": chỉ một phần đất, nghị quyết không nhắc tới dân.": ": only part of the land; the resolution doesn’t mention the people.",
+  "phần còn lại": "the rest",
+  ": phần còn lại.": ": the rest.",
+  "(toàn bộ),": "(all of it),",
+  "(toàn bộ).": "(all of it).",
+  "Toàn bộ.": "All of it.",
+  "(một phần đất và dân),": "(part of the land and people),",
+  "(một phần đất và dân).": "(part of the land and people).",
+  "Một phần đất và dân.": "Part of the land and people.",
+  "(một phần đất, toàn bộ dân),": "(part of the land, all of the people),",
+  "(một phần đất, toàn bộ dân).": "(part of the land, all of the people).",
+  "Một phần đất, toàn bộ dân.": "Part of the land, all of the people.",
+  "(chỉ một phần đất, nghị quyết không nhắc tới dân),": "(only part of the land; the resolution doesn’t mention the people),",
+  "(chỉ một phần đất, nghị quyết không nhắc tới dân).": "(only part of the land; the resolution doesn’t mention the people).",
+  "Chỉ một phần đất, nghị quyết không nhắc tới dân.": "Only part of the land; the resolution doesn’t mention the people.",
+  "(phần còn lại),": "(the rest),",
+  "(phần còn lại).": "(the rest).",
+  "Phần còn lại.": "The rest.",
+  "Xã": "Commune",
+  "(xã)": "(commune)",
+  "Lập thành xã, đổi tên thành": "Became a commune, renamed to",
+  "Lên xã": "Became a commune",
+  "Phường": "Ward",
+  "(phường)": "(ward)",
+  "Lập thành phường, đổi tên thành": "Became a ward, renamed to",
+  "Lên phường": "Became a ward",
+  "Thị trấn": "Township",
+  "(thị trấn)": "(township)",
+  "Lập thành thị trấn, đổi tên thành": "Became a township, renamed to",
+  "Lên thị trấn": "Became a township",
+  "Tiểu khu": "Subdistrict",
+  "(tiểu khu)": "(subdistrict)",
+  "Lập thành tiểu khu, đổi tên thành": "Became a subdistrict, renamed to",
+  "Lên tiểu khu": "Became a subdistrict",
+  "Chia thành": "Split into",
+  "Nhập vào": "Merged into",
+  "Đổi tên thành": "Renamed to",
+  "Nhập với": "Merged with",
+  "thành": "into",
+  "nhận từ": "received from",
+  "về": "went to",
+  "Lấy từ": "Taken from",
+  "Về nơi ghi ở đầu trang": "Went into the place shown at the top of the page",
+  "Nay nằm trọn trong": "Now lies entirely within",
+  "Tên khi thành lập huyện": "Name when the district was formed",
+  "Lập mới": "Newly created",
+  "Đã đọc bản gốc.": "Original text read.",
+  "Chưa tìm được số văn bản. Theo": "Document number not found yet. According to",
+  "huyện cũ của Hà Nội": "former rural district (huyện) of Hà Nội",
+  "quận cũ của Hà Nội": "former urban district (quận) of Hà Nội",
+  "Trang đi tiếp theo": "The page follows",
+  "vì trùng tên với xã trước khi nhập. Nguồn không nói ranh giới có y như cũ không.": "because it has the same name as the commune before the merger. The sources don’t say whether the boundaries are exactly the same as before.",
+  "tháng 1": "January",
+  "tháng 2": "February",
+  "tháng 3": "March",
+  "tháng 4": "April",
+  "tháng 5": "May",
+  "tháng 6": "June",
+  "tháng 7": "July",
+  "tháng 8": "August",
+  "tháng 9": "September",
+  "tháng 10": "October",
+  "tháng 11": "November",
+  "tháng 12": "December",
+  "Quyết định 78-CP, 31/5/1961. Hội đồng Chính phủ, chia khu vực nội thành và ngoại thành Hà Nội.": "Decision 78-CP, 31/5/1961. Government Council, dividing Hà Nội into inner-city and suburban areas.",
+  "Quyết định 73-NV, 19/2/1964. Bộ Nội vụ, chia lại và điều chỉnh một số xã ngoại thành Hà Nội.": "Decision 73-NV, 19/2/1964. Ministry of Home Affairs, redividing and adjusting some suburban communes of Hà Nội.",
+  "Quyết định 23-NV, 27/1/1965. Bộ Nội vụ, nhập phố Thanh Am vào thị trấn Yên Viên.": "Decision 23-NV, 27/1/1965. Ministry of Home Affairs, merging phố Thanh Am into Yên Viên township.",
+  "Quyết định 70-BT, 20/4/1978. Phủ Thủ tướng, hợp nhất xã Phú Diễn và xã Minh Khai.": "Decision 70-BT, 20/4/1978. Prime Minister’s Office, merging Phú Diễn and Minh Khai communes.",
+  "Quyết định 49-CP, 17/2/1979. Hội đồng Chính phủ, điều chỉnh địa giới một số xã, thị trấn của Hà Nội.": "Decision 49-CP, 17/2/1979. Government Council, adjusting the boundaries of some communes and townships of Hà Nội.",
+  "Quyết định 3-CP, 3/1/1981. Hội đồng Chính phủ, thống nhất gọi là quận và phường ở nội thành.": "Decision 3-CP, 3/1/1981. Government Council, standardising the names quận and phường in the inner city.",
+  "Quyết định 173-HĐBT, 13/10/1982. Hội đồng Bộ trưởng, phân vạch địa giới một số phường, thị trấn Hà Nội.": "Decision 173-HĐBT, 13/10/1982. Council of Ministers, drawing the boundaries of some wards and townships of Hà Nội.",
+  "Quyết định 42-HĐBT, 14/3/1984. Hội đồng Bộ trưởng, phân vạch địa giới một số phường, thị trấn Hà Nội.": "Decision 42-HĐBT, 14/3/1984. Council of Ministers, drawing the boundaries of some wards and townships of Hà Nội.",
+  "Quyết định 383/TCCP, 17/9/1990. Ban Tổ chức Cán bộ Chính phủ, lập thị trấn Mai Dịch, chia xã Phú Minh.": "Decision 383/TCCP, 17/9/1990. Government Personnel Organisation Board, creating Mai Dịch township and splitting Phú Minh commune.",
+  "Quyết định 456/TCCP, 26/10/1990. Ban Tổ chức Cán bộ Chính phủ, lập phường Hoàng Văn Thụ.": "Decision 456/TCCP, 26/10/1990. Government Personnel Organisation Board, creating Hoàng Văn Thụ ward.",
+  "Quyết định 226/TCCP, 17/4/1992. Ban Tổ chức Cán bộ Chính phủ, chia thị trấn Nghĩa Đô.": "Decision 226/TCCP, 17/4/1992. Government Personnel Organisation Board, splitting Nghĩa Đô township.",
+  "Nghị định 69-CP, 28/10/1995. Chính phủ, lập quận Tây Hồ.": "Decree 69-CP, 28/10/1995. Government, creating quận Tây Hồ.",
+  "Nghị định 74-CP, 22/11/1996. Chính phủ, lập quận Thanh Xuân, quận Cầu Giấy.": "Decree 74-CP, 22/11/1996. Government, creating quận Thanh Xuân and quận Cầu Giấy.",
+  "Nghị định 132/2003/NĐ-CP, 6/11/2003. Chính phủ, lập quận Long Biên, quận Hoàng Mai.": "Decree 132/2003/NĐ-CP, 6/11/2003. Government, creating quận Long Biên and quận Hoàng Mai.",
+  "Nghị định 02/2005/NĐ-CP, 5/1/2005. Chính phủ, lập phường Dịch Vọng Hậu, thị trấn Trâu Quỳ.": "Decree 02/2005/NĐ-CP, 5/1/2005. Government, creating Dịch Vọng Hậu ward and Trâu Quỳ township.",
+  ", 27/12/2013. Chính phủ, chia huyện Từ Liêm thành 2 quận, 23 phường.": ", 27/12/2013. Government, splitting huyện Từ Liêm into 2 urban districts and 23 wards.",
+  ", 27/4/2021. Ủy ban Thường vụ Quốc hội, điều chỉnh địa giới Cầu Giấy, Bắc và Nam Từ Liêm, hiệu lực 1/7/2021.": ", 27/4/2021. National Assembly Standing Committee, adjusting the boundaries of Cầu Giấy, Bắc and Nam Từ Liêm, effective 1/7/2021.",
+  ", 14/11/2024. Ủy ban Thường vụ Quốc hội, sắp xếp cấp xã Hà Nội, hiệu lực 1/1/2025.": ", 14/11/2024. National Assembly Standing Committee, reorganising Hà Nội’s communes and wards, effective 1/1/2025.",
+  ", 16/6/2025. Ủy ban Thường vụ Quốc hội, sắp xếp cấp xã Hà Nội, hoạt động từ 1/7/2025.": ", 16/6/2025. National Assembly Standing Committee, reorganising Hà Nội’s communes and wards, in operation from 1/7/2025."
+ },
+ "re": [
+  [
+   "^Từ (.+): toàn\\ bộ\\.$",
+   "From $1: all of it."
+  ],
+  [
+   "^Từ (.+): một\\ phần\\ đất\\ và\\ dân\\.$",
+   "From $1: part of the land and people."
+  ],
+  [
+   "^Từ (.+): một\\ phần\\ đất,\\ toàn\\ bộ\\ dân\\.$",
+   "From $1: part of the land, all of the people."
+  ],
+  [
+   "^Từ (.+): chỉ\\ một\\ phần\\ đất,\\ nghị\\ quyết\\ không\\ nhắc\\ tới\\ dân\\.$",
+   "From $1: only part of the land; the resolution doesn’t mention the people."
+  ],
+  [
+   "^Từ (.+): phần\\ còn\\ lại\\.$",
+   "From $1: the rest."
+  ],
+  [
+   "^Lên xã, về (.+)$",
+   "Became a commune, moved to $1"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lập thành xã, đổi tên thành$",
+   "$1 became a commune, renamed to"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lên xã, về (.+)$",
+   "$1 became a commune, moved to $2"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lên xã$",
+   "$1 became a commune"
+  ],
+  [
+   "^xã, (.+), (\\d{4}) đến (\\d{4})\\. Nay: (.+)$",
+   "commune, $1, $2 to $3. Now: $4"
+  ],
+  [
+   "^xã, (.+), trước (\\d{4})\\. Nay: (.+)$",
+   "commune, $1, before $2. Now: $3"
+  ],
+  [
+   "^xã, (.+), từ 1/7/2025$",
+   "commune, $1, from 1/7/2025"
+  ],
+  [
+   "^\\(xã, (\\d{4}) đến (\\d{4})\\),$",
+   "(commune, $1 to $2),"
+  ],
+  [
+   "^\\(xã, trước (\\d{4})\\),$",
+   "(commune, before $1),"
+  ],
+  [
+   "^\\(xã, từ 1/7/2025\\),$",
+   "(commune, from 1/7/2025),"
+  ],
+  [
+   "^\\(xã, (\\d{4}) đến (\\d{4})\\)\\.$",
+   "(commune, $1 to $2)."
+  ],
+  [
+   "^\\(xã, trước (\\d{4})\\)\\.$",
+   "(commune, before $1)."
+  ],
+  [
+   "^\\(xã, từ 1/7/2025\\)\\.$",
+   "(commune, from 1/7/2025)."
+  ],
+  [
+   "^Lên phường, về (.+)$",
+   "Became a ward, moved to $1"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lập thành phường, đổi tên thành$",
+   "$1 became a ward, renamed to"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lên phường, về (.+)$",
+   "$1 became a ward, moved to $2"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lên phường$",
+   "$1 became a ward"
+  ],
+  [
+   "^phường, (.+), (\\d{4}) đến (\\d{4})\\. Nay: (.+)$",
+   "ward, $1, $2 to $3. Now: $4"
+  ],
+  [
+   "^phường, (.+), trước (\\d{4})\\. Nay: (.+)$",
+   "ward, $1, before $2. Now: $3"
+  ],
+  [
+   "^phường, (.+), từ 1/7/2025$",
+   "ward, $1, from 1/7/2025"
+  ],
+  [
+   "^\\(phường, (\\d{4}) đến (\\d{4})\\),$",
+   "(ward, $1 to $2),"
+  ],
+  [
+   "^\\(phường, trước (\\d{4})\\),$",
+   "(ward, before $1),"
+  ],
+  [
+   "^\\(phường, từ 1/7/2025\\),$",
+   "(ward, from 1/7/2025),"
+  ],
+  [
+   "^\\(phường, (\\d{4}) đến (\\d{4})\\)\\.$",
+   "(ward, $1 to $2)."
+  ],
+  [
+   "^\\(phường, trước (\\d{4})\\)\\.$",
+   "(ward, before $1)."
+  ],
+  [
+   "^\\(phường, từ 1/7/2025\\)\\.$",
+   "(ward, from 1/7/2025)."
+  ],
+  [
+   "^Lên thị trấn, về (.+)$",
+   "Became a township, moved to $1"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lập thành thị trấn, đổi tên thành$",
+   "$1 became a township, renamed to"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lên thị trấn, về (.+)$",
+   "$1 became a township, moved to $2"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lên thị trấn$",
+   "$1 became a township"
+  ],
+  [
+   "^thị trấn, (.+), (\\d{4}) đến (\\d{4})\\. Nay: (.+)$",
+   "township, $1, $2 to $3. Now: $4"
+  ],
+  [
+   "^thị trấn, (.+), trước (\\d{4})\\. Nay: (.+)$",
+   "township, $1, before $2. Now: $3"
+  ],
+  [
+   "^thị trấn, (.+), từ 1/7/2025$",
+   "township, $1, from 1/7/2025"
+  ],
+  [
+   "^\\(thị trấn, (\\d{4}) đến (\\d{4})\\),$",
+   "(township, $1 to $2),"
+  ],
+  [
+   "^\\(thị trấn, trước (\\d{4})\\),$",
+   "(township, before $1),"
+  ],
+  [
+   "^\\(thị trấn, từ 1/7/2025\\),$",
+   "(township, from 1/7/2025),"
+  ],
+  [
+   "^\\(thị trấn, (\\d{4}) đến (\\d{4})\\)\\.$",
+   "(township, $1 to $2)."
+  ],
+  [
+   "^\\(thị trấn, trước (\\d{4})\\)\\.$",
+   "(township, before $1)."
+  ],
+  [
+   "^\\(thị trấn, từ 1/7/2025\\)\\.$",
+   "(township, from 1/7/2025)."
+  ],
+  [
+   "^Lên tiểu khu, về (.+)$",
+   "Became a subdistrict, moved to $1"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lập thành tiểu khu, đổi tên thành$",
+   "$1 became a subdistrict, renamed to"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lên tiểu khu, về (.+)$",
+   "$1 became a subdistrict, moved to $2"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) lên tiểu khu$",
+   "$1 became a subdistrict"
+  ],
+  [
+   "^tiểu khu, (.+), (\\d{4}) đến (\\d{4})\\. Nay: (.+)$",
+   "subdistrict, $1, $2 to $3. Now: $4"
+  ],
+  [
+   "^tiểu khu, (.+), trước (\\d{4})\\. Nay: (.+)$",
+   "subdistrict, $1, before $2. Now: $3"
+  ],
+  [
+   "^tiểu khu, (.+), từ 1/7/2025$",
+   "subdistrict, $1, from 1/7/2025"
+  ],
+  [
+   "^\\(tiểu khu, (\\d{4}) đến (\\d{4})\\),$",
+   "(subdistrict, $1 to $2),"
+  ],
+  [
+   "^\\(tiểu khu, trước (\\d{4})\\),$",
+   "(subdistrict, before $1),"
+  ],
+  [
+   "^\\(tiểu khu, từ 1/7/2025\\),$",
+   "(subdistrict, from 1/7/2025),"
+  ],
+  [
+   "^\\(tiểu khu, (\\d{4}) đến (\\d{4})\\)\\.$",
+   "(subdistrict, $1 to $2)."
+  ],
+  [
+   "^\\(tiểu khu, trước (\\d{4})\\)\\.$",
+   "(subdistrict, before $1)."
+  ],
+  [
+   "^\\(tiểu khu, từ 1/7/2025\\)\\.$",
+   "(subdistrict, from 1/7/2025)."
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) chia thành$",
+   "$1 split into"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) nhập vào$",
+   "$1 merged into"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) đổi tên thành$",
+   "$1 renamed to"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) nhập với$",
+   "$1 merged with"
+  ],
+  [
+   "^((?:Xã|Phường|Thị trấn|Tiểu khu) .+?) chuyển về (.+)$",
+   "$1 moved to $2"
+  ],
+  [
+   "^Chuyển về (.+)$",
+   "Moved to $1"
+  ],
+  [
+   "^(.+) còn nhận từ$",
+   "$1 also received from"
+  ],
+  [
+   "^Về (\\d+) nơi ghi ở đầu trang$",
+   "Went into the $1 places shown at the top of the page"
+  ],
+  [
+   "^Nay chia về (\\d+) nơi$",
+   "Now split among $1 places"
+  ],
+  [
+   "^Nay thuộc một trong (\\d+) nơi, tùy đất cũ nằm ở phần nào$",
+   "Now in one of $1 places, depending on which part the old land was in"
+  ],
+  [
+   "^Tên trước (\\d{4})$",
+   "Name before $1"
+  ],
+  [
+   "^Quyết định (\\S+) ngày (\\S+)\\. Theo$",
+   "Decision $1 of $2. According to"
+  ],
+  [
+   "^Nghị định (\\S+) ngày (\\S+)\\. Theo$",
+   "Decree $1 of $2. According to"
+  ],
+  [
+   "^Nghị quyết (\\S+) ngày (\\S+)\\. Theo$",
+   "Resolution $1 of $2. According to"
+  ],
+  [
+   "^ngày (\\S+)\\.$",
+   "of $1."
+  ],
+  [
+   "^(.+) gồm những nơi nào$",
+   "What $1 was formed from"
+  ],
+  [
+   "^Lập từ (\\d+) nơi của bốn huyện cũ, hoạt động từ 1/7/2025\\.$",
+   "Formed from $1 places in the four old districts; in operation from 1/7/2025."
+  ],
+  [
+   "^Lập từ (\\d+) nơi của bốn huyện cũ và (\\d+) nơi khác, hoạt động từ 1/7/2025\\.$",
+   "Formed from $1 places in the four old districts and $2 other places; in operation from 1/7/2025."
+  ],
+  [
+   "^Ngoài bốn huyện: (.+)\\.$",
+   "Outside the four districts: $1."
+  ],
+  [
+   "^Khoản (\\d+), Điều 1\\.$",
+   "Clause $1, Article 1."
+  ],
+  [
+   "^Các xã, phường, thị trấn từng thuộc (.+)$",
+   "Communes, wards and townships that were once part of $1"
+  ],
+  [
+   "^Chưa có tên “(.+)” trong bốn huyện này\\. Nơi ấy có thể ở huyện hoặc tỉnh khác, hoặc là tên trước năm 1961\\.$",
+   "The name “$1” isn’t in these four districts. It may be in another district or province, or be a name from before 1961."
+  ],
+  [
+   "^\\((.+) tới 1979\\)$",
+   "($1 until 1979)"
+  ],
+  [
+   "^\\((xã|phường|thị trấn|tiểu khu)\\) \\((.+) tới 1979\\)$",
+   "($1) ($2 until 1979)"
+  ],
+  [
+   "^(.+?), rồi (.+?), rồi (.+?), rồi (.+)$",
+   "$1, then $2, then $3, then $4"
+  ],
+  [
+   "^(.+?), rồi (.+?), rồi (.+)$",
+   "$1, then $2, then $3"
+  ],
+  [
+   "^(.+?), rồi (.+)$",
+   "$1, then $2"
+  ],
+  [
+   "^(.+), (\\d{4}) đến (\\d{4})$",
+   "$1, $2 to $3"
+  ],
+  [
+   "^(.+), trước (\\d{4})$",
+   "$1, before $2"
+  ],
+  [
+   "^(.+), từ 1/7/2025$",
+   "$1, from 1/7/2025"
+  ],
+  [
+   "^Quyết định (\\S+)$",
+   "Decision $1"
+  ],
+  [
+   "^Nghị định (\\S+)$",
+   "Decree $1"
+  ],
+  [
+   "^Nghị quyết (\\S+)$",
+   "Resolution $1"
+  ]
+ ],
+ "ghi-chu": "Tên xã, phường, huyện (kể cả \"xã Tân Dân\", \"huyện Từ Liêm\") giữ nguyên tiếng Việt vì đó là tên ghi trên giấy tờ; loại đơn vị đứng riêng thì dịch (commune, ward, township). Chuỗi \"A, rồi B và C\" dịch \", rồi\" nhưng giữ \"và\" giữa các tên."
+}

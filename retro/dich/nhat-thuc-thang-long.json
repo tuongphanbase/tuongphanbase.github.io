@@ -1,0 +1,745 @@
+{
+ "t": {
+  "Nhật thực Thăng Long": "Eclipses over Thăng Long",
+  "Sử ghi ngày ấy mặt trời bị ăn. Thăng Long có thấy không?": "The annals say the sun was eaten that day. Could Thăng Long actually see it?",
+  "Đại Việt sử ký toàn thư chép 90 lần nhật thực, từ năm 204 trước Công nguyên đến năm 1774. Tính lại đường đi của mặt trăng từng lần:": "The Đại Việt sử ký toàn thư (Complete Annals of Đại Việt) records 90 solar eclipses, from 204 BCE to 1774. Recomputing the moon’s path for each one:",
+  "61 lần có thấy thật": "61 were really visible",
+  ", 12 lần nhật thực chỉ hiện ở nơi khác hoặc rơi vào ban đêm, 13 lần không có nhật thực nào, 3 lần hóa ra là nguyệt thực, và 1 lần chính sử nói báo mà không ứng.": ", 12 were eclipses seen only elsewhere or at night, 13 had no eclipse at all, 3 turned out to be lunar eclipses, and 1 was a prediction that the annals themselves say didn’t come true.",
+  "Dựng lại bầu trời": "Rebuild the sky",
+  "Bầu trời hôm nhật thực": "The sky on the day of the eclipse",
+  "Cho chạy": "Play",
+  "Giờ trong ngày": "Time of day",
+  "Đứng ở đâu": "Where you stand",
+  "Lần trước": "Previous",
+  "Lần sau": "Next",
+  "Tám thế kỷ nhìn từ một chỗ": "Eight centuries seen from one spot",
+  "Mỗi hình là mặt trời lúc khuyết nhiều nhất, nhìn từ Thăng Long, xếp theo thời gian từ nhà Đinh đến hết nhà Lê. Tính ra có": "Each picture is the sun at maximum eclipse as seen from Thăng Long, in time order from the Đinh dynasty to the end of the Lê. The calculation finds",
+  "lần khuyết từ một phần mười trở lên. Sử chỉ ghi": "eclipses covering a tenth or more of the sun. The annals record only",
+  "sử có ghi": "recorded in the annals",
+  "sử im lặng": "annals silent",
+  "sử có ghi, Thăng Long không thấy": "recorded, but not visible from Thăng Long",
+  "Năm chuyện lộ ra khi tính lại": "Five stories that came out of the recalculation",
+  "Cả 90 lần, từng lần một": "All 90 records, one by one",
+  "Bấm vào một dòng để xem nguyên văn chữ Hán, kết quả tính và đoạn sử Trung Hoa cùng ngày nếu có.": "Click a row to see the original Classical Chinese text, the computed result and the matching passage from Chinese histories, if there is one.",
+  "Lọc theo kết quả": "Filter by result",
+  "Tìm theo năm hoặc đời vua": "Search by year or reign",
+  "Ví dụ: 1434 hoặc Thái Tông": "E.g. 1434 or Thái Tông",
+  "Những lần mặt trời gần tắt mà sử không nói gì": "Times the sun nearly went out and the annals said nothing",
+  "Từ năm 968 đến 1789, Thăng Long có": "From 968 to 1789, Thăng Long had",
+  "lần mặt trời bị che từ chín phần mười bề ngang trở lên. Sử chỉ ghi": "eclipses covering nine tenths or more of the sun’s diameter. The annals record only",
+  ". Có thể hôm ấy mây che, có thể ghi chép đã mất, cũng có thể người chép sử không coi là đáng ghi. Phép tính không trả lời được câu đó.": ". Maybe clouds covered the sky, maybe the records were lost, or maybe the chroniclers didn’t think it worth writing down. The calculation can’t answer that.",
+  "Tính thế nào, tin được đến đâu": "How it was calculated, and how far to trust it",
+  "Từ chữ trong sử ra ngày dương": "From the words in the annals to a calendar date",
+  "Sử ghi năm, tháng và thường có ngày can chi, như \"tháng 5, ngày Đinh Sửu, mồng một\". Ngày can chi lặp lại sau mỗi 60 ngày, không đứt quãng, nên một ngày can chi trong một tháng đã biết chỉ rơi vào một ngày dương. Nhật thực chỉ xảy ra lúc trăng non, tức quanh mồng một, nên có thêm một lần kiểm nữa.": "The annals give the year, the month and usually a sexagenary (can chi) day, such as “5th month, day Đinh Sửu, the first”. Can chi days repeat every 60 days without a break, so a can chi day within a known month lands on only one date in our calendar. Solar eclipses only happen at new moon, around the first of the lunar month, which gives one more check.",
+  "Khi ngày can chi và tháng không khớp nhau, trang không tự sửa sử. Dòng ấy được xếp vào nhóm \"thấy thật, sử lệch ngày\" và nói rõ lệch ở đâu.": "When the can chi day and the month don’t agree, the page doesn’t quietly correct the annals. The record goes into the group “visible, but the annals have the date wrong”, with a note saying where the mismatch is.",
+  "Ngày trước tháng 10 năm 1582 theo lịch Julius, sau đó theo lịch Gregorius. Tháng âm được dựng theo điểm sóc và trung khí tính bằng thiên văn, nên có thể khác lịch triều đình một ngày hoặc một tháng nhuận.": "Dates before October 1582 are Julian, later ones Gregorian. Lunar months are built from new moons and solar terms computed astronomically, so they can differ from the court calendar by a day or by a leap month.",
+  "Từ ngày ra bóng trăng": "From the date to the moon’s shadow",
+  "Vị trí mặt trời và mặt trăng lấy từ bảng lịch thiên văn DE406 của phòng thí nghiệm JPL thuộc NASA. Trái đất quay chậm dần, nên giờ của một nghìn năm trước phải bù thêm một khoảng gọi là ΔT. Trang dùng bảng ΔT của Morrison, Stephenson, Hohenkerk và Zawilski (2021).": "Sun and moon positions come from NASA JPL’s DE406 ephemeris. The Earth’s rotation is slowing, so times a thousand years ago need a correction called ΔT. The page uses the ΔT table of Morrison, Stephenson, Hohenkerk and Zawilski (2021).",
+  "ΔT càng xa càng kém chắc: khoảng 20 giây ở thời Lê sơ, 45 giây ở thời Lý, hơn năm phút ở thời Triệu Vũ Đế. Mỗi lần đều được tính lại với ΔT lệch hai lần sai số về cả hai phía. Khoảng ghi trong ngoặc là kết quả ấy. Không lần nào đổi từ thấy thành không thấy trong khoảng này.": "ΔT gets less certain the further back you go: about 20 seconds in the early Lê period, 45 seconds under the Lý, over five minutes in the time of Triệu Vũ Đế. Every eclipse was recomputed with ΔT shifted by twice its error in both directions; the range in brackets is that result. None changed from visible to not visible within that range.",
+  "Đã thử với ai": "What it was checked against",
+  "Trang được so với máy tính nhật thực của NASA cho Hà Nội ở hai thế kỷ, 1201 đến 1300 và 200 đến 101 trước Công nguyên. Cả 73 lần đều trùng. Khi dùng cùng một ΔT, giờ lệch không quá nửa phút ở thế kỷ 13 và không quá 2,6 phút ở thế kỷ 2 trước Công nguyên. ΔT ở đây mới hơn bảng NASA dùng, nên giờ ghi trên trang lệch với NASA trung bình gần 5 phút ở thế kỷ 13.": "The page was compared with NASA’s eclipse calculator for Hanoi over two centuries, 1201 to 1300 and 200 to 101 BCE. All 73 eclipses matched. With the same ΔT, times differ by no more than half a minute in the 13th century and no more than 2.6 minutes in the 2nd century BCE. The ΔT used here is newer than NASA’s, so times on this page differ from NASA’s by nearly 5 minutes on average in the 13th century.",
+  "Còn chưa chắc": "Still uncertain",
+  "Bản dịch tiếng Việt do Claude dịch từ chữ Hán, chưa có người chuyên môn soát.": "The Vietnamese translations were done by Claude from the Classical Chinese and haven’t been checked by a specialist.",
+  "Chữ Hán lấy từ bản gõ trên Wikisource. Chưa đối chiếu với ảnh bản khắc, nên chưa biết chữ sai nằm ở bản in hay ở người gõ.": "The Chinese text comes from the typed edition on Wikisource. It hasn’t been compared with photos of the woodblock print, so it’s not known whether wrong characters come from the print or from the typist.",
+  "Sử nhà Thanh chưa được tra. Từ năm 1637 trở đi, để trống nghĩa là chưa đối chiếu.": "Qing dynasty histories haven’t been checked. From 1637 onward, an empty field means not yet compared.",
+  "Mọi lần đều tính cho Hà Nội. Trước năm 1010 triều đình ở nơi khác, và từ 1533 đến 1592 vua Lê ở Thanh Hóa, nên độ khuyết ở đó khác đi đôi chút.": "Everything is computed for Hanoi. Before 1010 the court was elsewhere, and from 1533 to 1592 the Lê kings were in Thanh Hóa, so the eclipse there would be slightly different.",
+  "Khuyết dưới một phần mười rất khó thấy bằng mắt thường. Phép tính nói \"có thấy\" chỉ nghĩa là bóng trăng có chạm tới.": "An eclipse covering less than a tenth is very hard to see with the naked eye. When the calculation says “visible” it only means the moon’s shadow reached the place.",
+  "Không ai biết hôm ấy trời có mây hay không.": "Nobody knows whether it was cloudy that day.",
+  "Người đi trước": "Earlier work",
+  "Kiểm nhật thực trong sử Việt là việc giới nghiên cứu đã làm, không phải ý mới của trang này. Có thể tìm đọc:": "Checking eclipses in the Vietnamese annals is something researchers have done before; it isn’t a new idea of this page. Further reading:",
+  "Okazaki Akira, \"Solar and Lunar Eclipse Records in Vietnam from Ancient Times Through to the Nineteenth Century\", Springer, 2021, trang 163 đến 223,": "Okazaki Akira, \"Solar and Lunar Eclipse Records in Vietnam from Ancient Times Through to the Nineteenth Century\", Springer, 2021, pages 163 to 223,",
+  "Tanokura và Okazaki, bài tiếng Nhật, 2011.": "Tanokura and Okazaki, an article in Japanese, 2011.",
+  "Ho Peng-Yoke, tạp chí JAOS số 84, 1964.": "Ho Peng-Yoke, JAOS vol. 84, 1964.",
+  "Trang này làm độc lập và chưa đọc được các bài trên, nên kết quả từng lần có thể khác. Phần thêm vào là bản tiếng Việt có hình để nhìn, mã tính để mở, và danh sách những lần thấy được mà sử im lặng.": "This page was made independently and hasn’t been able to read the works above, so individual results may differ. What it adds is a Vietnamese version with pictures to look at, open code for the calculation, and a list of visible eclipses the annals are silent about.",
+  "Nguồn": "Sources",
+  "Đại Việt sử ký toàn thư và các bộ sử Trung Hoa: bản chữ Hán trên Wikisource (CC BY-SA 4.0) và Kanripo.": "Đại Việt sử ký toàn thư and the Chinese histories: Classical Chinese text on Wikisource (CC BY-SA 4.0) and Kanripo.",
+  "Lịch thiên văn DE406: NASA JPL. Thư viện Skyfield (giấy phép MIT).": "DE406 ephemeris: NASA JPL. Skyfield library (MIT license).",
+  "Eclipse Predictions by Fred Espenak and Chris O'Byrne (NASA's GSFC), dùng để đối chiếu.": "Eclipse Predictions by Fred Espenak and Chris O'Byrne (NASA's GSFC), used for comparison.",
+  "Phông chữ Unbounded, Mulish, Noto Serif TC và JP (giấy phép OFL).": "Fonts: Unbounded, Mulish, Noto Serif TC and JP (OFL license).",
+  "Hình cổng thành và tháp dưới chân trời là hình vẽ gợi ý, không phải phục dựng. Mặt trời được vẽ to hơn thật nhiều lần để thấy chỗ khuyết.": "The city gate and tower on the horizon are suggestive drawings, not reconstructions. The sun is drawn many times bigger than it really looks so you can see the bite.",
+  "Đọc thêm:": "Further reading:",
+  "Đại Việt sử ký toàn thư, bản đọc từng câu": "Đại Việt sử ký toàn thư, read sentence by sentence",
+  "Có thấy thật": "Really visible",
+  "Có thấy, sử lệch ngày": "Visible, annals have the date wrong",
+  "Thăng Long không thấy": "Not visible from Thăng Long",
+  "Không có nhật thực nào": "No eclipse at all",
+  "Nguyệt thực chép nhầm": "Lunar eclipse written as solar",
+  "Báo mà không ứng": "Predicted but didn’t happen",
+  "Tính lại": "Recomputed",
+  "Sử chép": "In the annals",
+  "Không có câu nào": "No entry",
+  "Đại Việt sử ký toàn thư không ghi nhật thực vào ngày này.": "The Đại Việt sử ký toàn thư doesn’t record an eclipse on this day.",
+  "Dừng": "Stop",
+  "Quan thiên văn báo có vượn đen ăn mặt trời, và báo đúng": "The court astronomer warned a black ape would eat the sun, and he was right",
+  "Xem năm 1434": "See 1434",
+  "Xem năm 1435": "See 1435",
+  "Nhật thực năm 1075: Khai Phong bị mây che, Thăng Long không có gì để thấy": "The eclipse of 1075: clouds over Khai Phong, nothing to see in Thăng Long",
+  "Câu chữ Hán này là của Tống sử: mây che, không thấy. Toàn thư ghi cùng ngày ấy, bỏ mất chuyện mây. Tính lại thì bóng trăng không chạm tới Thăng Long. Vậy câu trong sử ta không thể do người ở đây nhìn trời mà viết, chắc là chép lại từ sách phương Bắc.": "This Chinese sentence is from the Tống sử (History of Song): clouds covered the sky, nothing was seen. The Toàn thư records the same day but drops the clouds. Recomputed, the moon’s shadow never reached Thăng Long. So the line in our annals can’t have been written by someone here looking at the sky; it was most likely copied from a northern book.",
+  "Xem năm 1075": "See 1075",
+  "Ba lần \"nhật thực\" vào đêm rằm thật ra là nguyệt thực": "Three “solar eclipses” on full-moon nights were really lunar eclipses",
+  "Nhật thực không thể xảy ra ngày rằm. Nhưng các năm 1632, 1730 và 1772, đúng ngày rằm sử ghi đều có nguyệt thực thật. Lần 1632 còn đúng cả giờ Mão. Hai chữ 月 (mặt trăng) và 日 (mặt trời) viết rất giống nhau. Chưa rõ nhầm từ bản khắc hay từ bản gõ trên mạng.": "A solar eclipse can’t happen at full moon. But in 1632, 1730 and 1772, on exactly the full moon the annals give, there really was a lunar eclipse. In 1632 even the hour (giờ Mão) is right. The characters 月 (moon) and 日 (sun) look very alike. It isn’t clear whether the mistake is in the woodblock or in the online transcription.",
+  "Năm 1527, báo có nhật thực mà không ứng": "1527: an eclipse predicted, but it didn’t happen",
+  "Sử chép thẳng là lời báo sai. Tính lại, Bắc Kinh thấy mặt trời khuyết gần ba phần mười, còn mép bóng trăng trượt ngay sát Thăng Long. Người tính lịch chỉ hụt một chút.": "The annals say plainly that the prediction was wrong. Recomputed, Beijing saw nearly three tenths of the sun covered, while the edge of the moon’s shadow slid right past Thăng Long. The calendar makers only just missed.",
+  "Xem năm 1527": "See 1527",
+  "Năm 1249, mặt trời suýt tắt hẳn": "1249: the sun almost went out completely",
+  "Đây là lần che kín nhất trong cả bộ sử, dưới thời Trần Thái Tông. Mép dải nhật thực toàn phần đi sát Thăng Long. Bảng ΔT mới cho kết quả che vừa kín, máy tính của NASA cho kết quả còn sót một vành cực mỏng. Sử chỉ viết đúng hai chữ: nhật thực.": "This was the most complete eclipse in the whole chronicle, under Trần Thái Tông. The edge of the path of totality passed right by Thăng Long. The new ΔT table makes it just total; NASA’s calculator leaves an extremely thin ring. The annals write only two words: nhật thực, “solar eclipse”.",
+  "Xem năm 1249": "See 1249",
+  "Tất cả": "All",
+  "Sử Trung Hoa": "Chinese histories",
+  "Chưa có câu đối chiếu.": "No matching passage yet.",
+  "Không có lần nào khớp. Thử một năm khác hoặc xóa ô tìm.": "No records match. Try another year or clear the search box.",
+  "Năm 1434, Thái sử Bùi Thì Hanh tâu kín với vua Lê Thái Tông rằng mồng một tháng 5 sẽ có nhật thực. Tính lại, chiều hôm ấy ở Thăng Long mặt trời khuyết 42% bề ngang. Bắc Kinh thì không thấy gì, và bản kỷ của Minh sử năm ấy cũng không chép. Nhiều phần đây là lời báo do người ở Đông Kinh tự tính. Năm sau ông báo lần nữa, lại đúng.": "In 1434 the court astronomer Bùi Thì Hanh secretly told King Lê Thái Tông that there would be an eclipse on the first of the 5th month. Recomputed, that afternoon in Thăng Long 42% of the sun’s diameter was covered. Beijing saw nothing, and the Ming annals for that year don’t record it either. Most likely this prediction was worked out by someone in Đông Kinh (Hanoi) himself. The next year he predicted another one, and was right again.",
+  "Không tìm thấy nhật thực nào khớp với tháng này ở Hà Nội hay kinh đô Trung Hoa.": "No eclipse matching this month was found in Hanoi or in the Chinese capital.",
+  "Đêm rằm ấy, ngày 28 tháng 10 năm 1632, có nguyệt thực một phần, khuyết 41% bề ngang. Không có nhật thực.": "On that full-moon night, 28 October 1632, there was a partial lunar eclipse covering 41% of the moon’s diameter. There was no solar eclipse.",
+  "Đêm rằm ấy, ngày 29 tháng 7 năm 1730, có nguyệt thực một phần, khuyết 31% bề ngang. Không có nhật thực.": "On that full-moon night, 29 July 1730, there was a partial lunar eclipse covering 31% of the moon’s diameter. There was no solar eclipse.",
+  "Đêm rằm ấy, ngày 11 tháng 10 năm 1772, có nguyệt thực toàn phần. Không có nhật thực.": "On that full-moon night, 11 October 1772, there was a total lunar eclipse. There was no solar eclipse.",
+  "Tháng 11, ngày cuối tháng, nhật thực.": "11th month, last day of the month, solar eclipse.",
+  "Hai tháng liền cùng có nhật thực là chuyện Hán thư chép, nhưng tính lại chỉ có lần cuối tháng 10. Toàn thư ghi lần tháng 10 ấy là \"nguyệt thực\"; nguyệt thực không thể rơi vào ngày cuối tháng, nên đó hẳn là chữ 日 chép thành 月.": "The Hán thư (Book of Han) records eclipses in two months in a row, but recomputed there was only the one at the end of the 10th month. The Toàn thư calls that 10th-month one a “lunar eclipse”; a lunar eclipse can’t fall on the last day of the month, so 日 must have been miscopied as 月.",
+  "Mùa xuân, tháng Giêng, mồng một, nhật thực.": "Spring, 1st month, the first day, solar eclipse.",
+  "Hán thư cũng chép, nhưng hôm ấy không nơi nào trên trái đất có nhật thực.": "The Hán thư records it too, but there was no solar eclipse anywhere on Earth that day.",
+  "Mùa hè, tháng 5, nhật thực, che hết.": "Summer, 5th month, solar eclipse, total.",
+  "Hán thư nói \"gần hết\"; Toàn thư nói \"hết\". Tính lại thì cả Trường An lẫn Hà Nội đều không bị che hết.": "The Hán thư says “almost total”; the Toàn thư says “total”. Recomputed, neither Trường An nor Hanoi saw it total.",
+  "Mùa hè, tháng 6, ngày cuối tháng, nhật thực.": "Summer, 6th month, last day of the month, solar eclipse.",
+  "Hán thư cũng chép, nhưng hôm ấy không nơi nào có nhật thực.": "The Hán thư records it too, but there was no eclipse anywhere that day.",
+  "Mùa đông, tháng 10, ngày cuối tháng, nhật thực.": "Winter, 10th month, last day of the month, solar eclipse.",
+  "Hán thư ghi cuối tháng 11, Toàn thư ghi cuối tháng 10. Tính lại thì Hán thư đúng.": "The Hán thư says the end of the 11th month, the Toàn thư the end of the 10th. Recomputed, the Hán thư is right.",
+  "Lại một cặp hai tháng liền trong Hán thư. Lần sau không có thật.": "Another pair of back-to-back months in the Hán thư. The second one didn’t really happen.",
+  "Mùa hè, tháng 4, ngày cuối tháng, nhật thực.": "Summer, 4th month, last day of the month, solar eclipse.",
+  "Mùa xuân, tháng Giêng, sao dài hiện ở phương tây. Tháng ấy, ngày cuối tháng, nhật thực.": "Spring, 1st month, a long star (comet) appeared in the west. That month, on the last day, solar eclipse.",
+  "Ở Trường An, mặt trời mọc lên đã mẻ một chút. Ở Hà Nội lúc ấy còn đêm.": "In Trường An the sun rose with a small bite already taken. In Hanoi it was still night.",
+  "Năm ấy không có nhật thực nào thấy được ở Trường An hay Hà Nội.": "There was no eclipse visible from Trường An or Hanoi that year.",
+  "Mùa thu, tháng 9, ngày cuối tháng, nhật thực.": "Autumn, 9th month, last day of the month, solar eclipse.",
+  "Có một nhật thực thật, nhưng ở tháng sau và vào ban đêm của cả Trường An lẫn Hà Nội.": "There was a real eclipse, but in the following month and at night in both Trường An and Hanoi.",
+  "Mùa thu, tháng 9, có sao chổi ở phía tây bắc. Tháng ấy, ngày cuối tháng, nhật thực.": "Autumn, 9th month, a comet in the northwest. That month, on the last day, solar eclipse.",
+  "Mùa thu, tháng 7, ngày cuối tháng, nhật thực.": "Autumn, 7th month, last day of the month, solar eclipse.",
+  "Mặt trời mọc lên đã khuyết gần hết.": "The sun rose already almost completely covered.",
+  "Mùa xuân, tháng Giêng, ngày cuối tháng, nhật thực.": "Spring, 1st month, last day of the month, solar eclipse.",
+  "Hán thư ghi mồng một tháng 2. Cả hai ngày đều không có nhật thực.": "The Hán thư says the first of the 2nd month. There was no eclipse on either day.",
+  "Tháng 9, ngày cuối tháng, nhật thực.": "9th month, last day of the month, solar eclipse.",
+  "Mùa xuân, tháng 3, ngày cuối tháng, nhật thực.": "Spring, 3rd month, last day of the month, solar eclipse.",
+  "Mùa hè, tháng 5, ngày cuối tháng, nhật thực.": "Summer, 5th month, last day of the month, solar eclipse.",
+  "Mùa xuân, tháng 2, ngày cuối tháng, nhật thực.": "Spring, 2nd month, last day of the month, solar eclipse.",
+  "Mã Viện năm ấy nhận lệnh đem quân sang đánh Hai Bà Trưng.": "That year Mã Viện (Ma Yuan) was ordered to lead an army south against the Trưng sisters.",
+  "Mùa xuân, tháng 2, ngày Kỷ Mùi, mồng một, nhật thực.": "Spring, 2nd month, day Kỷ Mùi, the first, solar eclipse.",
+  "Chỉ kịp mẻ một góc thì mặt trời lặn. Ở Khai Phong, mặt trời lặn trước khi khuyết.": "Only a small bite was taken before the sun set. In Khai Phong the sun set before the eclipse began.",
+  "Mùa hè, tháng 5, ngày Mậu Ngọ, mồng một, nhật thực. Tháng ấy không mưa.": "Summer, 5th month, day Mậu Ngọ, the first, solar eclipse. No rain that month.",
+  "Cả Khai Phong cũng không thấy. Có lẽ nhà Tống chép theo lịch tính sẵn, rồi sử ta chép lại.": "Even Khai Phong didn’t see it. Perhaps the Song court recorded it from a precomputed calendar, and our annals copied it.",
+  "Mùa đông, tháng 10, ngày Bính Tuất, mồng một, nhật thực.": "Winter, 10th month, day Bính Tuất, the first, solar eclipse.",
+  "Khai Phong thấy mẻ một chút, Hoa Lư và Thăng Long thì bóng trăng trượt ngay bên ngoài.": "Khai Phong saw a small bite; at Hoa Lư and Thăng Long the moon’s shadow slid just past.",
+  "Tháng 3, ngày Bính Thân, mồng một, nhật thực. Ngày Mậu Tuất, vua mất ở điện Long An.": "3rd month, day Bính Thân, the first, solar eclipse. On day Mậu Tuất the king died in Long An palace.",
+  "Khai Phong thấy lúc rạng đông, còn Thăng Long vẫn là đêm. Hai ngày sau Lý Thái Tổ mất.": "Khai Phong saw it at dawn, while in Thăng Long it was still night. Two days later Lý Thái Tổ died.",
+  "Mùa xuân, tháng Giêng, ngày Đinh Hợi mồng một, nhật thực.": "Spring, 1st month, day Đinh Hợi, the first, solar eclipse.",
+  "Đúng tháng Giêng, nhưng mồng một là ngày Bính Thìn. Ngày Đinh Hợi là mồng một của tháng trước đó.": "The 1st month is right, but the first of that month was day Bính Thìn. Đinh Hợi was the first of the month before.",
+  "Mùa thu, tháng 8, ngày Canh Dần, mồng một, nhật thực.": "Autumn, 8th month, day Canh Dần, the first, solar eclipse.",
+  "Tống sử nói rõ: mây che, không thấy. Ở Thăng Long thì bóng trăng không chạm tới. Vậy câu này không thể là điều có người ở đây nhìn thấy.": "The Tống sử says clearly: clouds covered it, nothing was seen. In Thăng Long the moon’s shadow didn’t reach. So this can’t be something someone here saw.",
+  "Mùa đông, tháng 11, ngày Nhâm Ngọ, mồng một, nhật thực.": "Winter, 11th month, day Nhâm Ngọ, the first, solar eclipse.",
+  "Mồng một tháng 11 là Nhâm Tuất (壬戌), sử ta viết Nhâm Ngọ (壬午).": "The first of the 11th month was Nhâm Tuất (壬戌); our annals write Nhâm Ngọ (壬午).",
+  "Mùa thu, tháng 7, ngày Giáp Tý, mồng một, nhật thực.": "Autumn, 7th month, day Giáp Tý, the first, solar eclipse.",
+  "Ngày Giáp Tý đúng, nhưng là tháng 8 chứ không phải tháng 7.": "The day Giáp Tý is right, but it was the 8th month, not the 7th.",
+  "Mùa xuân, tháng 2, ngày Tân Dậu, mồng một, nhật thực, mặt trời mặt trăng sắc đỏ như máu.": "Spring, 2nd month, day Tân Dậu, the first, solar eclipse; the sun and moon were red as blood.",
+  "Lâm An, kinh đô nhà Tống, bị mây che. Sử ta lại tả được màu: \"đỏ như máu\". Chi tiết ấy nghe như của người đã nhìn thấy.": "Lâm An, the Song capital, was clouded over. Yet our annals describe the colour: “red as blood”. That detail sounds like someone who saw it.",
+  "Mùa xuân, tháng 3, mặt trời bị ăn.": "Spring, 3rd month, the sun was eaten.",
+  "Cả năm 1229 không có nhật thực nào thấy được ở Thăng Long hay Lâm An.": "There was no eclipse visible from Thăng Long or Lâm An in all of 1229.",
+  "Tháng 9, ngày Canh Thìn, mồng một, nhật thực.": "9th month, day Canh Thìn, the first, solar eclipse.",
+  "Mùa hè, tháng 4, ngày Nhâm Dần, mồng một, nhật thực.": "Summer, 4th month, day Nhâm Dần, the first, solar eclipse.",
+  "Lần che kín nhất trong cả bộ sử. Mép dải nhật thực toàn phần đi sát Thăng Long; trong sai số của phép tính, có thể che hết hoặc còn sót một vành rất mỏng.": "The most complete eclipse in the whole chronicle. The edge of the path of totality passed right by Thăng Long; within the error of the calculation, it may have been total or left a very thin ring.",
+  "Mùa xuân, tháng 3, ngày Mậu Thìn, mồng một, nhật thực. Ngày 25, mặt trời có quầng kép, bên trong sắc vàng.": "Spring, 3rd month, day Mậu Thìn, the first, solar eclipse. On the 25th the sun had a double halo, yellow inside.",
+  "Mùa hè, tháng 6, ngày Canh Tý, mồng một, mặt trời bị ăn hết.": "Summer, 6th month, day Canh Tý, the first, the sun was completely eaten.",
+  "\"Hết\" là ở Lâm An: sao hiện, gà vịt về chuồng. Ở Thăng Long vẫn còn một lưỡi liềm mỏng.": "“Total” was in Lâm An: stars came out and the poultry went home to roost. In Thăng Long a thin crescent remained.",
+  "Mùa đông, tháng 10, mồng một, nhật thực.": "Winter, 10th month, the first, solar eclipse.",
+  "Quá mỏng, mắt thường gần như không nhận ra nếu không được báo trước.": "Too slight; almost impossible to notice with the naked eye without being told in advance.",
+  "Tháng 3, mồng một, nhật thực.": "3rd month, the first, solar eclipse.",
+  "Đại Đô (Bắc Kinh ngày nay) không thấy, Thăng Long thì thấy.": "Đại Đô (today’s Beijing) didn’t see it; Thăng Long did.",
+  "Mùa hè, tháng 4, mồng một, nhật thực.": "Summer, 4th month, the first, solar eclipse.",
+  "Mùa xuân, tháng 2, mồng một, nhật thực.": "Spring, 2nd month, the first, solar eclipse.",
+  "Tháng 11, mồng một, nhật thực.": "11th month, the first, solar eclipse.",
+  "Lúc ấy ở cả Thăng Long lẫn Đại Đô đều là đêm. Nguyên sử cũng chép, có lẽ theo lịch tính sẵn.": "It was night in both Thăng Long and Đại Đô. The Nguyên sử (History of Yuan) records it too, probably from a precomputed calendar.",
+  "Mùa hè, tháng 5, mồng một, nhật thực.": "Summer, 5th month, the first, solar eclipse.",
+  "Xảy ra trước khi mặt trời mọc ở cả hai kinh đô.": "It happened before sunrise in both capitals.",
+  "Xảy ra vào ban đêm ở cả hai kinh đô.": "It happened at night in both capitals.",
+  "Mùa hè, tháng 5, mồng một, nhật thực. Ngày 25, vua mất ở chính tẩm.": "Summer, 5th month, the first, solar eclipse. On the 25th the king died in his chamber.",
+  "Hai mươi tư ngày sau Trần Dụ Tông mất.": "Trần Dụ Tông died twenty-four days later.",
+  "Tháng 5, ngày Đinh Sửu mồng một, bãi chầu. Trước đó Thái sử Bùi Thì Hanh tâu kín rằng mồng một tháng 5 có tinh vượn đen ăn mặt trời, sẽ có nhật thực, mà nhật thực thì nước có tai họa; nếu bắt được vượn sống giết đi để trấn thì dứt được tai họa.": "5th month, day Đinh Sửu, the first, court was cancelled. Earlier the court astronomer Bùi Thì Hanh had secretly reported that on the first of the 5th month a black ape spirit would eat the sun and there would be an eclipse, and an eclipse meant disaster for the country; if a live ape could be caught and killed to ward it off, the disaster would be averted.",
+  "Thái sử báo đúng. Ở Bắc Kinh hôm ấy mặt trời không khuyết, và bản kỷ của Minh sử năm ấy không chép lần nào. Vậy lời báo này nhiều phần là do người ở Đông Kinh tự tính.": "The astronomer was right. In Beijing the sun wasn’t eclipsed that day, and the Ming annals don’t record any eclipse that year. So this prediction was most likely computed by someone in Đông Kinh.",
+  "Tháng 11, ngày Mậu Thìn mồng một, nhật thực; vì Bùi Thì Hanh đã tâu kín nên không làm lễ cứu mặt trời.": "11th month, day Mậu Thìn, the first, solar eclipse; because Bùi Thì Hanh had reported it in secret, the rite to rescue the sun was not performed.",
+  "Lần thứ hai Bùi Thì Hanh báo trước, và lại đúng.": "The second time Bùi Thì Hanh predicted it in advance, and he was right again.",
+  "Mùa đông, tháng 10, động đất, nhật thực. Nguyệt thực.": "Winter, 10th month, earthquake, solar eclipse. Lunar eclipse.",
+  "Tháng 2, ngày Đinh Dậu, mồng một, nhật thực.": "2nd month, day Đinh Dậu, the first, solar eclipse.",
+  "Đầu năm 1505 không có nhật thực nào thấy được ở Thăng Long hay Bắc Kinh. Bản chữ Hán gõ 湖, mình đọc là 朔 (mồng một).": "There was no eclipse visible from Thăng Long or Beijing in early 1505. The Chinese text is typed as 湖; I read it as 朔 (the first of the month).",
+  "Cả năm 1511 không có nhật thực nào thấy được ở Thăng Long hay Bắc Kinh.": "There was no eclipse visible from Thăng Long or Beijing in all of 1511.",
+  "Mồng một tháng 5, Tư thiên tâu có nhật thực, không ứng nghiệm.": "First of the 5th month, the Astronomical Bureau reported an eclipse; it did not happen.",
+  "Sử chép thật thà: báo mà không thấy. Tính lại thì mép bóng trăng trượt ngay sát Thăng Long, còn ở Bắc Kinh mặt trời khuyết gần ba phần mười.": "The annals are honest: predicted but not seen. Recomputed, the edge of the moon’s shadow slid right past Thăng Long, while in Beijing nearly three tenths of the sun was covered.",
+  "Tháng 9, ngày Đinh Hợi mồng một, nhật thực.": "9th month, day Đinh Hợi, the first, solar eclipse.",
+  "Bắc Kinh bị mây che.": "Beijing was clouded over.",
+  "Tháng 7, mồng một, nhật thực.": "7th month, the first, solar eclipse.",
+  "Tháng 4, ngày Kỷ Dậu mồng một, nhật thực, trời mưa.": "4th month, day Kỷ Dậu, the first, solar eclipse; it rained.",
+  "Khuyết chưa tới một phần mười, trời lại mưa: khó mà nhìn thấy. Có lẽ chép theo lịch tính sẵn.": "Less than a tenth covered, and raining too: hard to see. Probably recorded from a precomputed calendar.",
+  "Tháng nhuận, mồng một, nhật thực.": "Leap month, the first, solar eclipse.",
+  "Mùa đông, tháng 10, mồng một, nhật thực; vì trùng năm và ngày bản mệnh nên chỉ trai giới mà không làm lễ cứu.": "Winter, 10th month, the first, solar eclipse; because it fell on the king’s own birth year and day, he only fasted and did not perform the rescue rite.",
+  "Bắc Kinh thấy mẻ một chút, Thăng Long không thấy gì. Triều đình trai giới theo lời báo.": "Beijing saw a small bite; Thăng Long saw nothing. The court fasted on the strength of the prediction.",
+  "Mùa thu, tháng 9, ngày rằm, giờ Mão, \"nhật thực\".": "Autumn, 9th month, the full moon, hour of Mão, “solar eclipse”.",
+  "Ngày rằm không thể có nhật thực. Nhưng đúng rằm ấy có nguyệt thực, đạt mức lớn nhất lúc khoảng 6 giờ sáng, đúng giờ Mão như sử ghi. Vậy 日食 ở đây là 月食 chép nhầm một chữ.": "There can’t be a solar eclipse at full moon. But on that very full moon there was a lunar eclipse, at its greatest around 6 a.m., exactly the hour of Mão the annals give. So 日食 here is 月食 with one character miscopied.",
+  "Tháng Chạp, ngày cuối tháng, nhật thực.": "12th month, last day of the month, solar eclipse.",
+  "Sử ghi ngày cuối tháng Chạp; tính theo thiên văn thì đó đã là ngày sóc.": "The annals say the last day of the 12th month; astronomically it was already the new-moon day.",
+  "Tháng 11, ngày Mậu Tý mồng một, nhật thực.": "11th month, day Mậu Tý, the first, solar eclipse.",
+  "Mồng một tháng 11 (Mậu Tý) không có nhật thực. Nhật thực xảy ra đúng một tháng sau, mồng một tháng Chạp.": "There was no eclipse on the first of the 11th month (Mậu Tý). The eclipse came exactly one month later, on the first of the 12th month.",
+  "Tháng 6, ngày Canh Tuất mồng một, nhật thực, tha cho cả nước một phần mười thuế vụ ấy, lòng dân rất vui.": "6th month, day Canh Tuất, the first, solar eclipse; a tenth of that season’s taxes was forgiven nationwide, and the people were very happy.",
+  "Ở Bắc Kinh lần này gần như che kín.": "In Beijing this one was almost total.",
+  "Mùa hè, tháng 4, mồng một, nhật thực, che hết. Năm ấy hạn hán.": "Summer, 4th month, the first, solar eclipse, total. There was a drought that year.",
+  "Sử nói \"hết\". Tính lại: trăng che 97% bề ngang, còn sót một vành mỏng.": "The annals say “total”. Recomputed: the moon covered 97% of the sun’s diameter, leaving a thin ring.",
+  "Tháng 8, ngày Kỷ Dậu mồng một, nhật thực.": "8th month, day Kỷ Dậu, the first, solar eclipse.",
+  "Mồng một tháng 8 là Kỷ Mão, không phải Kỷ Dậu. Hôm ấy Bắc Kinh thấy mẻ một chút, Thăng Long không thấy.": "The first of the 8th month was Kỷ Mão, not Kỷ Dậu. That day Beijing saw a small bite; Thăng Long didn’t see it.",
+  "Khuyết hơn nửa ngay lúc mặt trời sắp lặn.": "More than half covered just as the sun was about to set.",
+  "Tháng Chạp, mồng một, nhật thực.": "12th month, the first, solar eclipse.",
+  "Nhật thực rơi vào tháng 11 theo phép tính, sử ghi tháng Chạp. Bắc Kinh không thấy.": "By calculation the eclipse fell in the 11th month; the annals say the 12th. Beijing didn’t see it.",
+  "Tháng 2, ngày Đinh Tỵ, nhật thực.": "2nd month, day Đinh Tỵ, solar eclipse.",
+  "Mùa xuân, tháng Giêng, ngày Tân Hợi mồng một, nhật thực.": "Spring, 1st month, day Tân Hợi, the first, solar eclipse.",
+  "Tháng 3, ngày Tân Tỵ, mồng một, nhật thực.": "3rd month, day Tân Tỵ, the first, solar eclipse.",
+  "Theo phép tính thì đây là tháng 3 nhuận.": "By calculation this was the leap 3rd month.",
+  "Mùa xuân, tháng Giêng, ngày Ất Mùi mồng một, nhật thực.": "Spring, 1st month, day Ất Mùi, the first, solar eclipse.",
+  "Lúc ấy mặt trời chưa mọc ở Thăng Long. Bắc Kinh thấy một vết mẻ lúc rạng đông.": "The sun hadn’t risen yet in Thăng Long. Beijing saw a bite at dawn.",
+  "Mùa thu, tháng 7, ngày Bính Dần, mồng một, nhật thực.": "Autumn, 7th month, day Bính Dần, the first, solar eclipse.",
+  "Tháng 6, ngày Giáp Tuất, mồng một, nhật thực.": "6th month, day Giáp Tuất, the first, solar eclipse.",
+  "Mồng một tháng 6 là Mậu Tuất (戊戌), sử viết Giáp Tuất (甲戌).": "The first of the 6th month was Mậu Tuất (戊戌); the annals write Giáp Tuất (甲戌).",
+  "Ngày Nhâm Tý, nhật thực.": "Day Nhâm Tý, solar eclipse.",
+  "Nhâm Tý là ngày rằm tháng ấy, mười bốn ngày sau nhật thực mồng một. Đêm đó có nguyệt thực thật. Vậy 日食 ở đây là 月食 chép nhầm một chữ.": "Nhâm Tý was the full moon of that month, fourteen days after the eclipse on the first. That night there really was a lunar eclipse. So 日食 here is 月食 with one character miscopied.",
+  "Tháng 6, ngày Nhâm Thìn, mồng một, nhật thực.": "6th month, day Nhâm Thìn, the first, solar eclipse.",
+  "Bắc Kinh không thấy lần này.": "Beijing didn’t see this one.",
+  "Tháng Chạp, ngày Canh Dần, mồng một, nhật thực.": "12th month, day Canh Dần, the first, solar eclipse.",
+  "Mặt trời mọc lên đã khuyết một nửa.": "The sun rose already half covered.",
+  "Tháng 9, ngày Đinh Dậu, mồng một, nhật thực.": "9th month, day Đinh Dậu, the first, solar eclipse.",
+  "Mồng một tháng Giêng không có nhật thực. Lần duy nhất thấy được trong năm là mồng một tháng 3.": "There was no eclipse on the first of the 1st month. The only visible one that year was on the first of the 3rd month.",
+  "Đầu năm 1748 không có nhật thực nào thấy được ở Thăng Long hay Bắc Kinh.": "There was no eclipse visible from Thăng Long or Beijing in early 1748.",
+  "Tháng 5, mồng một, nhật thực.": "5th month, the first, solar eclipse.",
+  "Mùa thu, tháng 7, mồng một, nhật thực.": "Autumn, 7th month, the first, solar eclipse.",
+  "Xảy ra vào ban đêm.": "It happened at night.",
+  "Tháng 9, ngày Đinh Mùi, nhật thực, sao Thái Bạch hiện ban ngày.": "9th month, day Đinh Mùi, solar eclipse; Venus (Thái Bạch) appeared in daytime.",
+  "Đinh Mùi là ngày rằm tháng 9. Đêm đó có nguyệt thực toàn phần thật. Vậy 日食 ở đây là 月食 chép nhầm một chữ.": "Đinh Mùi was the full moon of the 9th month. That night there really was a total lunar eclipse. So 日食 here is 月食 with one character miscopied.",
+  "Tháng 8, mồng một, nhật thực.": "8th month, the first, solar eclipse.",
+  "Khuyết 96% bề ngang, lúc hơn 7 giờ sáng.": "96% of the sun’s diameter covered, a little after 7 a.m.",
+  "Nhận xét": "Notes"
+ },
+ "re": [
+  [
+   "^Sử chép, (.+) năm (\\d+) \\((.+)\\)$",
+   "From the annals, $1, year $2 ($3)"
+  ],
+  [
+   "^Sử chép, (.+)$",
+   "From the annals, $1"
+  ],
+  [
+   "^(.+) năm (\\d+) \\(([^()]+)\\)$",
+   "$1, year $2 ($3)"
+  ],
+  [
+   "^Ngoại kỷ, quyển (\\d+), bản chữ Hán$",
+   "Outer Annals (Ngoại kỷ), volume $1, Chinese text"
+  ],
+  [
+   "^Ngoại kỷ, quyển (\\d+)$",
+   "Outer Annals (Ngoại kỷ), volume $1"
+  ],
+  [
+   "^Bản kỷ, quyển (\\d+), bản chữ Hán$",
+   "Basic Annals (Bản kỷ), volume $1, Chinese text"
+  ],
+  [
+   "^Bản kỷ, quyển (\\d+)$",
+   "Basic Annals (Bản kỷ), volume $1"
+  ],
+  [
+   "^Tục biên, quyển (\\d+), bản chữ Hán$",
+   "Continuation (Tục biên), volume $1, Chinese text"
+  ],
+  [
+   "^Tục biên, quyển (\\d+)$",
+   "Continuation (Tục biên), volume $1"
+  ],
+  [
+   "^(\\d\\d:\\d\\d), giờ (\\S+), mặt trời ở dưới chân trời$",
+   "$1 (hour of $2), sun below the horizon"
+  ],
+  [
+   "^(\\d\\d:\\d\\d), giờ (\\S+), mặt trời tròn nguyên$",
+   "$1 (hour of $2), sun not covered"
+  ],
+  [
+   "^(\\d\\d:\\d\\d), giờ (\\S+), che kín$",
+   "$1 (hour of $2), sun fully covered"
+  ],
+  [
+   "^(\\d\\d:\\d\\d), giờ (\\S+), khuyết (\\d+)% bề ngang$",
+   "$1 (hour of $2), $3% eclipsed"
+  ],
+  [
+   "^([^:]+): mặt trời bị che kín hoặc gần kín lúc (\\d\\d:\\d\\d)\\.$",
+   "$1: the sun was fully or almost fully covered at $2."
+  ],
+  [
+   "^([^:]+): mặt trời khuyết (\\d+)% bề ngang lúc (\\d\\d:\\d\\d) \\(trong sai số: (\\d+) đến (\\d+)%\\), rất khó thấy bằng mắt thường\\.$",
+   "$1: $2% of the sun’s diameter covered at $3 (within the margin of error: $4 to $5%), very hard to see with the naked eye."
+  ],
+  [
+   "^([^:]+): mặt trời khuyết (\\d+)% bề ngang lúc (\\d\\d:\\d\\d) \\(trong sai số: (\\d+) đến (\\d+)%\\)\\.$",
+   "$1: $2% of the sun’s diameter covered at $3 (within the margin of error: $4 to $5%)."
+  ],
+  [
+   "^([^:]+): mặt trời khuyết (\\d+)% bề ngang lúc (\\d\\d:\\d\\d), rất khó thấy bằng mắt thường\\.$",
+   "$1: $2% of the sun’s diameter covered at $3, very hard to see with the naked eye."
+  ],
+  [
+   "^([^:]+): mặt trời khuyết (\\d+)% bề ngang lúc (\\d\\d:\\d\\d)\\.$",
+   "$1: $2% of the sun’s diameter covered at $3."
+  ],
+  [
+   "^([^:]+): lúc ấy mặt trời ở dưới chân trời, không thấy gì\\.$",
+   "$1: the sun was below the horizon, nothing to see."
+  ],
+  [
+   "^([^:]+): bóng trăng không chạm tới, mặt trời tròn nguyên\\.$",
+   "$1: the moon’s shadow didn’t reach it; the sun stayed whole."
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+) trước Công nguyên: che kín mặt trời$",
+   "$1, day $2 of month $3, $4 BCE: sun fully covered"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+): che kín mặt trời$",
+   "$1, day $2 of month $3, $4: sun fully covered"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+) trước Công nguyên: khuyết nhiều nhất (\\d+)%$",
+   "$1, day $2 of month $3, $4 BCE: up to $5% eclipsed"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+): khuyết nhiều nhất (\\d+)%$",
+   "$1, day $2 of month $3, $4: up to $5% eclipsed"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+) trước Công nguyên: khuyết nhiều nhất che kín$",
+   "$1, day $2 of month $3, $4 BCE: up to total"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+): khuyết nhiều nhất che kín$",
+   "$1, day $2 of month $3, $4: up to total"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+) trước Công nguyên: đang là đêm$",
+   "$1, day $2 of month $3, $4 BCE: night"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+): đang là đêm$",
+   "$1, day $2 of month $3, $4: night"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+) trước Công nguyên: không khuyết$",
+   "$1, day $2 of month $3, $4 BCE: no eclipse"
+  ],
+  [
+   "^(.+), ngày (\\d+) tháng (\\d+) năm (\\d+): không khuyết$",
+   "$1, day $2 of month $3, $4: no eclipse"
+  ],
+  [
+   "^(.+), che kín mặt trời$",
+   "$1, sun fully covered"
+  ],
+  [
+   "^(.+), khuyết nhiều nhất (\\d+)%$",
+   "$1, up to $2% eclipsed"
+  ],
+  [
+   "^(.+), khuyết nhiều nhất che kín$",
+   "$1, up to total"
+  ],
+  [
+   "^(.+), đang là đêm$",
+   "$1, it’s night"
+  ],
+  [
+   "^(.+), không khuyết$",
+   "$1, no eclipse"
+  ],
+  [
+   "^Ngày (\\d+) tháng 1 năm (\\d+) trước Công nguyên$",
+   "$1 January $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 1 năm (\\d+)$",
+   "$1 January $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 1 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 January $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 1 năm (\\d+), lịch Julius\\.$",
+   "$1 January $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 1 năm (\\d+), lịch Gregorius\\.$",
+   "$1 January $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 1, (\\d\\d:\\d\\d)$",
+   "$1 January, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 2 năm (\\d+) trước Công nguyên$",
+   "$1 February $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 2 năm (\\d+)$",
+   "$1 February $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 2 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 February $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 2 năm (\\d+), lịch Julius\\.$",
+   "$1 February $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 2 năm (\\d+), lịch Gregorius\\.$",
+   "$1 February $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 2, (\\d\\d:\\d\\d)$",
+   "$1 February, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 3 năm (\\d+) trước Công nguyên$",
+   "$1 March $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 3 năm (\\d+)$",
+   "$1 March $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 3 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 March $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 3 năm (\\d+), lịch Julius\\.$",
+   "$1 March $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 3 năm (\\d+), lịch Gregorius\\.$",
+   "$1 March $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 3, (\\d\\d:\\d\\d)$",
+   "$1 March, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 4 năm (\\d+) trước Công nguyên$",
+   "$1 April $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 4 năm (\\d+)$",
+   "$1 April $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 4 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 April $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 4 năm (\\d+), lịch Julius\\.$",
+   "$1 April $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 4 năm (\\d+), lịch Gregorius\\.$",
+   "$1 April $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 4, (\\d\\d:\\d\\d)$",
+   "$1 April, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 5 năm (\\d+) trước Công nguyên$",
+   "$1 May $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 5 năm (\\d+)$",
+   "$1 May $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 5 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 May $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 5 năm (\\d+), lịch Julius\\.$",
+   "$1 May $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 5 năm (\\d+), lịch Gregorius\\.$",
+   "$1 May $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 5, (\\d\\d:\\d\\d)$",
+   "$1 May, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 6 năm (\\d+) trước Công nguyên$",
+   "$1 June $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 6 năm (\\d+)$",
+   "$1 June $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 6 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 June $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 6 năm (\\d+), lịch Julius\\.$",
+   "$1 June $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 6 năm (\\d+), lịch Gregorius\\.$",
+   "$1 June $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 6, (\\d\\d:\\d\\d)$",
+   "$1 June, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 7 năm (\\d+) trước Công nguyên$",
+   "$1 July $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 7 năm (\\d+)$",
+   "$1 July $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 7 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 July $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 7 năm (\\d+), lịch Julius\\.$",
+   "$1 July $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 7 năm (\\d+), lịch Gregorius\\.$",
+   "$1 July $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 7, (\\d\\d:\\d\\d)$",
+   "$1 July, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 8 năm (\\d+) trước Công nguyên$",
+   "$1 August $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 8 năm (\\d+)$",
+   "$1 August $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 8 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 August $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 8 năm (\\d+), lịch Julius\\.$",
+   "$1 August $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 8 năm (\\d+), lịch Gregorius\\.$",
+   "$1 August $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 8, (\\d\\d:\\d\\d)$",
+   "$1 August, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 9 năm (\\d+) trước Công nguyên$",
+   "$1 September $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 9 năm (\\d+)$",
+   "$1 September $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 9 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 September $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 9 năm (\\d+), lịch Julius\\.$",
+   "$1 September $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 9 năm (\\d+), lịch Gregorius\\.$",
+   "$1 September $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 9, (\\d\\d:\\d\\d)$",
+   "$1 September, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 10 năm (\\d+) trước Công nguyên$",
+   "$1 October $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 10 năm (\\d+)$",
+   "$1 October $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 10 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 October $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 10 năm (\\d+), lịch Julius\\.$",
+   "$1 October $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 10 năm (\\d+), lịch Gregorius\\.$",
+   "$1 October $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 10, (\\d\\d:\\d\\d)$",
+   "$1 October, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 11 năm (\\d+) trước Công nguyên$",
+   "$1 November $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 11 năm (\\d+)$",
+   "$1 November $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 11 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 November $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 11 năm (\\d+), lịch Julius\\.$",
+   "$1 November $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 11 năm (\\d+), lịch Gregorius\\.$",
+   "$1 November $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 11, (\\d\\d:\\d\\d)$",
+   "$1 November, $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 12 năm (\\d+) trước Công nguyên$",
+   "$1 December $2 BCE"
+  ],
+  [
+   "^Ngày (\\d+) tháng 12 năm (\\d+)$",
+   "$1 December $2"
+  ],
+  [
+   "^Ngày (\\d+) tháng 12 năm (\\d+) trước Công nguyên, lịch Julius\\.$",
+   "$1 December $2 BCE, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 12 năm (\\d+), lịch Julius\\.$",
+   "$1 December $2, Julian calendar."
+  ],
+  [
+   "^Ngày (\\d+) tháng 12 năm (\\d+), lịch Gregorius\\.$",
+   "$1 December $2, Gregorian calendar."
+  ],
+  [
+   "^(\\d+) tháng 12, (\\d\\d:\\d\\d)$",
+   "$1 December, $2"
+  ],
+  [
+   "^khuyết (\\d+)%$",
+   "$1% eclipsed"
+  ],
+  [
+   "^khuyết che kín$",
+   "total"
+  ],
+  [
+   "^Năm (\\d+), Thăng Long không thấy, sử có ghi$",
+   "$1, not visible from Thăng Long, recorded in the annals"
+  ],
+  [
+   "^Năm (\\d+), che kín, sử có ghi$",
+   "$1, total, recorded in the annals"
+  ],
+  [
+   "^Năm (\\d+), che kín, sử không ghi$",
+   "$1, total, not in the annals"
+  ],
+  [
+   "^Năm (\\d+), khuyết (\\d+)%, sử có ghi$",
+   "$1, $2% eclipsed, recorded in the annals"
+  ],
+  [
+   "^Năm (\\d+), khuyết (\\d+)%, sử không ghi$",
+   "$1, $2% eclipsed, not in the annals"
+  ],
+  [
+   "^Thế kỷ (\\d+)$",
+   "$1th century"
+  ],
+  [
+   "^(\\d+) lần$",
+   "$1 of them"
+  ],
+  [
+   "^Tất cả \\((\\d+)\\)$",
+   "All ($1)"
+  ],
+  [
+   "^Có thấy thật \\((\\d+)\\)$",
+   "Really visible ($1)"
+  ],
+  [
+   "^Có thấy, sử lệch ngày \\((\\d+)\\)$",
+   "Visible, annals have the date wrong ($1)"
+  ],
+  [
+   "^Thăng Long không thấy \\((\\d+)\\)$",
+   "Not visible from Thăng Long ($1)"
+  ],
+  [
+   "^Không có nhật thực nào \\((\\d+)\\)$",
+   "No eclipse at all ($1)"
+  ],
+  [
+   "^Nguyệt thực chép nhầm \\((\\d+)\\)$",
+   "Lunar eclipse written as solar ($1)"
+  ],
+  [
+   "^Báo mà không ứng \\((\\d+)\\)$",
+   "Predicted but didn’t happen ($1)"
+  ],
+  [
+   "^Có thấy thật, (\\d+)%$",
+   "Really visible, $1%"
+  ],
+  [
+   "^Có thấy thật, che kín$",
+   "Really visible, total"
+  ],
+  [
+   "^Có thấy, sử lệch ngày, (\\d+)%$",
+   "Visible, annals have the date wrong, $1%"
+  ],
+  [
+   "^Có thấy, sử lệch ngày, che kín$",
+   "Visible, annals have the date wrong, total"
+  ],
+  [
+   "^(\\d+) TCN$",
+   "$1 BCE"
+  ],
+  [
+   "^Đang hiện (\\d+) lần\\.$",
+   "Showing $1 records."
+  ],
+  [
+   "^Xem năm (\\d+)$",
+   "See $1"
+  ]
+ ],
+ "ghi-chu": "Tên triều đại, vua, kinh đô, tên can chi, tên sách sử (Hán thư, Tống sử...) giữ nguyên. Chữ Hán giữ nguyên. Các câu sử chép (trường v) là bản dịch tiếng Việt của trang nên được dịch sang tiếng Anh; nguyên văn chữ Hán không dịch."
+}

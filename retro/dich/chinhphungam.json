@@ -1,0 +1,201 @@
+{
+"t": {
+"Chinh Phụ Ngâm — Nguyên văn & Giải nghĩa": "Chinh Phụ Ngâm — Original Text & Explanations",
+"Mở mục lục": "Open contents",
+"Chinh Phụ Ngâm - trang đầu": "Chinh Phụ Ngâm - home",
+"Tìm câu thơ, từ cổ, điển tích...": "Search lines, old words, allusions...",
+"Tìm trong Chinh phụ ngâm": "Search Chinh phụ ngâm",
+"Đổi nền sáng/tối": "Switch light/dark background",
+"Chuyển sang nền sáng": "Switch to light background",
+"Chuyển sang nền tối": "Switch to dark background",
+"Mục lục": "Contents",
+"Giới thiệu": "Introduction",
+"Mạch tác phẩm": "Story arc",
+"Câu đã đánh dấu": "Bookmarked lines",
+"câu, chép từ Wikisource": "lines, copied from Wikisource",
+"Mở bản nguồn ↗": "Open the source text ↗",
+"Đặng Trần Côn · bản diễn Nôm truyền thống gắn với Đoàn Thị Điểm": "Đặng Trần Côn · the traditional Nôm version attributed to Đoàn Thị Điểm",
+"Mỗi câu thơ nằm ngay cạnh phần giải thích tiếng Việt hiện đại. Từ cổ, Hán-Việt, điển tích và cách nói văn chương được tách riêng để có thể đọc tác phẩm mà không phải liên tục tra cứu nơi khác.": "Every line of the poem sits right next to an explanation in modern Vietnamese. Old words, Sino-Vietnamese terms, literary allusions and poetic turns of phrase are pulled out separately, so you can read the work without constantly looking things up elsewhere.",
+"Bắt đầu đọc": "Start reading",
+"Đọc tiếp": "Continue reading",
+"Đang tải văn bản…": "Loading the text…",
+"Cách đọc trang": "How to read this page",
+"Nguyên văn": "Original text",
+"Bản chép từ Wikisource, lưu sẵn trong trang.": "Copied from Wikisource and stored in the page.",
+"Hiểu đơn giản": "In plain words",
+"Diễn đạt lại ý câu bằng tiếng Việt hiện đại khi đã có chú giải.": "Rephrases the line in modern Vietnamese where a note exists.",
+"Từ khó": "Hard words",
+"Từ cổ, Hán-Việt và điển tích xuất hiện ngay cạnh câu.": "Old words, Sino-Vietnamese terms and allusions appear right next to the line.",
+"Phân trang": "Pages",
+"24 câu mỗi trang để đọc thoáng và giữ hai cột thẳng hàng.": "24 lines per page for comfortable reading, with the two columns kept aligned.",
+"Về bản văn": "About the text",
+"Nguyên tác chữ Hán là của": "The original in Classical Chinese (chữ Hán) is by",
+". Trang Wikisource dùng làm nguồn cho website này ghi bản diễn Nôm theo truyền thống gắn với": ". The Wikisource page this website uses as its source credits the Nôm version, by tradition, to",
+", đồng thời lưu ý hiện có ý kiến cho rằng bản phổ biến là của": ", while noting that some scholars believe the popular version is by",
+". Website giữ nguyên ghi chú đó, không cố giải quyết tranh luận văn bản học.": ". This website keeps that note as is and does not try to settle the textual debate.",
+"Nguyên văn · hiểu đơn giản · từ khó": "Original · plain words · hard words",
+"Đang tải…": "Loading…",
+"Đọc to trang này": "Read this page aloud",
+"Dừng đọc": "Stop reading",
+"Không tải được văn bản.": "Couldn't load the text.",
+"Thử tải lại": "Try again",
+"Đọc bản nguồn trên Wikisource ↗": "Read the source text on Wikisource ↗",
+"Đang chuẩn bị văn bản và phần giải nghĩa…": "Preparing the text and explanations…",
+"Trang trước": "Previous page",
+"Trang": "Page",
+"Chọn trang": "Choose a page",
+"Trang sau": "Next page",
+"Nguồn văn bản:": "Text source:",
+"· Phím tắt:": "· Shortcuts:",
+"chuyển trang ·": "change page ·",
+"tìm kiếm.": "search.",
+"Đọc thêm": "Read more",
+"Đọc thêm:": "Read more:",
+"Các dự án khác": "Other projects",
+"Từ & điển tích": "Words & allusions",
+"Giải nghĩa": "Explanation",
+"Không tìm thấy câu phù hợp.": "No matching lines.",
+"Không tải được nguồn văn bản.": "Couldn't load the text source.",
+"Không tải được văn bản": "Couldn't load the text",
+"Nguồn văn bản hiện không khả dụng.": "The text source is unavailable right now.",
+"Đang tải lại văn bản…": "Reloading the text…",
+"Đang tải lại…": "Reloading…",
+"Bỏ đánh dấu": "Remove bookmark",
+"Đánh dấu": "Bookmark",
+"Nghe đọc": "Listen",
+"Tạo ảnh khổ thơ": "Make a stanza image",
+"Bấm ☆ cạnh một câu để lưu lại.": "Tap ☆ next to a line to save it.",
+"Máy của bạn chưa có giọng đọc tiếng Việt nên giọng đọc có thể không chuẩn. Có thể cài thêm giọng tiếng Việt trong cài đặt ngôn ngữ của máy.": "Your device has no Vietnamese voice, so the reading may not sound right. You can add a Vietnamese voice in your device's language settings.",
+"Trình duyệt này không hỗ trợ đọc to.": "This browser can't read aloud.",
+"Nguồn văn bản trống": "The text source is empty",
+"Không tìm thấy phần mở đầu Chinh phụ ngâm trong nguồn": "Couldn't find the opening of Chinh phụ ngâm in the source",
+"Nguồn có phần mở đầu nhưng không tách được các câu thơ": "The source has the opening, but the lines couldn't be split out",
+"Bản lưu trong repo trống": "The copy stored in the repo is empty",
+"Wikisource không trả về nội dung văn bản": "Wikisource returned no text",
+"Hình ảnh chỉ thời cuộc rối ren, chiến tranh và binh đao.": "An image for turbulent times, war and fighting.",
+"Cách gọi văn chương chỉ người phụ nữ trẻ đẹp.": "A literary way of referring to a beautiful young woman.",
+"Gian nan, khốn khó, phải trải qua nhiều cảnh éo le.": "Hardship and misery; going through many trials.",
+"Vạn Lý Trường Thành; trong văn chương thường gợi miền biên ải và chiến trận.": "The Great Wall; in literature it usually evokes the frontier and battle.",
+"Địa danh cổ được đưa vào điển cảnh chiến tranh và triều đình.": "An ancient place name used in classical scenes of war and the royal court.",
+"Áo quân nhân; ở đây chỉ việc bước vào đời binh nghiệp.": "A soldier's uniform; here it means entering military life.",
+"Nỗi niềm riêng tư trong lòng.": "Private feelings kept in the heart.",
+"Vợ con, gia đình.": "Wife and children; family.",
+"Vật quý giá đến mức được ví với nhiều thành trì; điển tích chỉ giá trị rất lớn.": "Something so precious it is compared to several cities; an allusion to enormous value.",
+"Lông chim hồng; hình ảnh chỉ thứ rất nhẹ, dùng để đối lập với việc lớn.": "A swan's feather; an image for something very light, set against great undertakings.",
+"Tên một thanh kiếm nổi tiếng trong điển tích, tượng trưng cho khí phách võ tướng.": "A famous sword in classical lore, a symbol of a warrior's spirit.",
+"Tên nước cổ ở Tây Vực, thường xuất hiện trong thơ chiến trận như một miền biên cương xa xôi.": "An ancient kingdom in the Western Regions, often used in war poetry as a distant frontier.",
+"Giới Tử Thôi/nhân vật điển tích được dùng trong mạch văn cổ; ở đây gợi chí lập công nơi biên tái.": "Giới Tử Thôi, a figure from classical lore; here it evokes the ambition to win glory at the frontier.",
+"Núi ải, đường xa cách trở.": "Mountain passes; a long, hard road that keeps people apart.",
+"Lúc sắp lên đường.": "The moment before setting out.",
+"Lên đường, bắt đầu cuộc hành trình.": "Setting out; starting the journey.",
+"Chim hồng nhạn đưa tin; hình ảnh ước lệ về thư từ từ nơi xa.": "Wild geese carrying messages; a conventional image for letters from afar.",
+"Thư được phong kín, thư từ gửi đi xa.": "A sealed letter; letters sent far away.",
+"Bấc đèn cháy kết thành hình như hoa; trong quan niệm xưa đôi khi được xem như điềm báo.": "A lamp wick burning into a flower shape; in old beliefs it was sometimes seen as an omen.",
+"Đàn sắt và đàn cầm; biểu tượng cho tình vợ chồng hòa hợp.": "The sắt and cầm zithers; a symbol of a harmonious marriage.",
+"Hình ảnh gắn với đôi uyên ương, tượng trưng cho tình lứa đôi.": "An image tied to a pair of mandarin ducks, a symbol of romantic love.",
+"Hình ảnh văn chương gắn với đàn và tình duyên vợ chồng.": "A literary image tied to music and married love.",
+"Gió mùa xuân từ phương đông; ở đây được nhân hóa như phương tiện gửi nỗi nhớ đi xa.": "The spring wind from the east; here personified as a way to send longing far away.",
+"Miền núi xa nơi biên tái; biểu tượng cho chốn người chinh phu đang ở rất xa.": "Distant mountains at the frontier; a symbol of where the soldier husband is, very far away.",
+"Hướng về phía mặt trời; thường dùng để ví lòng một mực hướng về một người.": "Turning towards the sun; often used for a heart devoted to one person alone.",
+"Mở đầu bằng cảm giác thời thế đảo điên: chiến tranh đã đẩy cuộc sống bình thường vào cảnh bất an.": "It opens with a sense of a world turned upside down: war has thrown ordinary life into turmoil.",
+"Người phụ nữ phải chịu nhiều gian nan và đau khổ vì cuộc chia lìa do chiến tranh.": "The woman endures great hardship and pain from the separation war has caused.",
+"Nàng ngước lên trời cao, như muốn chất vấn một quyền lực vô hình về nguồn cơn của nỗi khổ.": "She looks up at the sky, as if to question an unseen power about the cause of her suffering.",
+"Câu hỏi oán trách: ai đã gây nên chiến tranh và khiến bao gia đình phải chia lìa?": "A bitter question: who started this war and tore so many families apart?",
+"Nàng đi đi lại lại ngoài hiên vắng trong trạng thái bồn chồn, cô độc và không biết làm gì để khuây khỏa.": "She paces the empty veranda, restless and lonely, not knowing how to ease her mind.",
+"Nàng mong một dấu hiệu báo tin từ chồng nhưng bên ngoài vẫn hoàn toàn im lặng.": "She hopes for some sign of news from her husband, but outside all is silent.",
+"Nàng trò chuyện với ngọn đèn như với một người tri kỷ, nhưng cuối cùng vẫn nhận ra mình chỉ có thể tự ôm nỗi buồn.": "She talks to the lamp as if to a close friend, but in the end realises she can only hold her sorrow alone.",
+"Thời gian trong cảnh chờ đợi kéo dài nặng nề; một khoảnh khắc cũng có cảm giác dài như cả năm.": "Time drags heavily while she waits; a single moment feels as long as a year.",
+"Nàng ước có thể nhờ gió mang tình cảm và nỗi nhớ của mình đến nơi chồng đang ở.": "She wishes the wind could carry her love and longing to where her husband is.",
+"Khoảng cách địa lý được đẩy đến cực độ để diễn tả nỗi nhớ sâu, xa và gần như không thể với tới.": "Distance is pushed to the extreme to express a longing that is deep, far-reaching and almost out of reach.",
+"Chiến tranh và cuộc tiễn đưa": "War and the farewell",
+"Tác phẩm mở ra trong cảnh binh đao. Người chinh phu lên đường vì công danh và việc nước, còn người vợ bước vào một cuộc chia lìa mà nàng không thể kiểm soát.": "The work opens amid war. The soldier sets off for glory and duty to the country, while his wife is thrown into a separation she cannot control.",
+"Chưa có diễn nghĩa riêng cho câu này · đang thuộc mạch “Chiến tranh và cuộc tiễn đưa”.": "No explanation for this line yet · part of “War and the farewell”.",
+"Khoảng cách ngày một xa": "The distance grows",
+"Sau buổi tiễn đưa, không gian giữa hai người mở rộng thành núi ải, biên cương và những địa danh xa xôi. Nỗi lo cho người đi trận dần lấn át niềm tự hào ban đầu.": "After the farewell, the space between them widens into mountain passes, frontiers and faraway places. Worry for the man at war slowly overtakes her early pride.",
+"Chưa có diễn nghĩa riêng cho câu này · đang thuộc mạch “Khoảng cách ngày một xa”.": "No explanation for this line yet · part of “The distance grows”.",
+"Chờ tin trong cô quạnh": "Waiting for news alone",
+"Người chinh phụ sống trong phòng khuê, đếm mùa và chờ thư. Những tín hiệu quen thuộc của đời sống đều trở thành cái cớ để nàng nhớ người đi xa.": "The soldier's wife lives in her chamber, counting the seasons and waiting for letters. Every familiar sign of daily life becomes a reason to miss the one far away.",
+"Chưa có diễn nghĩa riêng cho câu này · đang thuộc mạch “Chờ tin trong cô quạnh”.": "No explanation for this line yet · part of “Waiting for news alone”.",
+"Nỗi sầu kéo dài": "Lingering sorrow",
+"Sự chờ đợi làm thời gian như ngưng lại. Nàng mất hứng với trang điểm, nữ công và tiếng đàn; cảnh vật quanh mình cũng nhuốm màu cô độc.": "Waiting makes time seem to stand still. She loses interest in make-up, needlework and music; everything around her takes on the colour of loneliness.",
+"Chưa có diễn nghĩa riêng cho câu này · đang thuộc mạch “Nỗi sầu kéo dài”.": "No explanation for this line yet · part of “Lingering sorrow”.",
+"Khát vọng sum họp": "Longing for reunion",
+"Ở phần cuối, nỗi nhớ chuyển thành ước mong chiến tranh chấm dứt và vợ chồng được đoàn tụ. Hạnh phúc riêng tư được đặt đối lập với công danh và binh nghiệp.": "In the last part, longing turns into the hope that the war will end and husband and wife will be together again. Private happiness is set against glory and soldiering.",
+"Chưa có diễn nghĩa riêng cho câu này · đang thuộc mạch “Khát vọng sum họp”.": "No explanation for this line yet · part of “Longing for reunion”."
+},
+"re": [
+[
+"^Trang (\\d+) · Chiến tranh và cuộc tiễn đưa$",
+"Page $1 · War and the farewell"
+],
+[
+"^Trang (\\d+) · Khoảng cách ngày một xa$",
+"Page $1 · The distance grows"
+],
+[
+"^Trang (\\d+) · Chờ tin trong cô quạnh$",
+"Page $1 · Waiting for news alone"
+],
+[
+"^Trang (\\d+) · Nỗi sầu kéo dài$",
+"Page $1 · Lingering sorrow"
+],
+[
+"^Trang (\\d+) · Khát vọng sum họp$",
+"Page $1 · Longing for reunion"
+],
+[
+"^Câu (\\d+)–(\\d+)$",
+"Lines $1–$2"
+],
+[
+"^Trang (\\d+) · câu (\\d+)–(\\d+)$",
+"Page $1 · lines $2–$3"
+],
+[
+"^Đã mở ([\\d.]+) câu · bản lưu trong repo, chép từ$",
+"Opened $1 lines · copy stored in the repo, taken from"
+],
+[
+"^Đã tải ([\\d.]+) câu · bản lưu trong repo, chép từ$",
+"Loaded $1 lines · copy stored in the repo, taken from"
+],
+[
+"^Đã mở ([\\d.]+) câu · nguồn$",
+"Opened $1 lines · source:"
+],
+[
+"^Đã tải ([\\d.]+) câu · nguồn$",
+"Loaded $1 lines · source:"
+],
+[
+"^Đọc tiếp trang (\\d+) →$",
+"Continue from page $1 →"
+],
+[
+"^Bỏ đánh dấu câu (\\d+)$",
+"Remove bookmark from line $1"
+],
+[
+"^Đánh dấu câu (\\d+)$",
+"Bookmark line $1"
+],
+[
+"^Nghe đọc câu (\\d+)$",
+"Listen to line $1"
+],
+[
+"^Tạo ảnh khổ thơ câu (\\d+)$",
+"Make an image of the stanza with line $1"
+],
+[
+"^Bản lưu trong repo chỉ có (\\d+) câu$",
+"The copy stored in the repo has only $1 lines"
+],
+[
+"^Wikisource trả về HTTP (\\d+)$",
+"Wikisource returned HTTP $1"
+]
+],
+"ghi-chu": "Không dịch câu thơ Chinh phụ ngâm và các từ cổ được chú giải (chữ in đậm); đã dịch lời giải nghĩa. Chữ vẽ trên ảnh khổ thơ (canvas) không dịch được."
+}

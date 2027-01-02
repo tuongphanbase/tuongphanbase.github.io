@@ -1,0 +1,65 @@
+{
+ "t": {
+  "Rừng đêm 165 triệu năm trước": "A Forest Night 165 Million Years Ago",
+  "Phiến đá có chín cánh côn trùng hóa thạch": "A slab of rock with nine fossil insect wings",
+  "Chín cánh côn trùng hóa đá ở Nội Mông. Chạm vào một cánh để nghe con vật ấy kêu.": "Nine fossilised insect wings from Inner Mongolia. Tap a wing to hear how its owner sang.",
+  "Cao độ và hình dạng từng tiếng theo": "Pitch and shape of each call follow",
+  "Gu và cộng sự, PNAS 2026": "Gu et al., PNAS 2026",
+  ". Nhịp lặp lại chưa ai biết, trang đang đoán. Hình cánh vẽ minh họa.": ". Nobody knows the rhythm of the calls, so the page is guessing. Wing drawings are illustrations.",
+  "Các trang khác": "More sites",
+  "Chưa chọn cánh nào": "No wing selected yet",
+  "Cả chín con đều hát cao hơn phím cuối cùng của đàn piano.": "All nine sang higher than the top key of a piano.",
+  "Nhịp kêu": "Call rhythm",
+  "chưa ai biết": "nobody knows",
+  "Hạ giọng xuống 8 lần để nghe": "Lower the pitch 8× so you can hear it",
+  "Trả về giọng thật": "Back to the real pitch",
+  "Theo": "Based on",
+  ". Nhịp kêu là đoán, hình cánh vẽ minh họa.": ". The rhythm is a guess; wing drawings are illustrations.",
+  "Săn bằng tai": "Hunt by ear",
+  "Cho đêm xuống": "Let night fall",
+  "Trời sáng": "Bring the dawn",
+  "Mỗi tiếng dài một phần mười giây, to dần lên rồi tắt hẳn.": "Each call lasts a tenth of a second, swelling louder and then cutting off.",
+  "Tiếng rất cao và mảnh. Nhiều người ngoài 60 tuổi khó nghe được cao độ này.": "A very high, thin sound. Many people over 60 struggle to hear this pitch.",
+  "Bảy tiếng lách tách rời nhau, rồi mới bật ra một tiếng rè.": "Seven separate clicks, then a buzz.",
+  "Mỗi tiếng chỉ dài một phần trăm giây.": "Each call lasts just a hundredth of a second.",
+  "Rì rầm một lúc rồi mới cất giọng, gần giống dế ngày nay.": "It murmurs for a while before breaking into song, much like a modern cricket.",
+  "Giọng gần bằng con dế mèn ngoài vườn bây giờ.": "Its pitch is close to a garden cricket's today.",
+  "Có hai giọng chồng lên nhau, một giọng ở tận 14 kHz.": "Two tones layered together, one of them way up at 14 kHz.",
+  "Cánh tròn, tiếng ngắn và rè.": "Round wings, with a short, buzzy call.",
+  "Nó đang kêu đấy, nhưng ở 22,5 kHz, cao hơn mức tai người nghe được. Loài này hát siêu âm từ rất lâu trước khi có dơi.": "It's singing right now, but at 22.5 kHz, above what human ears can hear. This species sang in ultrasound long before bats existed.",
+  "Họ này từng có hơn 90 loài, nay còn 8. Con này ghim trong bảo tàng London hơn 150 năm, chưa ai thu được tiếng, nên cũng dựng lại từ cánh.": "This family once had more than 90 species; 8 survive. This specimen has been pinned in a London museum for over 150 years and nobody has ever recorded its call, so it too was rebuilt from its wings.",
+  "Đây là tiếng của nó, kéo chậm 8 lần. Cách này giống máy nghe dơi.": "This is its call slowed down 8 times, the same trick a bat detector uses.",
+  "Săn lại": "Hunt again",
+  "Bỏ cuộc": "Give up",
+  "Xem kết quả": "See results",
+  "Con tiếp theo": "Next one",
+  "Cả chín con cùng kêu. Di tay qua khu rừng: vòng tròn là chỗ bạn đứng nghe.": "All nine are singing together. Move across the forest: the circle is where you're standing and listening."
+ },
+ "re": [
+  [
+   "^Tiếng trong như sáo: bạn đoán lệch (\\d+)°\\. Tiếng rè: lệch (\\d+)°\\. Các nhà nghiên cứu cũng nghĩ vậy: kêu thật trong là để thú săn mồi khó lần ra\\. Tám con thì chưa đủ để kết luận\\.$",
+   "Flute-clear calls: you were off by $1°. Buzzy calls: off by $2°. The researchers think so too: a very pure call makes it harder for predators to track. Eight insects aren't enough to draw a conclusion."
+  ],
+  [
+   "^Tiếng trong như sáo: bạn đoán lệch (\\d+)°\\. Tiếng rè: lệch (\\d+)°\\. Tai bạn lại dò tiếng trong giỏi hơn\\. Các nhà nghiên cứu thì nghĩ tiếng trong khó lần hơn, và đó là cách nó trốn thú săn\\. Tám con thì chưa đủ để kết luận\\.$",
+   "Flute-clear calls: you were off by $1°. Buzzy calls: off by $2°. Your ears were actually better at finding the pure tones. The researchers think pure tones are harder to locate, and that this is how the insects hid from predators. Eight insects aren't enough to draw a conclusion."
+  ],
+  [
+   "^Tiếng trong như sáo: bạn đoán lệch (\\d+)°\\. Tiếng rè: lệch (\\d+)°\\. Hai loại ngang nhau\\. Các nhà nghiên cứu nghĩ tiếng trong khó lần ra hơn, thử thêm vài lượt xem\\. Tám con thì chưa đủ để kết luận\\.$",
+   "Flute-clear calls: you were off by $1°. Buzzy calls: off by $2°. About even. The researchers think pure tones are harder to locate; try a few more rounds. Eight insects aren't enough to draw a conclusion."
+  ],
+  [
+   "^Con thứ (\\d+) trong 8\\. Đeo tai nghe, nhắm mắt nghe, rồi chạm vào hướng bạn nghĩ nó đang kêu\\.$",
+   "Insect $1 of 8. Put on headphones, close your eyes and listen, then tap the direction you think it's calling from."
+  ],
+  [
+   "^(.+), tiếng trong\\. Bạn đoán lệch (\\d+)°\\.$",
+   "$1, clear call. You were off by $2°."
+  ],
+  [
+   "^(.+), tiếng rè\\. Bạn đoán lệch (\\d+)°\\.$",
+   "$1, buzzy call. You were off by $2°."
+  ]
+ ],
+ "ghi-chu": "Tên loài (Latin) giữ nguyên. Chữ vẽ trên canvas ('Họ hàng ngày nay', 'bên trái/trước mặt/bên phải', 'bạn chỉ', 'nó ở đây', 'Tiếng trong/rè: lệch N°', '20 phần nghìn giây') không dịch được bằng tệp này."
+}
